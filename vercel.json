@@ -2,6 +2,21 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/app/home",
+      "has": [
+        {
+          "type": "query",
+          "key": "gallery",
+          "value": "animated"
+        }
+      ],
+      "destination": "/playablebatch1/animated-fyp/index.html"
+    },
+    {
+      "source": "/animated-resource/playable-batch/:path*",
+      "destination": "/playablebatch1/animated-resource/playable-batch/:path*"
+    },
+    {
       "source": "/app/:path*",
       "destination": "/playablebatch1/tiktok/index.html"
     },
