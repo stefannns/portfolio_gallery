@@ -219,11 +219,11 @@ export default function RoomReview() {
   const welcomeVisible = (introducing || welcomeExiting) && gameReady && Boolean(welcomeAnchor);
   const interactionPaused = modalOpen || !gameReady;
   const objectiveId = !arranging && !modalOpen
-    ? !vegetablesViewed ? 'seed-squad'
+    ? !computerViewed ? 'games-computer'
+      : !vegetablesViewed ? 'seed-squad'
       : hasFeaturedProjects && !pixelRacerViewed ? 'pixel-racer'
       : !hasFeaturedProjects && !recorderViewed ? 'smarttester'
       : hasFeaturedProjects && !knifeViewed ? 'dao-arena'
-      : !computerViewed ? 'games-computer'
       : ''
     : '';
   const objectsLoaded = useCallback(() => setObjectsReady(true), []);

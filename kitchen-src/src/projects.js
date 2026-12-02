@@ -245,17 +245,24 @@ export const projects = [
     processTitle: 'One day, and what comes next',
     process: 'Road detection and lighting are still rough in this one-day prototype. I also tried live MiniMax FastH3 streaming, but it drifted after about 15 seconds because of the single-segment length. If live generation becomes fast and consistent enough, it could support infinite custom maps generated in real time.',
   },
+  {
+    id: 'birdwatcher', title: 'Birdwatcher', type: 'Work in progress', showSubtitle: true, collection: 'games',
+    image: '/images/projects/birdwatcher/gameplay.webp', color: '#91a284',
+    video: '/videos/birdwatcher-demo.mp4', videoAspectRatio: '16 / 9',
+    previewAlt: 'A Cooper’s hawk perched on a branch overlooking a wooded lake in Birdwatcher.',
+    description: 'A very casual game where you can watch birds and turn into them. 3d models and code by 6.2 Astra in three.js',
+  },
 ];
 
 // The computer has an editorial order independent of the room and older galleries.
 export const computerProjectIds = [
-  'pixel-racer', 'seed-squad', 'smarttester', 'a-bot-can-do-better', 'skybridge-siege', 'h3-otome',
+  'pixel-racer', 'birdwatcher', 'seed-squad', 'smarttester', 'a-bot-can-do-better', 'skybridge-siege', 'h3-otome',
   'recurve', 'assassin', 'niflheim', 'toad-defense',
 ];
 
 // Dao Arena belongs to the original kitchen; the pond test keeps its own set.
 export const originalKitchenProjectIds = [
-  'pixel-racer', 'seed-squad', 'smarttester', 'a-bot-can-do-better', 'dao-arena', 'skybridge-siege', 'h3-otome',
+  'pixel-racer', 'birdwatcher', 'seed-squad', 'smarttester', 'a-bot-can-do-better', 'dao-arena', 'skybridge-siege', 'h3-otome',
   'recurve', 'assassin', 'niflheim', 'toad-defense',
 ];
 
