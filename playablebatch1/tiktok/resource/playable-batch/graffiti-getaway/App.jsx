@@ -23,7 +23,7 @@ const fallback = {
   ALLEY: './assets/alley.webp',
   ARTIST: './assets/artist.png',
   POLICE_CAR: './assets/police_car.png',
-  DUMPSTER_COVER: './assets/dumpster_cover.png',
+  HIDE_BOX: './assets/hide_box.svg',
 };
 
 const PALETTES = [
@@ -90,8 +90,8 @@ const SHAPE_SETS = ZONE_SETS.map((set) =>
   })
 );
 
-const shapesFor = (level) => SHAPE_SETS[level % SHAPE_SETS.length];
-const zonesFor = (level) => ZONE_SETS[level % ZONE_SETS.length];
+const shapesFor = (level) => SHAPE_SETS[Math.min(level, SHAPE_SETS.length - 1)];
+const zonesFor = (level) => ZONE_SETS[Math.min(level, ZONE_SETS.length - 1)];
 
 // Use the supplied clips without depending on an injected host audio library.
 const clipPaths = {
@@ -154,6 +154,7 @@ function makeGame() {
   return {
     started: false,
     ended: false,
+    won: false,
     paused: false,
     start: 0,
     pausedAt: 0,
@@ -195,6 +196,7 @@ export default function App() {
   const [ui, setUi] = useState({
     started: false,
     ended: false,
+    won: false,
     time: 50,
     cash: 0,
     warning: false,
@@ -308,7 +310,7 @@ export default function App() {
     if (!el) return;
     const ctx = el.getContext('2d');
     const g = game.current;
-    const theme = LOCATION_THEMES[g.level % LOCATION_THEMES.length];
+    const theme = LOCATION_THEMES[Math.min(g.level, LOCATION_THEMES.length - 1)];
     const shapes = shapesFor(g.level);
     const colors = getColors(g.cash);
     const activeColor = color.current;
@@ -587,7 +589,7 @@ export default function App() {
       const g = game.current;
       const frameScale = Math.min(2, Math.max(0, frameTime - lastFrame) / (1000 / 60));
       lastFrame = frameTime;
-      if (document.hidden || (g.paused && g.started)) {
+      if (document.hidden || g.ended || (g.paused && g.started)) {
         rafRef.current = requestAnimationFrame(animate); return;
       }
       if (g.painting && g.point && !g.hiddenUntil && !g.paused && frameTime - g.lastSpray >= 32) {
@@ -666,10 +668,11 @@ export default function App() {
     }
   }
 
-  function end() {
+  function end(won = false) {
     const g = game.current;
     if (g.ended) return;
     g.ended = true;
+    g.won = won;
     stopPainting();
     g.hiddenUntil = 0;
     g.warning = false;
@@ -677,7 +680,7 @@ export default function App() {
     clearInterval(timer.current);
     const bonus = g.spotted === 0 && g.level > 0 ? 100 : 0;
     g.cash += bonus;
-    sync({ bonus, time: 0, notice: '' });
+    sync({ bonus, time: 0, notice: '', won });
     sound('result', true);
   }
 
@@ -864,6 +867,7 @@ export default function App() {
     g.cash += cfgRef.current.REWARD;
     g.simHistory.push(100);
     g.level++;
+    if (g.level >= 3) { stopPainting(); sound('cash'); end(true); return; }
     g.covered.clear(); g.hits = 0; g.total = 0; g.zoneDone = [false, false, false];
     g.readyToFinish = false; g.marks = []; g.drips = []; g.mist = []; g.paintLayer = null;
     stopPainting(); color.current = 0; setSelected(0);
@@ -947,6 +951,7 @@ export default function App() {
     setUi({
       started: false,
       ended: false,
+      won: false,
       time: cfgRef.current.ROUND_SECONDS,
       cash: 0,
       warning: false,
@@ -1007,7 +1012,7 @@ export default function App() {
 
   if (!cfg) return <div className="root" />;
 
-  const theme = LOCATION_THEMES[ui.level % LOCATION_THEMES.length];
+  const theme = LOCATION_THEMES[Math.min(ui.level, LOCATION_THEMES.length - 1)];
   const palette = getColors(ui.cash);
   const styleTier = getStyleTier(ui.cash);
 
@@ -1045,8 +1050,8 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
 .artist.spraying{animation:artistSpray .2s ease-in-out infinite alternate}
 @keyframes artistSpray{from{transform:translate(-1px,-1px) rotate(-1deg)}to{transform:translate(1px,1px) rotate(1deg)}}
 .artist.hidden{opacity:0;transform:translateY(18px);animation:none}
-.dumpster-prop{position:absolute;left:2%;bottom:120px;width:31%;height:17%;max-height:130px;object-fit:contain;object-position:bottom;pointer-events:none;z-index:8;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
-.dumpster-prop.active-cover{opacity:1;transform:translateY(0)}
+.hide-box{position:absolute;left:3%;bottom:118px;width:35%;height:24%;max-height:174px;object-fit:contain;object-position:bottom;pointer-events:none;z-index:8;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.hide-box.active-cover{opacity:1;transform:translateY(0)}
 .actions{position:absolute;right:22px;bottom:127px;display:flex;align-items:center;gap:14px;z-index:11}
 .done-btn,.hide{width:68px;height:68px;border-radius:50%;border:2.5px solid var(--paper);box-shadow:0 4px #141626;color:var(--paper);font:16px/1.1 var(--font-display);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:transform .14s,background .2s}
 .done-btn{background:#346452;color:#e4f4e8}
@@ -1080,7 +1085,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
 .bonus-note{font-size:12px;line-height:1.4;color:#b5e8ba;margin:12px 0 0}
 .again{margin-top:22px;width:100%;border:2px solid #fff6d6;border-radius:12px;background:#ffcb3f;color:#261d36;padding:12px 18px;font:23px var(--font-display);box-shadow:0 4px #9e631c}
 .is-ended .artist{animation:none}
-@media(max-height:560px){.hud{top:14px;font-size:23px}.status-strip{top:59px}.intro{top:20%;font-size:18px}.wall{top:29%}.artist{bottom:98px;height:20%}.dumpster-prop{bottom:98px}.actions{bottom:105px}.done-btn,.hide{width:60px;height:60px}.controls{bottom:18px}.swatch{width:55px;height:59px}.warning,.approaching-banner{top:17%}}
+@media(max-height:560px){.hud{top:14px;font-size:23px}.status-strip{top:59px}.intro{top:20%;font-size:18px}.wall{top:29%}.artist{bottom:98px;height:20%}.hide-box{bottom:98px}.actions{bottom:105px}.done-btn,.hide{width:60px;height:60px}.controls{bottom:18px}.swatch{width:55px;height:59px}.warning,.approaching-banner{top:17%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 `}</style>
 
@@ -1105,7 +1110,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
         </div>
       )}
 
-      {!ui.ended && <div className="status-strip"><span className="loc-badge">Wall {ui.level + 1}</span><span className="cash-total">${ui.cash}</span></div>}
+      {!ui.ended && <div className="status-strip"><span className="loc-badge">Wall {Math.min(ui.level + 1, 3)} / 3</span><span className="cash-total">${ui.cash}</span></div>}
       {ui.approaching && !ui.warning && !ui.ended && <div className="approaching-banner">Patrol approaching</div>}
       <div className={'intro ' + (ui.started ? 'hidden-guide' : '')}>{cfg.GUIDE}</div>
 
@@ -1131,7 +1136,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
         {floatingTag && <span className="float-tag" key={floatingTag.id} style={{left: ((floatingTag.x + 18) / 360 * 100) + '%',top: ((floatingTag.y + 17) / 150 * 100) + '%',color:floatingTag.tone}}>{floatingTag.text}</span>}
       </div>
 
-      <img className={'dumpster-prop ' + (ui.hidden ? 'active-cover' : '')} src={cfg.DUMPSTER_COVER} alt="" />
+      <img className={'hide-box ' + (ui.hidden ? 'active-cover' : '')} src={cfg.HIDE_BOX} alt="" />
       <img
         className={'artist ' + (ui.hidden ? 'hidden ' : '') + (ui.painting && !ui.hidden ? 'spraying' : '')}
         style={{
@@ -1184,7 +1189,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
               strokeLinecap="round"
               strokeLinejoin="round"
             >
-              <path d="M3 15L16 4l13 11M7 13v14h18V13M12 27v-8h8v8" />
+              <path d="M4 10l12-6 12 6-12 6-12-6zm0 0v13l12 6 12-6V10M16 16v13M10 7l12 6" />
             </svg>
             {ui.hidden ? `${cfg.HIDING} ${ui.hideSeconds || 1}s` : cfg.HIDE}
           </button>
@@ -1216,14 +1221,14 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
       {ui.ended && (
         <div className="result">
           <div className="resultbox" role="dialog" aria-modal="true" aria-labelledby="result-title">
-            <h1 id="result-title">{ui.level > 0 ? cfg.RESULT : "Time’s up!"}</h1>
-            {(!ui.level || ui.progress > 0) && <div className="row">
+            <h1 id="result-title">{ui.won ? "All tagged!" : "Time’s up!"}</h1>
+            {!ui.won && (!ui.level || ui.progress > 0) && <div className="row">
               <span>Final mural</span>
               <b data-testid="accuracy">{ui.accuracy}%</b>
             </div>}
             <div className="row">
               <span>Walls tagged</span>
-              <b>{ui.level}</b>
+              <b>{ui.level} / 3</b>
             </div>
             <div className="row"><span>Cash earned</span><b>${ui.cash}</b></div>
             {ui.bonus > 0 && <p className="bonus-note">Includes +${ui.bonus} clean escape bonus</p>}

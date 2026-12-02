@@ -164,9 +164,9 @@
       "replaceable": false
     },
     {
-      "id": "DUMPSTER_COVER",
-      "label": "Dumpster Cover",
-      "path": "./assets/dumpster_cover.png",
+      "id": "HIDE_BOX",
+      "label": "Cardboard hiding box",
+      "path": "./assets/hide_box.svg",
       "replaceable": false
     }
   ],
