@@ -11,7 +11,7 @@ const fallback = {
   HIDE: 'HIDE',
   HIDING: 'HIDING',
   WARNING: 'COPS NEARBY!',
-  SPOTTED: 'CAUGHT! −5s',
+  SPOTTED: 'Caught!',
   RESULT: 'NICE WORK!',
   ACCURACY: 'COMPLETE',
   EARNED: 'WALLS TAGGED',
@@ -645,7 +645,8 @@ export default function App() {
     setUi(u => ({ ...u, started: g.started, ended: g.ended,
       cash: g.cash, warning: g.warning, approaching: g.approaching,
       hidden: n < g.hiddenUntil, hideSeconds: Math.max(0, Math.ceil((g.hiddenUntil - n) / 1000)),
-      det: Math.round(g.det), level: g.level, accuracy: current.pct, progress: current.pct,
+      det: Math.round(g.det), caughtIn: Math.ceil(Math.max(0, (100 - g.det) / 50) * 10) / 10,
+      level: g.level, accuracy: current.pct, progress: current.pct,
       zonePcts: current.zones, painting: g.painting, readyToFinish: current.ready,
       ...extra,
     }));
@@ -668,7 +669,7 @@ export default function App() {
     }
   }
 
-  function end(won = false) {
+  function end(won = false, reason = 'time') {
     const g = game.current;
     if (g.ended) return;
     g.ended = true;
@@ -680,8 +681,8 @@ export default function App() {
     clearInterval(timer.current);
     const bonus = g.spotted === 0 && g.level > 0 ? 100 : 0;
     g.cash += bonus;
-    sync({ bonus, time: 0, notice: '', won });
-    sound('result', true);
+    sync({ bonus, time: 0, notice: '', won, endReason: won ? 'win' : reason });
+    sound(won ? 'result' : 'spotted');
   }
 
   function runTick() {
@@ -702,7 +703,8 @@ export default function App() {
     const approaching = phase > interval - 6.2 && phase <= interval - 5;
     const warn = phase > interval - 5;
 
-    if (warn && !g.warning) {
+    const warningStarted = warn && !g.warning;
+    if (warningStarted) {
       sound('warning');
       g.warnSince = now;
       g.det = 0;
@@ -721,11 +723,12 @@ export default function App() {
     }
 
     if (warn && !g.hiddenUntil && !g.caughtThisWarn) {
-      g.det = Math.min(100, g.det + delta * 50);
+      g.det = Math.min(100, g.det + (warningStarted ? 0 : delta * 50));
       if (g.det >= 100) {
-        g.caughtThisWarn = true; g.penalty += 5; g.spotted++;
-        stopPainting(); sound('spotted'); notice(cfgRef.current.SPOTTED);
-        if (cfgRef.current.ROUND_SECONDS - elapsed - g.penalty <= 0) { end(); return; }
+        g.caughtThisWarn = true;
+        g.spotted++;
+        end(false, 'caught');
+        return;
       }
     } else if (!warn || g.hiddenUntil) {
       g.det = Math.max(0, g.det - delta * 100);
@@ -1071,6 +1074,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
 .swatch-pct{font:13px/1.1 var(--font-display);color:#201527;background:#fff4dbef;padding:2px 6px;border-radius:6px;min-width:31px;text-align:center}
 .warning,.approaching-banner,.notice{position:absolute;left:50%;transform:translateX(-50%);max-width:calc(100% - 34px);text-align:center;z-index:14;pointer-events:none;font-family:var(--font-display)}
 .warning{top:18%;padding:7px 15px;background:#c53954;color:#fff4db;border:2px solid #ffdf93;border-radius:10px;font-size:23px;box-shadow:0 3px #591c2f}
+.capture-countdown{display:block;font:700 15px/1.45 var(--font-body);letter-spacing:0;font-variant-numeric:tabular-nums;margin-top:3px}
 .approaching-banner{top:18%;padding:6px 12px;background:#ffd37c;color:#231630;border-radius:8px;font-size:19px}
 .notice{top:23.5%;padding:5px 12px;border-radius:9px;background:#20142df2;border:1.5px solid #ffe999;color:#ffed94;font-size:17px;white-space:normal;width:max-content}
 .siren-overlay{position:absolute;inset:0;pointer-events:none;z-index:8;background:linear-gradient(90deg,#ef426a32,transparent 30%,transparent 70%,#398cff32);animation:sirenPulse 1.2s ease-in-out infinite alternate}
@@ -1102,7 +1106,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
             {ui.progress}% <span>complete</span>
           </div>
           <div className="meter-wrap">
-            <span className="meter-tag">{ui.warning ? 'Spotted?' : 'Police'}</span>
+            <span className="meter-tag">{ui.hidden ? 'Hidden' : ui.warning ? 'Hide now!' : 'Police'}</span>
             <div className="meter" role="progressbar" aria-label="Police detection" aria-valuemin="0" aria-valuemax="100" aria-valuenow={ui.det}>
               <i style={{ width: ui.det + '%' }} />
             </div>
@@ -1117,11 +1121,16 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
       {ui.warning && !ui.ended && (
         <>
           <div className="beam" />
-          <div className="warning">{cfg.WARNING}</div>
+          <div className="warning">
+            {cfg.WARNING}
+            <span className="capture-countdown" data-testid="capture-countdown">
+              {ui.hidden ? 'Hidden — stay low' : `Caught in ${(ui.caughtIn ?? 2).toFixed(1)}s`}
+            </span>
+          </div>
         </>
       )}
 
-      {ui.notice && !ui.ended && <div className="notice">{ui.notice}</div>}
+      {ui.notice && !ui.warning && !ui.ended && <div className="notice">{ui.notice}</div>}
 
       <div
         className="wall"
@@ -1221,7 +1230,7 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
       {ui.ended && (
         <div className="result">
           <div className="resultbox" role="dialog" aria-modal="true" aria-labelledby="result-title">
-            <h1 id="result-title">{ui.won ? "All tagged!" : "Time’s up!"}</h1>
+            <h1 id="result-title">{ui.won ? "All tagged!" : ui.endReason === 'caught' ? cfg.SPOTTED : "Time’s up!"}</h1>
             {!ui.won && (!ui.level || ui.progress > 0) && <div className="row">
               <span>Final mural</span>
               <b data-testid="accuracy">{ui.accuracy}%</b>

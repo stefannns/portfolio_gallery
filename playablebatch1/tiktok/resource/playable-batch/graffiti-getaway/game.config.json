@@ -83,8 +83,8 @@
     {
       "id": "SPOTTED",
       "label": "Police spotted",
-      "value": "CAUGHT! \u22125s",
-      "default": "CAUGHT! \u22125s",
+      "value": "Caught!",
+      "default": "Caught!",
       "max_length": 20
     },
     {
