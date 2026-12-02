@@ -104,17 +104,20 @@ function createParkour(canvas,cfg,active,onUi) {
   function ensureWorld(){
     while(state.nextPattern<state.x+1400){
       const x=state.nextPattern,index=state.pattern++,first=index===0;
-      const kind=['cactus','steps','tree','cactus','stool','cactus','bowl','tree','steps','box','box'][index%11];
+      const kind=['cactus','steps','rest','tree','rest','cactus','box','rest','stool','rest','steps','rest'][index%12];
       const fishShift=(Number(cfg.JUMP_POWER)-590)*.7;
       let span=0;
-      if(kind==='steps'){
-        for(let level=1;level<=3;level++)addObstacle('stack',x+(level-1)*60,64,level*44,0,level);
-        [[-38,110],[15,183],[68,206],[120,175],[173,159],[235,124]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
-        span=184;
+      if(kind==='rest'){
+        [24,80,136].forEach(dx=>addFish(x+dx,31));
+        span=160;
+      }else if(kind==='steps'){
+        for(let level=1;level<=2;level++)addObstacle('stack',x+(level-1)*60,64,level*44,0,level);
+        [[-38,110],[15,183],[68,195],[120,125],[180,90],[240,31]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
+        span=124;
       }else if(kind==='tree'){
-        addObstacle('tree',x,286,164);
-        [[-110,100],[-55,172],[0,145],[45,118],[95,203],[148,280],[205,290],[265,234],[325,185],[385,48]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
-        span=286;
+        addObstacle('tree',x,230,132);
+        [[-38,110],[15,183],[70,206],[120,175],[180,159],[235,145],[295,110],[355,31]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
+        span=230;
       }else{
         const h=kind==='cactus'?(index%2?96:88):kind==='box'?44:kind==='stool'?72:18;
         const w=kind==='cactus'?Math.round(h*170/320):kind==='box'?64:kind==='stool'?78:40;
@@ -123,7 +126,7 @@ function createParkour(canvas,cfg,active,onUi) {
         for(let i=0;i<3;i++)addFish(x+8+i*31,(kind==='stool'?112:104)+lift+(i===1?20:0));
         span=w;
       }
-      state.nextPattern+=first?345:span+Math.max(300+random()*50,state.speed*1.4);
+      state.nextPattern+=first?385:span+Math.max(360+random()*70,state.speed*1.7);
     }
     state.objects=state.objects.filter(object=>object.x+(object.w||0)>state.x-220&&!object.collected);
   }
