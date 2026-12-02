@@ -6,6 +6,17 @@
       "has": [
         {
           "type": "query",
+          "key": "pilot",
+          "value": "graffiti"
+        }
+      ],
+      "destination": "/playablebatch1/graffiti-fyp/index.html"
+    },
+    {
+      "source": "/app/home",
+      "has": [
+        {
+          "type": "query",
           "key": "gallery",
           "value": "animated"
         }
