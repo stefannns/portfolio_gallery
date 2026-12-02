@@ -1,0 +1,30 @@
+{
+  "published": "2026-12-02",
+  "host": "native-fyp",
+  "games": [
+    {
+      "slug": "my-names-magic",
+      "taskId": "personal-name-magic-20261202",
+      "title": "my name's magic",
+      "revision": "cb8ad4f9a3f6",
+      "bundleSha256": "cb8ad4f9a3f63f04528ad5f2843abb289be41c4edef615f40e9b590f7802c503",
+      "sourceSha256": "f917a9699c0bba415516a9c578cc4420e8eadacd326e4d9b9ef5d7446124889d"
+    },
+    {
+      "slug": "survive-my-cat",
+      "taskId": "personal-cat-survival-20261202",
+      "title": "Can You Survive My Cat?",
+      "revision": "297fbb6378f0",
+      "bundleSha256": "297fbb6378f090cf6309f538cdd8a995a2f6167e4bf6f164bcb5e92828e5a0b0",
+      "sourceSha256": "dc06b6abda1f3e8aec6d06d28730c19bc65e68ee782f2b364c2646d92e78517a"
+    },
+    {
+      "slug": "one-sip-too-far",
+      "taskId": "personal-burp-rocket-20261202",
+      "title": "One Sip Too Far",
+      "revision": "758dfb241ab5",
+      "bundleSha256": "758dfb241ab5debd847b41373b4367b4cc6800d93c94eccd579c6e7fb2c07424",
+      "sourceSha256": "c8c1524494fde19915ee452cdd1ae3c42eede4e7d1596a71eed48106da89f670"
+    }
+  ]
+}

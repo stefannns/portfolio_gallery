@@ -1,0 +1,105 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "CHARGE_TIME",
+      "kind": "number",
+      "label": "Time to overfill",
+      "value": 2.3,
+      "default": 2.3,
+      "min": 1.5,
+      "max": 4,
+      "step": 0.1
+    },
+    {
+      "id": "GRAVITY",
+      "kind": "number",
+      "label": "Gravity",
+      "value": 285,
+      "default": 285,
+      "min": 180,
+      "max": 420,
+      "step": 5
+    },
+    {
+      "id": "LAUNCH_POWER",
+      "kind": "number",
+      "label": "Launch Power",
+      "value": 1,
+      "default": 1,
+      "min": 0.6,
+      "max": 1.6,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Hold to chug. Release to fly.",
+      "default": "Hold to chug. Release to fly.",
+      "max_length": 64
+    },
+    {
+      "id": "FLY_GUIDE",
+      "label": "Fly Guide",
+      "value": "Drag to steer",
+      "default": "Drag to steer",
+      "max_length": 64
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 64
+    },
+    {
+      "id": "RESULT",
+      "label": "Result",
+      "value": "What a burp!",
+      "default": "What a burp!",
+      "max_length": 64
+    },
+    {
+      "id": "OVERFILLED",
+      "label": "Overfilled",
+      "value": "Too fizzy!",
+      "default": "Too fizzy!",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "DRINK",
+      "label": "Drink",
+      "path": "./assets/boy-drink.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FLY",
+      "label": "Fly",
+      "path": "./assets/boy-fly.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OVERFILL",
+      "label": "Overfill",
+      "path": "./assets/boy-overfilled.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "Room",
+      "path": "./assets/living-room.webp",
+      "replaceable": true
+    }
+  ]
+}
