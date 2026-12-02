@@ -5,7 +5,7 @@ const DEFAULTS = {
   START_SPEED:225, MAX_SPEED:365, SPEED_RAMP:4.2, JUMP_POWER:590,
   GUIDE:'Tap to jump · Hold to go higher', REPLAY:'Run again',
   CAT_RUN:'./assets/cat-run-atlas.webp', CAT_STILL:'./assets/cat-still.webp',
-  ROOM:'./assets/room-photographic.webp', BOWL:'./assets/bowl-ceramic.webp', BOX:'./assets/box-kraft.webp', STOOL:'./assets/stool-oak.webp', CACTUS:'./assets/cactus-pot.webp', TREE:'./assets/cat-tree-two-tier.webp', TUNNEL:'./assets/oak-bridge-tunnel.webp', FISH_TREAT:'./assets/fish-treat.webp',
+  ROOM:'./assets/room-photographic.webp', BOWL:'./assets/bowl-ceramic.webp', BOX:'./assets/box-kraft.webp', STOOL:'./assets/stool-oak.webp', CACTUS:'./assets/cactus-pot.webp', TREE:'./assets/cat-tree-two-tier.webp', FISH_TREAT:'./assets/fish-treat.webp',
 };
 async function readConfig() {
   let timer;
@@ -75,16 +75,16 @@ function createParkour(canvas,cfg,active,onUi) {
   const ctx=canvas.getContext('2d',{alpha:false});
   let width=390,height=598,floorY=448,dpr=1,raf=0,last=0,accumulator=0,lastUi=0,alive=true,assetsReady=false;
   let state=freshRun(Number(cfg.START_SPEED)),atlas=null,still=null,roomArt=null,treatArt=null,reduced=false;
-  const props={bowl:null,box:null,stool:null,cactus:null,tree:null,tunnel:null};
+  const props={bowl:null,box:null,stool:null,cactus:null,tree:null};
   try{reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(_){}
   const floor=()=>floorY;
   function random(){state.seed=state.seed*16807%2147483647;return(state.seed-1)/2147483646;}
   function visualRandom(){state.fxSeed=state.fxSeed*16807%2147483647;return(state.fxSeed-1)/2147483646;}
   function loadImage(path){return new Promise(resolve=>{const image=new Image();image.onload=()=>resolve(image);image.onerror=()=>resolve(null);image.src=path;});}
   Promise.all([loadImage(cfg.CAT_RUN),loadImage(cfg.CAT_STILL)]).then(images=>{if(alive){[atlas,still]=images;assetsReady=Boolean(atlas||still);canvas.dataset.ready=String(assetsReady);}});
-  Promise.all(['ROOM','BOWL','BOX','STOOL','FISH_TREAT','CACTUS','TREE','TUNNEL'].map(key=>loadImage(cfg[key]))).then(images=>{
+  Promise.all(['ROOM','BOWL','BOX','STOOL','FISH_TREAT','CACTUS','TREE'].map(key=>loadImage(cfg[key]))).then(images=>{
     if(!alive)return;
-    [roomArt,props.bowl,props.box,props.stool,treatArt,props.cactus,props.tree,props.tunnel]=images;
+    [roomArt,props.bowl,props.box,props.stool,treatArt,props.cactus,props.tree]=images;
     canvas.dataset.sceneAssets=String(images.filter(Boolean).length);
   });
   function resize(){
@@ -104,7 +104,7 @@ function createParkour(canvas,cfg,active,onUi) {
   function ensureWorld(){
     while(state.nextPattern<state.x+1400){
       const x=state.nextPattern,index=state.pattern++,first=index===0;
-      const kind=['cactus','steps','tree','tunnel','stool','cactus','bowl','tree','steps','tunnel','box'][index%11];
+      const kind=['cactus','steps','tree','cactus','stool','cactus','bowl','tree','steps','box','box'][index%11];
       const fishShift=(Number(cfg.JUMP_POWER)-590)*.7;
       let span=0;
       if(kind==='steps'){
@@ -115,11 +115,6 @@ function createParkour(canvas,cfg,active,onUi) {
         addObstacle('tree',x,286,164);
         [[-110,100],[-55,172],[0,145],[45,118],[95,203],[148,280],[205,290],[265,234],[325,185],[385,48]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
         span=286;
-      }else if(kind==='tunnel'){
-        addObstacle('tunnel',x,360,108);
-        addObstacle('cactus',x+162,35,66,108);
-        [32,98,170,242,320].forEach(dx=>addFish(x+dx,31));
-        span=360;
       }else{
         const h=kind==='cactus'?(index%2?96:88):kind==='box'?44:kind==='stool'?72:18;
         const w=kind==='cactus'?Math.round(h*170/320):kind==='box'?64:kind==='stool'?78:40;

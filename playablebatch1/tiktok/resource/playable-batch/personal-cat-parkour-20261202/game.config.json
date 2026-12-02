@@ -53,8 +53,8 @@
     {
       "id": "GUIDE",
       "label": "Guide",
-      "value": "Tap to jump · Hold to go higher",
-      "default": "Tap to jump · Hold to go higher",
+      "value": "Tap to jump \u00b7 Hold to go higher",
+      "default": "Tap to jump \u00b7 Hold to go higher",
       "max_length": 64
     },
     {
@@ -68,7 +68,7 @@
   "images": [
     {
       "id": "CAT_RUN",
-      "label": "Cat run and jump atlas (3 × 2)",
+      "label": "Cat run and jump atlas (3 \u00d7 2)",
       "path": "./assets/cat-run-atlas.webp",
       "replaceable": true
     },
@@ -110,7 +110,7 @@
     },
     {
       "id": "CACTUS",
-      "label": "Prickly potted cactus — avoid all contact",
+      "label": "Prickly potted cactus \u2014 avoid all contact",
       "path": "./assets/cactus-pot.webp",
       "replaceable": true
     },
@@ -118,12 +118,6 @@
       "id": "TREE",
       "label": "Two-tier cat climbing tree",
       "path": "./assets/cat-tree-two-tier.webp",
-      "replaceable": true
-    },
-    {
-      "id": "TUNNEL",
-      "label": "Oak bridge with an open low passage",
-      "path": "./assets/oak-bridge-tunnel.webp",
       "replaceable": true
     }
   ]
