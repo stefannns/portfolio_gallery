@@ -8,9 +8,25 @@
           "type": "query",
           "key": "pilot",
           "value": "graffiti"
+        },
+        {
+          "type": "query",
+          "key": "fypViewport",
+          "value": "phone"
         }
       ],
       "destination": "/playablebatch1/graffiti-fyp/index.html"
+    },
+    {
+      "source": "/app/home",
+      "has": [
+        {
+          "type": "query",
+          "key": "pilot",
+          "value": "graffiti"
+        }
+      ],
+      "destination": "/graffiti-getaway/index.html"
     },
     {
       "source": "/app/home",
