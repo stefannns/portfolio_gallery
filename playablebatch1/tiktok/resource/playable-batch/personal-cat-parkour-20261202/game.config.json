@@ -1,0 +1,130 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "START_SPEED",
+      "kind": "number",
+      "label": "Starting run speed",
+      "value": 225,
+      "default": 225,
+      "min": 150,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "MAX_SPEED",
+      "kind": "number",
+      "label": "Maximum run speed",
+      "value": 365,
+      "default": 365,
+      "min": 300,
+      "max": 450,
+      "step": 5
+    },
+    {
+      "id": "SPEED_RAMP",
+      "kind": "number",
+      "label": "Speed increase per second",
+      "value": 4.2,
+      "default": 4.2,
+      "min": 0.5,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "JUMP_POWER",
+      "kind": "number",
+      "label": "Jump strength",
+      "value": 590,
+      "default": 590,
+      "min": 420,
+      "max": 700,
+      "step": 5
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Tap to jump · Hold to go higher",
+      "default": "Tap to jump · Hold to go higher",
+      "max_length": 64
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Run again",
+      "default": "Run again",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "CAT_RUN",
+      "label": "Cat run and jump atlas (3 × 2)",
+      "path": "./assets/cat-run-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CAT_STILL",
+      "label": "Cat fallback photograph",
+      "path": "./assets/cat-still.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "Photographic cottage room",
+      "path": "./assets/room-photographic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BOWL",
+      "label": "Ceramic water bowl",
+      "path": "./assets/bowl-ceramic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BOX",
+      "label": "Kraft cardboard box",
+      "path": "./assets/box-kraft.webp",
+      "replaceable": true
+    },
+    {
+      "id": "STOOL",
+      "label": "Oak step stool",
+      "path": "./assets/stool-oak.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FISH_TREAT",
+      "label": "Fish-shaped cat treat",
+      "path": "./assets/fish-treat.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CACTUS",
+      "label": "Prickly potted cactus — avoid all contact",
+      "path": "./assets/cactus-pot.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TREE",
+      "label": "Two-tier cat climbing tree",
+      "path": "./assets/cat-tree-two-tier.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TUNNEL",
+      "label": "Oak bridge with an open low passage",
+      "path": "./assets/oak-bridge-tunnel.webp",
+      "replaceable": true
+    }
+  ]
+}

@@ -25,6 +25,14 @@
       "revision": "758dfb241ab5",
       "bundleSha256": "758dfb241ab5debd847b41373b4367b4cc6800d93c94eccd579c6e7fb2c07424",
       "sourceSha256": "c8c1524494fde19915ee452cdd1ae3c42eede4e7d1596a71eed48106da89f670"
+    },
+    {
+      "slug": "my-cat-has-no-brakes",
+      "taskId": "personal-cat-parkour-20261202",
+      "title": "My Cat Has No Brakes",
+      "revision": "3382f50dc20a",
+      "bundleSha256": "3382f50dc20ae7a70361bc87c7c7179ce9e346710758f8d8baeaa0a950859b4d",
+      "sourceSha256": "59ce05935557782c43a12a78e7a8bde6f421f311d070df9d39ad59b4294d6a5c"
     }
   ]
 }
