@@ -37,15 +37,15 @@ html:has(#experience-panel[open]){overflow:hidden}
   max-width:none;max-height:calc(100dvh - var(--panel-top) - max(12px,env(safe-area-inset-bottom)));
   padding:7px;overflow:hidden;isolation:isolate;color:#f4f5e3;
   border:0;border-radius:32px;
-  background:linear-gradient(115deg,#092b3082,#0c38376e);
+  background:linear-gradient(115deg,#092b3061,#0c383747);
   text-shadow:0 1px 3px #06272b,0 0 7px #06272b80;
 }
 #experience-panel[open]{display:flex;flex-direction:column;animation:unfold .18s ease-out}
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  #experience-panel{background:linear-gradient(115deg,#092b3052,#0c383726);-webkit-backdrop-filter:blur(5px) brightness(.80);backdrop-filter:blur(5px) brightness(.80)}
+  #experience-panel{background:linear-gradient(115deg,#092b3030,#0c38371c);-webkit-backdrop-filter:blur(3px) brightness(.88);backdrop-filter:blur(3px) brightness(.88)}
 }
 .experience-head,.experience-body{position:relative}
-#experience-panel .water-glint{opacity:.82}
+#experience-panel .water-rim{fill:none}
 .experience-head,.experience-body{padding-inline:clamp(18px,3vw,32px)}
 .experience-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:16px 14px;border-bottom:1px solid #d6e6cd3d}
 .experience-head p{font-size:.8rem;letter-spacing:.035em;color:#c2d9c3}

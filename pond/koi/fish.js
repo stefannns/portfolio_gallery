@@ -1,5 +1,6 @@
 import * as T from 'three';
-import {blockFish} from './voxel.js';
+import {blockFish} from './voxel.js?v=pellets-3';
+import {voxelFront} from './voxel-transition.mjs';
 import {lightGLSL} from './daylight.js?v=rays-1';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
 import {TAU} from './swim.mjs';
@@ -37,8 +38,9 @@ export function koiModel(id,day){
     const m=parameters.map?new T.MeshPhysicalMaterial(parameters):new T.MeshStandardMaterial(parameters);
     m.onBeforeCompile=s=>{
       Object.assign(s.uniforms,day,{fishPhase:phase,fishBend:bend,discoLevel:disco,fishTime:clock,cut:wipe});
-      s.vertexShader='uniform float fishPhase,fishBend; varying vec3 fishWorld; varying float along;\n'+s.vertexShader;
+      s.vertexShader='uniform float fishPhase,fishBend; varying vec3 fishWorld,restCell; varying float along;\n'+s.vertexShader;
       s.vertexShader=s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+      restCell=position;
       along=clamp((.44-position.z)/1.06,0.,1.1);
       float w=along*along;transformed.x+=w*(.145*sin(fishPhase-along*5.3)-.19*fishBend);
       transformed.y+=.012*w*cos(fishPhase-along*3.);
@@ -46,24 +48,37 @@ export function koiModel(id,day){
       float stroke=sin(fishPhase*.72+sign(position.x)*.34);
       transformed.y+=fan*.048*stroke;transformed.z+=fan*.026*cos(fishPhase*.72+sign(position.x)*.34);
       fishWorld=(modelMatrix*vec4(transformed,1.)).xyz;`);
-      if(block){s.vertexShader='attribute float blockZ;\n'+s.vertexShader;s.vertexShader=s.vertexShader.replace('(.44-position.z)/1.06','(.44-blockZ)/1.06');}
-      s.fragmentShader='uniform float cut;varying float along;\n'+lightGLSL+'\nvarying vec3 fishWorld;\n'+s.fragmentShader;
+      if(block){s.vertexShader='uniform float cut;attribute vec3 blockCenter;attribute float blockZ;\n'+s.vertexShader;s.vertexShader=s.vertexShader.replace('(.44-position.z)/1.06','(.44-blockZ)/1.06').replace('restCell=position;', 'restCell=blockCenter;').replace('float w=along*along;',`
+        float k=fract(sin(dot(floor(blockCenter/.041+.5),vec3(13.1,71.7,39.5)))*4375.4);
+        float settle=smoothstep(-.032,.088,cut-along-(k-.5)*.075);
+        transformed=blockCenter+(transformed-blockCenter)*mix(.82,1.,settle);
+        transformed.y+=(1.-settle)*.016;
+        float w=along*along;`);}
+      s.fragmentShader='uniform float cut;varying float along;varying vec3 restCell;\n'+lightGLSL+'\nvarying vec3 fishWorld;\n'+s.fragmentShader;
       s.fragmentShader=s.fragmentShader.replace('#include <opaque_fragment>',`
-        ${block?'if(along>cut)discard;':'if(along<cut)discard;'}
+        vec3 lattice=floor(restCell/.041+.5);
+        float delay=fract(sin(dot(lattice,vec3(13.1,71.7,39.5)))*4375.4)-.5;
+        float threshold=clamp((.44-lattice.z*.041)/1.06,0.,1.1)+.075*delay;
+        ${block?'if(threshold>cut)discard;':'if(threshold<cut-.009)discard;'}
         float hit=poolLight(fishWorld.xz);float lace=causticAt(fishWorld.xz+fishWorld.y*.22,clock);
         outgoingLight*=mix(vec3(.47,.69,.70),vec3(1.05,1.015,.95),hit);
         outgoingLight+=diffuseColor.rgb*vec3(.43,.54,.34)*lace*hit;
         float sunBand=sunAt(fishWorld.xz,max(0.,-fishWorld.y));
         outgoingLight+=sunBand*(outgoingLight*vec3(.25,.16,.06)+diffuseColor.rgb*vec3(.27,.21,.11)*lace);
+        // A narrow gleam travels with the conversion front, in both directions.
+        float band=1.-smoothstep(.007,.053,abs(threshold-cut));outgoingLight+=vec3(.31,.62,.40)*band*(.65+.40*delay);
         float depthT=clamp((-fishWorld.y-.04)*.45,0.,.26);
         outgoingLight=mix(outgoingLight,outgoingLight*vec3(.42,.81,.79)+vec3(.009,.044,.044),depthT);
         #include <opaque_fragment>`);
       if(pattern){s.fragmentShader='uniform float discoLevel,fishTime;\n'+s.fragmentShader;
         s.fragmentShader=s.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>
         vec3 pr=.53+.46*cos(6.28318*(vec3(.01,.34,.67)+along*1.1-fishTime*.28));
-        diffuseColor.rgb=mix(diffuseColor.rgb,pr*(.46+.54*max(max(diffuseColor.r,diffuseColor.g),diffuseColor.b)),discoLevel*.96);`);}
+        float beat=pow(.5+.5*cos(6.28318*(along*1.9-fishTime/.9)),5.);
+        float scaleFlash=.5+.5*cos(restCell.x*175.+restCell.z*200.);
+        diffuseColor.rgb=mix(diffuseColor.rgb,pr*(.40+.60*max(max(diffuseColor.r,diffuseColor.g),diffuseColor.b)),discoLevel*.81);
+        diffuseColor.rgb+=discoLevel*beat*(.09+.33*scaleFlash)*mix(pr,vec3(1.,.93,.79),.36);`);}
     };
-    m.customProgramCacheKey=()=>block?'koi-block-v1':pattern?'koi-colour-v5':'koi-detail-v5';return m;
+    m.customProgramCacheKey=()=>block?'koi-block-v2':pattern?'koi-colour-v6':'koi-detail-v6';return m;
   }
   surfaceMap??=skinMap('relief.png');
   // Underwater scales have little index contrast with water. Keep reflected
@@ -129,15 +144,15 @@ export function koiModel(id,day){
   let block,previous=0;
   function morph(f,t){
     const delta=Math.min(.12,Math.max(0,t-previous));previous=t;
-    const active=f.effect==='voxel',target=active?1.16:-.08;
+    const active=f.effect==='voxel',target=active?voxelFront(f.until,t):-.12;
     if(!block&&active){
       block=new T.Mesh(blockFish(group,body,dims,id),paint({vertexColors:true,roughness:.87},false,true));
       block.scale.copy(group.scale);root.add(block);
     }
     if(!block)return;
-    wipe.value+=Math.sign(target-wipe.value)*Math.min(Math.abs(target-wipe.value),delta*2.15);
-    group.visible=wipe.value<1.11;block.visible=wipe.value>=0;
+    wipe.value+=Math.sign(target-wipe.value)*Math.min(Math.abs(target-wipe.value),delta*(active?4.8:1.7));
+    group.visible=wipe.value<1.15;block.visible=wipe.value>-.04;
     trunk.castShadow=wipe.value<.55;block.castShadow=!trunk.castShadow;block.customDepthMaterial=depth;
   }
-  return {group:root,update(f,t){morph(f,t);phase.value=f.wag;bend.value=f.bend;clock.value=t;disco.value=f.effect==='disco'?Math.min(1,(f.until-t)*2):0;}};
+  return {group:root,update(f,t,reduced){morph(f,t);phase.value=f.wag;bend.value=f.bend;clock.value=t;disco.value=f.effect==='disco'?Math.min(1,(f.until-t)*2)*(reduced?.45:1):0;}};
 }

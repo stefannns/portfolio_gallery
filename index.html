@@ -1,17 +1,19 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Stefan Sun’s interactive portfolio of games, creative AI tools and experiments.">
-<meta name="theme-color" content="#275251"><title>Stefan Sun · Koi pond</title>
+<meta name="theme-color" content="#275251"><title>Stefan Sun</title>
 <link rel="preload" href="/pond/koi/fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/pond/koi/pond.css?v=title-ink-1">
-<link rel="stylesheet" href="/pond/koi/experience.css?v=inline-1">
+<link rel="stylesheet" href="/pond/koi/pond.css?v=meniscus-2">
+<link rel="stylesheet" href="/pond/koi/experience.css?v=meniscus-2">
 <link rel="stylesheet" href="/pond/koi/project-details.css?v=alternating-1">
-<script type="module" src="/pond/koi/experience.js?v=inline-1"></script>
+<link rel="stylesheet" href="/pond/koi/phone.css?v=meniscus-2">
+<link rel="stylesheet" href="/pond/koi/pellet-tray.css?v=meniscus-2">
+<script type="module" src="/pond/koi/experience.js?v=meniscus-2"></script>
 <script type="module" src="/pond/koi/contact.js"></script>
 <script type="importmap">{"imports":{"three":"/pond/vendor/three/build/three.module.js"}}</script>
-<script type="module" src="/pond/koi/pond.js?v=home-1"></script>
-<script type="module" src="/pond/koi/portfolio.js?v=home-1"></script>
+<script type="module" src="/pond/koi/pond.js?v=heat-2"></script>
+<script type="module" src="/pond/koi/portfolio.js?v=meniscus-2"></script>
 <script type="module" src="/pond/koi/stages.mjs?v=dock-1"></script>
 </head><body><div id="pond-surface" aria-hidden="true"></div>
 <nav class="pond-contact" aria-label="Contact and work experience">
@@ -68,7 +70,7 @@
 <footer>
 <button class="sound" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4l5-4v12l-5-4H4z"/><g class="waves"><path d="M16 9c2 2 2 4 0 6M18.5 6.5c3.7 3.1 3.7 7.9 0 11"/></g><path class="slash" d="m16 10 5 5m0-5-5 5"/></svg></button>
 <a class="scroll-cue" href="#portfolio">Recent work<svg viewBox="0 0 76 16" aria-hidden="true"><path d="m3 3 35 10L73 3"/></svg></a>
-<button class="drawer-toggle" aria-expanded="false" aria-controls="feed-drawer" aria-label="Choose pellets, Random selected"><img class="current-icon" src="/pond/koi/icons/random.webp" width="30" height="30" alt=""><span>Pellets</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 10 4-4 4 4"/></svg></button>
+<button class="drawer-toggle" aria-expanded="false" aria-controls="feed-drawer" aria-label="Choose pellets, Random selected"><span class="current-icon" data-feed-art="random" aria-hidden="true"></span><span>Pellets</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 10 4-4 4 4"/></svg></button>
 </footer>
 <aside id="feed-drawer" aria-labelledby="drawer-title" hidden><div class="drawer-head"><h2 id="drawer-title">Pellets</h2><button class="dismiss" aria-label="Close pellet choices">×</button></div><div class="choices" role="group" aria-label="Choose fish food"></div></aside>
 <p class="sr" id="pond-help">Click or tap the water to drop a random pellet. Open Pellets to choose a kind. With the pond focused, use arrow keys to aim and Space to drop. Press 0 for Random or 1 through 7 for a specific pellet.</p><p class="sr" id="status" role="status"></p>

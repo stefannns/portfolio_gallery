@@ -42,51 +42,55 @@ export function impacts(scene,env){
       q.drops.count=count;q.drops.instanceMatrix.needsUpdate=true;
     }
   }
-  return {spawn,tick};
-}
-// Sample an animated density field inside a shallow box along the fish's back.
-// The bounding mesh provides a ray entry point, never the visible silhouette.
-export function fireVolume(){
-  const mat=new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{age:{value:0},gain:{value:0}},
-    vertexShader:`varying vec3 entry,dir;void main(){entry=position;dir=inverse(mat3(modelViewMatrix))*vec3(0.,0.,-1.);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
-    fragmentShader:`uniform float age,gain;varying vec3 entry,dir;
-    float hash3(vec3 p){p=fract(p*.1031);p+=dot(p,p.yxz+33.33);return fract((p.x+p.y)*p.z);}
-    float noise3(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);vec2 k=vec2(0.,1.);
-      return mix(mix(mix(hash3(i),hash3(i+k.yxx),f.x),mix(hash3(i+k.xyx),hash3(i+k.yyx),f.x),f.y),
-                 mix(mix(hash3(i+k.xxy),hash3(i+k.yxy),f.x),mix(hash3(i+k.xyy),hash3(i+1.),f.x),f.y),f.z);}
-    void main(){vec3 rd=normalize(dir),safeD=mix(vec3(.0001),rd,step(vec3(.0001),abs(rd)));vec3 end=(sign(safeD)*.5-entry)/safeD;
-      float stride=max(.0001,min(min(end.x,end.y),end.z))/22.;vec3 color=vec3(0.);float alpha=0.;
-      for(int i=0;i<22;i++){vec3 p=entry+rd*((float(i)+.5)*stride);float h=p.y+.5;vec3 flow=p*vec3(4.4,3.5,5.)-vec3(0.,age*1.75,age*.45);
-        float eddy=noise3(flow)*.72+.28*noise3(flow*2.16+2.5);
-        float x=p.x+.12*sin(p.z*8.-age*3.1+h*7.)*h+p.y*.06;
-        float z=p.z+.12*h;float core=1.-sqrt(pow(x*3.9,2.)+pow(z*2.05,2.))-h*.94+(.52-eddy)*1.32;
-        float den=smoothstep(-.09,.30,core)*smoothstep(0.,.075,h)*(1.-smoothstep(.74,1.,h));
-        float a=1.-exp(-den*stride*7.*gain);float hot=smoothstep(.01,.76,core+.11*(1.-h));
-        vec3 fire=mix(vec3(1.22,.095,.009),vec3(2.8,.94,.09),hot);fire=mix(fire,vec3(3.5,2.6,.91),hot*hot*.85);
-        color+=(1.-alpha)*fire*a;alpha+=(1.-alpha)*a;if(alpha>.99)break;}
-      if(alpha<.012)discard;gl_FragColor=vec4(color/max(alpha,.0001),alpha);
-      #include <tonemapping_fragment>
-      #include <colorspace_fragment>
-    }`});
-  const mesh=new T.Mesh(new T.BoxGeometry(1,1,1),mat);mesh.position.set(0,.27,-.09);mesh.scale.set(.72,.66,1.27);mesh.visible=false;mesh.renderOrder=7;return mesh;
+  return {spawn,tick,clear(){for(const q of pool)q.active=q.root.visible=false;}};
 }
 export function lightWater(day){
-  day.mealLight={value:Array.from({length:6},()=>new T.Vector4())};day.musicPulse={value:0};
+  day.mealLight={value:Array.from({length:6},()=>new T.Vector4())};day.musicPulse={value:0};day.mealPose={value:Array.from({length:6},()=>new T.Vector4())};
   return (f,t,reduced,pulse)=>{
     day.musicPulse.value=reduced?.32:pulse;
-    const kind={spicy:1,disco:2,comet:3}[f.effect]||0;
+    const kind={spicy:1,disco:2,comet:3,voxel:4,blossom:5,bubble:6}[f.effect]||0;
+    day.mealPose.value[f.id].set(Math.sin(f.h),Math.cos(f.h),Math.max(0,t-f.ateAt),reduced?.36:1);
     day.mealLight.value[f.id].set(f.x,f.z,kind,kind?Math.min(1,(f.until-t)*2):0);
   };
 }
+// Warm air bends the view through the tail wake. It doesn't tilt the water
+// surface or make the sky reflections flare when the koi turns.
+export const mealDistortion=`
+ vec2 heatBend=vec2(0.);
+ for(int i=0;i<6;i++){
+   vec4 e=mealLight[i];if(e.z!=1.||e.w<=.01)continue;
+   vec4 pose=mealPose[i];vec2 q=p-e.xy;float axial=dot(q,pose.xy),side=dot(q,vec2(pose.y,-pose.x));
+   float heat=exp(-side*side*11.-(axial+.80)*(axial+.80)*4.)*e.w*pose.w;
+   heatBend+=.045*heat*vec2(sin(11.*axial+6.*t+4.*side),cos(12.*side-8.*t-axial));
+ }`;
 export const waterLight=`
 for(int i=0;i<6;i++){
- vec4 e=mealLight[i];if(e.w<=.001)continue;
- vec2 q=p-e.xy;float d2=dot(q,q);if(d2>2.8)continue;
- if(e.z==1.){float streak=pow(max(0.,.5+.5*sin(22.*q.y+13.*n.x+2.*sin(q.x*8.+t))),3.);
-   color+=vec3(.56,.125,.014)*exp(-d2*5.2)*(.25+.75*streak)*e.w;}
- else if(e.z==2.){float a=t*.57;vec2 v=mat2(cos(a),-sin(a),sin(a),cos(a))*q;vec2 uv=v*4.+n*.78;
-   vec2 cell=floor(uv),tile=fract(uv)-.5;float hue=fract(sin(dot(cell,vec2(11.7,37.3)))*4573.2+t*.085);
-   vec3 rgb=.54+.46*cos(6.283*(hue+vec3(0.,.34,.67)));float spot=exp(-dot(tile,tile)*14.);
-   color+=rgb*exp(-d2*1.9)*spot*(.13+.23*musicPulse)*e.w;}
- else color+=vec3(.27,.14,.033)*exp(-d2*8.)*e.w;
+ vec4 e=mealLight[i];if(e.w<=.001)continue;vec4 pose=mealPose[i];
+ vec2 q=p-e.xy;float d2=dot(q,q);if(d2>6.)continue;
+ float r=sqrt(d2),age=pose.z,strength=e.w*pose.w;
+ float side=dot(q,vec2(pose.y,-pose.x)),along=dot(q,pose.xy);
+ if(e.z==1.){float streak=pow(max(0.,.5+.5*sin(23.*along+11.*n.x+2.*sin(side*8.+t*3.))),2.);
+   float heat=exp(-side*side*9.-(along+.5)*(along+.5)*2.0);
+   color+=vec3(.79,.19,.038)*heat*(.16+.65*streak)*strength;}
+ else if(e.z==2.){
+   // Stagger the rows of spots as facets of a rotating mirror ball.
+   // Widen the elliptical footprints toward the outside of the projection.
+   float spin=age*(.22+.19*pose.w);vec2 v=mat2(cos(spin),-sin(spin),sin(spin),cos(spin))*q;
+   float scallop=1.+.25*r;vec2 grid=vec2(v.x*3.7/scallop,v.y*4.3/(1.+.18*r))+.24*n;
+   grid.x+=.18*sin(v.y*2.+spin);grid.x+=.5*mod(floor(grid.y),2.);
+   vec2 cell=floor(grid),f=fract(grid)-.5;float id=fract(sin(dot(cell,vec2(31.4,17.7)))*4137.2);
+   float hue=fract(cell.x*.16+cell.y*.22+.04*sin(3.*id+age*.65));
+   vec3 rgb=.53+.47*cos(6.283*(hue+vec3(.0,.33,.66)));
+   vec2 spotUV=vec2(f.x+.24*f.y,f.y*1.26);
+   float radius=length(spotUV),soft=max(.034,.8*fwidth(radius));
+   float spot=(1.-smoothstep(.13-soft,.21+soft,radius))+.28*exp(-dot(spotUV,spotUV)*14.);
+   float fall=(1.-smoothstep(.70,2.10,r))*smoothstep(.04,.37,r);
+   color+=rgb*fall*spot*(.36+.50*id)*(.72+.37*musicPulse)*strength;
+ }else if(e.z==3.){color+=vec3(.85,.42,.069)*exp(-side*side*13.-(along+.3)*(along+.3)*3.9)*strength;}
+ else if(e.z==4.){
+   vec2 g=q*5.8;vec2 cell=floor(g+.5);float wave=abs(max(abs(cell.x),abs(cell.y))/5.8-mod(age*.78,1.38));
+   float rim=1.-smoothstep(.34,.48,max(abs(fract(g.x+.5)-.5),abs(fract(g.y+.5)-.5)));
+   color+=vec3(.12,.57,.39)*rim*(1.-smoothstep(.02,.17,wave))*exp(-d2*1.6)*strength*.87;
+ }else if(e.z==5.){color+=vec3(.19,.038,.065)*exp(-d2*1.5)*strength;}
+ else if(e.z==6.){color+=vec3(.014,.109,.12)*exp(-d2*2.)*strength;}
 }`;

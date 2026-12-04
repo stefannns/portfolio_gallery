@@ -47,6 +47,18 @@ export function createSwim(rx,rz){
         if(wall>.84){const k=Math.min(1,(wall-.84)/.15);dx-=f.x*k*1.5;dz-=f.z*k*1.5;}
         desired=Math.atan2(dx,dz)+f.steer*Math.max(0,Math.min(1,(1-wall)/.16));
       }
+      // Choreograph the eater only while it is free, yielding to both food and the banks.
+      if(!p&&!reduced&&f.effect&&f.mealHeading!=null){
+        const a=time-f.ateAt,freedom=clamp((.86-relative(f.x,f.z,rx,rz))/.26,0,1);
+        let target=desired,mix=0;const side=f.id%2?-1:1;
+        if(f.effect==='blossom'){const cx=f.mealX+Math.cos(f.mealHeading)*side*.82,cz=f.mealZ-Math.sin(f.mealHeading)*side*.82;
+          const dx=f.x-cx,dz=f.z-cz,err=clamp((Math.hypot(dx,dz)-.82)*1.1,-.70,.70);
+          target=Math.atan2(dz*side-dx*err,-dx*side-dz*err);mix=Math.min(1,a*3,(f.until-time)*2);}
+        if(f.effect==='disco'){target=f.mealHeading+.98*Math.sin(a*Math.PI/.9);mix=.88;}
+        if(f.effect==='comet'&&a<1.8){target=f.mealHeading+side*.52*Math.sin(a*1.7);mix=Math.min(1,(1.8-a)*2);}
+        if(f.effect==='voxel'){target=Math.round(desired/(Math.PI/4))*(Math.PI/4);mix=.79;}
+        desired+=modAngle(target-desired)*freedom*mix;
+      }
       let error=modAngle(desired-f.h),turn=p?3.1:1.08+Math.min(2,f.kick)*1.5;
       f.h+=clamp(error,-turn*dt,turn*dt);
       f.bend+=(clamp(error,-1,1)-f.bend)*Math.min(1,dt*4);
@@ -59,8 +71,15 @@ export function createSwim(rx,rz){
       if(p){
         const nose=f.length*.40;
         if(Math.hypot(f.x+Math.sin(f.h)*nose-p.x,f.z+Math.cos(f.h)*nose-p.z)<.23||(dist<.27&&Math.abs(error)<.55)){
-          f.meal=p.type;f.ateAt=time;
+          f.meal=p.type;f.ateAt=time;f.mealX=p.x;f.mealZ=p.z;f.mealHeading=f.h;
           if(p.type!=='rice'){f.effect=p.type;f.until=time+durations[p.type];}
+          if(p.type==='rice'&&!reduced){
+            // A close observer noses into the wake without competing for a new pellet.
+            let observer,best=2.65;
+            for(const o of fish){const d=Math.hypot(o.x-p.x,o.z-p.z);if(o!==f&&!o.food&&!o.effect&&d>1.05&&d<best){observer=o;best=d;}}
+            if(observer){const dx=observer.x-p.x,dz=observer.z-p.z;
+              observer.goal=[p.x+.53*dx/best,p.z+.53*dz/best];observer.next=time+1.05;observer.riceWake=time+.63;}
+          }
           events.push({fish:f,pellet:p});pellets.splice(pellets.indexOf(p),1);f.food=null;f.goal=null;
         }
       }

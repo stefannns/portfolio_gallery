@@ -24,15 +24,15 @@ export function blockFish(smooth,body,dims,id){
     }
   });
   for(let side of [-1,1])store(2*side,1,8,new T.Color('#272e31'));
-  const dirs=[[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]],pos=[],norm=[],col=[],zc=[],idx=[];
+  const dirs=[[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]],pos=[],norm=[],col=[],zc=[],centers=[],idx=[];
   for(const {x,y,z,c} of vox.values())for(const [dx,dy,dz] of dirs){
     if(!dz&&vox.has(key(x+dx,y+dy,z+dz)))continue;
     const axis=new T.Vector3(dx,dy,dz),s=new T.Vector3(dy?1:0,dy?0:1,0),t=new T.Vector3().crossVectors(axis,s);
     const i=pos.length/3,v=.98+.08*Math.sin(x*17+y*113+z*7);
     for(const [sx,sy] of [[-1,-1],[1,-1],[1,1],[-1,1]]){
       pos.push((x+(dx+s.x*sx+t.x*sy)*.5)*cell,(y+(dy+s.y*sx+t.y*sy)*.5)*cell,(z+(dz+s.z*sx+t.z*sy)*.5)*cell);
-      norm.push(dx,dy,dz);col.push(c.r*v,c.g*v,c.b*v);zc.push(z*cell);
+      norm.push(dx,dy,dz);col.push(c.r*v,c.g*v,c.b*v);zc.push(z*cell);centers.push(x*cell,y*cell,z*cell);
     }idx.push(i,i+1,i+2,i,i+2,i+3);
   }
-  const g=new T.BufferGeometry();for(const [name,data,size] of [['position',pos,3],['normal',norm,3],['color',col,3],['blockZ',zc,1]])g.setAttribute(name,new T.Float32BufferAttribute(data,size));g.setIndex(idx);return g;
+  const g=new T.BufferGeometry();for(const [name,data,size] of [['position',pos,3],['normal',norm,3],['color',col,3],['blockZ',zc,1],['blockCenter',centers,3]])g.setAttribute(name,new T.Float32BufferAttribute(data,size));g.setIndex(idx);return g;
 }

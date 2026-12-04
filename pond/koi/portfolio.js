@@ -1,6 +1,6 @@
 import {assetURL} from './asset-url.mjs';
 import {sections,additionalProjects} from './work.mjs?v=seed-squad-video-1';
-import {attachWaterline} from './waterline.js?v=clear-1';
+import {attachWaterline} from './waterline.js?v=meniscus-2';
 import {projectDetails} from './project-details.js?v=home-1';
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
 let rim=0,projectIndex=0;
@@ -10,7 +10,12 @@ function render(list,entries,{framed=true}={}){
     a.id=p.id;
     a.dataset.mediaSide=projectIndex++%2===0?'left':'right';
     if(p.legacyId)frame.id=p.legacyId;
-    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.poster=cover;v.src=assetURL(p.video===true?'./assets/videos/'+p.id+'.mp4':p.video);v.setAttribute('aria-label',p.title+' demo');frame.append(v);}
+    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.poster=cover;v.src=assetURL(p.video===true?'./assets/videos/'+p.id+'.mp4':p.video);v.setAttribute('aria-label',p.title+' demo');
+      if(p.id==='seed-squad'){
+        v.addEventListener('playing',()=>v.classList.toggle('playing-portrait',v.videoHeight>v.videoWidth));
+        v.addEventListener('emptied',()=>v.classList.remove('playing-portrait'));
+      }
+      frame.append(v);}
     else{const img=el('img');img.alt=p.alt;img.loading='lazy';img.src=cover;frame.append(img);}
     const copy=el('div','work-copy');a.append(frame,copy);
     copy.append(el('p','work-type',p.type),el('h3','',p.title),el('p','',p.intro));

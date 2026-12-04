@@ -1,5 +1,6 @@
-import {attachWaterline} from './waterline.js?v=clear-1';
-import {installRoleDetails} from './role-details.js?v=inline-1';
+import {phoneLayout} from './phone-layout.mjs';
+import {attachWaterline} from './waterline.js?v=meniscus-2';
+import {installRoleDetails} from './role-details.js?v=phone-1';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');
@@ -19,29 +20,37 @@ function viewAnchor(){
     if(r.height&&r.bottom>top+1)return {item,portion:(top-r.top)/r.height};
   }
 }
-let edgeEnabled=false,readingPosition=0,edgeTimer;
+let edgeEnabled=false,readingPosition=0,edgeTimer,phoneReturnY=null;
 const mouseHover=matchMedia('(any-hover: hover)');
 const sideDock=matchMedia('(min-width:740px), (min-width:600px) and (max-height:470px)');
 function cancelEdge(){clearTimeout(edgeTimer);edgeTimer=undefined;}
+
+function syncReadingView(){main.inert=panel.open&&phoneLayout.matches;}
+phoneLayout.addEventListener('change',syncReadingView);
 
 function toggle(open,fromHover=false){
   cancelEdge();
   if(!fromHover)edgeEnabled=open;
   if(open===panel.open)return;
   dismissRoleDetails();
-  const anchor=viewAnchor();
+  if(open)phoneReturnY=phoneLayout.matches?window.scrollY:null;
+  const rememberPhone=phoneReturnY!==null&&phoneLayout.matches;
+  const anchor=rememberPhone?null:viewAnchor();
   const focusInPanel=panel.contains(document.activeElement);
   document.dispatchEvent(new Event('pondlayoutchange'));
   if(!open)readingPosition=body.scrollTop;
   // A non-modal dialog can open on hover without taking keyboard focus.
-  panel.open=open;
+  panel.open=open;syncReadingView();
   if(open)body.scrollTop=fromHover?readingPosition:0;
   trigger.setAttribute('aria-expanded',String(open));
-  if(anchor){
+  if(rememberPhone){
+    (open?main:window).scrollTo({top:phoneReturnY,behavior:'instant'});
+  }else if(anchor){
     const r=anchor.item.getBoundingClientRect(),top=open?main.getBoundingClientRect().top:0;
     const y=(open?main.scrollTop:window.scrollY)+r.top-top+anchor.portion*r.height;
     (open?main:window).scrollTo({top:y,behavior:'instant'});
   }
+  if(!open)phoneReturnY=null;
   if(!fromHover||(!open&&focusInPanel))(open?closer:trigger).focus({preventScroll:true});
 }
 trigger.addEventListener('click',()=>toggle(!panel.open));
@@ -49,7 +58,7 @@ closer.addEventListener('click',()=>toggle(false));
 // Only arm the edge after the visitor opts in to Work experience. The gap
 // beside the panel stays neutral so a slight wobble won't hide it.
 document.addEventListener('pointermove',e=>{
-  if(!edgeEnabled||!mouseHover.matches||!sideDock.matches||e.pointerType!=='mouse'||e.buttons){
+  if(phoneLayout.matches||!edgeEnabled||!mouseHover.matches||!sideDock.matches||e.pointerType!=='mouse'||e.buttons){
     cancelEdge();return;
   }
   if(panel.open){

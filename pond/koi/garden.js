@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {bedShader,surfaceShader} from './optics.js?v=title-ink-1';
+import {bedShader,surfaceShader} from './optics.js?v=heat-2';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
 import {downstream} from './downstream.js?v=rays-1';
@@ -105,7 +105,7 @@ export function garden(scene,under,day,opt){
   });
   const lowerGarden=downstream(scene,under,lily,day);
   let unit=1,halfX=1,halfZ=1;
-  return {waterUniforms:uniforms,viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,nameWidth,travel,nameX,nameZ,nameTop){
+  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,nameWidth,travel,nameX,nameZ,nameTop){
       uniforms.nameTop.value=nameTop;
       uniforms.nameOrigin.value.set(nameX,nameZ);
       uniforms.nameSpan.value.set(nameWidth,nameWidth*(320/1536)/Math.sin(64*Math.PI/180));

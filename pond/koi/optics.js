@@ -1,6 +1,6 @@
 import * as T from 'three';
 import {waterField} from './water-field.js';
-import {waterLight} from './interaction-fx.js';
+import {waterLight,mealDistortion} from './interaction-fx.js?v=heat-2';
 import {lightGLSL} from './daylight.js?v=rays-1';
 export function optics(renderer){
   const target=new T.WebGLRenderTarget(1,1,{type:renderer.extensions.has('EXT_color_buffer_float')?T.HalfFloatType:T.UnsignedByteType,minFilter:T.LinearFilter,magFilter:T.LinearFilter,depthBuffer:true,stencilBuffer:false});
@@ -39,7 +39,7 @@ export const bedShader=lightGLSL+`
    gl_FragColor=vec4(color,1.);
  }`;
 export const surfaceShader=lightGLSL+`
-uniform vec4 mealLight[6];uniform float musicPulse;uniform vec4 ripples[12];uniform sampler2D submerged,ink;uniform vec2 pixels,nameSpan,nameOrigin;uniform float nameTop,still;
+uniform vec4 mealLight[6],mealPose[6];uniform float musicPulse;uniform vec4 ripples[12];uniform sampler2D submerged,ink;uniform vec2 pixels,nameSpan,nameOrigin;uniform float nameTop,still;
 uniform sampler2D bedDepth;uniform vec3 viewRay;uniform float wake;
 void main(){
  vec2 p=wp.xz,f=frameAt(p);float t=tm;
@@ -50,8 +50,9 @@ void main(){
  float bank=smoothstep(.36,.91,abs(f.x))*abs(wake);
  foam+=bank*.13*smoothstep(.76,1.,swell);
  vec2 n=slope+push+bank*.047*swell*vec2(sign(p.x)*.52,1.);
+ ${mealDistortion}
  vec2 at=gl_FragCoord.xy/pixels;
- vec2 refractUV=(n+push*.65)*vec2(-1.,1.)*.105/max(extent,vec2(.1))*(1.-.8*still);
+ vec2 refractUV=(n+push*.65+heatBend)*vec2(-1.,1.)*.105/max(extent,vec2(.1))*(1.-.8*still);
  vec2 below=clamp(at+refractUV,.0001,.9999);
  vec3 under=texture2D(submerged,below).rgb;
  vec2 reflectUV=f+vec2(n.x*.53,n.y*.44)+.013*vec2(sin(f.y*8.+t*.19),cos(f.x*6.-t*.12));

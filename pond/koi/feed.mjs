@@ -2,11 +2,11 @@
 export const pellets=[
   {id:'rice',label:'Rice',detail:'A quiet nibble',color:'#f3d79b',message:'A koi ate the rice.'},
   {id:'disco',label:'Disco',detail:'A little dance music',color:'#a990db',message:'A koi ate Disco. Its colours change to the music.'},
-  {id:'spicy',label:'Spicy',detail:'A back full of flames',color:'#df502c',message:'A koi ate Spicy. Flames flicker along its back.'},
-  {id:'bubble',label:'Bubble',detail:'A trail of pearly bubbles',color:'#91dce6',message:'A koi ate Bubble and is blowing bubbles.'},
+  {id:'spicy',label:'Spicy',detail:'A flicker of flame',color:'#df502c',message:'A koi ate Spicy. Flames flicker along its back.'},
+  {id:'bubble',label:'Bubble',detail:'A trail of bubbles',color:'#91dce6',message:'A koi ate Bubble and is blowing bubbles.'},
   {id:'blossom',label:'Blossom',detail:'Petals on the water',color:'#f6a1ae',message:'A koi ate Blossom. Flower petals drift in its wake.'},
-  {id:'comet',label:'Comet',detail:'A dash of falling stars',color:'#ffd67c',message:'A koi ate Comet. It darts away with a trail of stars.'},
-  {id:'voxel',label:'Voxel',detail:'A koi built from little cubes',color:'#7bb7aa',message:'A koi ate Voxel and turned into a swimming block fish.'}
+  {id:'comet',label:'Comet',detail:'A burst of speed',color:'#ffd67c',message:'A koi ate Comet. It darts away with a trail of stars.'},
+  {id:'voxel',label:'Voxel',detail:'A koi made of cubes',color:'#7bb7aa',message:'A koi ate Voxel and turned into a swimming block fish.'}
 ];
 export const menu=[{id:'random',label:'Random',detail:'A surprise every drop'},...pellets];
 export const byId=Object.fromEntries(menu.map(p=>[p.id,p]));

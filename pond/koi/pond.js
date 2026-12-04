@@ -1,27 +1,30 @@
+import {phoneLayout} from './phone-layout.mjs';
 import * as T from 'three';
-import {createSwim,clamp,TAU} from './swim.mjs?v=pellet-fade-1';
+import {createSwim,clamp,TAU} from './swim.mjs?v=pellets-3';
 import {daylight,skyProbe} from './daylight.js?v=rays-1';
 import {airlight} from './airlight.js?v=2';
-import {optics} from './optics.js?v=title-ink-1';
-import {garden,softShadow} from './garden.js?v=title-ink-1';
+import {optics} from './optics.js?v=heat-2';
+import {garden,softShadow} from './garden.js?v=heat-2';
 import {titleInk,titleSelector} from './title-ink.js';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
-import {koiModel} from './fish.js?v=rays-1';
-import {pondAudio} from './audio.js?v=score-1';
-import {menu,pellets,byId,makePicker,pelletVisibility} from './feed.mjs?v=pellet-fade-1';
-import {fireVolume,impacts,lightWater} from './interaction-fx.js';
-import {trails} from './trails.js?v=pond-notes-1';
+import {koiModel} from './fish.js?v=pellets-3';
+import {pondAudio} from './audio.js?v=pellets-3';
+import {menu,byId,makePicker,pelletVisibility} from './feed.mjs?v=pellet-fade-1';
+import {flameSprite} from './three-flames.js?v=ember-1';
+import {impacts,lightWater} from './interaction-fx.js?v=heat-2';
+import {mealVFX} from './meal-vfx.js?v=pellets-3';
+import {pondFood} from './pond-food.js';
+import {trails} from './trails.js?v=body-wake-2';
 
 const view=document.querySelector('.water-view'),status=document.querySelector('#status'),sound=document.querySelector('.sound');
 const drawer=document.querySelector('#feed-drawer'),toggle=document.querySelector('.drawer-toggle'),choices=drawer.querySelector('.choices'),pick=makePicker();
 let chosen='random',muted=false;
 const audio=pondAudio(),motion=matchMedia('(prefers-reduced-motion: reduce)');
-const pelletIcon=id=>new URL(`./icons/${id}.webp`,import.meta.url).href;
-choices.innerHTML=menu.map(p=>`<button data-feed="${p.id}" aria-pressed="${p.id===chosen}"><img class="pellet-icon" src="${pelletIcon(p.id)}" width="38" height="38" alt=""><span><b>${p.label}</b><small>${p.detail}</small></span></button>`).join('');
+choices.innerHTML=menu.map(p=>`<button data-feed="${p.id}" aria-pressed="${p.id===chosen}"><span class="pellet-icon" data-feed-art="${p.id}" aria-hidden="true"></span><span><b>${p.label}</b><small>${p.detail}</small></span></button>`).join('');
 const buttons=[...choices.querySelectorAll('button')];
 function choose(type){if(!byId[type])return;chosen=type;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.feed===type)));
-  toggle.querySelector('.current-icon').src=pelletIcon(type);toggle.setAttribute('aria-label','Choose pellets, '+byId[type].label+' selected');}
+  toggle.querySelector('.current-icon').dataset.feedArt=type;toggle.setAttribute('aria-label','Choose pellets, '+byId[type].label+' selected');}
 function openDrawer(open,restore=false){drawer.hidden=!open;toggle.setAttribute('aria-expanded',String(open));
   if(open)buttons.find(b=>b.dataset.feed===chosen)?.focus({preventScroll:true});else if(restore)toggle.focus({preventScroll:true});}
 toggle.addEventListener('click',()=>{audio.unlock();openDrawer(drawer.hidden);});
@@ -40,7 +43,7 @@ function spriteMap(kind){
 }
 function run(){
   let renderer;try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});}catch{return false;}
-  const maxDpr=Math.min(window.devicePixelRatio||1,1.65);renderer.setPixelRatio(maxDpr);renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;
+  const maxDpr=Math.min(window.devicePixelRatio||1,phoneLayout.matches?1.25:1.65);renderer.setPixelRatio(maxDpr);renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;
   renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=.98;
   renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFShadowMap;
   document.querySelector('#pond-surface').append(renderer.domElement);renderer.domElement.setAttribute('aria-hidden','true');
@@ -52,7 +55,7 @@ function run(){
     stage.add(new T.HemisphereLight('#c6e6eb','#365c52',.52));
     const sun=new T.DirectionalLight('#ffe5b4',2.72);sun.position.set(-6.2,5.2,-5.9);stage.add(sun);
     sun.castShadow=shadows;
-    if(shadows){sun.shadow.mapSize.set(1024,1024);sun.shadow.normalBias=.020;sun.shadow.bias=-.0005;sun.shadow.camera.near=.1;sun.shadow.camera.far=65;}
+    if(shadows){sun.shadow.mapSize.setScalar(phoneLayout.matches?512:1024);sun.shadow.normalBias=.020;sun.shadow.bias=-.0005;sun.shadow.camera.near=.1;sun.shadow.camera.far=65;}
     const bounce=new T.DirectionalLight('#b6e6e5',.48);bounce.position.set(3.4,2.4,3);stage.add(bounce);
     return sun;
   }
@@ -71,7 +74,8 @@ function run(){
   addEventListener('scroll',()=>{scrollDirty=true;},{passive:true});
   main.addEventListener('scroll',()=>{scrollDirty=true;},{passive:true});
   let rx=7,rz=4,t=0;const sim=createSwim(rx,rz),env=garden(scene,under,day,opt),titles=titleInk(env.waterUniforms),sm=softShadow(),trail=trails(scene,under,env),impact=impacts(scene,env);
-  const wake=scrollWake(),notes=spriteMap('note'),ember=spriteMap('ember');
+  const meals=mealVFX(scene,opt,env,audio.pop);
+  const wake=scrollWake(),notes=spriteMap('note');
   const readScrollPointer=trackScrollPointer(window,document);
   let canvasBounds,scrollPointer=null;
   let titleBrushTime=-1,lastTitleX=-100,lastTitleY=-100;
@@ -97,17 +101,18 @@ function run(){
     const shadow=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:sm,transparent:true,opacity:.66,depthWrite:false}));
     shadow.rotation.order='YXZ';shadow.rotation.x=-Math.PI/2;shadow.renderOrder=1;under.add(shadow);
     const fx=new T.Group();scene.add(fx);
-    const fire=fireVolume();fx.add(fire);const sparks=Array.from({length:6},()=>sprite(ember,fx)),music=Array.from({length:3},()=>sprite(notes,fx));
-    for(const s of [...sparks,...music])s.visible=false;
-    return {...koi,shadow,fx,fire,sparks,music,lastWake:-20};
+    const fire=flameSprite();fx.add(fire);const music=Array.from({length:3},()=>sprite(notes,fx));
+    for(const s of music)s.visible=false;
+    return {...koi,shadow,fx,fire,music,lastWake:-20};
   });
-  const foods=new Map(),foodGeometry=new T.IcosahedronGeometry(.080,1),cubePellet=new T.BoxGeometry(.14,.14,.14);
-  const foodMaterials=Object.fromEntries(pellets.map(p=>[p.id,new T.MeshStandardMaterial({color:p.color,roughness:p.id==='bubble'?.15:.59,emissive:p.id==='disco'?'#51447d':p.id==='comet'?'#a96216':'#000000',emissiveIntensity:.48,flatShading:p.id==='disco',transparent:true,depthWrite:false})]));
+  const foods=new Map(),miniatures=pondFood(scene,sm);
+  toggle.addEventListener('pointerenter',()=>miniatures.warm(),{once:true});
+  toggle.addEventListener('click',()=>miniatures.warm(),{once:true});
   let foodVisibility=1;
   function fadePellets(alpha){
     if(alpha===foodVisibility)return;
     foodVisibility=alpha;
-    for(const material of Object.values(foodMaterials))material.opacity=alpha;
+    miniatures.fade(alpha);
     view.parentElement.style.setProperty('--pellet-opacity',String(alpha));
     const gone=alpha===0;
     if(gone){
@@ -116,7 +121,7 @@ function run(){
       }
       if(!drawer.hidden)openDrawer(false);
       sim.clearPellets();
-      for(const mesh of foods.values())scene.remove(mesh);
+      for(const q of foods.values())miniatures.remove(q);
       foods.clear();
     }
     toggle.inert=drawer.inert=gone;
@@ -130,7 +135,8 @@ function run(){
     if(sim.pellets.length>=12){status.textContent='Give the koi a moment to finish eating.';return;}
     const p=sim.drop(pick(chosen),x,z);
     if(!p)return;
-    const mesh=new T.Mesh(p.type==='voxel'?cubePellet:foodGeometry,foodMaterials[p.type]);if(p.type==='rice')mesh.scale.set(1.23,.75,.82);mesh.rotation.y=p.id*2.49;scene.add(mesh);foods.set(p.id,mesh);
+    const diameter=clamp(24*2*rx/view.clientWidth,.34,.51);
+    foods.set(p.id,miniatures.create(p,diameter));
     impact.spawn(p.x,p.z,sim.time+.25,1.04,motion.matches);audio.drop();
     view.dataset.dropped=String(p.id);status.textContent=byId[p.type].label+' dropped.';
   }
@@ -156,6 +162,13 @@ function run(){
   });
   view.addEventListener('focus',()=>{if(view.matches(':focus-visible')){keyAim=true;cursor.visible=true;}});
   view.addEventListener('blur',()=>{keyAim=false;cursor.visible=false;});
+  // The mobile panel covers the hero. Keep the water and fish visible beneath its text.
+  function nameClip(){
+    if(document.documentElement.hasAttribute('data-meal-study'))return 1;
+    if(!panel.open)return 0;
+    return phoneLayout.matches?1:main.getBoundingClientRect().top/surface.clientHeight;
+  }
+  new MutationObserver(()=>{env.waterUniforms.nameTop.value=nameClip();}).observe(panel,{attributes:true,attributeFilter:['open']});
   function resize(){
     const w=surface.clientWidth,h=surface.clientHeight;if(!w||!h)return;
     canvasBounds=surface.getBoundingClientRect();
@@ -169,7 +182,7 @@ function run(){
     const nameX=(pane.left+vw/2-w/2)*spanW/w;
     const nameZ=((panel.open?pane.top:0)+vh/2-h/2)*metersPerPx;
     maxTravel=Math.max(0,panel.open?main.scrollHeight-main.clientHeight:document.documentElement.scrollHeight-h)*metersPerPx;
-    env.resize(rx,rz,nameWidth,maxTravel,nameX,nameZ,panel.open?pane.top/h:0);resizeAir(rx,rz);wake.reset();
+    env.resize(rx,rz,nameWidth,maxTravel,nameX,nameZ,nameClip());resizeAir(rx,rz);wake.reset();
     view.parentNode.style.setProperty('--hint-gap',(nameWidth/spanW*w*.115+clamp(vh*.034,16,48))+'px');renderer.setSize(w,h,false);opt.resize(w,h);
     const cover=Math.max(6,Math.hypot(rx,rz)+1),sc=key.shadow.camera;
     key.position.set(-.62,.52,-.59).normalize().multiplyScalar(cover+7);homeSunZ=key.position.z;trackScroll();
@@ -195,28 +208,31 @@ function run(){
     const frameTime=last?(now-last)/1000:.016;const dt=Math.min(.095,frameTime);last=now;if(inPond)adapt(frameTime);
     const reduced=motion.matches;const n=Math.ceil(dt/(1/50));
     for(let j=0;j<n;j++)for(const {fish:f,pellet:p} of sim.step(dt/n,reduced)){
-      const m=foods.get(p.id);if(m){scene.remove(m);foods.delete(p.id);}impact.spawn(p.x,p.z,sim.time,p.type==='rice'?.68:.85,reduced);audio.bite(p.type);
-      view.dataset.lastMeal=p.type;view.dataset.fish=String(f.id);
+      const m=foods.get(p.id);if(m){miniatures.remove(m);foods.delete(p.id);}impact.spawn(p.x,p.z,sim.time,p.type==='rice'?.68:.85,reduced);audio.bite(p.type);
+      meals.start(f,p,sim.time,reduced);view.dataset.lastMeal=p.type;view.dataset.fish=String(f.id);
       status.textContent=byId[p.type].message;
     }
     t=sim.time;scrollPointer=readScrollPointer(canvasBounds);
     env.tick(t,reduced,wake.sample(travel,rx,rz,t,dt,reduced,emitWake,scrollPointer));
-    for(const p of sim.pellets){const m=foods.get(p.id);if(!m)continue;const fall=clamp(p.age/.25,0,1);
-      const sink=reduced?0:.085*(1-foodVisibility);
-      m.position.set(p.x,.035+(1-fall*fall)*.85+.018*Math.sin(t*4+p.id)-sink,p.z);m.rotation.z=.17*Math.sin(t*2+p.id);}
+    for(const p of sim.pellets){const q=foods.get(p.id);if(q)miniatures.tick(q,p,t,reduced);}
     for(const f of sim.fish){
-      trail.release(f,t,reduced);const a=actors[f.id];a.group.position.set(f.x,f.depth+f.lift,f.z);a.group.scale.setScalar(f.length);a.group.rotation.order='YXZ';a.group.rotation.set(.018*Math.sin(t+f.id)+f.pitch,f.h+f.yaw,f.bend*.095+f.roll,'YXZ');a.update(f,t);
+      const a=actors[f.id];a.group.position.set(f.x,f.depth+f.lift,f.z);a.group.scale.setScalar(f.length);a.group.rotation.order='YXZ';a.group.rotation.set(.018*Math.sin(t+f.id)+f.pitch,f.h+f.yaw,f.bend*.095+f.roll,'YXZ');a.update(f,t,reduced);
+      trail.release(f,t,reduced,a.group,opt.viewRay);
       a.shadow.position.set(f.x+.67,-1.20,f.z+.58);a.shadow.rotation.y=f.h;a.shadow.scale.set(f.length*.46,f.length*1.22,1);
+      if(f.riceWake&&t>=f.riceWake){if(!reduced&&!f.food)env.ripple(f.x+Math.sin(f.h)*f.length*.38,f.z+Math.cos(f.h)*f.length*.38,t,.23);f.riceWake=0;}
       if(f.food&&!reduced&&t-a.lastWake>.99&&f.depth>-.22){env.ripple(f.x,f.z,t,.34);a.lastWake=t;}
       if(!f.food&&!reduced&&f.kick>1.15&&t-a.lastWake>.32){env.ripple(f.x-Math.sin(f.h)*f.length*.40,f.z-Math.cos(f.h)*f.length*.40,t,Math.min(.95,.27+f.kick*.16));a.lastWake=t;}
       a.fx.position.set(f.x,.065,f.z);a.fx.rotation.y=f.h+f.yaw;
       const spicy=f.effect==='spicy',disco=f.effect==='disco',fade=clamp((f.until-t)*2,0,1),rate=reduced?.42:1;
-      a.fire.visible=spicy;if(spicy){a.fire.material.uniforms.age.value=t*rate+f.id;a.fire.material.uniforms.gain.value=fade;}
+      a.fire.visible=spicy;if(spicy){a.fire.material.uniforms.age.value=t*rate+f.id;a.fire.position.set(0,.12,-f.length*.29);a.fire.material.uniforms.span.value=f.length*(reduced?.72:1);a.fire.material.uniforms.gain.value=fade*Math.min(1,(t-f.ateAt)*5);}
       setLight(f,t,reduced,audio.pulse(t));
-      a.sparks.forEach((s,i)=>{s.visible=spicy&&!reduced;if(!s.visible)return;const age=(t*1.0+i/6)%1;s.position.set(Math.sin(t*2+i)*age*.38,.15+age*.61,-.05-i*.065-age*.36);s.scale.setScalar((.11+.03*Math.sin(i))*(1-age)*fade);});
-      a.music.forEach((s,i)=>{s.visible=disco;if(!disco)return;const u=(t*rate*.87+i/3)%1;s.position.set(.15+Math.sin(i*3+u*5)*.35,.13+u*.5,-.18-u*.79);s.scale.setScalar((.26+.1*u)*fade);s.material.opacity=Math.sin(Math.PI*u);s.material.rotation=.22*Math.sin(u*4+i);});
+      a.music.forEach((s,i)=>{s.visible=disco&&i===0;if(!s.visible)return;const u=(t*rate*.87+i/3)%1;s.position.set(.15+Math.sin(i*3+u*5)*.35,.13+u*.5,-.18-u*.79);s.scale.setScalar((.26+.1*u)*fade);s.material.opacity=Math.sin(Math.PI*u);s.material.rotation=.22*Math.sin(u*4+i);});
     }
-    impact.tick(t);trail.tick(t);opt.draw(under,scene,cam);titles.place(canvasBounds,main.getBoundingClientRect(),travel);raf=requestAnimationFrame(update);
+    if(testMode&&document.documentElement.hasAttribute('data-meal-study')){
+      const e=sim.fish[Number(view.dataset.fish)||0];view.dataset.studyAge=(t-e.ateAt).toFixed(2);
+      view.dataset.studyX=(.5+.5*e.x/rx).toFixed(3);view.dataset.studyY=(.5+.5*e.z/rz).toFixed(3);
+    }
+    meals.tick(sim.fish,t,reduced);impact.tick(t);trail.tick(t);opt.draw(under,scene,cam);titles.place(canvasBounds,main.getBoundingClientRect(),travel);raf=requestAnimationFrame(update);
   }
   function visibility(){
     const awake=inPond&&!document.hidden;
@@ -226,6 +242,18 @@ function run(){
   }
   new IntersectionObserver(([entry])=>{inPond=entry.isIntersecting&&entry.intersectionRatio>.01;visibility();},{threshold:[0,.01,.02]}).observe(view);
   document.addEventListener('visibilitychange',visibility);
+  const testMode=new URLSearchParams(location.search).get('pelletStudy');
+  if(testMode&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)){
+    import('./meal-study.js').then(({installStudy})=>installStudy({initial:testMode,choose,menu,
+      reset(){resize();},play(type){
+        meals.clear();trail.clear();impact.clear();env.clearRipples();
+        for(const q of foods.values())miniatures.remove(q);foods.clear();sim.clearPellets();
+        for(const q of sim.fish){q.effect=null;q.meal=null;q.until=-1;}
+        const f=sim.fish[0];f.x=-.10*rx;f.z=.24*rz;f.h=-2.72;f.speed=.38;f.goal=null;
+        const reach=f.length*.40+.1;
+        choose(type);miniatures.warm();feed(f.x+Math.sin(f.h)*reach,f.z+Math.cos(f.h)*reach);
+      }}));
+  }
   view.dataset.ready='true';raf=requestAnimationFrame(update);return true;
 }
 if(!run())document.querySelector('#unavailable').hidden=false;

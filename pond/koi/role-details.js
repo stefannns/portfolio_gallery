@@ -1,3 +1,4 @@
+import {phoneLayout} from './phone-layout.mjs';
 // Each list has its own in-flow reading area. Its role rows stay in place
 // while the notes below them expand or change.
 export function installRoleDetails(panel){
@@ -31,6 +32,10 @@ export function installRoleDetails(panel){
       clear();if(active===b)return;
       if(active)active.setAttribute('aria-expanded','false');
       active=b;pinned=false;b.setAttribute('aria-expanded','true');
+      if(phoneLayout.matches){
+        if(b.closest('.about-jobs'))b.closest('li').append(outlet);
+        else b.closest('.job').after(outlet);
+      }else after.after(outlet);
       const {company,notes}=source.get(b.dataset.roleDetails);title.textContent=company;
       passages.replaceChildren();let passage;
       for(const original of notes.children){
@@ -42,10 +47,11 @@ export function installRoleDetails(panel){
     }
     for(const b of buttons){
       b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls',id);
-      b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&hover.matches)show(b);});
+      b.addEventListener('pointerenter',e=>{if(!phoneLayout.matches&&e.pointerType==='mouse'&&hover.matches)show(b);});
       b.addEventListener('focus',()=>{if(keyboard)show(b);});
       b.addEventListener('click',()=>{if(active===b&&pinned)close();else{show(b);pinned=true;}});
     }
+    phoneLayout.addEventListener('change',()=>{close();after.after(outlet);});
     host.addEventListener('pointerenter',clear);
     host.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!pinned)leaveTimer=setTimeout(()=>{if(!pinned&&!(keyboard&&host.contains(document.activeElement)))close();},180);});
     return {host,close,isOpen:()=>!!active};

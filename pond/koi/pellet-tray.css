@@ -1,0 +1,53 @@
+/* A dark lacquer tray keeps the sugar, rice paper and reflected light legible. */
+#feed-drawer{
+  width:min(405px,calc(100% - 2*var(--edge)));padding:12px 13px 13px;
+  color:#fbf3d9;border:1px solid #bac8a246;border-radius:22px;
+  background:linear-gradient(144deg,#1b342ed9,#102e2aba 58%,#142d29c4);
+  box-shadow:0 6px 22px #07231f33;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+}
+#feed-drawer .drawer-head{margin:0 1px 6px 7px;padding-bottom:4px;border-bottom:1px solid #c2cbb13d}
+#feed-drawer .drawer-head h2{font:400 24px/1.18 var(--pond-serif);color:#f8edcf;letter-spacing:-.035em}
+#feed-drawer .dismiss{color:#cbd9c9;font-size:23px}
+#feed-drawer .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+#feed-drawer .choices button{
+  position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);align-items:center;column-gap:7px;
+  width:100%;min-width:0;min-height:65px;margin:0;padding:3px 5px;text-align:left;color:inherit;
+  border:1px solid transparent;border-radius:10px;line-height:1.15;
+}
+#feed-drawer .choices .pellet-icon{width:54px;height:54px;display:block;object-fit:contain;pointer-events:none}
+#feed-drawer .choices b{font:400 17px/1.13 var(--pond-serif);color:#fff2cd}
+#feed-drawer .choices small{display:block;color:#c5d3c8;font-size:11.5px;line-height:1.24;margin-top:3px}
+#feed-drawer .choices button[aria-pressed=true]{background:#a5bc9d21;border-color:#acbc9880;box-shadow:none}
+#feed-drawer .choices button[aria-pressed=true]::after{content:"";position:absolute;right:5px;top:5px;width:4px;height:4px;border-radius:50%;background:#edcf87}
+#feed-drawer :focus-visible{outline:2px solid #f4d598;outline-offset:-2px}
+@media (hover:hover){#feed-drawer .choices button:hover{background:#d7e0c114}}
+@media (max-width:700px),(max-width:940px) and (max-height:500px){
+  #feed-drawer{width:auto;max-width:414px;padding:8px;}
+  #feed-drawer .choices button{min-height:59px;grid-template-columns:clamp(41px,13vw,54px) minmax(0,1fr);gap:4px}
+  #feed-drawer .choices .pellet-icon{width:100%;height:auto;aspect-ratio:1}
+  #feed-drawer .choices b{font-size:16px}
+}
+@media (max-width:355px){
+  #feed-drawer .choices button{padding-inline:1px;grid-template-columns:40px minmax(0,1fr)}
+  #feed-drawer .choices small{font-size:11px}
+}
+@media (max-height:500px) and (min-width:620px){
+  #feed-drawer{max-width:522px}
+  #feed-drawer .choices{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #feed-drawer .choices button{display:flex;flex-direction:column;justify-content:flex-start;gap:1px;text-align:center;padding:2px 4px 5px}
+  #feed-drawer .choices .pellet-icon{width:42px;height:42px}
+}
+[data-feed-art]{
+  display:inline-block;flex-shrink:0;aspect-ratio:1;
+  background-image:url(./confections/painted-sweets.webp);
+  background-repeat:no-repeat;background-size:400% 200%;background-position:var(--feed-x,0%) var(--feed-y,0%);
+}
+[data-feed-art=rice],[data-feed-art=blossom]{--feed-x:33.333333%}
+[data-feed-art=disco],[data-feed-art=comet]{--feed-x:66.666667%}
+[data-feed-art=spicy],[data-feed-art=voxel]{--feed-x:100%}
+[data-feed-art=bubble],[data-feed-art=blossom],[data-feed-art=comet],[data-feed-art=voxel]{--feed-y:100%}
+
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){
+  #feed-drawer{background:#19342f;border-color:#a6bbad;backdrop-filter:none;-webkit-backdrop-filter:none}
+}

@@ -7,14 +7,24 @@ function tone(ctx,g,t,d,frequency,wave,vol,last=frequency){
   env.gain.setValueAtTime(.0001,t);env.gain.exponentialRampToValueAtTime(vol,t+Math.min(.012,d*.18));env.gain.exponentialRampToValueAtTime(.0001,t+d);
   o.connect(env);env.connect(g);o.start(t);o.stop(t+d+.02);o.onended=()=>{o.disconnect();env.disconnect();};
 }
+// One short, filtered breath gives the rush of steam or moving air some texture.
+const breathNoise=new WeakMap();
+function breath(ctx,g,t,d,from,to,level){
+  let buf=breathNoise.get(ctx);if(!buf){buf=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*.48),ctx.sampleRate);
+    const a=buf.getChannelData(0);let n=13;for(let i=0;i<a.length;i++){n=(Math.imul(n,1664525)+1013904223)>>>0;a[i]=n/2147483648-1;}breathNoise.set(ctx,buf);}
+  const s=ctx.createBufferSource(),band=ctx.createBiquadFilter(),amp=ctx.createGain();s.buffer=buf;
+  band.type='bandpass';band.Q.value=1.35;band.frequency.setValueAtTime(from,t);band.frequency.exponentialRampToValueAtTime(to,t+d);
+  amp.gain.setValueAtTime(.0001,t);amp.gain.exponentialRampToValueAtTime(level,t+d*.20);amp.gain.exponentialRampToValueAtTime(.0001,t+d);
+  s.connect(band);band.connect(amp);amp.connect(g);s.start(t);s.stop(t+d);s.onended=()=>{s.disconnect();band.disconnect();amp.disconnect();};
+}
 export function mealSound(ctx,g,type,t){
   const hit=(offset,d,hz,wave,vol,to)=>tone(ctx,g,t+offset,d,hz,wave,vol,to);
   switch(type){
-    case 'rice': hit(0,.11,490,'sine',.24,235);hit(.14,.085,720,'sine',.15,350);break;
-    case 'spicy': hit(0,.065,320,'sine',.18,430);hit(.09,.08,510,'sine',.14,690);hit(.05,.24,182,'triangle',.23,72);hit(.29,.11,620,'sine',.12,240);break;
+    case 'rice': hit(.045,.18,240,'sine',.22,105);hit(0,.11,490,'sine',.24,235);hit(.14,.085,720,'sine',.15,350);break;
+    case 'spicy': breath(ctx,g,t+.09,.31,2200,680,.19);hit(0,.065,320,'sine',.18,430);hit(.09,.08,510,'sine',.14,690);hit(.05,.24,182,'triangle',.23,72);hit(.29,.11,620,'sine',.12,240);break;
     case 'bubble': [0,.14,.31,.51].forEach((v,i)=>hit(v,.12,350+i*125,'sine',.20-i*.017,680+i*160));break;
     case 'blossom': [74,78,81,86].forEach((m,i)=>{hit(i*.125,.68,note(m),'sine',.15-i*.011);hit(i*.125+.006,.27,note(m)*2.01,'sine',.028);});break;
-    case 'comet': hit(0,.18,245,'sine',.19,430);hit(.03,.31,195,'sine',.19,720);hit(.23,.32,840,'sine',.095,1320);break;
+    case 'comet': breath(ctx,g,t+.04,.39,330,2300,.21);hit(0,.18,245,'sine',.19,430);hit(.03,.31,195,'sine',.19,720);hit(.23,.32,840,'sine',.095,1320);break;
     case 'voxel': [48,55,60,67].forEach((m,i)=>{hit(i*.082,.090,note(m),'triangle',.21);hit(i*.082,.045,note(m)*2,'square',.026);});break;
     case 'disco': hit(0,.10,175,'sine',.33,59);hit(.075,.10,note(76),'triangle',.18);hit(.15,.14,note(81),'triangle',.18);break;
   }
@@ -80,7 +90,10 @@ export function pondAudio(observe){
     scoreGain.gain.setTargetAtTime(.22,end,.55);
     const cleanup=ctx.createConstantSource();cleanup.offset.value=0;cleanup.connect(track);cleanup.start(t);cleanup.stop(end+.25);cleanup.onended=()=>{track.disconnect();cleanup.disconnect();if(phrase===track)phrase=null;};
   }
-  return {unlock,pulse(t){const phase=ctx&&phrase?Math.max(0,ctx.currentTime-(end-7.2)):t;return .5+.5*Math.cos(phase*2*Math.PI/.45);},
+  let lastPop=-1;
+  return {unlock,pop(size){if(!ctx||ctx.state!=='running'||muted||!active||ctx.currentTime-lastPop<.19)return;
+    lastPop=ctx.currentTime;const hz=1170-size*1900;tone(ctx,foreground,lastPop,.064,hz,'sine',.091,hz*.49);
+  },pulse(t){const phase=ctx&&phrase?Math.max(0,ctx.currentTime-(end-7.2)):t;return .5+.5*Math.cos(phase*2*Math.PI/.45);},
     mute(v){muted=v;mix();if(!muted)unlock();},active(v){active=v;mix();if(v&&ctx&&!muted)unlock();},
     drop(){
       if(!ctx||muted||!active)return;
