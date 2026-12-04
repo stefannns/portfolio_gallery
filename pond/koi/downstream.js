@@ -2,6 +2,7 @@ import * as T from 'three';
 import {rng,TAU} from './swim.mjs';
 import {pondweed} from './botany.js';
 import {koiModel} from './fish.js?v=reading-koi-1';
+import {createLaneSpacing} from './koi-spacing.mjs';
 import {varieties,swimLane} from './reading-koi.mjs';
 
 // Anchors are measured in full screens along the channel and half widths across it.
@@ -36,7 +37,12 @@ export function downstream(scene,under,lily,day){
   const swim=models.map(()=>({wag:0,bend:0,effect:null}));
   const shoal=new T.Group(),templates=[],groups=new Map(),pose={};
   under.add(shoal);
-  let lanes=[],visibleLanes=[];
+  const space=createLaneSpacing(),laneState=new Map(),swimmers=[];
+  let lanes=[],visibleLanes=[],lastTime=0;
+  function place(v,x,z,h,vx,vz,length,wag,bend){
+    v.baseX=x;v.baseZ=z;v.h=h;v.vx=vx;v.vz=vz;v.length=length;v.wag=wag;v.bend=bend;
+    swimmers.push(v);
+  }
   function placeInView(z,rz){
     visibleLanes=lanes.filter(v=>Math.abs(z-v.cz)<rz+v.dz+v.length);
     const used=new Map();
@@ -62,13 +68,14 @@ export function downstream(scene,under,lily,day){
     const rocks=riverStones(rand);bed.add(rocks);
     const visitors=models.map((model,j)=>{
       const fish=model.group.clone(true);bed.add(fish);
-      return {fish,x:(j?-.70:.69)*flip,z:i+.5+(j?.75:.29),phase:rand()*TAU,speed:(j?.16:.19)*(i%2?-1:1)};
+      return {fish,swimmer:{model:fish},x:(j?-.70:.69)*flip,z:i+.5+(j?.75:.29),phase:rand()*TAU,speed:(j?.16:.19)*(i%2?-1:1)};
     });
     return {top,bed,patches,visitors,rocks,rockX:flip*(i%2?.64:-.69),rockZ:i+.5+(i%2?.47:.23)};
   }
   return {
     resize(rx,rz,travel,unit,reading){
       lanes=reading;
+      for(const v of lanes){let state=laneState.get(v.key);if(!state){state={};laneState.set(v.key,state);}v.swimmer=state;}
       const count=Math.max(1,Math.ceil(travel/(2*rz)+.06));
       while(bands.length<count)bands.push(make(bands.length));
       for(const [i,b] of bands.entries()){
@@ -87,11 +94,15 @@ export function downstream(scene,under,lily,day){
     view(z,rz){placeInView(z,rz);for(const [i,b] of bands.entries()){
       b.top.visible=b.bed.visible=b.enabled&&Math.abs(z-(i+1)*2*rz)<2*rz+4;
     }},
-    tick(t,reduced){
-      const pace=t*(reduced?.42:1);
+    tick(t,reduced,home){
+      const rate=reduced?.42:1,pace=t*rate,dt=Math.min(.1,Math.max(0,t-lastTime));lastTime=t;
+      swimmers.length=0;
       let animated=0;
       for(const v of visibleLanes){
-        swimLane(v,pace,pose);v.fish.position.set(pose.x,pose.y,pose.z);
+        swimLane(v,pace,pose);v.fish.position.y=pose.y;v.swimmer.model=v.fish;
+        const angle=pace*v.speed+v.phase;
+        place(v.swimmer,pose.x,pose.z,pose.heading,v.dx*Math.cos(angle)*v.speed*rate,
+          2*v.dz*Math.cos(2*angle+.31)*v.speed*rate,v.length,pace*(3.1+v.variety*.23)+v.variety*1.9,.15*Math.sin(pace*.36+v.variety));
         v.fish.rotation.set(0,pose.heading,.035*Math.sin(pace*.51+v.phase),'YXZ');
         const i=v.variety,bit=1<<i;
         if(animated&bit)continue;
@@ -101,11 +112,15 @@ export function downstream(scene,under,lily,day){
       for(const [j,model] of models.entries()){
         swim[j].wag=pace*(j?3.3:3.65)+j*2;swim[j].bend=.13*Math.sin(pace*.29+j);model.update(swim[j],t);
       }
-      for(const b of bands)if(b.bed.visible)for(const v of b.visitors){
+      for(const b of bands)if(b.bed.visible)for(const [j,v] of b.visitors.entries()){
         const a=pace*v.speed+v.phase,d=Math.sign(v.speed);
-        v.fish.position.set(v.cx+v.dx*Math.cos(a),-.40+.07*Math.cos(a*2),v.cz+v.dz*Math.sin(a));
+        v.fish.position.y=-.40+.07*Math.cos(a*2);
         v.fish.rotation.y=Math.atan2(-d*v.dx*Math.sin(a),d*v.dz*Math.cos(a));
+        place(v.swimmer,v.cx+v.dx*Math.cos(a),v.cz+v.dz*Math.sin(a),v.fish.rotation.y,
+          -v.dx*Math.sin(a)*v.speed*rate,v.dz*Math.cos(a)*v.speed*rate,v.fish.scale.x,swim[j].wag,swim[j].bend);
       }
+      space(swimmers,home,dt);
+      for(const v of swimmers){v.model.position.x=v.x;v.model.position.z=v.z;}
     }
   };
 }

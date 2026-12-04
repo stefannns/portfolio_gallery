@@ -1,3 +1,4 @@
+import {avoidShoal,separateKoi} from './koi-spacing.mjs';
 import {react,durations} from './reactions.mjs';
 export const TAU=Math.PI*2;
 export const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
@@ -11,8 +12,9 @@ function location(a,k,rx,rz){
 export function createSwim(rx,rz){
   const rand=rng(41329), starts=[[-2.76,.53,1.05],[-.91,.60,-.95],[.10,.55,2.62],[2.0,.72,-2.32],[1.12,.37,.30],[-1.62,.29,-2.50]];
   const fish=starts.map(([a,r,h],i)=>{const [x,z]=location(a,r,rx,rz);return {id:i,x,z,h,speed:.51,depth:-.18-i%3*.09,wag:i*2.7,bend:0,length:[1.61,1.81,1.51,1.91,1.38,1.72][i],effect:null,until:0,meal:null,ateAt:-100,goal:null,next:0,food:null};});
+  separateKoi(fish,rx+.12,rz+.12);
   const pellets=[];let serial=0, time=0;
-  function resize(x,z){for(const f of [...fish,...pellets]){f.x*=x/rx;f.z*=z/rz;if(f.goal)f.goal=null;}rx=x;rz=z;}
+  function resize(x,z){for(const f of [...fish,...pellets]){f.x*=x/rx;f.z*=z/rz;if(f.goal)f.goal=null;}rx=x;rz=z;separateKoi(fish,rx+.12,rz+.12);}
   function drop(type,x,z){
     if(relative(x,z,rx,rz)>1.002||pellets.length>=12)return null;
     const p={id:++serial,x,z,type,age:0,owner:null};pellets.push(p);return p;
@@ -26,8 +28,11 @@ export function createSwim(rx,rz){
     for(const p of pellets){
       p.age+=dt;
       if(p.owner===null&&p.age>.24){
+        // A cluster of pellets has a single approach at a time. Other koi keep
+        // cruising until there is room at the feeding spot.
+        if(pellets.some(q=>q!==p&&q.owner!==null&&Math.hypot(p.x-q.x,p.z-q.z)<1.85))continue;
         let nearest=null,best=Infinity;
-        for(const f of fish)if(f.food===null){const d=Math.hypot(p.x-f.x,p.z-f.z);if(d<best){best=d;nearest=f;}}
+        for(const f of fish)if(f.food===null&&time-f.ateAt>.85){const d=Math.hypot(p.x-f.x,p.z-f.z);if(d<best){best=d;nearest=f;}}
         if(nearest){nearest.food=p;p.owner=nearest.id;}
       }
     }
@@ -42,7 +47,6 @@ export function createSwim(rx,rz){
       let dx=(p?p.x:f.goal[0])-f.x,dz=(p?p.z:f.goal[1])-f.z;
       let desired=Math.atan2(dx,dz),dist=Math.hypot(dx,dz);
       if(!p){
-        for(const o of fish){if(o===f)continue;const ax=f.x-o.x,az=f.z-o.z,d=Math.hypot(ax,az);if(d<1.3&&d>.01){dx+=ax/d*(1.3-d)*2.6;dz+=az/d*(1.3-d)*2.6;}}
         const wall=relative(f.x,f.z,rx,rz);
         if(wall>.84){const k=Math.min(1,(wall-.84)/.15);dx-=f.x*k*1.5;dz-=f.z*k*1.5;}
         desired=Math.atan2(dx,dz)+f.steer*Math.max(0,Math.min(1,(1-wall)/.16));
@@ -59,16 +63,22 @@ export function createSwim(rx,rz){
         if(f.effect==='voxel'){target=Math.round(desired/(Math.PI/4))*(Math.PI/4);mix=.79;}
         desired+=modAngle(target-desired)*freedom*mix;
       }
-      let error=modAngle(desired-f.h),turn=p?3.1:1.08+Math.min(2,f.kick)*1.5;
+      const avoidance=avoidShoal(f,fish,desired);
+      const error=modAngle(avoidance.heading-f.h),turn=Math.max(p?3.1:1.08+Math.min(2,f.kick)*1.5,2.4*avoidance.urgency);
       f.h+=clamp(error,-turn*dt,turn*dt);
       f.bend+=(clamp(error,-1,1)-f.bend)*Math.min(1,dt*4);
       const speed=p?clamp(dist*.98,.24,2.05)*(.27+.73*Math.max(0,Math.cos(error))):.43+.13*(1+Math.sin(time*.52+f.id))+f.kick;
-      f.speed+=(speed*((reduced && !p) ? .42 : 1)-f.speed)*Math.min(1,dt*(p||f.kick>.35?5:2));
+      f.speed+=(speed*avoidance.brake*((reduced && !p) ? .42 : 1)-f.speed)*Math.min(1,dt*(p||f.kick>.35?5:2));
       f.x+=Math.sin(f.h)*f.speed*dt;f.z+=Math.cos(f.h)*f.speed*dt;
       f.x=clamp(f.x,-rx-.12,rx+.12);f.z=clamp(f.z,-rz-.12,rz+.12);
       f.wag+=dt*(3.05+f.speed*2.05+f.tail)*(reduced?.65:1);
       f.depth+=((p&&dist<1.9?-.095:-.22-.09*(f.id%3))+.027*Math.sin(time*.65+f.id)-f.depth)*Math.min(1,dt*2);
+    }
+    separateKoi(fish,rx+.12,rz+.12);
+    for(const f of fish){
+      const p=f.food;
       if(p){
+        const dist=Math.hypot(p.x-f.x,p.z-f.z),error=modAngle(Math.atan2(p.x-f.x,p.z-f.z)-f.h);
         const nose=f.length*.40;
         if(Math.hypot(f.x+Math.sin(f.h)*nose-p.x,f.z+Math.cos(f.h)*nose-p.z)<.23||(dist<.27&&Math.abs(error)<.55)){
           f.meal=p.type;f.ateAt=time;f.mealX=p.x;f.mealZ=p.z;f.mealHeading=f.h;

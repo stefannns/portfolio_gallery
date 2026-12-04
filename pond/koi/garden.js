@@ -2,7 +2,7 @@ import * as T from 'three';
 import {bedShader,surfaceShader} from './optics.js?v=anchored-ink-1';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
-import {downstream} from './downstream.js?v=reading-koi-1';
+import {downstream} from './downstream.js?v=koi-spacing-1';
 import {TAU,rng} from './swim.mjs';
 const noise=`
 float hash2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
@@ -98,7 +98,7 @@ export function garden(scene,under,day,opt){
     ripple(x,z,t,size=1){ripples[cursor].set(x,z,t,size);cursor=(cursor+1)%ripples.length;},
     // Negative amplitude selects the wider scroll wave in the same ripple pool.
     scrollRipple(x,z,t,size){ripples[cursor].set(x,z,t,-size);cursor=(cursor+1)%ripples.length;},
-    tick(t,reduced,wake){uniforms.wake.value=wake;uniforms.tm.value=t;uniforms.sunTime.value=reduced?0:t;uniforms.still.value=reduced?1:0;lowerGarden.tick(t,reduced);
+    tick(t,reduced,wake,home){uniforms.wake.value=wake;uniforms.tm.value=t;uniforms.sunTime.value=reduced?0:t;uniforms.still.value=reduced?1:0;lowerGarden.tick(t,reduced,home);
       for(const p of patches){
         p.g.position.x=p.x*halfX+.042*unit*Math.sin(t*.14+p.phase);
         p.g.position.z=p.z*halfZ+.031*unit*Math.cos(t*.1+p.phase);

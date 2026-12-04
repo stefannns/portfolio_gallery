@@ -1,10 +1,10 @@
 import {phoneLayout} from './phone-layout.mjs';
 import * as T from 'three';
-import {createSwim,clamp,TAU} from './swim.mjs?v=pellets-3';
+import {createSwim,clamp,TAU} from './swim.mjs?v=koi-spacing-1';
 import {daylight,skyProbe} from './daylight.js?v=rays-1';
 import {airlight} from './airlight.js?v=2';
 import {optics} from './optics.js?v=anchored-ink-1';
-import {garden,softShadow} from './garden.js?v=reading-koi-1';
+import {garden,softShadow} from './garden.js?v=koi-spacing-1';
 import {titleInk,titleSelector} from './title-ink.js?v=anchored-ink-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
@@ -230,7 +230,7 @@ function run(){
       status.textContent=byId[p.type].message;
     }
     t=sim.time;scrollPointer=readScrollPointer(canvasBounds);
-    env.tick(t,reduced,wake.sample(travel,rx,rz,t,dt,reduced,emitWake,scrollPointer));
+    env.tick(t,reduced,wake.sample(travel,rx,rz,t,dt,reduced,emitWake,scrollPointer),sim.fish);
     for(const p of sim.pellets){const q=foods.get(p.id);if(q)miniatures.tick(q,p,t,reduced);}
     for(const f of sim.fish){
       const a=actors[f.id];a.group.position.set(f.x,f.depth+f.lift,f.z);a.group.scale.setScalar(f.length);a.group.rotation.order='YXZ';a.group.rotation.set(.018*Math.sin(t+f.id)+f.pitch,f.h+f.yaw,f.bend*.095+f.roll,'YXZ');a.update(f,t,reduced);
