@@ -1,6 +1,6 @@
+import {detailReveal} from './detail-reveal.mjs';
 import {phoneLayout} from './phone-layout.mjs';
-// Each list has its own in-flow reading area. Its role rows stay in place
-// while the notes below them expand or change.
+// The dock previews roles on hover. About uses explicit, in-flow disclosures.
 export function installRoleDetails(panel){
   const source=new Map(),dockButtons=[];
   for(const row of panel.querySelectorAll('.job')){
@@ -13,7 +13,7 @@ export function installRoleDetails(panel){
   }
   let keyboard=false;
   const hover=matchMedia('(any-hover:hover)');
-  const list=document.querySelector('.about-jobs'),about=list.closest('#resume');
+  const about=document.querySelector('#resume');
   function group(host,buttons,after,id){
     const outlet=document.createElement('section');
     outlet.id=id;outlet.className='role-inline';outlet.inert=true;outlet.setAttribute('aria-hidden','true');
@@ -32,10 +32,7 @@ export function installRoleDetails(panel){
       clear();if(active===b)return;
       if(active)active.setAttribute('aria-expanded','false');
       active=b;pinned=false;b.setAttribute('aria-expanded','true');
-      if(phoneLayout.matches){
-        if(b.closest('.about-jobs'))b.closest('li').append(outlet);
-        else b.closest('.job').after(outlet);
-      }else after.after(outlet);
+      if(phoneLayout.matches)b.closest('.job').after(outlet);else after.after(outlet);
       const {company,notes}=source.get(b.dataset.roleDetails);title.textContent=company;
       passages.replaceChildren();let passage;
       for(const original of notes.children){
@@ -57,9 +54,9 @@ export function installRoleDetails(panel){
     return {host,close,isOpen:()=>!!active};
   }
   const groups=[
-    group(about,[...list.querySelectorAll('button')],list.parentElement,'about-role-notes'),
     group(panel,dockButtons,dockButtons.at(-1).closest('.job'),'dock-role-notes')
   ];
+  installAbout(about,source);
   function closeOutside(e){for(const g of groups)if(g.isOpen()&&!g.host.contains(e.target))g.close();}
   document.addEventListener('pointerdown',e=>{keyboard=false;closeOutside(e);},true);
   document.addEventListener('focusin',closeOutside);
@@ -70,4 +67,26 @@ export function installRoleDetails(panel){
     }
   },true);
   return ()=>{for(const g of groups)g.close();};
+}
+
+
+// Each row opens independently. Reading a later role never collapses text above it.
+function installAbout(card,source){
+  const rows=[];
+  const left=new IntersectionObserver(entries=>{
+    if(entries.some(e=>!e.isIntersecting)){
+      for(const set of rows)set(false,true);
+      left.unobserve(card);
+    }
+  });
+  for(const button of card.querySelectorAll('.about-jobs button')){
+    const key=button.dataset.roleDetails,box=document.createElement('div');
+    box.className='detail-reveal';box.id='about-notes-'+key;
+    const notes=source.get(key).notes.cloneNode(true);notes.hidden=false;notes.className='about-role-copy';
+    box.append(notes);button.after(box);
+    const set=detailReveal(button,box);rows.push(set);
+    button.addEventListener('click',()=>{
+      const open=button.getAttribute('aria-expanded')!=='true';set(open);if(open)left.observe(card);
+    });
+  }
 }

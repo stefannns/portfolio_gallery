@@ -1,3 +1,4 @@
+import {detailReveal} from './detail-reveal.mjs';
 import {assetURL} from './asset-url.mjs';
 import {projectNotes} from './project-notes.mjs?v=dead-on-paper-1';
 
@@ -13,7 +14,7 @@ const offscreen=new IntersectionObserver(entries=>{
     if(!close)continue;
     const r=card.getBoundingClientRect(),above=r.height>0&&r.bottom<=top;
     if(r.height>0&&!above&&r.top<bottom)continue;
-    close();
+    close(true);
     if(above){
       // Compensate only for movement that native scroll anchoring didn't absorb.
       const shift=card.getBoundingClientRect().bottom-r.bottom;
@@ -64,8 +65,9 @@ export function projectDetails(project,card){
   const record=projectNotes[project.id],button=element('button','Project details'),body=element('div');
   button.type='button';button.className='project-details-toggle';
   button.setAttribute('aria-label',project.title+' project details');
-  body.id=project.id+'-details';body.className='project-details-body';body.hidden=true;
-  button.setAttribute('aria-controls',body.id);button.setAttribute('aria-expanded','false');
+  body.className='project-details-body';
+  const box=element('div');box.id=project.id+'-details';box.className='detail-reveal project-reveal';box.append(body);
+  const set=detailReveal(button,box);
 
   let rendered=false;
   function renderBody(){
@@ -77,15 +79,15 @@ export function projectDetails(project,card){
     if(record.workflow)body.append(workflow(project,record.workflow));
     rendered=true;
   }
-  function close(){
-    body.hidden=true;button.setAttribute('aria-expanded','false');
+  function close(instant=false){
+    set(false,instant);
     offscreen.unobserve(card);closeCard.delete(card);
   }
   button.addEventListener('click',()=>{
-    if(!body.hidden){close();return;}
+    if(button.getAttribute('aria-expanded')==='true'){close();return;}
     if(!rendered)renderBody();
-    body.hidden=false;button.setAttribute('aria-expanded','true');
+    set(true);
     closeCard.set(card,close);offscreen.observe(card);
   });
-  return {button,body};
+  return {button,body:box};
 }

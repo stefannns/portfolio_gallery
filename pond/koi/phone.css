@@ -20,7 +20,7 @@
   .choices button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #54736973;background:#cfddcb}.choices button[aria-pressed=true]::after{content:none}
   #portfolio{padding:calc(var(--phone-top) + 64px) var(--phone-right) calc(14px + var(--phone-bottom)) var(--phone-x)}
   .work-intro{margin:0 9px 19px}.work-heading{font-size:clamp(29px,7.1vw,38px)}
-  .work-section{margin-top:38px}.work-list{gap:20px}
+  .work-section{margin-top:38px}.work-list{gap:clamp(38px,9.5vw,48px)}
   .work-piece{grid-template-columns:minmax(0,1fr);grid-template-areas:"media" "intro";padding:13px 13px 12px;gap:11px 0;scroll-margin-top:calc(var(--phone-top) + 54px)}
   .work-copy{padding:0 7px 2px}.work-piece h3{font-size:24px;margin-bottom:7px;line-height:1.16}
   .work-piece .work-type{font-size:12px;line-height:1.35;margin:2px 0 4px}

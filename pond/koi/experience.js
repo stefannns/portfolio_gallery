@@ -1,6 +1,6 @@
 import {phoneLayout} from './phone-layout.mjs';
 import {attachWaterline} from './waterline.js?v=meniscus-2';
-import {installRoleDetails} from './role-details.js?v=phone-1';
+import {installRoleDetails} from './role-details.js?v=chapter-flow-2';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');

@@ -2,7 +2,7 @@ import * as T from 'three';
 import {bedShader,surfaceShader} from './optics.js?v=anchored-ink-1';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
-import {downstream} from './downstream.js?v=rays-1';
+import {downstream} from './downstream.js?v=reading-koi-1';
 import {TAU,rng} from './swim.mjs';
 const noise=`
 float hash2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
@@ -88,11 +88,11 @@ export function garden(scene,under,day,opt){
   });
   const lowerGarden=downstream(scene,under,lily,day);
   let unit=1,halfX=1,halfZ=1;
-  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,travel){
+  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,travel,reading){
       halfX=rx;halfZ=rz;unit=Math.min(1.14,rx*.17,rz*.24);
       terrain.scale.set(rx+.9,1,rz+travel*.5+2);surface.scale.copy(terrain.scale);
       terrain.position.z=surface.position.z=travel*.5;day.extent.value.set(rx,rz);
-      lowerGarden.resize(rx,rz,travel,unit);
+      lowerGarden.resize(rx,rz,travel,unit,reading);
       for(const p of patches){p.g.position.set(p.x*rx,0,p.z*rz);p.g.scale.setScalar(p.size*unit);p.lower.scale.set(p.size*unit,1,p.size*unit);}
     },
     ripple(x,z,t,size=1){ripples[cursor].set(x,z,t,size);cursor=(cursor+1)%ripples.length;},

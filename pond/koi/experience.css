@@ -96,8 +96,12 @@ html:has(#experience-panel[open]){overflow:hidden}
 .role-passages h5{margin:0 0 4px;font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;color:#e2ecd9}
 .role-passages p{margin:0;max-width:70ch;color:#e1ebe2;font-size:15px;line-height:1.53}
 .resume-columns{row-gap:0}
-#about-role-notes{grid-column:1/-1;grid-row:2}
 #dock-role-notes .role-reading{margin:0 0 10px;padding:15px 0;border-top:0;border-bottom:1px solid #d6e6cd30}
-@media(max-width:660px){#about-role-notes{grid-row:auto}.about-education{margin-top:22px}}
-@container pond-content (max-width:770px){#about-role-notes{grid-row:auto}.about-education{margin-top:22px}}
+@media(max-width:660px){.about-education{margin-top:22px}}
+@container pond-content (max-width:770px){.about-education{margin-top:22px}}
 @media(prefers-reduced-motion:reduce){.role-inline,.about-jobs button::after,.job-open::after{transition:none}}
+
+
+.about-role-copy{padding:11px 12px 15px;border-left:1px solid #b4d6c655;margin:4px 0 6px 2px;color:var(--pale);font-size:15px;line-height:1.55}
+.about-role-copy h4{font-weight:600;font-size:14px;line-height:1.4;margin:0 0 4px}
+.about-role-copy p+h4{margin-top:12px}

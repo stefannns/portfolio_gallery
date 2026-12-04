@@ -4,11 +4,12 @@ import {createSwim,clamp,TAU} from './swim.mjs?v=pellets-3';
 import {daylight,skyProbe} from './daylight.js?v=rays-1';
 import {airlight} from './airlight.js?v=2';
 import {optics} from './optics.js?v=anchored-ink-1';
-import {garden,softShadow} from './garden.js?v=anchored-ink-1';
+import {garden,softShadow} from './garden.js?v=reading-koi-1';
 import {titleInk,titleSelector} from './title-ink.js?v=anchored-ink-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
-import {koiModel} from './fish.js?v=pellets-3';
+import {readingLanes} from './reading-koi.mjs';
+import {koiModel} from './fish.js?v=reading-koi-1';
 import {pondAudio} from './audio.js?v=pellets-3';
 import {menu,byId,makePicker,pelletVisibility} from './feed.mjs?v=pellet-fade-1';
 import {flameSprite} from './three-flames.js?v=ember-1';
@@ -174,6 +175,7 @@ function run(){
     if(advance)hero.style.setProperty('--name-size',(100*heroWidth/advance)+'px');
   }
   document.fonts.ready.then(sizeHero);
+  const measureLanes=()=>readingLanes(document,canvasBounds,panel.open?main.scrollTop:window.scrollY,rx,rz);
   let lastLayout='';
   function resize(){
     const w=surface.clientWidth,h=surface.clientHeight;if(!w||!h)return;
@@ -183,7 +185,7 @@ function run(){
     // Never reset the camera, fish or framebuffer during that transition.
     if(layout===lastLayout){
       const distance=scrollRange*metersPerPx;
-      if(distance!==maxTravel){maxTravel=distance;env.resize(rx,rz,maxTravel);}
+      maxTravel=distance;env.resize(rx,rz,maxTravel,measureLanes());
       scrollDirty=true;return;
     }
     const sizeChanged=!canvasBounds||canvasBounds.width!==w||canvasBounds.height!==h;
@@ -197,7 +199,7 @@ function run(){
     const nameWidth=Math.min(spanW*.85*vw/w,spanW*530/w,7.7,spanW*vh*1.45/w);
     heroWidth=nameWidth/spanW*w*(1428/1536);sizeHero();
     maxTravel=scrollRange*metersPerPx;
-    env.resize(rx,rz,maxTravel);resizeAir(rx,rz);wake.reset();
+    env.resize(rx,rz,maxTravel,measureLanes());resizeAir(rx,rz);wake.reset();
     view.parentNode.style.setProperty('--hint-gap',(nameWidth/spanW*w*.115+clamp(vh*.034,16,48))+'px');
     if(sizeChanged){renderer.setSize(w,h,false);opt.resize(w,h);}
     const cover=Math.max(6,Math.hypot(rx,rz)+1),sc=key.shadow.camera;
