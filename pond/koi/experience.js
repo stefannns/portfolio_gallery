@@ -1,5 +1,5 @@
 import {attachWaterline} from './waterline.js?v=clear-1';
-import {installRoleDetails} from './role-details.js';
+import {installRoleDetails} from './role-details.js?v=inline-1';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');
@@ -53,7 +53,7 @@ document.addEventListener('pointermove',e=>{
     cancelEdge();return;
   }
   if(panel.open){
-    if(e.clientX>=main.getBoundingClientRect().left&&!e.target.closest?.('.pond-contact,.role-popover'))toggle(false,true);
+    if(e.clientX>=main.getBoundingClientRect().left&&!e.target.closest?.('.pond-contact'))toggle(false,true);
   }else if(e.clientX>=0&&e.clientX<=16){
     if(edgeTimer===undefined)edgeTimer=setTimeout(()=>toggle(true,true),100);
   }else cancelEdge();

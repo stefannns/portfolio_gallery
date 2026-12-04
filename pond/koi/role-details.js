@@ -1,75 +1,67 @@
-// Both lists use the same long-form notes. Only one card is open at a time.
+// Each list has its own in-flow reading area. Its role rows stay in place
+// while the notes below them expand or change.
 export function installRoleDetails(panel){
-  const jobs=new Map(),anchors=[...document.querySelectorAll('.about-jobs [data-role-details]')];
+  const source=new Map(),dockButtons=[];
   for(const row of panel.querySelectorAll('.job')){
-    jobs.set(row.dataset.job,row);
+    const key=row.dataset.job,notes=row.querySelector('.job-notes'),company=row.querySelector('h3').textContent;
+    source.set(key,{company,notes});notes.hidden=true;
     const button=document.createElement('button');
-    button.type='button';button.className='job-open';button.dataset.roleDetails=row.dataset.job;
-    button.setAttribute('aria-label','Details for '+row.querySelector('.job-role').textContent+' at '+row.querySelector('h3').textContent);
-    row.append(button);anchors.push(button);row.querySelector('.job-notes').hidden=true;
+    button.type='button';button.className='job-open';button.dataset.roleDetails=key;
+    button.setAttribute('aria-label','Details for '+row.querySelector('.job-role').textContent+' at '+company);
+    row.append(button);dockButtons.push(button);
   }
-  const popup=document.createElement('aside');popup.id='role-details-card';popup.className='role-popover';
-  popup.setAttribute('aria-labelledby','role-detail-title');popup.tabIndex=-1;popup.hidden=true;
-  popup.innerHTML='<button class="role-dismiss" type="button" aria-label="Close role details">×</button><p class="role-place"></p><h3 id="role-detail-title"></h3><div class="role-notes"></div>';
-  document.body.append(popup);
-  let active=null,pinned=false,timer,keyboard=false,restoring=false;
+  let keyboard=false;
   const hover=matchMedia('(any-hover:hover)');
-  function clear(){clearTimeout(timer);}
-  function close(returnFocus=false){
-    clear();if(!active)return;
-    const was=active;active=null;pinned=false;popup.hidden=true;
-    was.setAttribute('aria-expanded','false');
-    if(returnFocus){restoring=true;was.focus({preventScroll:true});restoring=false;}
+  const list=document.querySelector('.about-jobs'),about=list.closest('#resume');
+  function group(host,buttons,after,id){
+    const outlet=document.createElement('section');
+    outlet.id=id;outlet.className='role-inline';outlet.inert=true;outlet.setAttribute('aria-hidden','true');
+    outlet.innerHTML='<div class="role-clip"><div class="role-reading"><h4 class="role-organization"></h4><div class="role-passages"></div></div></div>';
+    const title=outlet.querySelector('.role-organization'),passages=outlet.querySelector('.role-passages');
+    title.id=id+'-heading';outlet.setAttribute('aria-labelledby',title.id);
+    after.after(outlet);
+    let active=null,pinned=false,leaveTimer;
+    const clear=()=>clearTimeout(leaveTimer);
+    function close(){
+      clear();if(!active)return;
+      active.setAttribute('aria-expanded','false');active=null;pinned=false;
+      outlet.removeAttribute('data-open');outlet.inert=true;outlet.setAttribute('aria-hidden','true');
+    }
+    function show(b){
+      clear();if(active===b)return;
+      if(active)active.setAttribute('aria-expanded','false');
+      active=b;pinned=false;b.setAttribute('aria-expanded','true');
+      const {company,notes}=source.get(b.dataset.roleDetails);title.textContent=company;
+      passages.replaceChildren();let passage;
+      for(const original of notes.children){
+        if(!passage||original.tagName==='H4'){passage=document.createElement('div');passages.append(passage);}
+        if(original.tagName==='H4'){const h=document.createElement('h5');h.textContent=original.textContent;passage.append(h);}
+        else passage.append(original.cloneNode(true));
+      }
+      outlet.inert=false;outlet.removeAttribute('aria-hidden');outlet.setAttribute('data-open','');
+    }
+    for(const b of buttons){
+      b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls',id);
+      b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&hover.matches)show(b);});
+      b.addEventListener('focus',()=>{if(keyboard)show(b);});
+      b.addEventListener('click',()=>{if(active===b&&pinned)close();else{show(b);pinned=true;}});
+    }
+    host.addEventListener('pointerenter',clear);
+    host.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!pinned)leaveTimer=setTimeout(()=>{if(!pinned&&!(keyboard&&host.contains(document.activeElement)))close();},180);});
+    return {host,close,isOpen:()=>!!active};
   }
-  function position(){
-    if(!active)return;
-    const r=active.getBoundingClientRect(),p=popup.getBoundingClientRect(),gap=7,pad=10;
-    const right=active.closest('.job')?panel.getBoundingClientRect().right-1:r.right+gap;
-    let x,y;
-    if(right+p.width<=document.documentElement.clientWidth-pad){x=right;y=r.top-8;}
-    else if(r.left-gap-p.width>=pad){x=r.left-gap-p.width;y=r.top-8;}
-    else{x=r.left;y=r.bottom+gap+p.height<=innerHeight-pad?r.bottom+gap:r.top-gap-p.height;}
-    popup.style.left=Math.max(pad,Math.min(x,document.documentElement.clientWidth-p.width-pad))+'px';
-    popup.style.top=Math.max(pad,Math.min(y,innerHeight-p.height-pad))+'px';
-  }
-  function show(a){
-    clear();if(active===a)return;
-    close();const row=jobs.get(a.dataset.roleDetails);if(!row)return;
-    active=a;a.setAttribute('aria-expanded','true');
-    popup.querySelector('.role-place').textContent=row.querySelector('h3').textContent+' · '+row.querySelector('header p').textContent;
-    popup.querySelector('h3').textContent=row.querySelector('.job-role').textContent;
-    popup.querySelector('.role-notes').replaceChildren(...[...row.querySelector('.job-notes').children].map(n=>n.cloneNode(true)));
-    popup.hidden=false;popup.scrollTop=0;position();
-  }
-  function later(){
-    clear();if(!pinned)timer=setTimeout(()=>{if(!popup.matches(':hover')&&!(keyboard&&(document.activeElement===active||popup.contains(document.activeElement))))close();},230);
-  }
-  for(const a of anchors){
-    a.setAttribute('aria-expanded','false');a.setAttribute('aria-controls',popup.id);
-    a.addEventListener('pointerenter',e=>{if(hover.matches&&e.pointerType==='mouse')show(a);});
-    a.addEventListener('pointerleave',later);
-    a.addEventListener('focus',()=>{if(keyboard&&!restoring)show(a);});
-    a.addEventListener('click',e=>{
-      if(active===a&&pinned){close();return;}
-      show(a);pinned=true;if(!e.detail)popup.focus({preventScroll:true});
-    });
-  }
-  popup.addEventListener('pointerenter',clear);popup.addEventListener('pointerleave',later);
-  popup.querySelector('.role-dismiss').addEventListener('click',()=>close(true));
-  document.addEventListener('pointerdown',e=>{
-    keyboard=false;
-    if(active&&!popup.contains(e.target)&&!active.contains(e.target))close();
-  },true);
-  document.addEventListener('focusin',e=>{
-    if(active&&active!==e.target&&!popup.contains(e.target))close();
-  });
+  const groups=[
+    group(about,[...list.querySelectorAll('button')],list.parentElement,'about-role-notes'),
+    group(panel,dockButtons,dockButtons.at(-1).closest('.job'),'dock-role-notes')
+  ];
+  function closeOutside(e){for(const g of groups)if(g.isOpen()&&!g.host.contains(e.target))g.close();}
+  document.addEventListener('pointerdown',e=>{keyboard=false;closeOutside(e);},true);
+  document.addEventListener('focusin',closeOutside);
   document.addEventListener('keydown',e=>{
     keyboard=true;
-    if(e.key==='Escape'&&active){
-      e.preventDefault();e.stopPropagation();close(popup.contains(document.activeElement));
+    if(e.key==='Escape'&&groups.some(g=>g.isOpen())){
+      e.preventDefault();e.stopPropagation();for(const g of groups)g.close();
     }
   },true);
-  document.addEventListener('scroll',e=>{if(active&&!popup.contains(e.target))close();},true);
-  window.addEventListener('resize',position);
-  return close;
+  return ()=>{for(const g of groups)g.close();};
 }

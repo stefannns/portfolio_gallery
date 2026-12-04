@@ -107,6 +107,11 @@
       "permanent": false
     },
     {
+      "source": "/pond/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/pond/index.html",
       "destination": "/",
       "permanent": false
