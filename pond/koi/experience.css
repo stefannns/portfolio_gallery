@@ -3,9 +3,29 @@
 html{
   --panel-left:max(12px,env(safe-area-inset-left),3vw);
   --panel-top:calc(max(10px,env(safe-area-inset-top),2vh) + 54px);
-  --panel-width:min(39vw,540px);
+  --panel-width:clamp(266px,31vw,450px);
 }
-@media(max-width:739px){html{--panel-width:calc(100% - var(--panel-left) - max(12px,env(safe-area-inset-right)))}}
+/* The document keeps scrolling normally. Only its reading column makes room
+   for the dock; the water canvas and contact bar stay in place. */
+main[data-side-dock]{
+  margin-inline-start:calc(var(--panel-left) + var(--panel-width) + clamp(12px,1.8vw,28px));
+  container:experience-reading / inline-size;
+}
+main[data-side-dock] #portfolio{padding-inline:clamp(10px,2.3cqw,36px)}
+main[data-side-dock] .pond-hero{--edge:clamp(14px,3cqw,44px)}
+@container experience-reading (max-width:700px){
+  .work-piece{column-gap:16px;padding:17px}
+  .work-copy{padding:0}
+  .work-actions{gap:0 12px}
+  .resume-columns{column-gap:18px}
+}
+@container experience-reading (max-width:600px){
+  .work-piece,.work-piece[data-media-side=right]{grid-template-columns:minmax(0,1fr);grid-template-areas:"media" "intro";row-gap:12px}
+  .work-piece>figure{max-width:100%}
+  .resume-columns{grid-template-columns:minmax(0,1fr)}
+  .about-education{margin-top:20px}
+}
+html[data-dock-reflow]{overflow-anchor:none}
 #experience-panel{
   z-index:2;position:fixed;inset:var(--panel-top) auto auto var(--panel-left);margin:0;
   width:var(--panel-width);

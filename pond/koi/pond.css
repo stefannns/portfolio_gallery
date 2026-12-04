@@ -51,7 +51,7 @@ button{border:0;background:none;cursor:pointer;min-height:44px}.sound{width:44px
 /* The garden stays on screen. A little shade settles over it under the captions. */
 #portfolio{
   --foam:#f4f5e3;--pale:#dcebe2;--reed:#bdd9c9;
-  position:relative;isolation:isolate;color:var(--foam);outline:none;
+  position:relative;isolation:isolate;color:var(--foam);outline:none;overflow-x:clip;
   padding:max(clamp(66px,8vw,124px),calc(max(10px,env(safe-area-inset-top),2vh) + 60px)) clamp(20px,6.4vw,108px) 30px;
   background:linear-gradient(to bottom,transparent,#082d313e 145px,#082c3038 82%,#06282d4f);
 }
