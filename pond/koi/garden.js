@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {bedShader,surfaceShader} from './optics.js?v=heat-2';
+import {bedShader,surfaceShader} from './optics.js?v=anchored-ink-1';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
 import {downstream} from './downstream.js?v=rays-1';
@@ -64,30 +64,13 @@ function lily(group,shadowGroup,rand,amount,flower){
   if(flower)makeFlower(group,rand);
   return pads;
 }
-// Draw the lettering once. Sample it at the water surface so passing waves
-// physically displace the strokes at their point of contact.
-function nameTexture(){
-  const c=document.createElement('canvas');c.width=1536;c.height=320;
-  const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.textBaseline='alphabetic';
-  const name=document.querySelector('h1').textContent;
-  ctx.font='400 220px '+getComputedStyle(document.documentElement).getPropertyValue('--pond-serif').trim();
-  if('letterSpacing' in ctx)ctx.letterSpacing='-4px';
-  const m=ctx.measureText(name),fit=Math.min(1428/m.width,278/(m.actualBoundingBoxAscent+m.actualBoundingBoxDescent));
-  ctx.translate(c.width/2,c.height/2);ctx.scale(fit,fit);
-  ctx.fillText(name,-m.width/2,(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2);
-  return new T.CanvasTexture(c);
-}
 export function garden(scene,under,day,opt){
   leafMap=leafTexture();const terrain=new T.Group(),surface=new T.Group();under.add(terrain);scene.add(surface);
   const stone=new T.TextureLoader().load(new URL('./materials/riverbed.webp',import.meta.url).href);
   stone.wrapS=stone.wrapT=T.RepeatWrapping;stone.colorSpace=T.SRGBColorSpace;stone.anisotropy=2;
   const rnd=rng(9044),ripples=Array.from({length:12},()=>new T.Vector4(0,0,-100,0)),
-    uniforms={...day,tm:day.clock,stone:{value:stone},submerged:{value:opt.texture},bedDepth:{value:opt.depth},viewRay:{value:opt.viewRay},pixels:{value:opt.size},ripples:{value:ripples},ink:{value:nameTexture()},nameTop:{value:0},nameOrigin:{value:new T.Vector2()},nameSpan:{value:new T.Vector2(7,1.62)},still:{value:0}};
+    uniforms={...day,tm:day.clock,stone:{value:stone},submerged:{value:opt.texture},bedDepth:{value:opt.depth},viewRay:{value:opt.viewRay},pixels:{value:opt.size},ripples:{value:ripples},still:{value:0}};
   uniforms.wake={value:0};
-  document.fonts.load('400 220px Marcellus','Stefan Sun').then(faces=>{
-    if(!faces.length)return;
-    const old=uniforms.ink.value;uniforms.ink.value=nameTexture();old.dispose();
-  }).catch(()=>{ /* the first texture already uses the local serif fallback */ });
   const terrainBed=sheet(-1.22,bedShader,uniforms);terrain.add(terrainBed);
   const receptor=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShadowMaterial({opacity:.37,depthWrite:false}));receptor.receiveShadow=true;receptor.rotation.x=-Math.PI/2;receptor.position.y=-1.214;terrain.add(receptor);
   surface.add(sheet(.005,surfaceShader,uniforms));let cursor=0;
@@ -105,10 +88,7 @@ export function garden(scene,under,day,opt){
   });
   const lowerGarden=downstream(scene,under,lily,day);
   let unit=1,halfX=1,halfZ=1;
-  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,nameWidth,travel,nameX,nameZ,nameTop){
-      uniforms.nameTop.value=nameTop;
-      uniforms.nameOrigin.value.set(nameX,nameZ);
-      uniforms.nameSpan.value.set(nameWidth,nameWidth*(320/1536)/Math.sin(64*Math.PI/180));
+  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,travel){
       halfX=rx;halfZ=rz;unit=Math.min(1.14,rx*.17,rz*.24);
       terrain.scale.set(rx+.9,1,rz+travel*.5+2);surface.scale.copy(terrain.scale);
       terrain.position.z=surface.position.z=travel*.5;day.extent.value.set(rx,rz);

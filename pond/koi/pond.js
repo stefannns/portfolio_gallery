@@ -3,9 +3,9 @@ import * as T from 'three';
 import {createSwim,clamp,TAU} from './swim.mjs?v=pellets-3';
 import {daylight,skyProbe} from './daylight.js?v=rays-1';
 import {airlight} from './airlight.js?v=2';
-import {optics} from './optics.js?v=heat-2';
-import {garden,softShadow} from './garden.js?v=heat-2';
-import {titleInk,titleSelector} from './title-ink.js';
+import {optics} from './optics.js?v=anchored-ink-1';
+import {garden,softShadow} from './garden.js?v=anchored-ink-1';
+import {titleInk,titleSelector} from './title-ink.js?v=anchored-ink-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
 import {koiModel} from './fish.js?v=pellets-3';
@@ -90,7 +90,9 @@ function run(){
   }
   main.addEventListener('pointermove',brushTitle,{passive:true});
   main.addEventListener('pointerdown',brushTitle,{passive:true});
-  renderer.domElement.addEventListener('webglcontextlost',()=>titles.restore());
+  let waterContextLost=false;
+  renderer.domElement.addEventListener('webglcontextlost',()=>{waterContextLost=true;titles.restore();});
+  renderer.domElement.addEventListener('webglcontextrestored',()=>{waterContextLost=false;scrollDirty=true;});
   function emitWake(x,z,time,size){
     env.scrollRipple(x,z,time,size);
     if(scrollPointer)rippleOnCover(document,scrollPointer);
@@ -162,28 +164,42 @@ function run(){
   });
   view.addEventListener('focus',()=>{if(view.matches(':focus-visible')){keyAim=true;cursor.visible=true;}});
   view.addEventListener('blur',()=>{keyAim=false;cursor.visible=false;});
-  // The mobile panel covers the hero. Keep the water and fish visible beneath its text.
-  function nameClip(){
-    if(document.documentElement.hasAttribute('data-meal-study'))return 1;
-    if(!panel.open)return 0;
-    return phoneLayout.matches?1:main.getBoundingClientRect().top/surface.clientHeight;
+  const hero=view.parentNode.querySelector('h1'),measure=document.createElement('canvas').getContext('2d');
+  let heroWidth=0;
+  function sizeHero(){
+    if(!heroWidth)return;
+    measure.font='400 100px '+getComputedStyle(hero).fontFamily;
+    measure.letterSpacing='-1.8px';
+    const advance=measure.measureText(hero.firstChild.data).width;
+    if(advance)hero.style.setProperty('--name-size',(100*heroWidth/advance)+'px');
   }
-  new MutationObserver(()=>{env.waterUniforms.nameTop.value=nameClip();}).observe(panel,{attributes:true,attributeFilter:['open']});
+  document.fonts.ready.then(sizeHero);
+  let lastLayout='';
   function resize(){
     const w=surface.clientWidth,h=surface.clientHeight;if(!w||!h)return;
+    const vw=view.clientWidth,vh=view.clientHeight,layout=[w,h,vw,vh].join('/');
+    const scrollRange=Math.max(0,panel.open?main.scrollHeight-main.clientHeight:document.documentElement.scrollHeight-h);
+    // Expanding a card changes the document height, not the drawing buffers.
+    // Never reset the camera, fish or framebuffer during that transition.
+    if(layout===lastLayout){
+      const distance=scrollRange*metersPerPx;
+      if(distance!==maxTravel){maxTravel=distance;env.resize(rx,rz,maxTravel);}
+      scrollDirty=true;return;
+    }
+    const sizeChanged=!canvasBounds||canvasBounds.width!==w||canvasBounds.height!==h;
+    lastLayout=layout;
     canvasBounds=surface.getBoundingClientRect();
     const ratio=w/h,spanW=clamp(ratio*10.1,8.6,17.5),spanH=spanW/ratio;
     cam.left=-spanW/2;cam.right=spanW/2;cam.top=spanH/2;cam.bottom=-spanH/2;cam.updateProjectionMatrix();cam.updateMatrixWorld();
     rx=spanW/2;rz=spanH/(2*Math.sin(tilt));
     sim.resize(rx,rz);metersPerPx=2*rz/h;
     // Let the ink follow the reading area while the water spans the entire screen.
-    const pane=main.getBoundingClientRect(),vw=view.clientWidth,vh=view.clientHeight;
     const nameWidth=Math.min(spanW*.85*vw/w,spanW*530/w,7.7,spanW*vh*1.45/w);
-    const nameX=(pane.left+vw/2-w/2)*spanW/w;
-    const nameZ=((panel.open?pane.top:0)+vh/2-h/2)*metersPerPx;
-    maxTravel=Math.max(0,panel.open?main.scrollHeight-main.clientHeight:document.documentElement.scrollHeight-h)*metersPerPx;
-    env.resize(rx,rz,nameWidth,maxTravel,nameX,nameZ,nameClip());resizeAir(rx,rz);wake.reset();
-    view.parentNode.style.setProperty('--hint-gap',(nameWidth/spanW*w*.115+clamp(vh*.034,16,48))+'px');renderer.setSize(w,h,false);opt.resize(w,h);
+    heroWidth=nameWidth/spanW*w*(1428/1536);sizeHero();
+    maxTravel=scrollRange*metersPerPx;
+    env.resize(rx,rz,maxTravel);resizeAir(rx,rz);wake.reset();
+    view.parentNode.style.setProperty('--hint-gap',(nameWidth/spanW*w*.115+clamp(vh*.034,16,48))+'px');
+    if(sizeChanged){renderer.setSize(w,h,false);opt.resize(w,h);}
     const cover=Math.max(6,Math.hypot(rx,rz)+1),sc=key.shadow.camera;
     key.position.set(-.62,.52,-.59).normalize().multiplyScalar(cover+7);homeSunZ=key.position.z;trackScroll();
     sc.left=sc.bottom=-cover;sc.top=sc.right=cover;sc.far=cover*2+14;sc.updateProjectionMatrix();
@@ -232,7 +248,9 @@ function run(){
       const e=sim.fish[Number(view.dataset.fish)||0];view.dataset.studyAge=(t-e.ateAt).toFixed(2);
       view.dataset.studyX=(.5+.5*e.x/rx).toFixed(3);view.dataset.studyY=(.5+.5*e.z/rz).toFixed(3);
     }
-    meals.tick(sim.fish,t,reduced);impact.tick(t);trail.tick(t);opt.draw(under,scene,cam);titles.place(canvasBounds,main.getBoundingClientRect(),travel);raf=requestAnimationFrame(update);
+    meals.tick(sim.fish,t,reduced);impact.tick(t);trail.tick(t);opt.draw(under,scene,cam);
+    if(!waterContextLost)titles.place(canvasBounds,main.getBoundingClientRect(),travel);
+    raf=requestAnimationFrame(update);
   }
   function visibility(){
     const awake=inPond&&!document.hidden;

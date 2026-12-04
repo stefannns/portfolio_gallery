@@ -2,7 +2,7 @@
 // keyboard navigation and accessible names as the plain HTML headings.
 import * as T from 'three';
 import {waterField} from './water-field.js';
-export const titleSelector='#portfolio .work-heading,#portfolio .work-copy h3,#portfolio .resume-head h2,#portfolio .resume-columns h3';
+export const titleSelector='.pond-hero h1,#portfolio .work-heading,#portfolio .work-copy h3,#portfolio .resume-head h2,#portfolio .resume-columns h3';
 export const titleSlots=12;
 
 export function titleInk(water){
@@ -12,7 +12,8 @@ export function titleInk(water){
   texture.generateMipmaps=false;texture.minFilter=T.LinearFilter;
   const boxes=Array.from({length:titleSlots},()=>new T.Vector4());
   const uvs=boxes.map(()=>new T.Vector4());
-  const uniforms={ripples:water.ripples,extent:water.extent,still:water.still,tm:water.tm,travel:{value:0},viewport:{value:new T.Vector2()},titleCount:{value:0},titleBoxes:{value:boxes},titleUVs:{value:uvs},titleMap:{value:texture},titleClip:{value:new T.Vector4(0,0,1,1)}};
+  const targets=boxes.map(()=>new T.Vector4());
+  const uniforms={ripples:water.ripples,extent:water.extent,still:water.still,tm:water.tm,travel:{value:0},viewport:{value:new T.Vector2()},titleBoxes:{value:boxes},titleUVs:{value:uvs},titleMap:{value:texture},tileBoxes:{value:targets}};
   const plain=matchMedia('(prefers-reduced-motion:reduce), (forced-colors:active), (prefers-contrast:more), (prefers-reduced-transparency:reduce)');
   const headings=new Map(),visible=new Set(),painted=new Set();
   let dirty=true,renderer=null,failed=false;
@@ -20,19 +21,19 @@ export function titleInk(water){
   const quad=new T.PlaneGeometry(1,1);geometry.setIndex(quad.index);geometry.setAttribute('position',quad.getAttribute('position'));
   const material=new T.RawShaderMaterial({glslVersion:T.GLSL3,uniforms,transparent:true,depthTest:false,depthWrite:false,
     vertexShader:`precision highp float;
-      in vec3 position;uniform vec4 titleBoxes[${titleSlots}];out vec2 screen;flat out int line;
+      in vec3 position;uniform vec4 titleBoxes[${titleSlots}],tileBoxes[${titleSlots}];out vec2 screen;flat out int line;
       void main(){line=gl_InstanceID;vec4 b=titleBoxes[line];screen=b.xy+(position.xy*vec2(1.,-1.)+.5)*b.zw;
-        gl_Position=vec4(screen*vec2(2.,-2.)+vec2(-1.,1.),0.,1.);}`,
+        vec4 tile=tileBoxes[line];vec2 outUV=tile.xy+(position.xy*vec2(1.,-1.)+.5)*tile.zw;
+        gl_Position=vec4(outUV*vec2(2.,-2.)+vec2(-1.,1.),0.,1.);}`,
     fragmentShader:`precision highp float;
       in vec2 screen;flat in int line;out vec4 outputColor;
-      uniform float travel,tm,still;uniform vec2 extent,viewport;uniform vec4 ripples[12],titleClip,titleBoxes[${titleSlots}],titleUVs[${titleSlots}];uniform sampler2D titleMap;
+      uniform float travel,tm,still;uniform vec2 extent,viewport;uniform vec4 ripples[12],titleBoxes[${titleSlots}],titleUVs[${titleSlots}];uniform sampler2D titleMap;
       float ink(vec2 at,vec4 b,vec4 a){
         vec2 local=(at-b.xy)/b.zw;
         if(any(lessThan(local,vec2(0.)))||any(greaterThan(local,vec2(1.))))return 0.;
         vec2 uv=a.xy+local*a.zw;return texture(titleMap,vec2(uv.x,1.-uv.y)).a;
       }
       void main(){
-        if(any(lessThan(screen,titleClip.xy))||any(greaterThan(screen,titleClip.zw)))discard;
         float t=tm;vec2 p=(screen*2.-1.)*extent+vec2(0.,travel);
         ${waterField}
         vec2 at=screen+clamp((slope*.12+push)/(2.*extent),-5./viewport,5./viewport);
@@ -47,15 +48,18 @@ export function titleInk(water){
   function init(){
     try{renderer=new T.WebGLRenderer({alpha:true,antialias:false,depth:false,stencil:false,powerPreference:'low-power'});}
     catch{failed=true;return false;}
-    renderer.setClearColor(0,0);renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));
-    renderer.domElement.className='pond-title-surface';renderer.domElement.setAttribute('aria-hidden','true');
-    document.body.append(renderer.domElement);
-    renderer.domElement.addEventListener('webglcontextlost',()=>{failed=true;restore();});
+    // One offscreen draw for all visible lines. Only the ripple pixels cross
+    // into the document; position and clipping are always owned by the DOM.
+    renderer.setClearColor(0,0);renderer.setPixelRatio(1);
+    renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();failed=true;restore();});
     renderer.domElement.addEventListener('webglcontextrestored',()=>{failed=false;dirty=true;});
     return true;
   }
-  function restore(){for(const el of painted)el.classList.remove('pond-ink');painted.clear();uniforms.titleCount.value=0;if(renderer)renderer.domElement.hidden=true;}
-  const sizes=new ResizeObserver(()=>{dirty=true;});
+  function restore(){for(const el of painted)el.classList.remove('pond-ink');painted.clear();}
+  const sizes=new ResizeObserver(entries=>{
+    for(const entry of entries){entry.target.classList.remove('pond-ink');painted.delete(entry.target);}
+    dirty=true;
+  });
   const visibility=new IntersectionObserver(entries=>{
     for(const e of entries){if(e.isIntersecting)visible.add(e.target);else visible.delete(e.target);}
   },{rootMargin:'120px'});
@@ -73,8 +77,9 @@ export function titleInk(water){
   document.fonts.addEventListener('loadingdone',()=>{dirty=true;});
   plain.addEventListener('change',()=>{restore();dirty=true;});
   function rebuild(){
-    dirty=false;
-    const scale=Math.min(2,Math.max(1.5,devicePixelRatio||1)),width=1024,pad=9,items=[];
+    dirty=false;restore();
+    for(const lines of headings.values())for(const l of lines)l.tile?.remove();
+    const scale=Math.min(2,Math.max(1.5,devicePixelRatio||1)),width=2048,pad=9,items=[];
     let x=0,y=0,rowH=0;
     for(const el of headings.keys()){
       const host=el.getBoundingClientRect(),node=el.firstChild,lines=[];
@@ -105,31 +110,47 @@ export function titleInk(water){
     // WebGL textures cannot be resized after the first upload.
     texture.dispose();texture=new T.CanvasTexture(canvas);texture.generateMipmaps=false;texture.minFilter=T.LinearFilter;uniforms.titleMap.value=texture;
   }
+  // Keep the distorted glyphs in the heading's own scroll and stacking
+  // context. Even a missed GPU frame can only freeze a ripple in the letters.
+  function mount(el,l){
+    const tile=document.createElement('canvas');tile.className='pond-ink-line';
+    tile.setAttribute('aria-hidden','true');tile.width=l.w;tile.height=l.h;
+    Object.assign(tile.style,{left:(l.left-l.pad)+'px',top:(l.top-l.pad)+'px',
+      width:l.w/l.scale+'px',height:l.h/l.scale+'px'});
+    l.ctx=tile.getContext('2d',{alpha:true});if(!l.ctx)return false;
+    l.ctx.globalCompositeOperation='copy';el.append(tile);l.tile=tile;return true;
+  }
+  let stageW=0,stageH=0;
   function place(bounds,pane,travel){
     if(plain.matches||failed){if(painted.size)restore();return;}
     if(dirty)rebuild();
-    const w=bounds.width,h=bounds.height,now=new Set();let n=0;
-    uniforms.titleClip.value.set((pane.left-bounds.left)/w,Math.max(0,(pane.top-bounds.top)/h),(pane.right-bounds.left)/w,Math.min(1,(pane.bottom-bounds.top)/h));
+    const w=bounds.width,h=bounds.height,now=new Set(),jobs=[];let wide=0,tall=0;
+    if(!w||!h)return;
     for(const el of visible){
       const r=el.getBoundingClientRect(),lines=headings.get(el);
-      if(!r.height||r.bottom<Math.max(bounds.top,pane.top)||r.top>Math.min(bounds.bottom,pane.bottom)||!lines?.length||n+lines.length>titleSlots)continue;
+      if(!r.height||r.bottom<Math.max(bounds.top,pane.top)||r.top>Math.min(bounds.bottom,pane.bottom)||!lines?.length||jobs.length+lines.length>titleSlots)continue;
+      if(lines.some(l=>!l.tile&&!mount(el,l)))continue;
       for(const l of lines){
+        const n=jobs.length;
         boxes[n].set((r.left-bounds.left+l.left-l.pad)/w,(r.top-bounds.top+l.top-l.pad)/h,l.w/l.scale/w,l.h/l.scale/h);
-        uvs[n++].set(l.ax/canvas.width,l.ay/canvas.height,l.w/canvas.width,l.h/canvas.height);
+        uvs[n].set(l.ax/canvas.width,l.ay/canvas.height,l.w/canvas.width,l.h/canvas.height);
+        jobs.push({l,y:tall});wide=Math.max(wide,l.w);tall+=l.h;
       }
       now.add(el);
     }
-    if(!n){if(painted.size)restore();return;}
+    if(!jobs.length){if(painted.size)restore();return;}
     if(!renderer&&!init())return;
-    renderer.domElement.hidden=false;
-    if(w!==uniforms.viewport.value.x||h!==uniforms.viewport.value.y){
-      renderer.setSize(w,h,false);uniforms.viewport.value.set(w,h);
+    if(wide>stageW||tall>stageH){
+      stageW=Math.max(stageW,Math.ceil(wide/64)*64);stageH=Math.max(stageH,Math.ceil(tall/64)*64);
+      renderer.setSize(stageW,stageH,false);
     }
-    uniforms.travel.value=travel;geometry.instanceCount=n;renderer.render(scene,camera);
+    for(let i=0;i<jobs.length;i++){const {l,y}=jobs[i];targets[i].set(0,y/stageH,l.w/stageW,l.h/stageH);}
+    uniforms.viewport.value.set(w,h);uniforms.travel.value=travel;geometry.instanceCount=jobs.length;
+    renderer.render(scene,camera);
+    for(const {l,y} of jobs)l.ctx.drawImage(renderer.domElement,0,y,l.w,l.h,0,0,l.w,l.h);
     for(const el of now)if(!painted.has(el))el.classList.add('pond-ink');
     for(const el of painted)if(!now.has(el))el.classList.remove('pond-ink');
     painted.clear();for(const el of now)painted.add(el);
-    uniforms.titleCount.value=n;
   }
-  return {uniforms,place,restore,plain};
+  return {place,restore,plain};
 }

@@ -41,7 +41,6 @@
   .role-reading .role-organization{font-size:18px}.role-passages{grid-template-columns:minmax(0,1fr);gap:10px}
   #experience-panel[open]{inset:calc(var(--phone-top) + 54px) var(--phone-right) var(--phone-bottom) var(--phone-x);width:auto;height:auto;max-height:none;max-width:none;padding:4px;border-radius:24px}
   #experience-panel[open]~main{inset:0;visibility:hidden}
-  #experience-panel[open]~.pond-title-surface{visibility:hidden}
   .experience-head{padding:13px 14px 10px}.experience-head p{display:none}.experience-head h2{font-size:25px}.experience-body{padding:0 16px 12px}
   .experience-body>.job,.experience-detail{padding-block:13px}.job .job-role{margin-bottom:2px}.experience-body h3{font-size:21px}
   .experience-detail dl{grid-template-columns:1fr;gap:2px}.experience-detail dd+dt{margin-top:6px}

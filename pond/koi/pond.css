@@ -6,8 +6,8 @@ html{--pond-serif:Marcellus,Georgia,serif;scroll-behavior:smooth}@media(prefers-
 #pond-surface{position:fixed;inset:0;z-index:0;pointer-events:none;background-color:#1d4845;background-image:linear-gradient(118deg,#143b3bbe,#184844f0 60%,#194445d6),url(./materials/riverbed.webp);background-size:cover}
 #pond-surface canvas{display:block;width:100%;height:100%}main{position:relative;z-index:1}.water-view:focus-visible{outline:1px dashed #c8dac6;outline-offset:-8px}
 h1,#pond-hint,#unavailable{position:absolute;left:0;width:100%;text-align:center;pointer-events:none}
-h1{top:50%;transform:translateY(-50%);font:400 clamp(50px,9vw,116px)/1 var(--pond-serif);letter-spacing:-.025em}
-.water-view[data-ready=true]~h1,.sr{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
+h1{top:50%;transform:translateY(-50%);font:400 var(--name-size,clamp(50px,9vw,116px))/1 var(--pond-serif);letter-spacing:-.018em;white-space:nowrap}
+.sr{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
 #pond-hint{top:calc(50% + var(--hint-gap,55px));left:50%;width:max-content;transform:translateX(-50%);z-index:1;isolation:isolate;font:400 clamp(18px,1.5vw,22px)/1.4 var(--pond-serif);letter-spacing:.035em;color:#fff9e8;text-shadow:0 1px 3px #102d2a,0 2px 7px #102d2a;transition:opacity .45s ease-out}
 #pond-hint::before{content:"";position:absolute;inset:-.55em -1.65em;z-index:-1;background:radial-gradient(ellipse,#143c3980 0%,transparent 72%)}
 .water-view[data-dropped]~#pond-hint{opacity:0}.touch-copy{display:none}
@@ -116,7 +116,12 @@ button{border:0;background:none;cursor:pointer;min-height:44px}.sound{width:44px
 html.pond-stages .water-view{touch-action:pan-x pinch-zoom}
 #portfolio{min-height:100dvh}
 
-/* Native headings retain selection, document flow and accessible names. */
-@media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none){#portfolio .pond-ink{color:transparent;text-shadow:none}#portfolio .pond-ink::selection{color:#fff;background:#28534b}}
-.pond-title-surface{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}.pond-title-surface[hidden]{display:none}
-@media print{.pond-title-surface{display:none}}
+/* Every ink line moves and clips with its own heading during native scroll.
+   Plain text stays in flow and visible until its first effect frame is ready. */
+#portfolio :is(.work-heading,.work-copy h3,.resume-head h2,.resume-columns h3){position:relative}
+.pond-ink-line{display:none;position:absolute;pointer-events:none;max-width:none}
+@media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none) and (prefers-contrast:no-preference){
+  :is(#portfolio,.pond-hero) .pond-ink{color:transparent;text-shadow:none}
+  .pond-ink>.pond-ink-line{display:block}
+  #portfolio .pond-ink::selection{color:#fff;background:#28534b}
+}

@@ -39,7 +39,7 @@ export const bedShader=lightGLSL+`
    gl_FragColor=vec4(color,1.);
  }`;
 export const surfaceShader=lightGLSL+`
-uniform vec4 mealLight[6],mealPose[6];uniform float musicPulse;uniform vec4 ripples[12];uniform sampler2D submerged,ink;uniform vec2 pixels,nameSpan,nameOrigin;uniform float nameTop,still;
+uniform vec4 mealLight[6],mealPose[6];uniform float musicPulse;uniform vec4 ripples[12];uniform sampler2D submerged;uniform vec2 pixels;uniform float still;
 uniform sampler2D bedDepth;uniform vec3 viewRay;uniform float wake;
 void main(){
  vec2 p=wp.xz,f=frameAt(p);float t=tm;
@@ -81,9 +81,6 @@ void main(){
  color+=foam*vec3(.19,.36,.31);
  color=color*(1.-.20*min(1.,ringShade))+vec3(.24,.36,.30)*min(1.3,ringLight);
  ${waterLight}
- vec2 uv=.5+(p-nameOrigin+(1.-still)*(slope*.12+push))*vec2(1.,-1.)/nameSpan;
- float txt=texture2D(ink,clamp(uv,0.,1.)).a*step(nameTop,1.-gl_FragCoord.y/pixels.y);
- color=mix(color,mix(vec3(1.08,1.00,.80),vec3(1.28,1.16,.93),shine),txt*.96);
  gl_FragColor=vec4(color,1.);
  #include <tonemapping_fragment>
  #include <colorspace_fragment>
