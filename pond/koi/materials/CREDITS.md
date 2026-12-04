@@ -1,0 +1,1 @@
+The pond floor uses [Ganges River Pebbles](https://polyhaven.com/a/ganges_river_pebbles) by Amal Kumar at Poly Haven, released under [CC0](https://polyhaven.com/license). The local WebP combines the 1K colour, normal and ambient occlusion maps. The canopy, light patterns, water lilies and fish skins are generated locally.

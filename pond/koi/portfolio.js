@@ -1,0 +1,29 @@
+import {sections,additionalProjects} from './work.mjs?v=seed-squad-video-1';
+import {attachWaterline} from './waterline.js?v=clear-1';
+import {projectDetails} from './project-details.js?v=alternating-1';
+function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
+let rim=0,projectIndex=0;
+function render(list,entries,{framed=true}={}){
+  for(const p of entries){
+    const a=el('article','work-piece'),frame=el('figure'),cover='./assets/covers/'+(p.cover||p.id+'.webp');a.dataset.id=p.id;
+    a.id=p.id;
+    a.dataset.mediaSide=projectIndex++%2===0?'left':'right';
+    if(p.legacyId)frame.id=p.legacyId;
+    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.poster=cover;v.src=p.video===true?'./assets/videos/'+p.id+'.mp4':p.video;v.setAttribute('aria-label',p.title+' demo');frame.append(v);}
+    else{const img=el('img');img.alt=p.alt;img.loading='lazy';img.src=cover;frame.append(img);}
+    const copy=el('div','work-copy');a.append(frame,copy);
+    copy.append(el('p','work-type',p.type),el('h3','',p.title),el('p','',p.intro));
+    const actions=el('div','work-actions'),{button,body}=projectDetails(p,a);
+    if(p.link){const l=el('a','',p.label+' ↗');l.href=p.link;actions.append(l);}
+    actions.append(button);copy.append(actions);a.append(body);
+    list.append(a);if(framed)attachWaterline(a,rim++);
+  }
+}
+render(document.querySelector('#work-list'),sections.recent);
+render(document.querySelector('#ai-list'),sections.ai);
+const catalog=document.querySelector('#all-projects'),archive=document.querySelector('#all-project-list');
+function toggleCatalog(){
+  if(catalog.open&&!archive.childElementCount)render(archive,additionalProjects,{framed:false});
+  if(!catalog.open)archive.querySelectorAll('video').forEach(v=>v.pause());
+}
+catalog.addEventListener('toggle',toggleCatalog);toggleCatalog();

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><base href="/pond/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#275251"><title>Stefan Sun · Koi pond</title>
+<link rel="preload" href="./koi/fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./koi/pond.css?v=title-ink-1">
+<link rel="stylesheet" href="./koi/experience.css?v=compact-headings-1">
+<link rel="stylesheet" href="./koi/project-details.css?v=alternating-1">
+<script type="module" src="./koi/experience.js?v=edge-hover-1"></script>
+<script type="module" src="./koi/contact.js"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js"}}</script>
+<script type="module" src="./koi/pond.js?v=title-ink-1"></script>
+<script type="module" src="./koi/portfolio.js?v=seed-squad-video-1"></script>
+<script type="module" src="./koi/stages.mjs?v=dock-1"></script>
+</head><body><div id="pond-surface" aria-hidden="true"></div>
+<nav class="pond-contact" aria-label="Contact and work experience">
+  <button type="button" data-copy-email="stefansun19@outlook.com" aria-label="Copy Stefan’s email address" title="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></button>
+  <a href="https://www.linkedin.com/in/stefan-sun-71030032b/" target="_blank" rel="noopener noreferrer" aria-label="Stefan on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.8 10.6v5.6m0-9v.3m4 8.7v-5.6m0 2.4a2.3 2.3 0 0 1 4.6 0v3.2"/></svg></a>
+  <a href="https://x.com/dxnoodles" target="_blank" rel="noopener noreferrer" aria-label="@dxnoodles on X" title="X · @dxnoodles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.1L20 20h-4.1L4 4Zm15.3 0-6.4 7.3M11.2 13 4.7 20"/></svg></a>
+  <button class="experience-trigger" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="experience-panel">Work experience</button>
+  <span class="copy-feedback" role="status" aria-atomic="true"></span>
+</nav>
+<dialog id="experience-panel" aria-labelledby="experience-title">
+  <header class="experience-head">
+    <div><p>Stefan Sun</p><h2 id="experience-title">Work experience</h2></div>
+    <button type="button" class="experience-close" aria-label="Close work experience" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="experience-body" tabindex="0" role="region" aria-label="Experience, education and skills">
+    <article class="job">
+      <header><h3>TikTok</h3><p>May 2026 – present</p></header>
+      <p class="job-role">AI Creative Design Intern</p>
+      <h4>Playables launch</h4>
+      <p>I built an AI workflow that turned ideas from team chats and popular content on other platforms into 100+ minigame content items for launch. More than 40 released games reached over 30 million views combined.</p>
+      <h4>Project A · Unreleased</h4>
+      <p>I helped create 20+ remixable templates and tune the AI game-generation pipeline. Our changes to the animation and UI workflows cut animation production time by about 80%.</p>
+    </article>
+    <article class="job">
+      <header><h3>Tencent Games</h3><p>Jul – Aug 2025</p></header>
+      <p class="job-role">Game Design Intern · LightSpeed Studios</p>
+      <h4>Golden Spatula · Teamfight Tactics franchise</h4>
+      <p>For the Set 10 revival, I adapted 70+ characters to a new attribute system and designed a skill upgrade for Vi. My proposed changes to make 20+ champions easier to recognize in play shipped in Set 10.</p>
+    </article>
+    <article class="job">
+      <header><h3>XD Network</h3><p>Jun – Jul 2024</p></header>
+      <p class="job-role">AI Art Intern</p>
+      <p>I tested animation workflows in Kling AI, Runway and other tools, and wrote an 8+ page report on AI animation strategies.</p>
+    </article>
+    <section class="experience-detail">
+      <h3>Education</h3>
+      <p><strong>University of Southern California</strong> · School of Cinematic Arts</p>
+      <p>BFA in Game Development and Interactive Design, with a minor in AI Applications. Expected May 2027 · GPA 3.88.</p>
+    </section>
+    <section class="experience-detail">
+      <h3>Skills</h3>
+      <dl><dt>AI engineering</dt><dd>AI harness engineering, API integration, tool orchestration</dd>
+      <dt>Generative media</dt><dd>Image, video, real-time video and 3D generation</dd>
+      <dt>Development</dt><dd>AI-assisted full-stack development, Unity, Unreal Engine, Three.js</dd>
+      <dt>Languages</dt><dd>English and Chinese, both native</dd></dl>
+    </section>
+  </div>
+</dialog>
+<main><section id="pond" class="pond-hero" aria-label="Koi pond">
+<div class="water-view" tabindex="0" role="group" aria-label="Interactive koi pond" aria-describedby="pond-help"></div>
+<h1>Stefan Sun</h1>
+<p id="pond-hint" aria-hidden="true"><span class="mouse-copy">click to drop</span><span class="touch-copy">tap to drop</span></p>
+<p id="unavailable" hidden>This pond needs WebGL. Choose Recent work below to explore my projects.</p>
+<footer>
+<button class="sound" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4l5-4v12l-5-4H4z"/><g class="waves"><path d="M16 9c2 2 2 4 0 6M18.5 6.5c3.7 3.1 3.7 7.9 0 11"/></g><path class="slash" d="m16 10 5 5m0-5-5 5"/></svg></button>
+<a class="scroll-cue" href="#portfolio">Recent work<svg viewBox="0 0 76 16" aria-hidden="true"><path d="m3 3 35 10L73 3"/></svg></a>
+<button class="drawer-toggle" aria-expanded="false" aria-controls="feed-drawer" aria-label="Choose pellets, Random selected"><img class="current-icon" src="./koi/icons/random.webp" width="30" height="30" alt=""><span>Pellets</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 10 4-4 4 4"/></svg></button>
+</footer>
+<aside id="feed-drawer" aria-labelledby="drawer-title" hidden><div class="drawer-head"><h2 id="drawer-title">Pellets</h2><button class="dismiss" aria-label="Close pellet choices">×</button></div><div class="choices" role="group" aria-label="Choose fish food"></div></aside>
+<p class="sr" id="pond-help">Click or tap the water to drop a random pellet. Open Pellets to choose a kind. With the pond focused, use arrow keys to aim and Space to drop. Press 0 for Random or 1 through 7 for a specific pellet.</p><p class="sr" id="status" role="status"></p>
+</section>
+<section id="portfolio" aria-labelledby="work-heading" tabindex="-1">
+  <div class="work-inner"><div class="work-intro"><h2 class="work-heading" id="work-heading">Recent work</h2></div>
+  <div class="work-list" id="work-list"></div>
+  <section class="work-section" id="ai-games" aria-labelledby="ai-heading">
+    <div class="work-intro"><h2 class="work-heading" id="ai-heading">AI &amp; Games</h2></div>
+    <div class="work-list" id="ai-list"></div>
+  </section>
+  <details class="work-section" id="all-projects">
+    <summary aria-controls="all-project-list"><span class="catalog-show">See all projects</span><span class="catalog-hide">Show less</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg></summary>
+    <div class="work-list" id="all-project-list" role="region" aria-label="Additional projects"></div>
+  </details>
+  <section class="work-section resume" id="resume" aria-labelledby="resume-heading">
+    <div class="resume-head"><h2 id="resume-heading">About</h2></div>
+    <div class="resume-columns">
+      <div><h3>Experience</h3><dl>
+        <dt>AI Creative Design Intern</dt><dd>TikTok · May 2026–present</dd>
+        <dt>Game Design Intern</dt><dd>Tencent Games, LightSpeed Studios · Jul–Aug 2025</dd>
+        <dt>AI Art Intern</dt><dd>XD Network · Jun–Jul 2024</dd>
+      </dl></div>
+      <div><h3>Education</h3><p>University of Southern California<br>School of Cinematic Arts</p><p>BFA in Game Development and Interactive Design<br>Minor in AI Applications · Expected May 2027</p></div>
+    </div>
+  </section>
+  <footer class="work-end"><a href="#pond">Back to pond ↑</a></footer></div>
+</section></main></body></html>
