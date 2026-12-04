@@ -4,9 +4,9 @@
 <meta name="theme-color" content="#275251"><title>Stefan Sun · Koi pond</title>
 <link rel="preload" href="./koi/fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="./koi/pond.css?v=title-ink-1">
-<link rel="stylesheet" href="./koi/experience.css?v=compact-headings-1">
+<link rel="stylesheet" href="./koi/experience.css?v=role-details-1">
 <link rel="stylesheet" href="./koi/project-details.css?v=alternating-1">
-<script type="module" src="./koi/experience.js?v=edge-hover-1"></script>
+<script type="module" src="./koi/experience.js?v=role-details-1"></script>
 <script type="module" src="./koi/contact.js"></script>
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js"}}</script>
 <script type="module" src="./koi/pond.js?v=title-ink-1"></script>
@@ -26,24 +26,24 @@
     <button type="button" class="experience-close" aria-label="Close work experience" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </header>
   <div class="experience-body" tabindex="0" role="region" aria-label="Experience, education and skills">
-    <article class="job">
+    <article class="job" data-job="tiktok">
       <header><h3>TikTok</h3><p>May 2026 – present</p></header>
       <p class="job-role">AI Creative Design Intern</p>
-      <h4>Playables launch</h4>
+      <div class="job-notes"><h4>Playables launch</h4>
       <p>I built an AI workflow that turned ideas from team chats and popular content on other platforms into 100+ minigame content items for launch. More than 40 released games reached over 30 million views combined.</p>
       <h4>Project A · Unreleased</h4>
-      <p>I helped create 20+ remixable templates and tune the AI game-generation pipeline. Our changes to the animation and UI workflows cut animation production time by about 80%.</p>
+      <p>I helped create 20+ remixable templates and tune the AI game-generation pipeline. Our changes to the animation and UI workflows cut animation production time by about 80%.</p></div>
     </article>
-    <article class="job">
+    <article class="job" data-job="tencent">
       <header><h3>Tencent Games</h3><p>Jul – Aug 2025</p></header>
       <p class="job-role">Game Design Intern · LightSpeed Studios</p>
-      <h4>Golden Spatula · Teamfight Tactics franchise</h4>
-      <p>For the Set 10 revival, I adapted 70+ characters to a new attribute system and designed a skill upgrade for Vi. My proposed changes to make 20+ champions easier to recognize in play shipped in Set 10.</p>
+      <div class="job-notes"><h4>Golden Spatula · Teamfight Tactics franchise</h4>
+      <p>For the Set 10 revival, I adapted 70+ characters to a new attribute system and designed a skill upgrade for Vi. My proposed changes to make 20+ champions easier to recognize in play shipped in Set 10.</p></div>
     </article>
-    <article class="job">
+    <article class="job" data-job="xd">
       <header><h3>XD Network</h3><p>Jun – Jul 2024</p></header>
       <p class="job-role">AI Art Intern</p>
-      <p>I tested animation workflows in Kling AI, Runway and other tools, and wrote an 8+ page report on AI animation strategies.</p>
+      <div class="job-notes"><p>I tested animation workflows in Kling AI, Runway and other tools, and wrote an 8+ page report on AI animation strategies.</p></div>
     </article>
     <section class="experience-detail">
       <h3>Education</h3>
@@ -86,11 +86,12 @@
   <section class="work-section resume" id="resume" aria-labelledby="resume-heading">
     <div class="resume-head"><h2 id="resume-heading">About</h2></div>
     <div class="resume-columns">
-      <div><h3>Experience</h3><dl>
-        <dt>AI Creative Design Intern</dt><dd>TikTok · May 2026–present</dd>
-        <dt>Game Design Intern</dt><dd>Tencent Games, LightSpeed Studios · Jul–Aug 2025</dd>
-        <dt>AI Art Intern</dt><dd>XD Network · Jun–Jul 2024</dd>
-      </dl></div>
+      <div><h3>Experience</h3>
+        <ul class="about-jobs">
+          <li><button type="button" data-role-details="tiktok"><strong>AI Creative Design Intern</strong><span>TikTok · May 2026–present</span></button></li>
+          <li><button type="button" data-role-details="tencent"><strong>Game Design Intern</strong><span>Tencent Games, LightSpeed Studios · Jul–Aug 2025</span></button></li>
+          <li><button type="button" data-role-details="xd"><strong>AI Art Intern</strong><span>XD Network · Jun–Jul 2024</span></button></li>
+        </ul></div>
       <div><h3>Education</h3><p>University of Southern California<br>School of Cinematic Arts</p><p>BFA in Game Development and Interactive Design<br>Minor in AI Applications · Expected May 2027</p></div>
     </div>
   </section>

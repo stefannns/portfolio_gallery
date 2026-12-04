@@ -1,4 +1,5 @@
 import {attachWaterline} from './waterline.js?v=clear-1';
+import {installRoleDetails} from './role-details.js';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');
@@ -7,6 +8,7 @@ attachWaterline(panel,-1);
 
 const main=document.querySelector('main');
 const closer=panel.querySelector('.experience-close');
+const dismissRoleDetails=installRoleDetails(panel);
 
 // Keep the same project in view when a change in column width rewraps the cards.
 function viewAnchor(){
@@ -26,6 +28,7 @@ function toggle(open,fromHover=false){
   cancelEdge();
   if(!fromHover)edgeEnabled=open;
   if(open===panel.open)return;
+  dismissRoleDetails();
   const anchor=viewAnchor();
   const focusInPanel=panel.contains(document.activeElement);
   document.dispatchEvent(new Event('pondlayoutchange'));
@@ -50,7 +53,7 @@ document.addEventListener('pointermove',e=>{
     cancelEdge();return;
   }
   if(panel.open){
-    if(e.clientX>=main.getBoundingClientRect().left&&!e.target.closest?.('.pond-contact'))toggle(false,true);
+    if(e.clientX>=main.getBoundingClientRect().left&&!e.target.closest?.('.pond-contact,.role-popover'))toggle(false,true);
   }else if(e.clientX>=0&&e.clientX<=16){
     if(edgeTimer===undefined)edgeTimer=setTimeout(()=>toggle(true,true),100);
   }else cancelEdge();

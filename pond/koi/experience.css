@@ -75,3 +75,21 @@ html:has(#experience-panel[open]){overflow:hidden}
   #experience-panel{background:#123a37;border:1px solid #cee6d7;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:none}
   #experience-panel .waterline{display:none}
 }
+.about-jobs{list-style:none;margin:0;padding:0}
+.about-jobs li+li{margin-top:6px}
+.about-jobs button,.job-open{position:relative;display:block;width:100%;text-align:left;color:inherit}
+.about-jobs button{padding:5px 27px 6px 0;border-radius:5px;text-shadow:inherit}
+.about-jobs button>span{display:block;margin-top:3px;color:var(--pale);font-size:14px;line-height:1.4}
+.about-jobs button::after,.job-open::after{content:"";position:absolute;right:7px;top:50%;width:7px;height:7px;border:solid currentColor;border-width:1px 1px 0 0;transform:translateY(-50%) rotate(45deg);opacity:.65}
+.about-jobs button:is(:hover,:focus-visible,[aria-expanded=true]),.job:has(.job-open:is(:hover,:focus-visible,[aria-expanded=true])){background:#d9ffec10}
+.job:has(.job-open){position:relative;padding-right:26px}
+.job .job-open{position:absolute;inset:0;padding:0;border-radius:4px}
+.role-popover{position:fixed;z-index:5;width:min(350px,calc(100vw - 20px));max-height:min(70dvh,415px);overflow:auto;overscroll-behavior:contain;padding:19px 21px 20px;border:1px solid #c7e6d478;border-radius:17px 21px 18px 16px;background:#143934eb;color:#f4f5e3;box-shadow:0 9px 28px #06262742;scrollbar-width:thin}
+.role-popover[hidden]{display:none}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.role-popover{background:#10352fdb;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}}
+.role-popover .role-place{margin:0 30px 5px 0;color:#c3dccb;font-size:12px}
+.role-popover h3{font:400 21px/1.25 var(--pond-serif);margin:0 15px 13px 0}
+.role-popover h4{margin:13px 0 3px;color:#e7eed7;font-size:14px}
+.role-notes p{margin:0;font-size:14px;line-height:1.5;color:#e3ede5}
+.role-dismiss{position:absolute;top:3px;right:3px;width:40px;min-height:40px;border-radius:50%;font-size:22px}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.role-popover{background:#10352f;backdrop-filter:none;-webkit-backdrop-filter:none}}
