@@ -1,7 +1,7 @@
 import {assetURL} from './asset-url.mjs';
 import {sections,additionalProjects} from './work.mjs?v=seed-squad-video-1';
 import {attachWaterline} from './waterline.js?v=meniscus-2';
-import {projectDetails} from './project-details.js?v=chapter-flow-2';
+import {projectDetails} from './project-details.js?v=stable-expand-1';
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
 let rim=0,projectIndex=0;
 function render(list,entries,{framed=true}={}){
@@ -32,4 +32,5 @@ function toggleCatalog(){
   if(catalog.open&&!archive.childElementCount)render(archive,additionalProjects,{framed:false});
   if(!catalog.open)archive.querySelectorAll('video').forEach(v=>v.pause());
 }
+catalog.querySelector('summary').addEventListener('click',()=>document.dispatchEvent(new Event('pondlayoutchange')));
 catalog.addEventListener('toggle',toggleCatalog);toggleCatalog();

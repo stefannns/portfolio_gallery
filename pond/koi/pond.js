@@ -63,9 +63,9 @@ function run(){
   const surfaceSun=lights(scene,false),resizeAir=airlight(scene,cam,surfaceSun.position,day.sunTime);
   const key=lights(under,true);under.add(key.target);
   const homeCameraZ=cam.position.z;let homeSunZ=0,travel=0,maxTravel=0,metersPerPx=0,scrollDirty=true;
-  const main=document.querySelector('main'),surface=document.getElementById('pond-surface'),panel=document.getElementById('experience-panel');
+  const main=document.querySelector('main'),surface=document.getElementById('pond-surface');
   function trackScroll(){
-    const offset=panel.open?main.scrollTop:window.scrollY;
+    const offset=window.scrollY;
     travel=clamp(offset*metersPerPx,0,maxTravel);
     fadePellets(pelletVisibility(offset,view.clientHeight));
     cam.position.z=homeCameraZ+travel;cam.updateMatrixWorld();
@@ -73,7 +73,6 @@ function run(){
     env.viewAt(travel);scrollDirty=false;
   }
   addEventListener('scroll',()=>{scrollDirty=true;},{passive:true});
-  main.addEventListener('scroll',()=>{scrollDirty=true;},{passive:true});
   let rx=7,rz=4,t=0;const sim=createSwim(rx,rz),env=garden(scene,under,day,opt),titles=titleInk(env.waterUniforms),sm=softShadow(),trail=trails(scene,under,env),impact=impacts(scene,env);
   const meals=mealVFX(scene,opt,env,audio.pop);
   const wake=scrollWake(),notes=spriteMap('note');
@@ -175,12 +174,12 @@ function run(){
     if(advance)hero.style.setProperty('--name-size',(100*heroWidth/advance)+'px');
   }
   document.fonts.ready.then(sizeHero);
-  const measureLanes=()=>readingLanes(document,canvasBounds,panel.open?main.scrollTop:window.scrollY,rx,rz);
+  const measureLanes=()=>readingLanes(document,canvasBounds,window.scrollY,rx,rz);
   let lastLayout='';
   function resize(){
     const w=surface.clientWidth,h=surface.clientHeight;if(!w||!h)return;
     const vw=view.clientWidth,vh=view.clientHeight,layout=[w,h,vw,vh].join('/');
-    const scrollRange=Math.max(0,panel.open?main.scrollHeight-main.clientHeight:document.documentElement.scrollHeight-h);
+    const scrollRange=Math.max(0,document.documentElement.scrollHeight-h);
     // Expanding a card changes the document height, not the drawing buffers.
     // Never reset the camera, fish or framebuffer during that transition.
     if(layout===lastLayout){

@@ -5,18 +5,17 @@ const blocked=t=>!!t?.closest?.('#feed-drawer,dialog,iframe,select,textarea,inpu
 export function installStages(win,doc){
   const pond=doc.querySelector('#pond'),recent=doc.querySelector('#portfolio'),view=doc.querySelector('.water-view');
   if(!pond||!recent||!view)return;
-  const main=doc.querySelector('main'),nav=doc.querySelector('.pond-contact');
+  const nav=doc.querySelector('.pond-contact');
   const chapters=[recent,doc.querySelector('#ai-games'),doc.querySelector('#resume')].filter(Boolean);
   const reduced=win.matchMedia('(prefers-reduced-motion: reduce)'),clock=()=>win.performance.now();
-  const pane=()=>doc.querySelector('#experience-panel[open]')?main:null;
-  const y=()=>pane()?.scrollTop??win.scrollY,h=()=>pane()?.clientHeight??win.innerHeight;
-  const scroll=top=>(pane()||win).scrollTo({top,behavior:'instant'});
-  const outside=t=>doc.fullscreenElement||blocked(t)||(pane()&&!main.contains(t));
+  const y=()=>win.scrollY,h=()=>win.innerHeight;
+  const scroll=top=>win.scrollTo({top,behavior:'instant'});
+  const outside=t=>doc.fullscreenElement||blocked(t)||!!t?.closest?.('.work-piece:has(.project-details-toggle[aria-expanded=true]),#resume:has(.about-jobs button[aria-expanded=true])');
   function position(el){
     if(el===pond)return 0;
-    const p=pane(),r=p?.getBoundingClientRect(),n=nav?.getBoundingClientRect(),top=r?.top??0;
-    const inset=el===recent?0:Math.max(clamp(h()*.105,18,92),n&&(!r||n.right>r.left)?n.bottom-top+12:0);
-    return clamp(y()+el.getBoundingClientRect().top-top-inset,0,Math.max(0,(p||doc.scrollingElement).scrollHeight-h()));
+    const navBottom=nav?.getBoundingClientRect().bottom??0;
+    const inset=el===recent?0:Math.max(clamp(h()*.105,18,92),navBottom+12);
+    return clamp(y()+el.getBoundingClientRect().top-inset,0,Math.max(0,doc.scrollingElement.scrollHeight-h()));
   }
   // Only take over within a short approach to a chapter. Articles, galleries,
   // expanded roles and the archive never contribute positions.
@@ -105,7 +104,7 @@ export function installStages(win,doc){
     // Never pull the document backwards to a heading it has passed.
     if(dest){if((position(dest)-pos)*coastDir>=0)go(dest);else coastDir=0;}
   }
-  win.addEventListener('scroll',coast,{passive:true});main?.addEventListener('scroll',coast,{passive:true});
+  win.addEventListener('scroll',coast,{passive:true});
   win.addEventListener('keydown',e=>{
     if(['Escape','Home','End','Tab'].includes(e.key)){stop();return;}
     if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||outside(e.target))return;

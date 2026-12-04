@@ -1,4 +1,4 @@
-import {detailReveal} from './detail-reveal.mjs';
+import {detailReveal} from './detail-reveal.mjs?v=stable-expand-1';
 import {assetURL} from './asset-url.mjs';
 import {projectNotes} from './project-notes.mjs?v=dead-on-paper-1';
 
@@ -6,8 +6,7 @@ const closeCard=new WeakMap();
 
 // Observe the entire open card so scrolling through its gallery keeps it expanded.
 const offscreen=new IntersectionObserver(entries=>{
-  const docked=document.querySelector('#experience-panel[open]')&&document.querySelector('main');
-  const pane=docked?.getBoundingClientRect(),top=pane?.top??0,bottom=pane?.bottom??document.documentElement.clientHeight;
+  const top=0,bottom=document.documentElement.clientHeight;
   for(const {target:card,isIntersecting} of entries){
     if(isIntersecting)continue;
     const close=closeCard.get(card);
@@ -18,7 +17,7 @@ const offscreen=new IntersectionObserver(entries=>{
     if(above){
       // Compensate only for movement that native scroll anchoring didn't absorb.
       const shift=card.getBoundingClientRect().bottom-r.bottom;
-      if(Math.abs(shift)>.5)(docked||window).scrollBy({top:shift,behavior:'instant'});
+      if(Math.abs(shift)>.5)window.scrollBy({top:shift,behavior:'instant'});
     }
   }
 });

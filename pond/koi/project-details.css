@@ -5,6 +5,7 @@
 .detail-reveal{display:flow-root;min-width:0}
 .detail-reveal[hidden]{display:none}
 .detail-reveal[data-animating]{overflow:hidden}
+html:has(#portfolio .detail-reveal[data-animating]){overflow-anchor:none}
 .project-reveal{grid-column:1/-1}
 .project-details-toggle::after{transition:transform .18s ease}
 @media(prefers-reduced-motion:reduce){.project-details-toggle::after{transition:none}}

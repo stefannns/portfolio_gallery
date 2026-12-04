@@ -6,6 +6,7 @@ export function detailReveal(button,box){
   button.setAttribute('aria-controls',box.id);button.setAttribute('aria-expanded','false');
   return function set(next,instant=false){
     if(open===next&&!(instant&&active))return;
+    if(!instant)document.dispatchEvent(new Event('pondlayoutchange'));
     const from=box.hidden?0:box.getBoundingClientRect().height;
     const opacity=box.hidden?0:Number(getComputedStyle(box).opacity);
     active?.cancel();active=null;open=next;button.setAttribute('aria-expanded',String(open));
