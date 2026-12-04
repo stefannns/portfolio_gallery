@@ -1,6 +1,6 @@
 import {phoneLayout} from './phone-layout.mjs';
 import {attachWaterline} from './waterline.js?v=meniscus-2';
-import {installRoleDetails} from './role-details.js?v=chapter-flow-2';
+import {installRoleDetails} from './role-details.js?v=hover-roles-1';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');
@@ -23,13 +23,16 @@ function viewAnchor(){
 let edgeEnabled=false,readingPosition=0,edgeTimer,phoneReturnY=null;
 const mouseHover=matchMedia('(any-hover: hover)');
 const sideDock=matchMedia('(min-width:740px), (min-width:600px) and (max-height:470px)');
+let triggerTimer,openedFromTrigger=false;
+function cancelTrigger(){clearTimeout(triggerTimer);}
 function cancelEdge(){clearTimeout(edgeTimer);edgeTimer=undefined;}
 
 function syncReadingView(){main.inert=panel.open&&phoneLayout.matches;}
 phoneLayout.addEventListener('change',syncReadingView);
 
 function toggle(open,fromHover=false){
-  cancelEdge();
+  cancelEdge();cancelTrigger();
+  if(!open)openedFromTrigger=false;
   if(!fromHover)edgeEnabled=open;
   if(open===panel.open)return;
   dismissRoleDetails();
@@ -53,7 +56,16 @@ function toggle(open,fromHover=false){
   if(!open)phoneReturnY=null;
   if(!fromHover||(!open&&focusInPanel))(open?closer:trigger).focus({preventScroll:true});
 }
-trigger.addEventListener('click',()=>toggle(!panel.open));
+trigger.addEventListener('pointerenter',e=>{
+  if(panel.open||e.pointerType!=='mouse'||e.buttons||phoneLayout.matches||!sideDock.matches)return;
+  cancelTrigger();triggerTimer=setTimeout(()=>{edgeEnabled=true;openedFromTrigger=true;toggle(true,true);},100);
+});
+trigger.addEventListener('pointerleave',cancelTrigger);
+window.addEventListener('blur',cancelTrigger);
+trigger.addEventListener('click',()=>{
+  if(openedFromTrigger&&panel.open){openedFromTrigger=false;return;}
+  toggle(!panel.open);
+});
 closer.addEventListener('click',()=>toggle(false));
 // Only arm the edge after the visitor opts in to Work experience. The gap
 // beside the panel stays neutral so a slight wobble won't hide it.

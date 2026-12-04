@@ -1,6 +1,6 @@
 import {detailReveal} from './detail-reveal.mjs';
 import {phoneLayout} from './phone-layout.mjs';
-// The dock previews roles on hover. About uses explicit, in-flow disclosures.
+// Role previews stay inside their reading surface. A tap or click can hold one open.
 export function installRoleDetails(panel){
   const source=new Map(),dockButtons=[];
   for(const row of panel.querySelectorAll('.job')){
@@ -56,14 +56,14 @@ export function installRoleDetails(panel){
   const groups=[
     group(panel,dockButtons,dockButtons.at(-1).closest('.job'),'dock-role-notes')
   ];
-  installAbout(about,source);
+  const aboutRoles=installAbout(about,source);
   function closeOutside(e){for(const g of groups)if(g.isOpen()&&!g.host.contains(e.target))g.close();}
   document.addEventListener('pointerdown',e=>{keyboard=false;closeOutside(e);},true);
   document.addEventListener('focusin',closeOutside);
   document.addEventListener('keydown',e=>{
     keyboard=true;
-    if(e.key==='Escape'&&groups.some(g=>g.isOpen())){
-      e.preventDefault();e.stopPropagation();for(const g of groups)g.close();
+    if(e.key==='Escape'&&(aboutRoles.isOpen()||groups.some(g=>g.isOpen()))){
+      e.preventDefault();e.stopPropagation();aboutRoles.close();for(const g of groups)g.close();
     }
   },true);
   return ()=>{for(const g of groups)g.close();};
@@ -75,7 +75,7 @@ function installAbout(card,source){
   const rows=[];
   const left=new IntersectionObserver(entries=>{
     if(entries.some(e=>!e.isIntersecting)){
-      for(const set of rows)set(false,true);
+      for(const row of rows)row.close(true);
       left.unobserve(card);
     }
   });
@@ -84,9 +84,22 @@ function installAbout(card,source){
     box.className='detail-reveal';box.id='about-notes-'+key;
     const notes=source.get(key).notes.cloneNode(true);notes.hidden=false;notes.className='about-role-copy';
     box.append(notes);button.after(box);
-    const set=detailReveal(button,box);rows.push(set);
-    button.addEventListener('click',()=>{
-      const open=button.getAttribute('aria-expanded')!=='true';set(open);if(open)left.observe(card);
-    });
+    const set=detailReveal(button,box),row=button.closest('li');
+    let pinned=false,inside=false,focusPreview=false,leaveTimer;
+    function show(){clearTimeout(leaveTimer);set(true);left.observe(card);}
+    function close(instant=false){clearTimeout(leaveTimer);pinned=false;focusPreview=false;set(false,instant);}
+    function leave(){
+      clearTimeout(leaveTimer);
+      if(!pinned&&!inside&&!focusPreview)leaveTimer=setTimeout(()=>{if(!pinned&&!inside&&!focusPreview)close();},140);
+    }
+    // The button and revealed text share a hover target, so reading the notes
+    // does not dismiss them. Touch pointers retain explicit tap-to-toggle.
+    row.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!e.buttons){inside=true;show();}});
+    row.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){inside=false;leave();}});
+    button.addEventListener('focus',()=>{if(button.matches(':focus-visible')){focusPreview=true;show();}});
+    button.addEventListener('blur',()=>{focusPreview=false;leave();});
+    button.addEventListener('click',()=>{if(pinned)close();else{pinned=true;show();}});
+    rows.push({close,isOpen:()=>button.getAttribute('aria-expanded')==='true'});
   }
+  return {isOpen:()=>rows.some(row=>row.isOpen()),close:()=>{for(const row of rows)row.close();}};
 }
