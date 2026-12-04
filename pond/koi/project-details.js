@@ -1,3 +1,4 @@
+import {assetURL} from './asset-url.mjs';
 import {projectNotes} from './project-notes.mjs?v=dead-on-paper-1';
 
 const closeCard=new WeakMap();
@@ -23,7 +24,7 @@ const offscreen=new IntersectionObserver(entries=>{
 
 function element(tag,text){const n=document.createElement(tag);if(text)n.textContent=text;return n;}
 function external(text,href){
-  const a=element('a',text+' ↗');a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a;
+  const a=element('a',text+' ↗');a.href=assetURL(href);a.target='_blank';a.rel='noopener noreferrer';return a;
 }
 function workbench(project,groups){
   const section=element('section'),label=element('label','From the workbench'),picker=element('select');
@@ -43,7 +44,7 @@ function workbench(project,groups){
       img.alt=shot.alt;img.decoding='async';img.loading='lazy';
       if(shot.width&&shot.height){img.width=shot.width;img.height=shot.height;}
       if(shot.model)fig.className='model-study';
-      img.src=shot.src;a.replaceChildren(img);fig.append(a);
+      img.src=assetURL(shot.src);a.replaceChildren(img);fig.append(a);
       const caption=element('figcaption');caption.append(element('strong',shot.title));
       if(shot.caption)caption.append(element('p',shot.caption));
       fig.append(caption);view.append(fig);
@@ -56,7 +57,7 @@ function workflow(project,w){
   const section=element('section'),bar=element('div'),frame=element('iframe');
   section.className='project-workflow';bar.append(element('h4',w.title),external('Open full diagram',w.src));
   frame.title=project.title+' — '+w.title;frame.loading='lazy';frame.referrerPolicy='no-referrer';
-  frame.setAttribute('sandbox','allow-scripts allow-downloads');frame.src=w.src+w.query;
+  frame.setAttribute('sandbox','allow-scripts allow-downloads');frame.src=assetURL(w.src+w.query);
   section.append(bar,frame);return section;
 }
 export function projectDetails(project,card){

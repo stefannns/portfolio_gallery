@@ -17,7 +17,7 @@ const view=document.querySelector('.water-view'),status=document.querySelector('
 const drawer=document.querySelector('#feed-drawer'),toggle=document.querySelector('.drawer-toggle'),choices=drawer.querySelector('.choices'),pick=makePicker();
 let chosen='random',muted=false;
 const audio=pondAudio(),motion=matchMedia('(prefers-reduced-motion: reduce)');
-const pelletIcon=id=>`./koi/icons/${id}.webp`;
+const pelletIcon=id=>new URL(`./icons/${id}.webp`,import.meta.url).href;
 choices.innerHTML=menu.map(p=>`<button data-feed="${p.id}" aria-pressed="${p.id===chosen}"><img class="pellet-icon" src="${pelletIcon(p.id)}" width="38" height="38" alt=""><span><b>${p.label}</b><small>${p.detail}</small></span></button>`).join('');
 const buttons=[...choices.querySelectorAll('button')];
 function choose(type){if(!byId[type])return;chosen=type;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.feed===type)));

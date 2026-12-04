@@ -102,6 +102,16 @@
   ],
   "redirects": [
     {
+      "source": "/pond",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/pond/index.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/playablebatch1/templates/en/:path*",
       "destination": "/playablebatch1/templates/it/:path*",
       "permanent": false
