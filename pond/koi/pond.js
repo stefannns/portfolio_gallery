@@ -1,11 +1,11 @@
 import {phoneLayout} from './phone-layout.mjs';
 import * as T from 'three';
-import {createSwim,clamp,TAU} from './swim.mjs?v=koi-spacing-1';
+import {createSwim,clamp,TAU} from './swim.mjs?v=glass-1';
 import {daylight,skyProbe} from './daylight.js?v=rays-1';
-import {airlight} from './airlight.js?v=2';
+import {airlight} from './airlight.js?v=canopy-3';
 import {optics} from './optics.js?v=anchored-ink-1';
 import {garden,softShadow} from './garden.js?v=koi-spacing-1';
-import {titleInk,titleSelector} from './title-ink.js?v=anchored-ink-1';
+import {titleInk,titleSelector} from './title-ink.js?v=glass-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
 import {readingLanes} from './reading-koi.mjs';
@@ -42,6 +42,13 @@ function spriteMap(kind){
   }else{ctx.fillStyle='#ffc779';ctx.beginPath();ctx.ellipse(48,48,11,20,.3,0,TAU);ctx.fill();}
   const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t;
 }
+const nameMode=new URLSearchParams(location.search).get('name');
+const glassContrast=matchMedia('(forced-colors:active), (prefers-contrast:more), (prefers-reduced-transparency:reduce), (prefers-reduced-motion:reduce)');
+let glassKit;
+if((!nameMode||nameMode==='glass')&&!glassContrast.matches){
+  try{const api=await import('./glass-name/glass.js?v=sunlit-home-1');glassKit={api,field:await api.loadField()};}
+  catch(err){console.warn('Using the original pond lettering.',err);}
+}
 function run(){
   let renderer;try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});}catch{return false;}
   const maxDpr=Math.min(window.devicePixelRatio||1,phoneLayout.matches?1.25:1.65);renderer.setPixelRatio(maxDpr);renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;
@@ -73,7 +80,14 @@ function run(){
     env.viewAt(travel);scrollDirty=false;
   }
   addEventListener('scroll',()=>{scrollDirty=true;},{passive:true});
-  let rx=7,rz=4,t=0;const sim=createSwim(rx,rz),env=garden(scene,under,day,opt),titles=titleInk(env.waterUniforms),sm=softShadow(),trail=trails(scene,under,env),impact=impacts(scene,env);
+  let rx=7,rz=4,t=0;
+  const floating=glassKit?.api.createNameFloat(),sim=createSwim(rx,rz,floating),env=garden(scene,under,day,opt);
+  const titles=titleInk(env.waterUniforms,{hero:!floating}),sm=softShadow(),trail=trails(scene,under,env),impact=impacts(scene,env);
+  const glass=floating?glassKit.api.glassLetters(renderer,scene,under,day,glassKit.field,floating,surfaceSun):null;
+  if(glass){
+    if(nameMode==='glass')glassKit.api.finishPicker(view.closest('.pond-hero'),glass);
+    else glass.setFinish(glassKit.api.finishIndex('sunlit'));
+  }
   const meals=mealVFX(scene,opt,env,audio.pop);
   const wake=scrollWake(),notes=spriteMap('note');
   const readScrollPointer=trackScrollPointer(window,document);
@@ -90,8 +104,8 @@ function run(){
   }
   main.addEventListener('pointermove',brushTitle,{passive:true});
   main.addEventListener('pointerdown',brushTitle,{passive:true});
-  let waterContextLost=false;
-  renderer.domElement.addEventListener('webglcontextlost',()=>{waterContextLost=true;titles.restore();});
+  let waterContextLost=false,glassFailure=false;
+  renderer.domElement.addEventListener('webglcontextlost',()=>{waterContextLost=true;titles.restore();delete document.documentElement.dataset.glassName;});
   renderer.domElement.addEventListener('webglcontextrestored',()=>{waterContextLost=false;scrollDirty=true;});
   function emitWake(x,z,time,size){
     env.scrollRipple(x,z,time,size);
@@ -197,6 +211,11 @@ function run(){
     // Let the ink follow the reading area while the water spans the entire screen.
     const nameWidth=Math.min(spanW*.85*vw/w,spanW*530/w,7.7,spanW*vh*1.45/w);
     heroWidth=nameWidth/spanW*w*(1428/1536);sizeHero();
+    if(floating){
+      const v=view.getBoundingClientRect(),center=rx*(2*(v.left+v.width*.5-canvasBounds.left)/w-1);
+      floating.layout(rx,rz,center,Math.min(spanW*.85*vw/w,spanW*655/w,8.4,spanW*vh*1.45/w));
+      floating.settle(sim.fish);
+    }
     maxTravel=scrollRange*metersPerPx;
     env.resize(rx,rz,maxTravel,measureLanes());resizeAir(rx,rz);wake.reset();
     view.parentNode.style.setProperty('--hint-gap',(nameWidth/spanW*w*.115+clamp(vh*.034,16,48))+'px');
@@ -224,16 +243,22 @@ function run(){
     if(scrollDirty)trackScroll();
     const frameTime=last?(now-last)/1000:.016;const dt=Math.min(.095,frameTime);last=now;if(inPond)adapt(frameTime);
     const reduced=motion.matches;const n=Math.ceil(dt/(1/50));
+    const glassOn=!!glass&&!glassFailure&&!glassContrast.matches&&!waterContextLost;
+    floating?.setEnabled(glassOn);
     for(let j=0;j<n;j++)for(const {fish:f,pellet:p} of sim.step(dt/n,reduced)){
       const m=foods.get(p.id);if(m){miniatures.remove(m);foods.delete(p.id);}impact.spawn(p.x,p.z,sim.time,p.type==='rice'?.68:.85,reduced);audio.bite(p.type);
       meals.start(f,p,sim.time,reduced);view.dataset.lastMeal=p.type;view.dataset.fish=String(f.id);
       status.textContent=byId[p.type].message;
     }
     t=sim.time;scrollPointer=readScrollPointer(canvasBounds);
+    const hit=floating?.takeRipple();
+    if(hit){env.ripple(hit.x,hit.z,t,Math.min(1.25,(hit.boosted ? .56 : .31)+hit.strength*.27));
+      if(hit.boosted&&!reduced)env.scrollRipple(hit.x,hit.z,t,.63);
+      view.dataset.glassBumps=String(floating.bumps);view.dataset.glassLastMeal=hit.type;}
     env.tick(t,reduced,wake.sample(travel,rx,rz,t,dt,reduced,emitWake,scrollPointer),sim.fish);
     for(const p of sim.pellets){const q=foods.get(p.id);if(q)miniatures.tick(q,p,t,reduced);}
     for(const f of sim.fish){
-      const a=actors[f.id];a.group.position.set(f.x,f.depth+f.lift,f.z);a.group.scale.setScalar(f.length);a.group.rotation.order='YXZ';a.group.rotation.set(.018*Math.sin(t+f.id)+f.pitch,f.h+f.yaw,f.bend*.095+f.roll,'YXZ');a.update(f,t,reduced);
+      const a=actors[f.id];a.group.position.set(f.x,f.depth+f.lift+(f.floatDepth||0),f.z);a.group.scale.setScalar(f.length);a.group.rotation.order='YXZ';a.group.rotation.set(.018*Math.sin(t+f.id)+f.pitch,f.h+f.yaw,f.bend*.095+f.roll,'YXZ');a.update(f,t,reduced);
       trail.release(f,t,reduced,a.group,opt.viewRay);
       a.shadow.position.set(f.x+.67,-1.20,f.z+.58);a.shadow.rotation.y=f.h;a.shadow.scale.set(f.length*.46,f.length*1.22,1);
       if(f.riceWake&&t>=f.riceWake){if(!reduced&&!f.food)env.ripple(f.x+Math.sin(f.h)*f.length*.38,f.z+Math.cos(f.h)*f.length*.38,t,.23);f.riceWake=0;}
@@ -249,7 +274,13 @@ function run(){
       const e=sim.fish[Number(view.dataset.fish)||0];view.dataset.studyAge=(t-e.ateAt).toFixed(2);
       view.dataset.studyX=(.5+.5*e.x/rx).toFixed(3);view.dataset.studyY=(.5+.5*e.z/rz).toFixed(3);
     }
+    const glassVisible=glassOn&&!main.inert&&travel<rz+floating.em*1.9;
+    glass?.pose(t,reduced,glassVisible);
     meals.tick(sim.fish,t,reduced);impact.tick(t);trail.tick(t);opt.draw(under,scene,cam);
+    if(glassVisible){
+      try{if(glass.draw(cam)&&!document.documentElement.hasAttribute('data-glass-name'))document.documentElement.dataset.glassName='floating';}
+      catch(err){glassFailure=true;floating.setEnabled(false);delete document.documentElement.dataset.glassName;console.warn('Restoring the original lettering.',err);}
+    }else if(glass&&!glassOn)delete document.documentElement.dataset.glassName;
     if(!waterContextLost)titles.place(canvasBounds,main.getBoundingClientRect(),travel);
     raf=requestAnimationFrame(update);
   }

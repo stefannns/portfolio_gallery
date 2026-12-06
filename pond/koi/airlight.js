@@ -5,9 +5,9 @@ import * as T from 'three';
 export function airlight(scene, camera, sunPosition, time){
   const openings=[
     // water x, water z, distance to source, half-width, relative density
-    [-.47,-.22,1.05,.049,.092],
-    [-.31,-.36,.84,.027,.071],
-    [.36,-.43,.79,.035,.084],
+    [-.45,-.17,1.24,.061,.092],
+    [-.30,-.33,.98,.033,.071],
+    [.38,-.39,.94,.045,.084],
   ];
   const toSun=sunPosition.clone().normalize();
   const sight=camera.getWorldDirection(new T.Vector3());
@@ -30,11 +30,15 @@ export function airlight(scene, camera, sunPosition, time){
     fragmentShader:`uniform float sunTime;varying vec2 beam;varying float strength;
       void main(){
         float t=beam.y;
-        float x=beam.x+.063*sin(t*8.+sunTime*.18+strength*137.);
-        float edge=1.-smoothstep(.04,1.,abs(x));
-        float ends=smoothstep(.0,.37,t)*(1.-smoothstep(.72,1.,t));
+        float x=beam.x+.035*sin(t*5.+sunTime*.18+strength*137.);
+        // A gap between leaves gives one edge more definition and splits off
+        // a faint wisp. The long axis stays aligned with the actual light.
+        float edge=smoothstep(-1.,-.38,x)*(1.-smoothstep(.02,.88,x));
+        float seam=x+.27+.10*sin(strength*89.)+.045*t;
+        edge*=1.-.40*exp(-seam*seam/.015);
+        float ends=smoothstep(0.,.24,t)*(1.-smoothstep(.78,1.,t));
         float air=.86+.14*cos(t*7.+sunTime*.15+strength*189.);
-        gl_FragColor=vec4(vec3(.91,.79,.56),strength*edge*edge*ends*air);
+        gl_FragColor=vec4(vec3(.91,.79,.56),strength*edge*ends*air);
         #include <colorspace_fragment>
       }`,
   });

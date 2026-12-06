@@ -5,7 +5,7 @@ import {waterField} from './water-field.js';
 export const titleSelector='.pond-hero h1,#portfolio .work-heading,#portfolio .work-copy h3,#portfolio .resume-head h2,#portfolio .resume-columns h3';
 export const titleSlots=12;
 
-export function titleInk(water){
+export function titleInk(water,{hero=true}={}){
   const canvas=document.createElement('canvas');
   canvas.width=canvas.height=1;
   let texture=new T.CanvasTexture(canvas);
@@ -65,7 +65,7 @@ export function titleInk(water){
   },{rootMargin:'120px'});
   function scan(){
     for(const el of document.querySelectorAll(titleSelector)){
-      if(headings.has(el))continue;
+      if(headings.has(el)||(!hero&&el.matches('.pond-hero h1')))continue;
       headings.set(el,[]);sizes.observe(el);visibility.observe(el);dirty=true;
     }
   }

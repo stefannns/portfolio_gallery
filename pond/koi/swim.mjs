@@ -9,7 +9,7 @@ function location(a,k,rx,rz){
   const dx=Math.cos(a),dz=Math.sin(a),r=k/Math.max(Math.abs(dx),Math.abs(dz));
   return [rx*r*dx,rz*r*dz];
 }
-export function createSwim(rx,rz){
+export function createSwim(rx,rz,floating=null){
   const rand=rng(41329), starts=[[-2.76,.53,1.05],[-.91,.60,-.95],[.10,.55,2.62],[2.0,.72,-2.32],[1.12,.37,.30],[-1.62,.29,-2.50]];
   const fish=starts.map(([a,r,h],i)=>{const [x,z]=location(a,r,rx,rz);return {id:i,x,z,h,speed:.51,depth:-.18-i%3*.09,wag:i*2.7,bend:0,length:[1.61,1.81,1.51,1.91,1.38,1.72][i],effect:null,until:0,meal:null,ateAt:-100,goal:null,next:0,food:null};});
   separateKoi(fish,rx+.12,rz+.12);
@@ -17,6 +17,7 @@ export function createSwim(rx,rz){
   function resize(x,z){for(const f of [...fish,...pellets]){f.x*=x/rx;f.z*=z/rz;if(f.goal)f.goal=null;}rx=x;rz=z;separateKoi(fish,rx+.12,rz+.12);}
   function drop(type,x,z){
     if(relative(x,z,rx,rz)>1.002||pellets.length>=12)return null;
+    if(floating)[x,z]=floating.dropPoint(x,z);
     const p={id:++serial,x,z,type,age:0,owner:null};pellets.push(p);return p;
   }
   function clearPellets(){
@@ -25,6 +26,8 @@ export function createSwim(rx,rz){
   }
   function step(dt,reduced=false){
     time+=dt;const events=[];
+    floating?.remember(fish);
+    floating?.advance(dt,time,reduced);
     for(const p of pellets){
       p.age+=dt;
       if(p.owner===null&&p.age>.24){
@@ -32,17 +35,19 @@ export function createSwim(rx,rz){
         // cruising until there is room at the feeding spot.
         if(pellets.some(q=>q!==p&&q.owner!==null&&Math.hypot(p.x-q.x,p.z-q.z)<1.85))continue;
         let nearest=null,best=Infinity;
-        for(const f of fish)if(f.food===null&&time-f.ateAt>.85){const d=Math.hypot(p.x-f.x,p.z-f.z);if(d<best){best=d;nearest=f;}}
+        for(const f of fish)if(f.food===null&&time-f.ateAt>.85){const d=floating?floating.foodDistance(f,p.x,p.z):Math.hypot(p.x-f.x,p.z-f.z);if(d<best){best=d;nearest=f;}}
         if(nearest){nearest.food=p;p.owner=nearest.id;}
       }
     }
     for(const f of fish){
       if(time>=f.until)f.effect=null;
+      const glassDepth=floating?floating.swimDepth(f,dt):0;
       react(f,time,reduced);
       const p=f.food;
       if(!p&&(!f.goal||time>f.next||Math.hypot(f.goal[0]-f.x,f.goal[1]-f.z)<.65)){
         const a=Math.atan2(f.z/rz,f.x/rx)+(f.id%3===1?-1:1)*(.71+rand()*1.24);
         f.goal=location(a,.24+rand()*.67,rx,rz);f.next=time+5+rand()*6;
+        if(floating)f.goal=floating.openGoal(f.goal,f);
       }
       let dx=(p?p.x:f.goal[0])-f.x,dz=(p?p.z:f.goal[1])-f.z;
       let desired=Math.atan2(dx,dz),dist=Math.hypot(dx,dz);
@@ -64,17 +69,27 @@ export function createSwim(rx,rz){
         desired+=modAngle(target-desired)*freedom*mix;
       }
       const avoidance=avoidShoal(f,fish,desired);
-      const error=modAngle(avoidance.heading-f.h),turn=Math.max(p?3.1:1.08+Math.min(2,f.kick)*1.5,2.4*avoidance.urgency);
+      const heading=floating?floating.steer(f,avoidance.heading,time):avoidance.heading;
+      const error=modAngle(heading-f.h),turn=Math.max(p?3.1:1.08+Math.min(2,f.kick)*1.5,2.4*avoidance.urgency,f.glassTurn||0);
       f.h+=clamp(error,-turn*dt,turn*dt);
       f.bend+=(clamp(error,-1,1)-f.bend)*Math.min(1,dt*4);
       const speed=p?clamp(dist*.98,.24,2.05)*(.27+.73*Math.max(0,Math.cos(error))):.43+.13*(1+Math.sin(time*.52+f.id))+f.kick;
-      f.speed+=(speed*avoidance.brake*((reduced && !p) ? .42 : 1)-f.speed)*Math.min(1,dt*(p||f.kick>.35?5:2));
+      f.speed+=(speed*avoidance.brake*(f.glassBrake??1)*((reduced && !p) ? .42 : 1)-f.speed)*Math.min(1,dt*(p||f.kick>.35?5:2));
       f.x+=Math.sin(f.h)*f.speed*dt;f.z+=Math.cos(f.h)*f.speed*dt;
       f.x=clamp(f.x,-rx-.12,rx+.12);f.z=clamp(f.z,-rz-.12,rz+.12);
       f.wag+=dt*(3.05+f.speed*2.05+f.tail)*(reduced?.65:1);
       f.depth+=((p&&dist<1.9?-.095:-.22-.09*(f.id%3))+.027*Math.sin(time*.65+f.id)-f.depth)*Math.min(1,dt*2);
+      f.floatDepth=glassDepth;
     }
     separateKoi(fish,rx+.12,rz+.12);
+    if(floating)for(let pass=0;pass<6;pass++){
+      let contact=false;
+      for(const f of fish)if(floating.touch(f,pass===0?dt:0)>0)contact=true;
+      if(!contact)break;
+      separateKoi(fish,rx+.12,rz+.12);
+      if(pass===5)floating.settle(fish,.16);
+    }
+    floating?.guard(fish,dt);
     for(const f of fish){
       const p=f.food;
       if(p){
