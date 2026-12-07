@@ -1,0 +1,53 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Drag to grow · Release to shimmer",
+      "default": "Drag to grow · Release to shimmer",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "",
+      "default": "",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "POWER",
+      "label": "Power",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "min": 0.6,
+      "max": 1.4,
+      "step": 0.1
+    }
+  ],
+  "images": [
+    {
+      "id": "FLOWER_PARTS",
+      "label": "Translucent cyan, lavender and blush petals with teal leaf (2 × 2)",
+      "path": "./assets/fantasy-flower-parts-v1.webp",
+      "replaceable": true
+    }
+  ]
+}

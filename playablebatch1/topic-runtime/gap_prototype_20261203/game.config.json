@@ -1,0 +1,65 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Pick a pose · Drag to steer",
+      "default": "Pick a pose · Drag to steer",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "Perfect fit",
+      "default": "Perfect fit",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "SPEED",
+      "label": "Speed",
+      "kind": "number",
+      "value": 4.8,
+      "default": 4.8,
+      "min": 3,
+      "max": 8,
+      "step": 0.1
+    }
+  ],
+  "images": [
+    {
+      "id": "POSE_STAND",
+      "label": "Photographic cat stand",
+      "path": "./assets/stand.webp",
+      "replaceable": true
+    },
+    {
+      "id": "POSE_CROUCH",
+      "label": "Photographic cat crouch",
+      "path": "./assets/crouch.webp",
+      "replaceable": true
+    },
+    {
+      "id": "POSE_JUMP",
+      "label": "Photographic cat jump",
+      "path": "./assets/jump.webp",
+      "replaceable": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Drag to catch treats",
+      "default": "Drag to catch treats",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Catch again",
+      "default": "Catch again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "",
+      "default": "",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "ROUND_SECONDS",
+      "label": "Round Seconds",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "min": 15,
+      "max": 60,
+      "step": 5
+    }
+  ],
+  "images": [
+    {
+      "id": "PUPPY",
+      "label": "Photographic puppy expressions (2 × 2)",
+      "path": "./assets/puppy-snack-atlas-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "Photographic sunlit room",
+      "path": "./assets/puppy-snack-room-v1.webp",
+      "replaceable": true
+    }
+  ]
+}

@@ -5,3 +5,11 @@
 .review-batch-filter select:focus-visible { outline:3px solid #478462;outline-offset:3px; }
 @media(max-width:900px) { .review-batch-filter { gap:6px;font-size:12px; } .review-batch-filter select { width:108px;max-width:108px;padding-left:8px;font-size:14px; } }
 @media(max-width:570px) { .review-batch-filter { position:relative; } .review-batch-filter>span { position:absolute;left:10px;top:5px;font-size:10px;line-height:12px;pointer-events:none; } .review-batch-filter select { width:96px;max-width:96px;min-height:44px;padding:16px 20px 3px 9px;font-size:13px; } }
+
+/* Two topic sections reuse the catalogue's existing typography and borders. */
+.topic-section-filter{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--review-line,#dfe5de);font-size:13px;font-weight:650;color:var(--review-ink,#202522)}
+.topic-section-filter[hidden]{display:none}
+.topic-section-filter select{min-width:0;flex:1;min-height:44px;border:1px solid var(--review-line,#dfe5de);border-radius:9px;background:var(--review-surface,#fff);padding:8px 10px;color:inherit;font:inherit}
+.topic-section-filter select:focus-visible{outline:3px solid #478462;outline-offset:3px}
+.topic-section-heading{margin:0;padding:15px 14px 9px;font-size:14px;line-height:1.4;font-weight:750;color:var(--review-accent,#294f3d);border-top:1px solid var(--review-line,#dfe5de)}
+.topic-section-heading:first-child{border-top:0}

@@ -72,7 +72,7 @@
   function reflect(game){selected=game;controls();}
   function select(game){
     if(!game||!visibleGames().some(item=>item.taskId===game.taskId))return;selected=game;controls();
-    if(loadedPool!==poolKey()){stop();paint();load();return;}
+    if(loadedPool!==poolKey()||loadedLocale!==(window.PlayableReviewLocale?.language||'en')){stop();paint();load();return;}
     pending=game;
     if(ready)send({type:'playable-batch-select',taskId:game.taskId});
   }

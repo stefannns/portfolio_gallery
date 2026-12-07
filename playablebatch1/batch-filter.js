@@ -111,9 +111,17 @@
   const membership = new Set(batch1TaskIds);
   const batch2Membership = new Set(batch2TaskIds);
   const batch3Membership = new Set(batch3TaskIds);
+  const topicBatch = root.PlayableTopicBatch || (typeof module === 'object' && module.exports ? require('./topic-games.js') : {games: [], sections: []});
+  const topicTaskIds = Object.freeze(topicBatch.games.map(game => game.taskId));
+  const topicMembership = new Set(topicTaskIds);
+  const topicSections = Object.freeze(topicBatch.sections);
+  const topicSectionOrder = new Map(topicSections.map((section, index) => [section.id, index]));
+  const topicSectionByTask = new Map(topicBatch.games.map(game => [game.taskId, game.topicSection]));
+  const normalizeSection = value => topicSections.some(section => section.id === value) ? value : 'all';
+  const sectionOf = game => topicSectionByTask.get(game?.taskId) || null;
   const storageKey = 'playable-review-batch-v1';
-  const normalizeBatch = value => ['all', 'batch1', 'batch2', 'batch3', 'other'].includes(value) ? value : 'all';
-  const categoryOf = game => membership.has(game?.taskId) ? 'batch1' : batch2Membership.has(game?.taskId) ? 'batch2' : batch3Membership.has(game?.taskId) ? 'batch3' : 'other';
+  const normalizeBatch = value => ['all', 'batch1', 'batch2', 'batch3', 'topics', 'other'].includes(value) ? value : 'all';
+  const categoryOf = game => topicMembership.has(game?.taskId) ? 'topics' : membership.has(game?.taskId) ? 'batch1' : batch2Membership.has(game?.taskId) ? 'batch2' : batch3Membership.has(game?.taskId) ? 'batch3' : 'other';
   const matchesBatch = (game, value) => {
     if (root.PlayableReviewCatalog?.removedTaskIds.includes(game?.taskId)) return false;
     const batch = normalizeBatch(value);
@@ -123,18 +131,26 @@
     const q = String(query || '').trim().toLowerCase();
     return !q || [game.name, game.spreadsheetName, game.base, game.taskId, game.spreadsheetTaskId, game.number].filter(value => value != null).join(' ').toLowerCase().includes(q);
   };
-  const filterGames = (games, state = {}) => games.filter(game => matchesBatch(game, state.batch) && matchesQuery(game, state.query));
+  const filterGames = (games, state = {}) => {
+    const filtered = games.filter(game => matchesBatch(game, state.batch) && matchesQuery(game, state.query) && (state.batch !== 'topics' || normalizeSection(state.section) === 'all' || sectionOf(game) === state.section));
+    if (state.batch !== 'topics') return filtered;
+    // Group the sidebar and FYP pool by topic, keeping each game's stable number.
+    return filtered.sort((a, b) =>
+      (topicSectionOrder.get(sectionOf(a)) ?? topicSections.length) -
+      (topicSectionOrder.get(sectionOf(b)) ?? topicSections.length));
+  };
   // Only an explicit deep link may widen a saved category. Search is list-only.
   const reveal = (game, state = {}) => ({
     batch: matchesBatch(game, state.batch) ? normalizeBatch(state.batch) : 'all',
-    query: String(state.query || '')
+    query: String(state.query || ''),
+    section: state.batch === 'topics' && normalizeSection(state.section) !== 'all' ? sectionOf(game) || 'all' : 'all'
   });
   const neighbor = (games, currentTaskId, direction) => {
     const index = games.findIndex(game => game.taskId === currentTaskId);
     if (index < 0) return null;
     return games[index + (direction === 'next' ? 1 : -1)] || null;
   };
-  const model = Object.freeze({batch1TaskIds, batch2TaskIds, batch3TaskIds, storageKey, normalizeBatch, categoryOf, matchesBatch, matchesQuery, filterGames, reveal, neighbor});
+  const model = Object.freeze({batch1TaskIds, batch2TaskIds, batch3TaskIds, topicTaskIds, topicSections, normalizeSection, sectionOf, storageKey, normalizeBatch, categoryOf, matchesBatch, matchesQuery, filterGames, reveal, neighbor});
   if (typeof module === 'object' && module.exports) module.exports = model;
   else root.PlayableBatchFilter = model;
 })(typeof window === 'object' ? window : globalThis);

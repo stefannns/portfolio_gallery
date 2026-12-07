@@ -1,0 +1,71 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Hold to stretch · Release to drop",
+      "default": "Hold to stretch · Release to drop",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "",
+      "default": "",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "STRETCH_SPEED",
+      "label": "Stretch Speed",
+      "kind": "number",
+      "value": 1.7,
+      "default": 1.7,
+      "min": 0.8,
+      "max": 3,
+      "step": 0.05
+    }
+  ],
+  "images": [
+    {
+      "id": "PET",
+      "label": "Photographic dachshund cutout",
+      "path": "./assets/dachshund.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PET_LANDED",
+      "label": "Dachshund natural landing pose",
+      "path": "./assets/dachshund-landed-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "WALLPAPER",
+      "label": "Playful paw and bone wallpaper",
+      "path": "./assets/ladder-wallpaper-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PLATFORM_MATERIALS",
+      "label": "Sage, peach and blue paw-print linen with honey-oak (2 × 2)",
+      "path": "./assets/ladder-materials-v1.webp",
+      "replaceable": true
+    }
+  ]
+}

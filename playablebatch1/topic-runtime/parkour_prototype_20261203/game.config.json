@@ -1,0 +1,59 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Swipe to dodge · Up to jump · Down to slide",
+      "default": "Swipe to dodge · Up to jump · Down to slide",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Run again",
+      "default": "Run again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "Made it!",
+      "default": "Made it!",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "SPEED",
+      "label": "Speed",
+      "kind": "number",
+      "value": 9,
+      "default": 9,
+      "min": 6,
+      "max": 15,
+      "step": 0.5
+    }
+  ],
+  "images": [
+    {
+      "id": "PET",
+      "label": "Straight rear-view photographic cat poses (2 × 2)",
+      "path": "./assets/cat-rear-atlas.png",
+      "replaceable": true
+    },
+    {
+      "id": "PET_SLIDE",
+      "label": "Rear-view crouch, slide and recovery animation (2 × 2)",
+      "path": "./assets/cat-slide-atlas.png",
+      "replaceable": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tap to drop the cat",
+      "default": "Tap to drop the cat",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Stack again",
+      "default": "Stack again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "Cozy tower!",
+      "default": "Cozy tower!",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "GRAVITY",
+      "label": "Gravity",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "min": 0.65,
+      "max": 1.5,
+      "step": 0.05
+    }
+  ],
+  "images": [
+    {
+      "id": "CATS",
+      "label": "Four photographic cat poses (2 × 2)",
+      "path": "./assets/cat-stack-atlas-v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "Photographic room background",
+      "path": "./assets/stack-room.webp",
+      "replaceable": true
+    }
+  ]
+}

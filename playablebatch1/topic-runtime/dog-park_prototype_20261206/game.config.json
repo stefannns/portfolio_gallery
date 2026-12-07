@@ -1,0 +1,107 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Scatter treats for the dogs",
+      "default": "Scatter treats for the dogs",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Completion",
+      "value": "",
+      "default": "",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "PACE",
+      "label": "Pace",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "min": 0.6,
+      "max": 1.5,
+      "step": 0.1
+    }
+  ],
+  "images": [
+    {
+      "id": "DOGS",
+      "label": "Photographic overhead dogs, four breeds (2 × 2)",
+      "path": "./assets/dogs-overhead.png",
+      "replaceable": true
+    },
+    {
+      "id": "PARK",
+      "label": "Photographic overhead park background",
+      "path": "./assets/park-scene-v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_REST_POSES",
+      "label": "Photographic sitting and sleeping dogs, four breeds (2 × 4)",
+      "path": "./assets/dog-rest-poses-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TREAT_KIBBLE",
+      "label": "Photographic dry kibble",
+      "path": "./assets/treat-kibble-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TREAT_BISCUIT",
+      "label": "Photographic bone biscuit",
+      "path": "./assets/treat-biscuit-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TREAT_SOFT",
+      "label": "Photographic soft training treat",
+      "path": "./assets/treat-soft-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_WALK_GOLDEN",
+      "label": "Photographic golden walking cycle (2 × 2)",
+      "path": "./assets/dog-walk-golden-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_WALK_CORGI",
+      "label": "Photographic corgi walking cycle (2 × 2)",
+      "path": "./assets/dog-walk-corgi-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_WALK_BICHON",
+      "label": "Photographic bichon walking cycle (2 × 2)",
+      "path": "./assets/dog-walk-bichon-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_WALK_DACHSHUND",
+      "label": "Photographic dachshund walking cycle (2 × 2)",
+      "path": "./assets/dog-walk-dachshund-v1.webp",
+      "replaceable": true
+    }
+  ]
+}
