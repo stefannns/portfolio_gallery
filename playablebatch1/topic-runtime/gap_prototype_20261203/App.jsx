@@ -175,20 +175,18 @@ function makePoseCat(canvas,paths,{crouchWidth=1}={}){
 
 const DEFAULTS={GUIDE:'Pick a pose · Drag to steer',GUIDE_TOP:27,REPLAY:'Try again',WIN:'Perfect fit',POSE_STAND:'./assets/stand.webp',POSE_CROUCH:'./assets/crouch.webp',POSE_JUMP:'./assets/jump.webp',SPEED:4.8};
 const DARK=false,MULTITOUCH=false,HUD='gaps',DESCRIPTION='Photographic cat with stand, crouch and jump poses fitting through approaching cardboard openings';
-function gapPawPrintTexture(){
+function gapCatHeadTexture(){
  const paper=document.createElement('canvas');paper.width=paper.height=512;const c=paper.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,512,512);
  for(const [x,y,angle] of [[126,132,-.26],[382,386,.22]]){
-  c.save();c.translate(x,y);c.rotate(angle);c.fillStyle='#b99b7e';
-  // Feline tracks: four short rounded toes, asymmetric middle toes, no claws,
-  // and a broad heel pad with two upper lobes and three distinct lower lobes.
-  for(const [tx,ty,rx,ry,rotation] of [[-46,-34,17,19,-.38],[-17,-59,18,20,-.12],[20,-64,18,20,.12],[48,-35,16,18,.38]]){c.beginPath();c.ellipse(tx,ty,rx,ry,rotation,0,Math.PI*2);c.fill();}
-  c.beginPath();c.moveTo(0,-17);c.bezierCurveTo(10,-31,27,-30,31,-14);c.bezierCurveTo(34,-3,49,8,47,21);c.bezierCurveTo(46,36,28,43,18,31);c.bezierCurveTo(12,45,-12,45,-18,31);c.bezierCurveTo(-29,43,-46,36,-47,21);c.bezierCurveTo(-49,8,-34,-3,-31,-14);c.bezierCurveTo(-27,-30,-10,-31,0,-17);c.closePath();c.fill();c.restore();
+  c.save();c.translate(x,y);c.rotate(angle*.6);c.fillStyle='#e2d7c8';
+  // A quiet, solid cat-head silhouette: two pointed ears and rounded cheeks.
+  c.beginPath();c.moveTo(-47,-48);c.lineTo(-17,-30);c.quadraticCurveTo(0,-36,17,-30);c.lineTo(47,-48);c.lineTo(43,-9);c.bezierCurveTo(56,4,57,24,44,38);c.bezierCurveTo(25,57,-25,57,-44,38);c.bezierCurveTo(-57,24,-56,4,-43,-9);c.closePath();c.fill();c.restore();
  }
  const texture=new THREE.CanvasTexture(paper);texture.colorSpace=THREE.SRGBColorSpace;texture.wrapS=texture.wrapT=THREE.RepeatWrapping;return texture;
 }
 function createEngine(canvas,cfg,active,setUi){
  const viewport=watchCanvas(canvas),view=sceneBase(canvas,{bg:'#eeece4'}),{scene,camera,renderer,sun}=view;scene.fog=new THREE.Fog('#eeece4',29,66);
- const pawPrint=gapPawPrintTexture(),wood=mat('#cbb391'),kraft=['#d8c4a3','#d7cbb5','#d8c5a7'].map(color=>mat(color,{map:pawPrint})),cutEdge=mat('#a78d69'),wall=mat('#f3f0e9');box(scene,wood,0,-.13,-25,12,.25,90);box(scene,wall,-6,3,-25,.2,8,90);box(scene,wall,6,3,-25,.2,8,90);
+ const catHeads=gapCatHeadTexture(),wood=mat('#cbb391'),kraft=['#d8c4a3','#d7cbb5','#d8c5a7'].map(color=>mat(color,{map:catHeads})),cutEdge=mat('#a78d69'),wall=mat('#f3f0e9');box(scene,wood,0,-.13,-25,12,.25,90);box(scene,wall,-6,3,-25,.2,8,90);box(scene,wall,6,3,-25,.2,8,90);
  const seam=mat('#b7a17f'),skirting=mat('#e4dccd');
  for(let i=0;i<16;i++)box(scene,seam,0,.006,-i*3,11.8,.012,.014);
  for(const side of[-1,1])box(scene,skirting,side*5.85,.12,-25,.12,.24,90);

@@ -43,7 +43,7 @@ window.PlayableTopicBatch={
       "name": "Cat Through the Gap",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=594894e86903",
+      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=8148809143ce",
       "zip": null,
       "config": true,
       "bundle": true,

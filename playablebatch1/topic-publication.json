@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-lightning-scale-mix-20261208",
+  "version": "topics-light-cat-heads-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -52,14 +52,14 @@
       "name": "Cat Through the Gap",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=594894e86903",
+      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=8148809143ce",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 131,
-      "revision": "594894e86903",
-      "bundleSha256": "594894e86903cf2f4bd005fa14f72095550d12d260d290fbbb291a017bc38980",
-      "sourceSha256": "c8f6c0c8f2f3f0aa69221d2126b9d46efa5551a479eb2d4b1442de6a351bd64b"
+      "revision": "8148809143ce",
+      "bundleSha256": "8148809143ce1858b626270aad406248e639d1b70821445318394b1ef06ab000",
+      "sourceSha256": "733de0a447574a87214fc58f63396278d99599652cc3e7f438e54abab1171587"
     },
     {
       "base": "dog-park_prototype_20261206",
