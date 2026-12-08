@@ -4,16 +4,18 @@
 <meta name="description" content="Stefan Sun’s interactive portfolio of games, creative AI tools and experiments.">
 <meta name="theme-color" content="#275251"><title>Stefan Sun</title>
 <link rel="preload" href="/pond/koi/fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/pond/koi/pond.css?v=sunlit-1">
+<link rel="stylesheet" href="/pond/koi/pond.css?v=first-water-1">
 <link rel="stylesheet" href="/pond/koi/experience.css?v=side-dock-1">
 <link rel="stylesheet" href="/pond/koi/project-details.css?v=stable-expand-1">
 <link rel="stylesheet" href="/pond/koi/phone.css?v=stable-expand-1">
 <link rel="stylesheet" href="/pond/koi/pellet-tray.css?v=meniscus-2">
+<script type="importmap">{"imports":{"three":"/pond/vendor/three/build/three.module.js"}}</script>
+<link rel="modulepreload" href="/pond/vendor/three/build/three.core.js">
+<link rel="modulepreload" href="/pond/vendor/three/build/three.module.js">
 <script type="module" src="/pond/koi/experience.js?v=side-dock-1"></script>
 <script type="module" src="/pond/koi/contact.js"></script>
-<script type="importmap">{"imports":{"three":"/pond/vendor/three/build/three.module.js"}}</script>
-<script type="module" src="/pond/koi/pond.js?v=sunlit-home-1"></script>
-<script type="module" src="/pond/koi/portfolio.js?v=stable-expand-1"></script>
+<script type="module" id="pond-engine" src="/pond/koi/pond.js?v=first-water-1"></script>
+<script type="module" src="/pond/koi/portfolio.js?v=first-water-1"></script>
 <script type="module" src="/pond/koi/stages.mjs?v=stable-expand-1"></script>
 </head><body><div id="pond-surface" aria-hidden="true"></div>
 <nav class="pond-contact" aria-label="Contact and work experience">
@@ -69,6 +71,39 @@
   </div>
 </dialog>
 <main><section id="pond" class="pond-hero" aria-label="Koi pond">
+<div id="pond-loading" hidden>
+  <div class="pond-loading-mark" aria-hidden="true"><i class="pond-water-ring"></i><i class="pond-glass-track"><i class="pond-glass-fill"></i></i></div>
+  <p role="status">Loading the pond</p>
+</div>
+<script>
+// Show the first paint without waiting for the module graph. The overlay lives
+// in the hero so links and the rest of the portfolio remain available.
+(()=>{
+  const cover=document.getElementById('pond-loading'),hero=cover.parentElement;
+  const atPond=!location.hash||location.hash==='#pond';
+  let deadline,cleanup,done=!atPond;
+  function remove(){cover.hidden=true;hero.removeAttribute('data-opening');clearTimeout(cleanup);}
+  function finish(state){
+    clearTimeout(deadline);
+    const note=document.getElementById('unavailable');
+    if(note){note.hidden=state==='ready';if(!note.hidden)note.textContent=state==='slow'?'The pond is still loading. You can explore Recent work below.':'The interactive pond is unavailable. Explore Recent work below.';}
+    if(done)return;
+    done=true;document.removeEventListener('pond:progress',progress);
+    if(state!=='ready'||matchMedia('(prefers-reduced-motion:reduce)').matches){remove();return;}
+    cover.style.setProperty('--filled',1);hero.dataset.opening='reveal';
+    cover.addEventListener('transitionend',e=>{if(e.target===cover)remove();});
+    cleanup=setTimeout(remove,600);
+  }
+  function progress(e){cover.style.setProperty('--filled',e.detail);}
+  document.addEventListener('pond:ready',()=>finish('ready'),{once:true});
+  document.addEventListener('pond:unavailable',()=>finish('error'),{once:true});
+  document.getElementById('pond-engine').addEventListener('error',()=>finish('error'),{once:true});
+  if(!atPond)return;
+  document.addEventListener('pond:progress',progress);
+  hero.dataset.opening='pending';cover.hidden=false;
+  deadline=setTimeout(()=>finish('slow'),15000);
+})();
+</script>
 <div class="water-view" tabindex="0" role="group" aria-label="Interactive koi pond" aria-describedby="pond-help"></div>
 <h1>Stefan Sun</h1>
 <p id="pond-hint" aria-hidden="true"><span class="mouse-copy">click to drop</span><span class="touch-copy">tap to drop</span></p>

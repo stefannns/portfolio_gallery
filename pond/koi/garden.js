@@ -1,8 +1,9 @@
 import * as T from 'three';
+import {openingMaterials} from './opening-materials.js';
 import {bedShader,surfaceShader} from './optics.js?v=anchored-ink-1';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
-import {downstream} from './downstream.js?v=koi-spacing-1';
+import {downstream} from './downstream.js?v=first-water-1';
 import {TAU,rng} from './swim.mjs';
 const noise=`
 float hash2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
@@ -66,7 +67,7 @@ function lily(group,shadowGroup,rand,amount,flower){
 }
 export function garden(scene,under,day,opt){
   leafMap=leafTexture();const terrain=new T.Group(),surface=new T.Group();under.add(terrain);scene.add(surface);
-  const stone=new T.TextureLoader().load(new URL('./materials/riverbed.webp',import.meta.url).href);
+  const stone=new T.TextureLoader(openingMaterials).load(new URL('./materials/riverbed.webp',import.meta.url).href);
   stone.wrapS=stone.wrapT=T.RepeatWrapping;stone.colorSpace=T.SRGBColorSpace;stone.anisotropy=2;
   const rnd=rng(9044),ripples=Array.from({length:12},()=>new T.Vector4(0,0,-100,0)),
     uniforms={...day,tm:day.clock,stone:{value:stone},submerged:{value:opt.texture},bedDepth:{value:opt.depth},viewRay:{value:opt.viewRay},pixels:{value:opt.size},ripples:{value:ripples},still:{value:0}};

@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {openingMaterials} from './opening-materials.js';
 import {blockFish} from './voxel.js?v=pellets-3';
 import {voxelFront} from './voxel-transition.mjs';
 import {lightGLSL} from './daylight.js?v=rays-1';
@@ -16,10 +17,11 @@ function koiBody(){
   }
   g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();return g;
 }
-const texLoader=new T.TextureLoader(),maps=new Map(),anatomies=new Map();
+const texLoader=new T.TextureLoader(),openingLoader=new T.TextureLoader(openingMaterials),maps=new Map(),anatomies=new Map();
 function skinMap(name,colour=false){
   if(maps.has(name))return maps.get(name);
-  const t=texLoader.load(new URL('./materials/skins/'+name,import.meta.url).href);
+  const loader=name==='relief.webp'||/^koi-[0-5]\.webp$/.test(name)?openingLoader:texLoader;
+  const t=loader.load(new URL('./materials/skins/'+name,import.meta.url).href);
   if(colour)t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;maps.set(name,t);return t;
 }
 let surfaceMap;
@@ -81,7 +83,7 @@ export function koiModel(id,day,style={}){
     };
     m.customProgramCacheKey=()=>block?'koi-block-v2':pattern?'koi-colour-v6':'koi-detail-v6';return m;
   }
-  surfaceMap??=skinMap('relief.png');
+  surfaceMap??=skinMap('relief.webp');
   // Underwater scales have little index contrast with water. Keep reflected
   // light diffuse on the skin and reserve small bright catches for the eyes.
   const body=paint({map:skinMap('koi-'+(style.skin??id)+'.webp',true),bumpMap:surfaceMap,bumpScale:.00165,roughnessMap:surfaceMap,roughness:1,metalness:0,ior:1.135,specularIntensity:.24,clearcoat:0},true);

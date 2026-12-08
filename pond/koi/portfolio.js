@@ -4,13 +4,18 @@ import {attachWaterline} from './waterline.js?v=meniscus-2';
 import {projectDetails} from './project-details.js?v=stable-expand-1';
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
 let rim=0,projectIndex=0;
+const posters=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries)if(isIntersecting){
+    target.poster=target.dataset.poster;delete target.dataset.poster;posters.unobserve(target);
+  }
+},{rootMargin:'100px 0px'});
 function render(list,entries,{framed=true}={}){
   for(const p of entries){
     const a=el('article','work-piece'),frame=el('figure'),cover=assetURL('./assets/covers/'+(p.cover||p.id+'.webp'));a.dataset.id=p.id;
     a.id=p.id;
     a.dataset.mediaSide=projectIndex++%2===0?'left':'right';
     if(p.legacyId)frame.id=p.legacyId;
-    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.poster=cover;v.src=assetURL(p.video===true?'./assets/videos/'+p.id+'.mp4':p.video);v.setAttribute('aria-label',p.title+' demo');
+    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.dataset.poster=cover;v.src=assetURL(p.video===true?'./assets/videos/'+p.id+'.mp4':p.video);v.setAttribute('aria-label',p.title+' demo');posters.observe(v);
       if(p.id==='seed-squad'){
         v.addEventListener('playing',()=>v.classList.toggle('playing-portrait',v.videoHeight>v.videoWidth));
         v.addEventListener('emptied',()=>v.classList.remove('playing-portrait'));

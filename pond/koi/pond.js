@@ -4,12 +4,13 @@ import {createSwim,clamp,TAU} from './swim.mjs?v=glass-1';
 import {daylight,skyProbe} from './daylight.js?v=rays-1';
 import {airlight} from './airlight.js?v=canopy-3';
 import {optics} from './optics.js?v=anchored-ink-1';
-import {garden,softShadow} from './garden.js?v=koi-spacing-1';
+import {garden,softShadow} from './garden.js?v=first-water-1';
+import {materialsSettled,openingProgress} from './opening-materials.js';
 import {titleInk,titleSelector} from './title-ink.js?v=glass-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
 import {readingLanes} from './reading-koi.mjs';
-import {koiModel} from './fish.js?v=reading-koi-1';
+import {koiModel} from './fish.js?v=first-water-1';
 import {pondAudio} from './audio.js?v=pellets-3';
 import {menu,byId,makePicker,pelletVisibility} from './feed.mjs?v=pellet-fade-1';
 import {flameSprite} from './three-flames.js?v=ember-1';
@@ -45,11 +46,13 @@ function spriteMap(kind){
 const nameMode=new URLSearchParams(location.search).get('name');
 const glassContrast=matchMedia('(forced-colors:active), (prefers-contrast:more), (prefers-reduced-transparency:reduce), (prefers-reduced-motion:reduce)');
 let glassKit;
+openingProgress(.24);
 if((!nameMode||nameMode==='glass')&&!glassContrast.matches){
   try{const api=await import('./glass-name/glass.js?v=sunlit-home-1');glassKit={api,field:await api.loadField()};}
   catch(err){console.warn('Using the original pond lettering.',err);}
 }
 function run(){
+  openingProgress(.40);
   let renderer;try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});}catch{return false;}
   const maxDpr=Math.min(window.devicePixelRatio||1,phoneLayout.matches?1.25:1.65);renderer.setPixelRatio(maxDpr);renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;
   renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=.98;
@@ -235,7 +238,7 @@ function run(){
       renderer.setSize(surface.clientWidth,surface.clientHeight,false);opt.resize(surface.clientWidth,surface.clientHeight);
     }
   }
-  let inPond=true;
+  let inPond=true,awaitingOpening=true;
   function update(now){
     raf=0;if(document.hidden)return;
     // One canvas for the entire page. A slower background pass leaves room for project video.
@@ -282,6 +285,10 @@ function run(){
       catch(err){glassFailure=true;floating.setEnabled(false);delete document.documentElement.dataset.glassName;console.warn('Restoring the original lettering.',err);}
     }else if(glass&&!glassOn)delete document.documentElement.dataset.glassName;
     if(!waterContextLost)titles.place(canvasBounds,main.getBoundingClientRect(),travel);
+    if(awaitingOpening&&materialsSettled&&!waterContextLost){
+      awaitingOpening=false;
+      document.dispatchEvent(new Event('pond:ready'));
+    }
     raf=requestAnimationFrame(update);
   }
   function visibility(){
@@ -306,4 +313,9 @@ function run(){
   }
   view.dataset.ready='true';raf=requestAnimationFrame(update);return true;
 }
-if(!run())document.querySelector('#unavailable').hidden=false;
+function pondUnavailable(){
+  document.querySelector('#unavailable').hidden=false;
+  document.dispatchEvent(new Event('pond:unavailable'));
+}
+try{if(!run())pondUnavailable();}
+catch(err){pondUnavailable();console.error('The pond could not start.',err);}
