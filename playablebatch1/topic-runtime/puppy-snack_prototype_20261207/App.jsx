@@ -70,7 +70,7 @@ function star2(c,x,y,r,color,turn=0){c.save();c.translate(x,y);c.rotate(turn);c.
 function heart2(c,x,y,size,color){c.save();c.translate(x,y);c.scale(size/20,size/20);c.fillStyle=color;c.beginPath();c.moveTo(0,7);c.bezierCurveTo(-22,-6,-7,-20,0,-9);c.bezierCurveTo(7,-20,22,-6,0,7);c.fill();c.restore();}
 function loadToyImage(src,canvas,key){const im=new Image();im.onload=()=>{canvas.dataset[key]='true';};im.onerror=()=>{canvas.dataset[key]='error';};im.src=src;return im;}
 
-const DEFAULTS={GUIDE:'Drag to catch treats',GUIDE_TOP:27,REPLAY:'Catch again',WIN:'',ROUND_SECONDS:30,PUPPY:'./assets/puppy-snack-atlas-v1.webp',ROOM:'./assets/puppy-dog-park-v1.webp'};
+const DEFAULTS={GUIDE:'Drag to catch treats',GUIDE_TOP:27,REPLAY:'Catch again',WIN:'',ROUND_SECONDS:30,PUPPY:'./assets/puppy-snack-atlas-v1.webp',ROOM:'./assets/puppy-wallpaper-v1.webp'};
 const DARK=false,MULTITOUCH=false,HUD='none',DESCRIPTION='A real golden puppy faces you. Drag it sideways to catch falling bone treats and biscuits in a thirty-second round.';
 function createEngine(canvas,cfg,active,setUi){
  const s=toySurface(canvas),c=s.ctx,rand=seeded(127607),items=[],crumbs=[],reactions=[];

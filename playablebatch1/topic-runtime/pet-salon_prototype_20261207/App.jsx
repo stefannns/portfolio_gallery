@@ -70,7 +70,7 @@ function star2(c,x,y,r,color,turn=0){c.save();c.translate(x,y);c.rotate(turn);c.
 function heart2(c,x,y,size,color){c.save();c.translate(x,y);c.scale(size/20,size/20);c.fillStyle=color;c.beginPath();c.moveTo(0,7);c.bezierCurveTo(-22,-6,-7,-20,0,-9);c.bezierCurveTo(7,-20,22,-6,0,7);c.fill();c.restore();}
 function loadToyImage(src,canvas,key){const im=new Image();im.onload=()=>{canvas.dataset[key]='true';};im.onerror=()=>{canvas.dataset[key]='error';};im.src=src;return im;}
 
-const DEFAULTS={GUIDE:'Brush, wash, dry, then fluff',GUIDE_TOP:20,REPLAY:'Groom again',WIN:'Fresh & fluffy',GROOM_SPEED:1,CAT:'./assets/pet-salon-cat-v1.webp',WET_CAT:'./assets/pet-salon-wet-v2.webp',ROOM:'./assets/pet-store-v1.webp'};
+const DEFAULTS={GUIDE:'Brush, wash, dry, then fluff',GUIDE_TOP:20,REPLAY:'Groom again',WIN:'Fresh & fluffy',GROOM_SPEED:1,CAT:'./assets/pet-salon-cat-v1.webp',WET_CAT:'./assets/pet-salon-wet-v2.webp',ROOM:'./assets/pet-store-wallpaper-v1.webp'};
 const DARK=false,MULTITOUCH=false,HUD='none',DESCRIPTION='Groom a real fluffy Persian cat: brush, wash, towel dry, then fluff its coat';
 function createEngine(canvas,cfg,active,setUi){
  const s=toySurface(canvas),c=s.ctx,rand=seeded(71207),cat=loadToyImage(cfg.CAT,canvas,'petReady'),wetCat=loadToyImage(cfg.WET_CAT,canvas,'wetCatReady'),room=loadToyImage(cfg.ROOM,canvas,'sceneReady');

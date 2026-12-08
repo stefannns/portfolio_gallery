@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-pet-scenes-magic-round-20261208",
+  "version": "topics-flat-wallpaper-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -82,14 +82,14 @@
       "name": "Purrfect Pile",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=723707f8a972",
+      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=dc35e8f95ed6",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 134,
-      "revision": "723707f8a972",
-      "bundleSha256": "723707f8a9726908d40bab941bef50ef600502446992f2b22bdbbd97bf57b784",
-      "sourceSha256": "d143d91c12553d8679b1b651ae850e5a7a776b4b495d0786742e674bf9b4dd8c"
+      "revision": "dc35e8f95ed6",
+      "bundleSha256": "dc35e8f95ed65f4eedc29f8e60fd8510108800db5273d87b3ac721f657084cf4",
+      "sourceSha256": "a9d7265394f469e1463ad26ab9b570755fa3638a29f97d03934ef4a06bc8cdab"
     },
     {
       "base": "personal-name-magic-20261202",
@@ -202,14 +202,14 @@
       "name": "Puppy Snack Catch",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=5d3228bd84f0",
+      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=5f54772050f6",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 145,
-      "revision": "5d3228bd84f0",
-      "bundleSha256": "5d3228bd84f025af56b944593cc2a62e2be07b7585c51feb44820a5f177cef6c",
-      "sourceSha256": "6f54dbf6b20a42f470aff667bd7bb283bbaa8bb5c94111192c7369b2ce460d25"
+      "revision": "5f54772050f6",
+      "bundleSha256": "5f54772050f6e815944a97482666fb8c2065379427002632baaa06073ce43c19",
+      "sourceSha256": "38c28424ff96a3bcae9a4f47b5887dbc140519e5349c199726cdc46acfea51f0"
     },
     {
       "base": "pet-salon_prototype_20261207",
@@ -217,14 +217,14 @@
       "name": "Pet Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=3293a3b6cb69",
+      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=350c7098fa71",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 146,
-      "revision": "3293a3b6cb69",
-      "bundleSha256": "3293a3b6cb69ae5ab5bfe3dfe00e60cc648d56471fefc4ae3802a03101937ce5",
-      "sourceSha256": "ad0a98cc8380ffb77921018c20bb5813ef17962ea74fa481dc895cea82e8d1a8"
+      "revision": "350c7098fa71",
+      "bundleSha256": "350c7098fa7123e6e9aa1cd6708407a97894dca53141ea760e2ce30deaf6b336",
+      "sourceSha256": "b1cbe75b78bcd792d8da6ff51f46940fa9717dacb2fd198781dfc2f46c9e9c94"
     },
     {
       "base": "green-bird_prototype_20261207",

@@ -51,8 +51,8 @@
     },
     {
       "id": "ROOM",
-      "label": "Photographic cat café interior",
-      "path": "./assets/cat-cafe-v1.webp",
+      "label": "Frontal coral cat-wallpaper backdrop",
+      "path": "./assets/cat-wallpaper-v1.webp",
       "replaceable": true
     }
   ]

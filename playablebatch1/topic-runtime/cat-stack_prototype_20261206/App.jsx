@@ -114,7 +114,7 @@ function photographicGround(c,image,w,h,fallback,anchor='top'){
  c.fillStyle=fallback;c.fillRect(0,0,w,h);if(image.complete&&image.naturalWidth){const scale=Math.max(w/image.naturalWidth,h/image.naturalHeight),iw=image.naturalWidth*scale,ih=image.naturalHeight*scale;c.drawImage(image,(w-iw)/2,anchor==='bottom'?h-ih:0,iw,ih);}
 }
 
-const DEFAULTS={GUIDE:'Tap to drop the cat',GUIDE_TOP:27,REPLAY:'Stack again',WIN:'Cozy tower!',GRAVITY:1,CATS:'./assets/cat-stack-atlas-v2.webp',ROOM:'./assets/cat-cafe-v1.webp'};
+const DEFAULTS={GUIDE:'Tap to drop the cat',GUIDE_TOP:27,REPLAY:'Stack again',WIN:'Cozy tower!',GRAVITY:1,CATS:'./assets/cat-stack-atlas-v2.webp',ROOM:'./assets/cat-wallpaper-v1.webp'};
 const DARK=false,MULTITOUCH=false,HUD='score',DESCRIPTION='Tap to release a photographic cat as it moves side to side; smaller cats stack on a wider linen cushion';
 function createEngine(canvas,cfg,active,setUi){
  const s=toySurface(canvas),c=s.ctx,rand=seeded(12606),engine=Matter.Engine.create({enableSleeping:true,positionIterations:10,velocityIterations:8});
