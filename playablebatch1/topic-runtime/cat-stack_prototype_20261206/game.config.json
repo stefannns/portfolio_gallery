@@ -51,8 +51,8 @@
     },
     {
       "id": "ROOM",
-      "label": "Photographic room background",
-      "path": "./assets/stack-room.webp",
+      "label": "Photographic cat café interior",
+      "path": "./assets/cat-cafe-v1.webp",
       "replaceable": true
     }
   ]

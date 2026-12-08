@@ -19,6 +19,7 @@ function TreatPhoto({kind,src}){const[loaded,setLoaded]=useState('');return <spa
 const SALON_STYLE=`.salon-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:7px;padding:7px;border:1px solid #fffdf5;border-radius:23px;background:#fffdf7f2;box-shadow:0 6px 24px #705c431a}.salon-tools button{flex:1;min-width:0;min-height:58px;padding:6px 3px;border:1px solid transparent;border-radius:17px;background:transparent;color:#7b7a69;font:700 13px Poppins;cursor:pointer}.salon-tools button[aria-pressed=true]{background:#e4eadb;border-color:#bbc9af;color:#53684b}.salon-tools button:disabled{opacity:.4;cursor:default}.salon-tools svg{display:block;width:25px;height:24px;margin:0 auto 4px}.prototype[data-kind=pet-salon] .guide{color:#565b4b;text-shadow:0 1px 8px #fffc}.prototype[data-kind=pet-salon] .outcome{inset:auto 30px 50px;padding:0;background:transparent;backdrop-filter:none;display:block}.prototype[data-kind=pet-salon] .outcome section{max-width:none;padding:12px 16px;border-radius:23px;background:#fffdf7f5;box-shadow:0 6px 24px #705c431a}.prototype[data-kind=pet-salon] .outcome-label{font-size:18px;margin:0 0 8px}.prototype[data-kind=pet-salon] .outcome button{font-size:16px;padding:10px 24px;background:#738866}`;
 function SalonGlyph({kind}){return <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{kind===0?<><rect x="4" y="3" width="20" height="13" rx="5"/><path d="M8 7v5m4-5v5m4-5v5m4-5v5M12 16v8a2 2 0 0 0 4 0v-8"/></>:kind===1?<><path d="M7 24V8a5 5 0 0 1 10 0v1m-5 3h10l-2-3h-6zM13 16v2m4-2v3m4-3v2M13 22v1m4-1v2m4-2v1"/></>:kind===2?<><path d="M4 7h19v17H4zM4 11h19M8 7V4h18v17h-3"/><path d="M8 15h11M8 19h8"/></>:<><path d="M4 8h13a6 6 0 0 1 0 12H4zM4 8v12m13-12v12M12 20l2 6h5l-2-6M22 10h3m-3 4h4m-4 4h3"/><path d="M8 12v4m3-4v4"/></>}</svg>;}
 function Arrow(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 13l7-7 7 7M12 6v14"/></svg>;}
+const THEMED_BACKGROUND_STYLE=`.prototype[data-kind=puppy-snack] .guide,.prototype[data-kind=pet-salon] .guide{color:#fffdf5;text-shadow:0 1px 3px #273b2e,0 0 9px #273b2eb3}`;
 function PrototypeApp(){
  const canvas=useRef(null),engine=useRef(null),active=useRef(window.parent===window),pointer=useRef(null);
  const [cfg,setCfg]=useState(DEFAULTS),[preview,setPreview]=useState(window.parent!==window),[ui,setUi]=useState({phase:'ready',score:0,pose:0}),[error,setError]=useState('');
@@ -28,7 +29,7 @@ function PrototypeApp(){
  const point=e=>{const r=canvas.current.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height,id:e.pointerId};};
  const down=e=>{if(!active.current||e.button>0||(!MULTITOUCH&&pointer.current!==null))return;pointer.current=e.pointerId;try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}audio.unlock();engine.current?.down(point(e));};const move=e=>{if(active.current)engine.current?.move(point(e));};const up=e=>{engine.current?.up(point(e));if(pointer.current===e.pointerId)pointer.current=null;};
  const over=['over','win'].includes(ui.phase);const holdDown=e=>{e.preventDefault();audio.unlock();try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}engine.current?.down(point(e));};const holdUp=e=>engine.current?.up(point(e));
- return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
+ return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}{THEMED_BACKGROUND_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
  {(error||ui.problem)&&<p className="error">{error||ui.problem}</p>}
  {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats and toys">{['Kibble','Biscuits','Tennis ball'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
  {!preview&&!over&&KIND==='cat-stack'&&<button className="toy-reset" type="button" aria-label="Reset stack" onClick={()=>engine.current?.reset()}><ResetGlyph/></button>}
@@ -3287,16 +3288,33 @@ function createPixelMagic(canvas,cfg,active,setUi,theme){
   return{x:hero?.options.x??focus.x,y:(hero?.options.y??focus.y+70)-70};
  }
  function spawnPlanet(q,initial=false){
-  const side=q.kind%2?1:-1,extent=q.radius*(q.kind===2?1.9:1),margin=extent+13;
-  // Keep every planet readable in the FYP preview, clear of its right-side icons.
-  q.x=side<0?margin:Math.min(w-margin,w*.81-extent*.55);
-  q.y=initial?h*(.38+Math.floor(q.kind/2)*.18)+(random()-.5)*5:h*(.37+random()*.39);
-  q.vx=initial?side*-3:side*-(10+random()*6);q.vy=(random()-.5)*9;q.spin=random()*6.28;q.trail.length=0;q.wait=0;q.caught=false;q.age=0;
+  const extent=q.radius*(q.kind===2?1.9:1),outside=extent+3;
+  q.entry=initial?q.kind:(q.entry+1)%6;
+  // Arrive at separate readable perimeter positions from all four edges.
+  // Right-hand arrivals stay above the FYP social controls.
+  const lane=[['left',.36],['top',.28],['right',.32],['bottom',.70],['left',.72],['top',.72]][q.entry],along=lane[1]+(random()-.5)*.035;
+  if(lane[0]==='left'){q.x=initial?extent+8:-outside;q.y=h*along;}
+  else if(lane[0]==='right'){q.x=initial?w-extent-8:w+outside;q.y=h*along;}
+  else if(lane[0]==='top'){q.x=w*along;q.y=initial?h*.15+extent:-outside;}
+  else{q.x=Math.min(w*along,w*.84-extent-4);q.y=initial?h*.80-extent-5:h+outside;}
+  const centre=initial?{x:w*.5,y:h*.58}:voidCenter(),dx=centre.x-q.x,dy=centre.y-q.y,d=Math.max(1,Math.hypot(dx,dy)),speed=initial?8:22+random()*5,sway=(random()-.5)*4;
+  q.vx=dx/d*speed-dy/d*sway;q.vy=dy/d*speed+dx/d*sway;q.spin=random()*6.28;q.trail.length=0;q.wait=0;q.caught=false;q.age=0;
+  q.arrival=null;
+  if(initial){
+   const toX=q.x,toY=q.y;
+   if(lane[0]==='left')q.x=-outside;else if(lane[0]==='right')q.x=w+outside;else if(lane[0]==='top')q.y=-outside;else q.y=h+outside;
+   q.arrival={x:q.x,y:q.y,toX,toY,age:0,life:.8+q.kind*.12};
+  }
  }
  function updatePlanets(dt){
   const centre=voidCenter(),power=clamp(Number(cfg.POWER)||1,.6,1.6),held=active.current&&pointers.size>0;
   for(const q of planets){
    if(q.wait>0){q.wait-=dt;if(q.wait<=0)spawnPlanet(q);continue;}
+   if(q.arrival){
+    const a=q.arrival;a.age+=dt;const u=clamp(a.age/a.life,0,1),ease=1-Math.pow(1-u,2);
+    q.x=mix(a.x,a.toX,ease);q.y=mix(a.y,a.toY,ease);q.spin+=dt*.12;
+    if(u>=1)q.arrival=null;continue;
+   }
    if(q.caught){
     q.age+=dt;const u=clamp(q.age/.8,0,1),ease=1-Math.pow(1-u,2),a=q.captureAngle+u*.72,d=mix(q.captureRadius,2,ease);
     q.x=centre.x+Math.cos(a)*d;q.y=centre.y+Math.sin(a)*d;q.spin+=dt*.5;

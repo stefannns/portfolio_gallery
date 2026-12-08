@@ -19,6 +19,7 @@ function TreatPhoto({kind,src}){const[loaded,setLoaded]=useState('');return <spa
 const SALON_STYLE=`.salon-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:7px;padding:7px;border:1px solid #fffdf5;border-radius:23px;background:#fffdf7f2;box-shadow:0 6px 24px #705c431a}.salon-tools button{flex:1;min-width:0;min-height:58px;padding:6px 3px;border:1px solid transparent;border-radius:17px;background:transparent;color:#7b7a69;font:700 13px Poppins;cursor:pointer}.salon-tools button[aria-pressed=true]{background:#e4eadb;border-color:#bbc9af;color:#53684b}.salon-tools button:disabled{opacity:.4;cursor:default}.salon-tools svg{display:block;width:25px;height:24px;margin:0 auto 4px}.prototype[data-kind=pet-salon] .guide{color:#565b4b;text-shadow:0 1px 8px #fffc}.prototype[data-kind=pet-salon] .outcome{inset:auto 30px 50px;padding:0;background:transparent;backdrop-filter:none;display:block}.prototype[data-kind=pet-salon] .outcome section{max-width:none;padding:12px 16px;border-radius:23px;background:#fffdf7f5;box-shadow:0 6px 24px #705c431a}.prototype[data-kind=pet-salon] .outcome-label{font-size:18px;margin:0 0 8px}.prototype[data-kind=pet-salon] .outcome button{font-size:16px;padding:10px 24px;background:#738866}`;
 function SalonGlyph({kind}){return <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{kind===0?<><rect x="4" y="3" width="20" height="13" rx="5"/><path d="M8 7v5m4-5v5m4-5v5m4-5v5M12 16v8a2 2 0 0 0 4 0v-8"/></>:kind===1?<><path d="M7 24V8a5 5 0 0 1 10 0v1m-5 3h10l-2-3h-6zM13 16v2m4-2v3m4-3v2M13 22v1m4-1v2m4-2v1"/></>:kind===2?<><path d="M4 7h19v17H4zM4 11h19M8 7V4h18v17h-3"/><path d="M8 15h11M8 19h8"/></>:<><path d="M4 8h13a6 6 0 0 1 0 12H4zM4 8v12m13-12v12M12 20l2 6h5l-2-6M22 10h3m-3 4h4m-4 4h3"/><path d="M8 12v4m3-4v4"/></>}</svg>;}
 function Arrow(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 13l7-7 7 7M12 6v14"/></svg>;}
+const THEMED_BACKGROUND_STYLE=`.prototype[data-kind=puppy-snack] .guide,.prototype[data-kind=pet-salon] .guide{color:#fffdf5;text-shadow:0 1px 3px #273b2e,0 0 9px #273b2eb3}`;
 function PrototypeApp(){
  const canvas=useRef(null),engine=useRef(null),active=useRef(window.parent===window),pointer=useRef(null);
  const [cfg,setCfg]=useState(DEFAULTS),[preview,setPreview]=useState(window.parent!==window),[ui,setUi]=useState({phase:'ready',score:0,pose:0}),[error,setError]=useState('');
@@ -28,7 +29,7 @@ function PrototypeApp(){
  const point=e=>{const r=canvas.current.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height,id:e.pointerId};};
  const down=e=>{if(!active.current||e.button>0||(!MULTITOUCH&&pointer.current!==null))return;pointer.current=e.pointerId;try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}audio.unlock();engine.current?.down(point(e));};const move=e=>{if(active.current)engine.current?.move(point(e));};const up=e=>{engine.current?.up(point(e));if(pointer.current===e.pointerId)pointer.current=null;};
  const over=['over','win'].includes(ui.phase);const holdDown=e=>{e.preventDefault();audio.unlock();try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}engine.current?.down(point(e));};const holdUp=e=>engine.current?.up(point(e));
- return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
+ return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}{THEMED_BACKGROUND_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
  {(error||ui.problem)&&<p className="error">{error||ui.problem}</p>}
  {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats and toys">{['Kibble','Biscuits','Tennis ball'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
  {!preview&&!over&&KIND==='cat-stack'&&<button className="toy-reset" type="button" aria-label="Reset stack" onClick={()=>engine.current?.reset()}><ResetGlyph/></button>}
@@ -356,16 +357,30 @@ function createEngine(canvas,cfg,active,setUi){
   if(flowers.length>=3){flowers.shift();replacements++;}
   const f={x:p.x,y:p.y,r,hue,grow:reduced?1:0,open:reduced?1:.02,age:0,duration:1.25+r*.006+rand()*.2,pulse:.22,seed:rand()*8,vineId:vine.id,bornAt:vine.length};flowers.push(f);selected=f;plantings++;return true;
  }
+ function compactVine(vine){
+  const points=vine.points;if(points.length<=128)return;
+  // Simplify the least visible interior bend; keep the root, growing tip and
+  // visible flower/leaf attachments instead of sliding the whole path forward.
+  let remove=1,bestError=Infinity,bestSpan=Infinity;
+  for(let i=1;i<points.length-1;i++){
+   const a=points[i-1],b=points[i],d=points[i+1];
+   if(flowers.some(f=>f.vineId===vine.id&&f.bornAt===b.arc)||vine.leaves.some(leaf=>leaf.x===b.x&&leaf.y===b.y))continue;
+   const dx=d.x-a.x,dy=d.y-a.y,k=clamp(((b.x-a.x)*dx+(b.y-a.y)*dy)/(dx*dx+dy*dy||1),0,1),error=(b.x-a.x-k*dx)**2+(b.y-a.y-k*dy)**2,span=(d.arc||0)-(a.arc||0);
+   if(error<bestError-1e-8||Math.abs(error-bestError)<=1e-8&&span<bestSpan){remove=i;bestError=error;bestSpan=span;}
+  }
+  points.splice(remove,1);
+ }
  function growTo(p){
   const vine=activeVine,from=vine.points[vine.points.length-1],dx=p.x-from.x,dy=p.y-from.y,distance=Math.hypot(dx,dy);if(distance<1.5)return;
   const count=Math.min(96,Math.ceil(distance/7)),step=distance/count;
   for(let i=1;i<=count;i++){
-   const at={x:from.x+dx*i/count,y:from.y+dy*i/count,arc:vine.length+step};vine.points.push(at);if(vine.points.length>128)vine.points.shift();vine.length+=step;
+   const at={x:from.x+dx*i/count,y:from.y+dy*i/count,arc:vine.length+step};vine.points.push(at);vine.length+=step;
    if(vine.length>=vine.nextFlower){const planted=placeBloom(vine,at);vine.nextFlower=vine.length+(planted?132:24);}
    if(vine.length>=vine.nextLeaf){
     const length=Math.hypot(dx,dy)||1,side=vine.leafSerial++%2?1:-1,nx=-dy/length*side*.92+dx/length*.34,ny=dx/length*side*.92+dy/length*.34;
     vine.leaves.push({x:at.x,y:at.y,angle:Math.atan2(ny,nx)+Math.PI/2,len:28+rand()*10,seed:rand()*7,age:0});if(vine.leaves.length>2)vine.leaves.shift();vine.nextLeaf=vine.length+85;
    }
+   compactVine(vine);
   }
   shapeVine(vine);
  }

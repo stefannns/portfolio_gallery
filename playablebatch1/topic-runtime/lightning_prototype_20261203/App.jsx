@@ -19,6 +19,7 @@ function TreatPhoto({kind,src}){const[loaded,setLoaded]=useState('');return <spa
 const SALON_STYLE=`.salon-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:7px;padding:7px;border:1px solid #fffdf5;border-radius:23px;background:#fffdf7f2;box-shadow:0 6px 24px #705c431a}.salon-tools button{flex:1;min-width:0;min-height:58px;padding:6px 3px;border:1px solid transparent;border-radius:17px;background:transparent;color:#7b7a69;font:700 13px Poppins;cursor:pointer}.salon-tools button[aria-pressed=true]{background:#e4eadb;border-color:#bbc9af;color:#53684b}.salon-tools button:disabled{opacity:.4;cursor:default}.salon-tools svg{display:block;width:25px;height:24px;margin:0 auto 4px}.prototype[data-kind=pet-salon] .guide{color:#565b4b;text-shadow:0 1px 8px #fffc}.prototype[data-kind=pet-salon] .outcome{inset:auto 30px 50px;padding:0;background:transparent;backdrop-filter:none;display:block}.prototype[data-kind=pet-salon] .outcome section{max-width:none;padding:12px 16px;border-radius:23px;background:#fffdf7f5;box-shadow:0 6px 24px #705c431a}.prototype[data-kind=pet-salon] .outcome-label{font-size:18px;margin:0 0 8px}.prototype[data-kind=pet-salon] .outcome button{font-size:16px;padding:10px 24px;background:#738866}`;
 function SalonGlyph({kind}){return <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{kind===0?<><rect x="4" y="3" width="20" height="13" rx="5"/><path d="M8 7v5m4-5v5m4-5v5m4-5v5M12 16v8a2 2 0 0 0 4 0v-8"/></>:kind===1?<><path d="M7 24V8a5 5 0 0 1 10 0v1m-5 3h10l-2-3h-6zM13 16v2m4-2v3m4-3v2M13 22v1m4-1v2m4-2v1"/></>:kind===2?<><path d="M4 7h19v17H4zM4 11h19M8 7V4h18v17h-3"/><path d="M8 15h11M8 19h8"/></>:<><path d="M4 8h13a6 6 0 0 1 0 12H4zM4 8v12m13-12v12M12 20l2 6h5l-2-6M22 10h3m-3 4h4m-4 4h3"/><path d="M8 12v4m3-4v4"/></>}</svg>;}
 function Arrow(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 13l7-7 7 7M12 6v14"/></svg>;}
+const THEMED_BACKGROUND_STYLE=`.prototype[data-kind=puppy-snack] .guide,.prototype[data-kind=pet-salon] .guide{color:#fffdf5;text-shadow:0 1px 3px #273b2e,0 0 9px #273b2eb3}`;
 function PrototypeApp(){
  const canvas=useRef(null),engine=useRef(null),active=useRef(window.parent===window),pointer=useRef(null);
  const [cfg,setCfg]=useState(DEFAULTS),[preview,setPreview]=useState(window.parent!==window),[ui,setUi]=useState({phase:'ready',score:0,pose:0}),[error,setError]=useState('');
@@ -28,7 +29,7 @@ function PrototypeApp(){
  const point=e=>{const r=canvas.current.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height,id:e.pointerId};};
  const down=e=>{if(!active.current||e.button>0||(!MULTITOUCH&&pointer.current!==null))return;pointer.current=e.pointerId;try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}audio.unlock();engine.current?.down(point(e));};const move=e=>{if(active.current)engine.current?.move(point(e));};const up=e=>{engine.current?.up(point(e));if(pointer.current===e.pointerId)pointer.current=null;};
  const over=['over','win'].includes(ui.phase);const holdDown=e=>{e.preventDefault();audio.unlock();try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}engine.current?.down(point(e));};const holdUp=e=>engine.current?.up(point(e));
- return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
+ return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}{THEMED_BACKGROUND_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
  {(error||ui.problem)&&<p className="error">{error||ui.problem}</p>}
  {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats and toys">{['Kibble','Biscuits','Tennis ball'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
  {!preview&&!over&&KIND==='cat-stack'&&<button className="toy-reset" type="button" aria-label="Reset stack" onClick={()=>engine.current?.reset()}><ResetGlyph/></button>}
@@ -259,7 +260,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function sync(){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
-  if(lightning)Object.assign(canvas.dataset,{network:'varied-storm',background:'moving-cloud-sky',autoFire:'false',cloudLayers:String(cloudLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
+  if(lightning)Object.assign(canvas.dataset,{network:'touch-radial-fan',background:'moving-cloud-sky',autoFire:'false',cloudLayers:String(cloudLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -279,7 +280,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    const next=[points[0]];
    for(let i=0;i<points.length-1;i++){
     const p=points[i],q=points[i+1],vx=q.x-p.x,vy=q.y-p.y,length=Math.hypot(vx,vy)||1,k=.38+random()*.24,j=(random()-.5)*roughness;
-    next.push({x:mix(p.x,q.x,k)-vy/length*j,y:mix(p.y,q.y,k)+vx/length*j},q);
+    next.push({x:clamp(mix(p.x,q.x,k)-vy/length*j,0,surface.w),y:clamp(mix(p.y,q.y,k)+vx/length*j,0,surface.h)},q);
    }points=next;roughness*=.53;
   }
   const small=kind==='spark',steps=points.length-1,life=small?.15+random()*.10:(forks?.23:.13)+random()*(kind==='crawler'?.20:.14);
@@ -292,34 +293,30 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    }
   }
  }
- function circuit(at,power=1){
-  let first=0,best=Infinity;for(let i=0;i<nodes.length;i++){const d=Math.hypot(nodes[i].x-at.x,nodes[i].y-at.y);if(d<best){best=d;first=i;}}
-  const sequence=[first],hops=2+Math.floor(random()*2);
-  for(let hop=1;hop<hops;hop++){const from=nodes[sequence[hop-1]],candidates=nodes.map((n,i)=>({i,d:Math.hypot(n.x-from.x,n.y-from.y)})).filter(n=>!sequence.includes(n.i)&&n.d>surface.w*.3);sequence.push(candidates[Math.floor(random()*candidates.length)]?.i??(first+hop+3)%nodes.length);}
-  let from=at;
-  for(let i=0;i<hops;i++){const n=nodes[sequence[i]];bolt(from,n,power*(1-i*.08),1+Math.floor(random()*3),i*.025,'chain',i===0);n.pending=i*.025+.001;from=n;}
- }
- function storm(at=null,power=1){
-  const {w,h}=surface,roll=random();
-  // Every gesture mixes a broad main discharge with a few separate, fine
-  // cloud sparks. All belong to this gesture and expire without a timer loop.
-  const origin=at||{x:w*.5,y:h*.5},smallCount=reduced?2:3+Math.floor(random()*2);
-  for(let i=0;i<smallCount;i++){
-   const angle=random()*Math.PI*2,radius=w*(.10+random()*.30),start={x:clamp(origin.x+Math.cos(angle)*radius,12,w-12),y:clamp(origin.y+Math.sin(angle)*radius,22,h-22)},direction=angle+(random()-.5)*1.7,length=w*(.075+random()*.18);
-   bolt(start,{x:clamp(start.x+Math.cos(direction)*length,8,w-8),y:clamp(start.y+Math.sin(direction)*length,16,h-16)},power*(.42+random()*.25),0,.018+random()*.10,'spark',false);
+ function storm(at,power=1){
+  if(!at)return;
+  const {w,h}=surface,span=Math.min(w,h),rotation=random()*Math.PI*2;
+  const largeCount=reduced?4+Math.floor(random()*2):7+Math.floor(random()*2),smallCount=reduced?10+Math.floor(random()*4):18+Math.floor(random()*5),forks=reduced?1:2;
+  // Reserve a complete new fan even during rapid taps. Old tails can linger
+  // in the spare slots, but can never consume the next gesture's discharge.
+  const budget=largeCount*(1+forks)+smallCount;
+  if(arcs.length>48-budget)arcs.splice(0,arcs.length-(48-budget));
+  const reach=angle=>{
+   const ux=Math.cos(angle),uy=Math.sin(angle),tx=Math.abs(ux)<.00001?Infinity:(ux>0?w-at.x:-at.x)/ux,ty=Math.abs(uy)<.00001?Infinity:(uy>0?h-at.y:-at.y)/uy;
+   return Math.max(0,Math.min(tx,ty));
+  };
+  // Sampling the available rays first keeps a wide inward fan at an edge or
+  // corner instead of wasting half the bolts immediately outside the canvas.
+  const directions=Array.from({length:72},(_,i)=>{const angle=rotation+i/72*Math.PI*2;return{angle,distance:reach(angle)};}),longRays=directions.filter(ray=>ray.distance>span*.48),localRays=directions.filter(ray=>ray.distance>span*.055);
+  for(let i=0;i<largeCount;i++){
+   const ray=longRays[Math.floor((i+.18+random()*.64)*longRays.length/largeCount)],length=ray.distance*(.73+random()*.24),end={x:at.x+Math.cos(ray.angle)*length,y:at.y+Math.sin(ray.angle)*length};
+   // Every independent strike starts at the exact finger position; only its
+   // attached secondary forks begin farther along the lightning path.
+   bolt(at,end,power*(.84+random()*.36),forks,i===0?0:random()*.045,'fan',i===0);
   }
-  if(at&&roll<.42){circuit(at,power);return;}
-  if(roll<.72){
-   const start={x:at?clamp(at.x+(random()-.5)*w*.6,0,w):w*(.1+random()*.8),y:h*(random()*.14-.04)},end=at||{x:w*(.08+random()*.84),y:h*(.65+random()*.3)};
-   bolt(start,end,power*(.85+random()*.4),2+Math.floor(random()*3),0,'fork');
-   if(random()<.3)bolt(start,end,power*.62,1,.065+random()*.06,'return',false);
-  }else{
-   let from=at||{x:w*(random()<.5?.05:.95),y:h*(.22+random()*.5)};
-   const direction=from.x>w*.5?-1:1,hops=2+Math.floor(random()*2);
-   for(let i=0;i<hops;i++){
-    const end={x:clamp(from.x+direction*w*(.24+random()*.25),0,w),y:clamp(from.y+(random()-.5)*h*.28,h*.1,h*.9)};
-    bolt(from,end,power*(1-i*.14),1+Math.floor(random()*2),i*.05,'crawler',i===0);from=end;
-   }
+  for(let i=0;i<smallCount;i++){
+   const ray=localRays[Math.floor((i+random())*localRays.length/smallCount)],length=Math.min(ray.distance*.9,span*(.035+Math.pow(random(),1.3)*.31)),end={x:at.x+Math.cos(ray.angle)*length,y:at.y+Math.sin(ray.angle)*length};
+   bolt(at,end,power*(.38+random()*.36),0,random()*.065,'spark',false);
   }
  }
  function wave(x,y,power=1){
@@ -340,13 +337,13 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function down(p){
   if(!active.current||pointers.size>=4)return;
   phase='running';
-  const at={x:p.x*surface.w,y:p.y*surface.h,vx:0,vy:0,last:performance.now(),charge:0};at.strikeX=at.x;at.strikeY=at.y;at.strikeAt=at.last;
+  const at={x:(lightning?clamp(p.x,0,1):p.x)*surface.w,y:(lightning?clamp(p.y,0,1):p.y)*surface.h,vx:0,vy:0,last:performance.now(),charge:0};at.strikeX=at.x;at.strikeY=at.y;at.strikeAt=at.last;
   pointers.set(p.id,at);wave(at.x,at.y,.35);scatter(at,18);
   sound.down(p);if(lightning)storm(at,1.05);sync();
  }
  function move(p){
   const at=pointers.get(p.id);if(!at)return;
-  const now=performance.now(),dt=Math.max(.016,(now-at.last)/1000),x=p.x*surface.w,y=p.y*surface.h;
+  const now=performance.now(),dt=Math.max(.016,(now-at.last)/1000),x=(lightning?clamp(p.x,0,1):p.x)*surface.w,y=(lightning?clamp(p.y,0,1):p.y)*surface.h;
   at.vx=mix(at.vx,clamp((x-at.x)/dt,-1300,1300),.6);
   at.vy=mix(at.vy,clamp((y-at.y)/dt,-1300,1300),.6);
   at.x=x;at.y=y;at.last=now;sound.move(p);

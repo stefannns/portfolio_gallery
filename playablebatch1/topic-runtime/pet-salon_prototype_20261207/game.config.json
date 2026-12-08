@@ -57,8 +57,8 @@
     },
     {
       "id": "ROOM",
-      "label": "Photographic grooming room",
-      "path": "./assets/pet-salon-room-cat-v2.webp",
+      "label": "Photographic pet store and grooming corner",
+      "path": "./assets/pet-store-v1.webp",
       "replaceable": true
     }
   ]

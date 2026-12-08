@@ -51,8 +51,8 @@
     },
     {
       "id": "ROOM",
-      "label": "Photographic sunlit room",
-      "path": "./assets/puppy-snack-room-toys-v2.webp",
+      "label": "Photographic sunny dog park",
+      "path": "./assets/puppy-dog-park-v1.webp",
       "replaceable": true
     }
   ]

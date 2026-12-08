@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-narrow-standing-gap-20261208",
+  "version": "topics-pet-scenes-magic-round-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -82,14 +82,14 @@
       "name": "Purrfect Pile",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=a6a2f1a5d287",
+      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=723707f8a972",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 134,
-      "revision": "a6a2f1a5d287",
-      "bundleSha256": "a6a2f1a5d287492a632e901fc27db1e0229253fdfecbf12910657a1db01c86f8",
-      "sourceSha256": "4c6f36db4756ce0e6dd800412396839a0d4f4a10e66d063d8705e44a52e9ce8d"
+      "revision": "723707f8a972",
+      "bundleSha256": "723707f8a9726908d40bab941bef50ef600502446992f2b22bdbbd97bf57b784",
+      "sourceSha256": "d143d91c12553d8679b1b651ae850e5a7a776b4b495d0786742e674bf9b4dd8c"
     },
     {
       "base": "personal-name-magic-20261202",
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=8a4727c1085d",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=d24f739d8987",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "8a4727c1085d",
-      "bundleSha256": "8a4727c1085d929979a9e6a165fcc4569bb52859e10a8ae0e031ad09fe8d7a3b",
-      "sourceSha256": "f193bb307a778cc1c969de6c362474db455632bd561a0af75627425f8e629221"
+      "revision": "d24f739d8987",
+      "bundleSha256": "d24f739d8987cdc9d35b9512f27e151f186b9b0f5160e7fb8cde35e86c68003b",
+      "sourceSha256": "52fa3d0f58221bd48320301ffc4e4c1c98d8e8dc375040809f8a58daceb60747"
     },
     {
       "base": "constellation_prototype_20261203",
@@ -157,14 +157,14 @@
       "name": "Star Eater",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/pixel-void_prototype_20261203/game.html?v=9decffc6f35d",
+      "src": "/playablebatch1/topic-runtime/pixel-void_prototype_20261203/game.html?v=f9441a4373b9",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 140,
-      "revision": "9decffc6f35d",
-      "bundleSha256": "9decffc6f35d87b4d519df0c9b57faff2b0fe5e579060b3879063f5e7593ecbd",
-      "sourceSha256": "420398f514683f40f70e9e378f660798b4e6cf05e5c7d6a40a3e12e22d632c57"
+      "revision": "f9441a4373b9",
+      "bundleSha256": "f9441a4373b940bb250c5ce886a23b5a6d405654d79fe43dd72c666fb86b4f2b",
+      "sourceSha256": "e573119488f92d6f9f0e33da66e702b1594734d9cbc8246c013fbd4000cc5113"
     },
     {
       "base": "pixel-frost_prototype_20261203",
@@ -187,14 +187,14 @@
       "name": "Midnight Garden",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=84a0d89aabc3",
+      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=d7506f2476d6",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 143,
-      "revision": "84a0d89aabc3",
-      "bundleSha256": "84a0d89aabc3632b7e58653f3ce69752d56094cb8b0514919682491b3dde5d49",
-      "sourceSha256": "13220d0c75fe6601271cdc91d0ff2c2a6d821782ee7c565fa98aea19e9f6740e"
+      "revision": "d7506f2476d6",
+      "bundleSha256": "d7506f2476d68f165005b80f35724891a4374a4abb6145afc26b34aa51aead53",
+      "sourceSha256": "012a30c46cdaaf74f1653f6e86b74a8b6804d5a1ca91bb4b8f800b5cb7fd4a6f"
     },
     {
       "base": "puppy-snack_prototype_20261207",
@@ -202,14 +202,14 @@
       "name": "Puppy Snack Catch",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=6e03ec4ca174",
+      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=5d3228bd84f0",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 145,
-      "revision": "6e03ec4ca174",
-      "bundleSha256": "6e03ec4ca17489a1cd4a629eddbfada43f367d5d675b1e120ba9f1678fb38e49",
-      "sourceSha256": "1a5201c85109a2043cc4ae2280ac28380e3ae3d9f852afb111152fa8f5f58ddf"
+      "revision": "5d3228bd84f0",
+      "bundleSha256": "5d3228bd84f025af56b944593cc2a62e2be07b7585c51feb44820a5f177cef6c",
+      "sourceSha256": "6f54dbf6b20a42f470aff667bd7bb283bbaa8bb5c94111192c7369b2ce460d25"
     },
     {
       "base": "pet-salon_prototype_20261207",
@@ -217,14 +217,14 @@
       "name": "Pet Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=758efce40fb8",
+      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=3293a3b6cb69",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 146,
-      "revision": "758efce40fb8",
-      "bundleSha256": "758efce40fb8144481e1e451e5fad466e93453d3f89ed4a9d7b44bf31b06ca3e",
-      "sourceSha256": "f0b736fbded5a997c4e8a23c05a0aa3292a67903bce70e75585c0abb2730f42a"
+      "revision": "3293a3b6cb69",
+      "bundleSha256": "3293a3b6cb69ae5ab5bfe3dfe00e60cc648d56471fefc4ae3802a03101937ce5",
+      "sourceSha256": "ad0a98cc8380ffb77921018c20bb5813ef17962ea74fa481dc895cea82e8d1a8"
     },
     {
       "base": "green-bird_prototype_20261207",
