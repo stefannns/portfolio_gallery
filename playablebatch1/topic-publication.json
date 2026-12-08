@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-flat-wallpaper-20261208",
+  "version": "topics-counter-emerald-fire-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -82,14 +82,14 @@
       "name": "Purrfect Pile",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=dc35e8f95ed6",
+      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=668512b65e07",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 134,
-      "revision": "dc35e8f95ed6",
-      "bundleSha256": "dc35e8f95ed65f4eedc29f8e60fd8510108800db5273d87b3ac721f657084cf4",
-      "sourceSha256": "a9d7265394f469e1463ad26ab9b570755fa3638a29f97d03934ef4a06bc8cdab"
+      "revision": "668512b65e07",
+      "bundleSha256": "668512b65e07c836791027fc809ae8cce246b50d2c4a52b01c72d90b280d0efd",
+      "sourceSha256": "d28ea437be82189371af8b318982eb4be6516f078cdc0f726aba4ba74b7da2dc"
     },
     {
       "base": "personal-name-magic-20261202",
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=d24f739d8987",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=41af2f30e6ab",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "d24f739d8987",
-      "bundleSha256": "d24f739d8987cdc9d35b9512f27e151f186b9b0f5160e7fb8cde35e86c68003b",
-      "sourceSha256": "52fa3d0f58221bd48320301ffc4e4c1c98d8e8dc375040809f8a58daceb60747"
+      "revision": "41af2f30e6ab",
+      "bundleSha256": "41af2f30e6ab06e3c60447f239802200f7da6dd0f10aea0c203bc9c5378e6525",
+      "sourceSha256": "d7242f47bb3894fbbbdfc32219cda512b7c21864aa8f08a486fa71ecdd7cc8ce"
     },
     {
       "base": "constellation_prototype_20261203",
@@ -142,14 +142,14 @@
       "name": "Pixel Firestorm",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/pixel-fire_prototype_20261203/game.html?v=9471e31f31f9",
+      "src": "/playablebatch1/topic-runtime/pixel-fire_prototype_20261203/game.html?v=9d264bdf64e3",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 139,
-      "revision": "9471e31f31f9",
-      "bundleSha256": "9471e31f31f9995c3f48ebbb6a8826690e62a30555a00a3d8c646f8407b8b207",
-      "sourceSha256": "8b644fdd45634334627a86e6dbd2441571535d43201682452ff8c5aae3e7af8a"
+      "revision": "9d264bdf64e3",
+      "bundleSha256": "9d264bdf64e328b9df112f2e25230944daa89438a04a6612e57da9fd59e4ce78",
+      "sourceSha256": "d0f0c886494434ef4d8056b91d112bd541794b2bf0de4be19d14463ac3fde23f"
     },
     {
       "base": "pixel-void_prototype_20261203",
@@ -187,14 +187,14 @@
       "name": "Midnight Garden",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=d7506f2476d6",
+      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=b307fe094a94",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 143,
-      "revision": "d7506f2476d6",
-      "bundleSha256": "d7506f2476d68f165005b80f35724891a4374a4abb6145afc26b34aa51aead53",
-      "sourceSha256": "012a30c46cdaaf74f1653f6e86b74a8b6804d5a1ca91bb4b8f800b5cb7fd4a6f"
+      "revision": "b307fe094a94",
+      "bundleSha256": "b307fe094a9481a3ad436252100a17a6706e1e1787de979caf0ba1178aba4076",
+      "sourceSha256": "e13fdc538cdf7260cca5722bf4917da5c829418f933bb637c422243fe05f9228"
     },
     {
       "base": "puppy-snack_prototype_20261207",
@@ -217,14 +217,14 @@
       "name": "Pet Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=350c7098fa71",
+      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=ec89682c1a13",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 146,
-      "revision": "350c7098fa71",
-      "bundleSha256": "350c7098fa7123e6e9aa1cd6708407a97894dca53141ea760e2ce30deaf6b336",
-      "sourceSha256": "b1cbe75b78bcd792d8da6ff51f46940fa9717dacb2fd198781dfc2f46c9e9c94"
+      "revision": "ec89682c1a13",
+      "bundleSha256": "ec89682c1a13d5cadb8f7e34653b06b45b94e50d60fe0803d749b6c606b3f882",
+      "sourceSha256": "60cf01c3c77a717f1641ae1f97a8f056479bcdb9ee4ed8b6ff0d59e059c7f826"
     },
     {
       "base": "green-bird_prototype_20261207",
@@ -232,14 +232,14 @@
       "name": "Emerald Flight",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/green-bird_prototype_20261207/game.html?v=7df49de7b0bf",
+      "src": "/playablebatch1/topic-runtime/green-bird_prototype_20261207/game.html?v=dfabc827ed0b",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 147,
-      "revision": "7df49de7b0bf",
-      "bundleSha256": "7df49de7b0bf673161a286c23b7ac766a44caa115a93ed60eb88f042bbc32a65",
-      "sourceSha256": "6f07bd34d8b318cb29fbaee057fe159f5b691dac612f92cbf891ce970256a60e"
+      "revision": "dfabc827ed0b",
+      "bundleSha256": "dfabc827ed0bd3523a8a492f0a9e5a874d886da92917985660cae33ad6325b61",
+      "sourceSha256": "9c182c939b7f7ad50c9097bb7792455559ee763485f47d28e33a0afdd475047a"
     },
     {
       "base": "personal-cat-survival-20261202",

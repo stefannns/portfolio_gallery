@@ -70,7 +70,7 @@ function star2(c,x,y,r,color,turn=0){c.save();c.translate(x,y);c.rotate(turn);c.
 function heart2(c,x,y,size,color){c.save();c.translate(x,y);c.scale(size/20,size/20);c.fillStyle=color;c.beginPath();c.moveTo(0,7);c.bezierCurveTo(-22,-6,-7,-20,0,-9);c.bezierCurveTo(7,-20,22,-6,0,7);c.fill();c.restore();}
 function loadToyImage(src,canvas,key){const im=new Image();im.onload=()=>{canvas.dataset[key]='true';};im.onerror=()=>{canvas.dataset[key]='error';};im.src=src;return im;}
 
-const DEFAULTS={GUIDE:'Brush, wash, dry, then fluff',GUIDE_TOP:20,REPLAY:'Groom again',WIN:'Fresh & fluffy',GROOM_SPEED:1,CAT:'./assets/pet-salon-cat-v1.webp',WET_CAT:'./assets/pet-salon-wet-v2.webp',ROOM:'./assets/pet-store-wallpaper-v1.webp'};
+const DEFAULTS={GUIDE:'Brush, wash, dry, then fluff',GUIDE_TOP:20,REPLAY:'Groom again',WIN:'Fresh & fluffy',GROOM_SPEED:1,CAT:'./assets/pet-salon-cat-v1.webp',WET_CAT:'./assets/pet-salon-wet-v2.webp',ROOM:'./assets/pet-store-counter-v1.webp'};
 const DARK=false,MULTITOUCH=false,HUD='none',DESCRIPTION='Groom a real fluffy Persian cat: brush, wash, towel dry, then fluff its coat';
 function createEngine(canvas,cfg,active,setUi){
  const s=toySurface(canvas),c=s.ctx,rand=seeded(71207),cat=loadToyImage(cfg.CAT,canvas,'petReady'),wetCat=loadToyImage(cfg.WET_CAT,canvas,'wetCatReady'),room=loadToyImage(cfg.ROOM,canvas,'sceneReady');
@@ -138,11 +138,12 @@ function createEngine(canvas,cfg,active,setUi){
   }
  }
  function cover(image){if(image.complete&&image.naturalWidth){
-   const scale=Math.max(s.w/image.naturalWidth,s.h/image.naturalHeight),w=image.naturalWidth*scale,h=image.naturalHeight*scale,pet=layout();
-   // The photographed wall meets the floor at 68% of the image. Keep that line
-   // just behind the paws as the toolbar shortens the available pet area.
-   const floor=pet.y+pet.h*.94-20,y=clamp(floor-image.naturalHeight*.68*scale,s.h-h,0);
+   const scale=Math.max(s.w/image.naturalWidth,s.h/image.naturalHeight)*1.10,w=image.naturalWidth*scale,h=image.naturalHeight*scale,pet=layout();
+   // Keep the real paws/contact shadow on the photographed mat, between the
+   // counter's back edge (54%) and its solid front lip (80%), on every ratio.
+   const paws=pet.y+pet.h*.94,y=clamp(paws-image.naturalHeight*.68*scale,s.h-h,0);
    c.drawImage(image,(s.w-w)/2,y,w,h);
+   canvas.dataset.counterBackY=(y+h*.54).toFixed(2);canvas.dataset.counterFrontY=(y+h*.80).toFixed(2);canvas.dataset.pawsY=paws.toFixed(2);canvas.dataset.background='pet-store-counter';
   }else{const g=c.createLinearGradient(0,0,0,s.h);g.addColorStop(0,'#f1eadf');g.addColorStop(1,'#e0d3bf');c.fillStyle=g;c.fillRect(0,0,s.w,s.h);}}
  function drawFrame(n,b,alpha=1){
   c.globalAlpha=alpha;

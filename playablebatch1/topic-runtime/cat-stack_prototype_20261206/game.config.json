@@ -51,8 +51,8 @@
     },
     {
       "id": "ROOM",
-      "label": "Frontal coral cat-wallpaper backdrop",
-      "path": "./assets/cat-wallpaper-v1.webp",
+      "label": "Seamless coral cat-pattern wallpaper tile",
+      "path": "./assets/cat-wallpaper-tile-v1.webp",
       "replaceable": true
     }
   ]

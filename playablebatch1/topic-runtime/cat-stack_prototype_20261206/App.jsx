@@ -114,12 +114,12 @@ function photographicGround(c,image,w,h,fallback,anchor='top'){
  c.fillStyle=fallback;c.fillRect(0,0,w,h);if(image.complete&&image.naturalWidth){const scale=Math.max(w/image.naturalWidth,h/image.naturalHeight),iw=image.naturalWidth*scale,ih=image.naturalHeight*scale;c.drawImage(image,(w-iw)/2,anchor==='bottom'?h-ih:0,iw,ih);}
 }
 
-const DEFAULTS={GUIDE:'Tap to drop the cat',GUIDE_TOP:27,REPLAY:'Stack again',WIN:'Cozy tower!',GRAVITY:1,CATS:'./assets/cat-stack-atlas-v2.webp',ROOM:'./assets/cat-wallpaper-v1.webp'};
+const DEFAULTS={GUIDE:'Tap to drop the cat',GUIDE_TOP:27,REPLAY:'Stack again',WIN:'Cozy tower!',GRAVITY:1,CATS:'./assets/cat-stack-atlas-v2.webp',ROOM:'./assets/cat-wallpaper-tile-v1.webp'};
 const DARK=false,MULTITOUCH=false,HUD='score',DESCRIPTION='Tap to release a photographic cat as it moves side to side; smaller cats stack on a wider linen cushion';
 function createEngine(canvas,cfg,active,setUi){
  const s=toySurface(canvas),c=s.ctx,rand=seeded(12606),engine=Matter.Engine.create({enableSleeping:true,positionIterations:10,velocityIterations:8});
  engine.gravity.y=clamp(Number(cfg.GRAVITY)||1,.65,1.5);
- const cats=[],hearts=[];let time=0,last=0,raf=0,acc=0,dead=false,phase='ready',score=0,held=false,nextX=195,nextKind=2,nextFlip=1,pending=null,pendingTime=0,landedAt=0,camera=0,started=false,sweep=0;
+ const cats=[],hearts=[];let time=0,last=0,raf=0,acc=0,dead=false,phase='ready',score=0,held=false,nextX=195,nextKind=2,nextFlip=1,pending=null,pendingTime=0,landedAt=0,camera=0,cameraTarget=0,wallpaperPattern=null,started=false,sweep=0;
  const floor=Matter.Bodies.rectangle(195,480,286,24,{isStatic:true,friction:1,label:'cushion'});Matter.Composite.add(engine.world,floor);
  const room=loadToyImage(cfg.ROOM,canvas,'roomReady');
  canvas.dataset.petsReady='loading';
@@ -137,7 +137,7 @@ function createEngine(canvas,cfg,active,setUi){
  function reset(){
   if(!atlas.ready)return;
   for(const cat of cats)Matter.Composite.remove(engine.world,cat.body);
-  cats.length=0;hearts.length=0;phase='ready';started=false;held=false;camera=0;pending=null;pendingTime=0;landedAt=0;score=0;acc=0;
+  cats.length=0;hearts.length=0;phase='ready';started=false;held=false;camera=cameraTarget=0;pending=null;pendingTime=0;landedAt=0;score=0;acc=0;
   chooseNext();nextKind=2;setUi({phase,score});canvas.dataset.placed='0';canvas.dataset.phase=phase;canvas.dataset.started='false';canvas.dataset.landed='false';canvas.dataset.assetsReady='true';
  }
  function finish(win=false){if(phase==='over'||phase==='win')return;phase=win?'win':'over';held=false;pending=null;setUi({phase,score});audio.play(win?'win':'lose');}
@@ -172,9 +172,10 @@ function createEngine(canvas,cfg,active,setUi){
     if(!cat.body.isStatic&&(cat.body.position.y>632||cat.body.position.x<-100||cat.body.position.x>490)){canvas.dataset.endReason=JSON.stringify({kind:cat.kind,x:cat.body.position.x,y:cat.body.position.y,angle:cat.body.angle,placed:score});finish();break;}
    }
    if(pending){pendingTime+=dt;if(pending.landed&&((time-landedAt>.35&&pending.body.speed<.8)||pendingTime>1.8))chooseNext();}
-   let top=468;for(const cat of cats)top=Math.min(top,cat.body.bounds.min.y);
-   camera=mix(camera,Math.max(0,300-top),1-Math.exp(-dt*3.3));
   }
+  // Follow the tower after cats land, never a falling cat. The view rises
+  // smoothly with accumulated height rather than bobbing down between drops.
+  if(started){let top=468;for(const cat of cats)if(cat.landed)top=Math.min(top,cat.body.bounds.min.y);cameraTarget=Math.max(cameraTarget,Math.max(0,310-top));camera=mix(camera,cameraTarget,1-Math.exp(-dt*3.8));}
   for(const h of hearts)h.age+=dt;while(hearts[0]?.age>1.3)hearts.shift();
  }
  function cushion(){
@@ -187,8 +188,16 @@ function createEngine(canvas,cfg,active,setUi){
   const amount=cat.flash*.035;c.scale(1+amount,1-amount);
   c.drawImage(atlas.image,f.sx,f.sy,f.sw,f.sh,-f.w/2-cat.center.x,-f.h/2-cat.center.y,f.w,f.h);c.restore();
  }
+ function wallpaper(){
+  c.fillStyle='#f18d89';c.fillRect(0,0,s.w,s.h);if(!room.complete||!room.naturalWidth)return;
+  wallpaperPattern??=c.createPattern(room,'repeat');if(!wallpaperPattern)return;
+  // The paper is fixed in world space. Moving the camera up moves its pattern
+  // down with the tower, with repeat coverage through any portrait letterbox.
+  const k=s.scale*390/room.naturalWidth,ox=s.ox,oy=s.oy+camera*s.scale;
+  c.save();c.translate(ox,oy);c.scale(k,k);c.fillStyle=wallpaperPattern;c.fillRect(-ox/k,-oy/k,s.w/k,s.h/k);c.restore();
+ }
  function draw(){
-  s.begin();photographicGround(c,room,s.w,s.h,'#e8dfcf','bottom');if(camera>10&&room.complete&&room.naturalWidth){const sh=room.naturalHeight*.72,k=Math.max(s.w/room.naturalWidth,s.h/sh),w=room.naturalWidth*k,h=sh*k;c.save();c.globalAlpha=smooth(10,90,camera);c.drawImage(room,0,0,room.naturalWidth,sh,(s.w-w)/2,0,w,h);c.restore();}s.world();cushion();
+  s.begin();wallpaper();s.world();cushion();
   if(atlas.ready){
    for(const cat of cats)catDraw(cat);
    if(!pending&&phase!=='over'&&phase!=='win'){
@@ -199,7 +208,7 @@ function createEngine(canvas,cfg,active,setUi){
    }
   }
   for(const h of hearts){c.globalAlpha=1-h.age/1.3;heart2(c,h.x,h.y+camera-h.age*30-8,10,'#c58d83');c.globalAlpha=1;}
-  canvas.dataset.phase=phase;canvas.dataset.held=String(held);canvas.dataset.dropReady=String(!pending&&atlas.ready&&phase!=='over'&&phase!=='win');canvas.dataset.cats=String(cats.length);canvas.dataset.pending=String(!!pending);canvas.dataset.camera=camera.toFixed(1);canvas.dataset.nextX=nextX.toFixed(1);canvas.dataset.platformWidth='286';canvas.dataset.catScale='0.85';
+  canvas.dataset.phase=phase;canvas.dataset.held=String(held);canvas.dataset.dropReady=String(!pending&&atlas.ready&&phase!=='over'&&phase!=='win');canvas.dataset.cats=String(cats.length);canvas.dataset.pending=String(!!pending);canvas.dataset.camera=camera.toFixed(1);canvas.dataset.cameraTarget=cameraTarget.toFixed(1);canvas.dataset.wallpaperOffset=camera.toFixed(1);canvas.dataset.background='scrolling-wallpaper-only';canvas.dataset.nextX=nextX.toFixed(1);canvas.dataset.platformWidth='286';canvas.dataset.catScale='0.85';
  }
  function tick(now){if(dead)return;const dt=Math.min(.035,(now-last)/1000||.016);last=now;if(s.visible()){update(dt);draw();}raf=requestAnimationFrame(tick);}
  function releaseCat(){if(!atlas.ready||pending||phase==='over'||phase==='win')return;phase='running';started=true;pending=makeCat(nextKind,nextX,235-camera,nextFlip);Matter.Body.setPosition(pending.body,{x:nextX+pending.center.x*nextFlip,y:235-camera+pending.center.y});Matter.Body.setVelocity(pending.body,{x:0,y:0});pendingTime=0;landedAt=time;canvas.dataset.dropReady='false';canvas.dataset.landed='false';canvas.dataset.started=String(started);setUi({phase,score});audio.play('release');}

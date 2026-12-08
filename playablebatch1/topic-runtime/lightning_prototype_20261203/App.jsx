@@ -247,9 +247,10 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  const dust=Array.from({length:70},()=>({x:random(),y:random(),a:random(),r:.3+random()*.65}));
  const networkSites=[[.12,.13],[.73,.11],[.44,.30],[.90,.36],[.10,.48],[.60,.54],[.89,.72],[.30,.75],[.57,.91],[.10,.89]];
  const nodes=networkSites.map(([u,v],i)=>({x:surface.w*u,y:surface.h*v,u,v,a:i*2.399,charge:.15}));
- const arcs=[],waves=[],sparks=[],activePointers=[],cloudFlashes=[],cloudLayers=[];
+ const arcs=[],waves=[],sparks=[],activePointers=[],cloudFlashes=[],cloudLayers=[],smokeLayers=[];
  const stormGlow=lightning?glowSprite('#b3d9ff',96):null,sky=lightning?new Image():null;
  if(sky){sky.crossOrigin='anonymous';sky.onload=()=>{cacheCloudLayers();canvas.dataset.skyReady='true';};sky.onerror=()=>{canvas.dataset.skyReady='fallback';};sky.src=cfg.STORM_SKY||'./assets/storm-sky-v1.webp';}
+ if(lightning)cacheSmokeLayers();
  const strikeKinds=new Set();let strikeCount=0;
  const buckets=colors.map((_,i)=>stars.filter(s=>s.color===i));
  const nebulaCanvas=document.createElement('canvas');nebulaCanvas.width=nebulaCanvas.height=320;
@@ -260,7 +261,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function sync(){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
-  if(lightning)Object.assign(canvas.dataset,{network:'touch-radial-fan',background:'moving-cloud-sky',autoFire:'false',cloudLayers:String(cloudLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
+  if(lightning)Object.assign(canvas.dataset,{network:'touch-radial-fan',background:'moving-cloud-sky',foreground:'drifting-dark-smoke',autoFire:'false',cloudLayers:String(cloudLayers.length),smokeLayers:String(smokeLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-thunder-and-rain',rain:String(sound.stats.rain),cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -309,7 +310,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   // corner instead of wasting half the bolts immediately outside the canvas.
   const directions=Array.from({length:72},(_,i)=>{const angle=rotation+i/72*Math.PI*2;return{angle,distance:reach(angle)};}),longRays=directions.filter(ray=>ray.distance>span*.48),localRays=directions.filter(ray=>ray.distance>span*.055);
   for(let i=0;i<largeCount;i++){
-   const ray=longRays[Math.floor((i+.18+random()*.64)*longRays.length/largeCount)],length=ray.distance*(.73+random()*.24),end={x:at.x+Math.cos(ray.angle)*length,y:at.y+Math.sin(ray.angle)*length};
+   const ray=longRays[Math.floor((i+.18+random()*.64)*longRays.length/largeCount)],end={x:clamp(at.x+Math.cos(ray.angle)*ray.distance,0,w),y:clamp(at.y+Math.sin(ray.angle)*ray.distance,0,h)};
    // Every independent strike starts at the exact finger position; only its
    // attached secondary forks begin farther along the lightning path.
    bolt(at,end,power*(.84+random()*.36),forks,i===0?0:random()*.045,'fan',i===0);
@@ -463,6 +464,20 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    c.drawImage(sky,u*sky.naturalWidth,v*sky.naturalHeight,sw,sh,0,0,256,256);c.globalCompositeOperation='destination-in';const mask=c.createRadialGradient(128,128,30,128,128,128);mask.addColorStop(0,'#fff');mask.addColorStop(.4,'rgba(255,255,255,.75)');mask.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=mask;c.fillRect(0,0,256,256);cloudLayers.push({image,u:u+.15,v:v+.12,size,seed});
   }
  }
+ function cacheSmokeLayers(){
+  // Three small, transparent billow textures are shared by six foreground
+  // banks. Irregular soft lobes leave clear gaps instead of dimming the view.
+  const cloudRandom=seeded(137752),textures=[];
+  for(let variant=0;variant<3;variant++){
+   const image=document.createElement('canvas');image.width=192;image.height=128;const c=image.getContext('2d');
+   for(let i=0;i<18;i++){
+    const x=24+cloudRandom()*144,y=42+Math.sin(i*1.9+variant)*22+cloudRandom()*22,r=19+cloudRandom()*31;
+    c.save();c.translate(x,y);c.scale(1,.65+cloudRandom()*.3);const gradient=c.createRadialGradient(0,0,0,0,0,r);gradient.addColorStop(0,'rgba(3,10,18,.78)');gradient.addColorStop(.43,'rgba(6,16,27,.52)');gradient.addColorStop(1,'rgba(6,16,27,0)');c.fillStyle=gradient;c.fillRect(-r,-r,r*2,r*2);c.restore();
+   }
+   textures.push(image);
+  }
+  for(const [u,v,size,seed] of [[.12,.15,1.2,.4],[.88,.28,1.1,2.5],[.24,.49,1.34,4.3],[.92,.66,1.2,1.8],[.12,.84,1.3,5.8],[.73,1.01,1.34,3.5]])smokeLayers.push({image:textures[smokeLayers.length%3],u,v,size,seed});
+ }
  function drawStormSky(){
   const {w,h}=surface;
   ctx.fillStyle='#1c3549';ctx.fillRect(0,0,w,h);
@@ -477,6 +492,12 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    if(!reduced)for(const layer of cloudLayers){const t=clock*.15+layer.seed,x=w*(layer.u+Math.sin(t)*.075),y=h*(layer.v+Math.cos(t*.73)*.037),size=w*layer.size*(1+Math.sin(t*.8)*.06);ctx.save();ctx.globalAlpha=.26+Math.sin(t*.6)*.035;ctx.drawImage(layer.image,x-size*.5,y-size*.42,size,size*.84);ctx.restore();}
   }
   const shade=ctx.createLinearGradient(0,0,0,h);shade.addColorStop(0,'rgba(3,13,25,.25)');shade.addColorStop(.5,'rgba(3,13,25,.10)');shade.addColorStop(1,'rgba(3,13,25,.3)');ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);
+  ctx.save();ctx.globalCompositeOperation='source-over';
+  for(const layer of smokeLayers){
+   const t=(reduced?0:clock*.12)+layer.seed,x=w*(layer.u+Math.sin(t)*.15+Math.sin(t*.41)*.055),y=h*(layer.v+Math.cos(t*.73)*.055),size=w*layer.size*(1+Math.sin(t*.57)*.065);
+   ctx.globalAlpha=.43+Math.sin(t*.67)*.085;ctx.drawImage(layer.image,x-size*.5,y-size*.34,size,size*.67);
+  }
+  ctx.restore();
   ctx.save();ctx.globalCompositeOperation='screen';
   for(const flash of cloudFlashes){const k=flash.life/flash.max,r=flash.r*(1+(1-k)*.18);ctx.globalAlpha=(reduced?.035:.16)*k*k*flash.power;ctx.drawImage(stormGlow,flash.x-r,flash.y-r,r*2,r*2);}
   ctx.restore();
@@ -551,37 +572,60 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   if(now-lastUi>100){lastUi=now;sync();}
  }
  reset();raf=requestAnimationFrame(frame);
- return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;for(const layer of cloudLayers)layer.image.width=layer.image.height=1;cloudLayers.length=0;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
+ return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;for(const layer of [...cloudLayers,...smokeLayers])layer.image.width=layer.image.height=1;cloudLayers.length=smokeLayers.length=0;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
 }
 
-// One short electrical crack and a delayed, low rolling rumble per visible
-// strike. Cached noise buffers, gesture unlock, a limiter and a six-voice cap.
+// Gesture-unlocked rainfall under electrical cracks and full-bodied thunder.
+// Cached buffers, a limiter/output ceiling and six sources including the rain.
 function createStormAudio(options){
- let ctx=null,bus=null,noise=null,rumble=null,armed=false,dead=false,lastCrack=-10,lastThunder=-10,pending=null;
- const voices=new Set(),stats={cracks:0,thunder:0,denied:0};
+ let ctx=null,bus=null,noise=null,rumble=null,rainBuffer=null,rainVoice=null,armed=false,dead=false,lastCrack=-10,lastThunder=-10,pending=null;
+ const voices=new Set(),stats={cracks:0,thunder:0,rainStarts:0,denied:0};
  const allowed=()=>!dead&&!document.hidden&&options.isActive();
- function finish(v){voices.delete(v);for(const n of v.nodes)try{n.disconnect();}catch(_){} }
- function stop(v){if(v.stopping)return;v.stopping=true;try{const now=ctx.currentTime;v.gain.gain.cancelScheduledValues(now);v.gain.gain.setTargetAtTime(.0001,now,.012);v.source.stop(now+.05);}catch(_){finish(v);} }
+ function finish(v){if(v.finished)return;v.finished=true;voices.delete(v);if(rainVoice===v)rainVoice=null;for(const n of v.nodes)try{n.disconnect();}catch(_){} }
+ function stop(v,immediate=false){
+  if(v.finished||v.stopping&&!immediate)return;v.stopping=true;if(rainVoice===v)rainVoice=null;
+  try{const now=ctx.currentTime;v.gain.gain.cancelScheduledValues(now);if(immediate){v.gain.gain.setValueAtTime(.0001,now);v.source.stop(now);finish(v);}else{v.gain.gain.setTargetAtTime(.0001,now,v.role==='rain'?.045:.012);v.source.stop(now+(v.role==='rain'?.24:.05));}}catch(_){finish(v);}
+ }
+ function makeRoom(){
+  if(voices.size<6)return true;
+  const old=[...voices].find(v=>v.stopping)||[...voices].find(v=>v.role!=='rain');if(old)stop(old,true);
+  return voices.size<6;
+ }
  function ensure(){
   if(bus)return true;if(!ctx||ctx.state!=='running')return false;
   try{
-   const input=ctx.createGain(),limit=ctx.createDynamicsCompressor(),output=ctx.createGain();input.gain.value=.82;output.gain.value=.87;
-   limit.threshold.value=-12;limit.knee.value=15;limit.ratio.value=5;limit.attack.value=.003;limit.release.value=.22;input.connect(limit);limit.connect(output);output.connect(ctx.destination);bus={input,limit,output};
-   noise=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*.4),ctx.sampleRate);rumble=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*3.4),ctx.sampleRate);
-   const rand=seeded(137128),crackData=noise.getChannelData(0),thunderData=rumble.getChannelData(0);let brown=0;
+   const input=ctx.createGain(),limit=ctx.createDynamicsCompressor(),ceiling=ctx.createWaveShaper(),output=ctx.createGain();input.gain.value=.82;output.gain.value=.84;
+   limit.threshold.value=-13;limit.knee.value=15;limit.ratio.value=6;limit.attack.value=.003;limit.release.value=.24;ceiling.curve=Float32Array.from({length:1024},(_,i)=>Math.tanh((i/1023*2-1)*1.3)/Math.tanh(1.3));ceiling.oversample='2x';input.connect(limit);limit.connect(ceiling);ceiling.connect(output);output.connect(ctx.destination);bus={input,limit,ceiling,output};
+   noise=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*.4),ctx.sampleRate);rumble=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*3.8),ctx.sampleRate);rainBuffer=ctx.createBuffer(2,Math.ceil(ctx.sampleRate*4),ctx.sampleRate);
+   const rand=seeded(137128),crackData=noise.getChannelData(0),thunderData=rumble.getChannelData(0);let brown=0,body=0;
    for(let i=0;i<crackData.length;i++){const t=i/ctx.sampleRate;crackData[i]=(rand()*2-1)*(.4+.6*Math.pow(Math.sin(t*173),4));}
-   for(let i=0;i<thunderData.length;i++){brown=(brown+(rand()*2-1)*.025)/1.025;const t=i/ctx.sampleRate;thunderData[i]=Math.max(-1,Math.min(1,brown*4.2))*(.6+.4*Math.sin(t*8.3)*Math.sin(t*3.7));}
+   for(let i=0;i<thunderData.length;i++){const white=rand()*2-1,t=i/ctx.sampleRate;brown=(brown+white*.04)/1.04;body=(body+white*.008)/1.008;thunderData[i]=Math.tanh((brown*3+body*6)*(.75+.25*Math.sin(t*7.1)*Math.sin(t*3.3)));}
+   for(let channel=0;channel<2;channel++){
+    const data=rainBuffer.getChannelData(channel);let pink=0,drops=0;
+    for(let i=0;i<data.length;i++){const white=rand()*2-1;pink=pink*.985+white*.045;drops=drops*.93+(rand()<.0015?rand()*.8:0);data[i]=(white*.22+pink*.9+drops*(rand()*2-1)*.5)*(.87+.13*Math.sin(i/data.length*Math.PI*4+channel*1.7));}
+    // Match the slow wash at the loop join; the remaining fine noise is the
+    // same continuous high-frequency texture heard everywhere in the rain.
+    const jump=data[data.length-1]-data[0];for(let i=0;i<data.length;i++)data[i]-=jump*i/(data.length-1);
+   }
    return true;
   }catch(_){stats.denied++;return false;}
  }
  function voice(buffer,start,duration,peak,cutoff,highpass,rate,pan){
-  if(!ensure())return;
-  const live=[...voices].filter(v=>!v.stopping);if(live.length>=6){const old=live[0];stop(old);}
+  if(!ensure()||!makeRoom())return;
   try{
    const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain(),panner=ctx.createStereoPanner?.();source.buffer=buffer;source.playbackRate.value=rate;filter.type=highpass?'highpass':'lowpass';filter.frequency.value=cutoff;filter.Q.value=.5;
    gain.gain.setValueAtTime(.0001,start);gain.gain.linearRampToValueAtTime(peak,start+(highpass?.003:.055));gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
    source.connect(filter);filter.connect(gain);if(panner){panner.pan.value=pan;gain.connect(panner);panner.connect(bus.input);}else gain.connect(bus.input);
-   const v={source,gain,nodes:[source,filter,gain,...(panner?[panner]:[])],stopping:false};voices.add(v);source.onended=()=>finish(v);source.start(start);source.stop(start+duration+.02);
+   const v={source,gain,nodes:[source,filter,gain,...(panner?[panner]:[])],role:'strike',stopping:false};voices.add(v);source.onended=()=>finish(v);source.start(start);source.stop(start+duration+.02);
+  }catch(_){stats.denied++;}
+ }
+ function startRain(){
+  if(!allowed()||!armed||rainVoice||!ensure()||!makeRoom())return;
+  try{
+   const source=ctx.createBufferSource(),high=ctx.createBiquadFilter(),low=ctx.createBiquadFilter(),gain=ctx.createGain(),now=ctx.currentTime;
+   source.buffer=rainBuffer;source.loop=true;high.type='highpass';high.frequency.value=280;high.Q.value=.5;low.type='lowpass';low.frequency.value=6500;low.Q.value=.5;gain.gain.setValueAtTime(.0001,now);gain.gain.linearRampToValueAtTime(.17,now+.65);
+   source.connect(high);high.connect(low);low.connect(gain);gain.connect(bus.input);
+   const v={source,gain,nodes:[source,high,low,gain],role:'rain',stopping:false};rainVoice=v;voices.add(v);source.onended=()=>finish(v);source.start(now);stats.rainStarts++;
   }catch(_){stats.denied++;}
  }
  function strike(power=1,x=.5,kind='fork'){
@@ -589,15 +633,20 @@ function createStormAudio(options){
   if(!ctx||ctx.state!=='running'){pending={power,x,kind,born:performance.now()};return;}
   if(!ensure())return;const now=ctx.currentTime,force=Math.max(.35,Math.min(1.4,power)),pan=Math.max(-.75,Math.min(.75,(x-.5)*1.3));
   if(now-lastCrack>.30){lastCrack=now;voice(noise,now,.14+force*.075,.25+force*.09,kind==='crawler'?900:1450,true,.85+force*.17,pan);voice(noise,now+.025,.27,.075*force,950,false,.68,pan*.65);stats.cracks++;}
-  if(now-lastThunder>1.05){lastThunder=now;voice(rumble,now+.10,kind==='crawler'?1.7:2.5,.25+force*.085,kind==='crawler'?280:205,false,.82+force*.12,pan*.35);stats.thunder++;}
+  if(now-lastThunder>1.05){lastThunder=now;voice(rumble,now+.08,3.05,.43+force*.13,460,false,.82+force*.10,pan*.35);voice(rumble,now+.17,2.7,.15+force*.06,125,false,.65,pan*-.2);stats.thunder++;}
  }
  function down(){
   if(!allowed())return;armed=true;
-  try{options.sharedAudio.unlock();ctx=options.sharedAudio.ctx;if(!ctx)return;const resume=ctx.resume();if(ctx.state==='running')ensure();resume?.then(()=>{if(allowed()&&armed&&pending){const request=pending;pending=null;if(performance.now()-request.born<500)strike(request.power,request.x,request.kind);}}).catch(()=>{stats.denied++;});}catch(_){stats.denied++;}
+  try{
+   options.sharedAudio.unlock();ctx=options.sharedAudio.ctx;if(!ctx)return;
+   const ready=()=>{if(!allowed()||!armed||!ensure())return;startRain();if(pending){const request=pending;pending=null;if(performance.now()-request.born<500)strike(request.power,request.x,request.kind);}};
+   const resume=ctx.resume();if(ctx.state==='running')ready();resume?.then(ready).catch(()=>{stats.denied++;});
+  }catch(_){stats.denied++;}
  }
  function cancel(){armed=false;pending=null;for(const v of voices)stop(v);}
- function dispose(){cancel();dead=true;for(const n of bus?Object.values(bus):[])try{n.disconnect();}catch(_){}bus=null;noise=rumble=null;}
- return{down,move(){},up(){},strike,tick(){if(!allowed())cancel();},cancel,dispose,get stats(){return{...stats,voices:[...voices].filter(v=>!v.stopping).length};}};
+ const visibility=()=>{if(document.hidden)cancel();};document.addEventListener?.('visibilitychange',visibility);
+ function dispose(){cancel();dead=true;document.removeEventListener?.('visibilitychange',visibility);for(const v of [...voices])stop(v,true);for(const n of bus?Object.values(bus):[])try{n.disconnect();}catch(_){}bus=null;noise=rumble=rainBuffer=null;}
+ return{down,move(){},up(){},strike,tick(){if(!allowed())cancel();},cancel,dispose,get stats(){return{...stats,rain:!!rainVoice&&!rainVoice.stopping,voices:voices.size};}};
 }
 
 const DEFAULTS={GUIDE:'Drag to summon lightning',GUIDE_TOP:28,REPLAY:'Again',WIN:'',INTENSITY:1,STORM_SKY:'./assets/storm-sky-v1.webp'};

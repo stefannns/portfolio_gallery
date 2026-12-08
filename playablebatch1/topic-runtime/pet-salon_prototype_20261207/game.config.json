@@ -57,8 +57,8 @@
     },
     {
       "id": "ROOM",
-      "label": "Frontal mint-wallpaper pet-store display",
-      "path": "./assets/pet-store-wallpaper-v1.webp",
+      "label": "Pet-store grooming counter and mint wallpaper",
+      "path": "./assets/pet-store-counter-v1.webp",
       "replaceable": true
     }
   ]

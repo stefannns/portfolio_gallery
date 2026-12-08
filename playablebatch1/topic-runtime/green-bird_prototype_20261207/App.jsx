@@ -19,6 +19,7 @@ function TreatPhoto({kind,src}){const[loaded,setLoaded]=useState('');return <spa
 const SALON_STYLE=`.salon-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:7px;padding:7px;border:1px solid #fffdf5;border-radius:23px;background:#fffdf7f2;box-shadow:0 6px 24px #705c431a}.salon-tools button{flex:1;min-width:0;min-height:58px;padding:6px 3px;border:1px solid transparent;border-radius:17px;background:transparent;color:#7b7a69;font:700 13px Poppins;cursor:pointer}.salon-tools button[aria-pressed=true]{background:#e4eadb;border-color:#bbc9af;color:#53684b}.salon-tools button:disabled{opacity:.4;cursor:default}.salon-tools svg{display:block;width:25px;height:24px;margin:0 auto 4px}.prototype[data-kind=pet-salon] .guide{color:#565b4b;text-shadow:0 1px 8px #fffc}.prototype[data-kind=pet-salon] .outcome{inset:auto 30px 50px;padding:0;background:transparent;backdrop-filter:none;display:block}.prototype[data-kind=pet-salon] .outcome section{max-width:none;padding:12px 16px;border-radius:23px;background:#fffdf7f5;box-shadow:0 6px 24px #705c431a}.prototype[data-kind=pet-salon] .outcome-label{font-size:18px;margin:0 0 8px}.prototype[data-kind=pet-salon] .outcome button{font-size:16px;padding:10px 24px;background:#738866}`;
 function SalonGlyph({kind}){return <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{kind===0?<><rect x="4" y="3" width="20" height="13" rx="5"/><path d="M8 7v5m4-5v5m4-5v5m4-5v5M12 16v8a2 2 0 0 0 4 0v-8"/></>:kind===1?<><path d="M7 24V8a5 5 0 0 1 10 0v1m-5 3h10l-2-3h-6zM13 16v2m4-2v3m4-3v2M13 22v1m4-1v2m4-2v1"/></>:kind===2?<><path d="M4 7h19v17H4zM4 11h19M8 7V4h18v17h-3"/><path d="M8 15h11M8 19h8"/></>:<><path d="M4 8h13a6 6 0 0 1 0 12H4zM4 8v12m13-12v12M12 20l2 6h5l-2-6M22 10h3m-3 4h4m-4 4h3"/><path d="M8 12v4m3-4v4"/></>}</svg>;}
 function Arrow(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 13l7-7 7 7M12 6v14"/></svg>;}
+const THEMED_BACKGROUND_STYLE=`.prototype[data-kind=puppy-snack] .guide,.prototype[data-kind=pet-salon] .guide{color:#fffdf5;text-shadow:0 1px 3px #273b2e,0 0 9px #273b2eb3}`;
 function PrototypeApp(){
  const canvas=useRef(null),engine=useRef(null),active=useRef(window.parent===window),pointer=useRef(null);
  const [cfg,setCfg]=useState(DEFAULTS),[preview,setPreview]=useState(window.parent!==window),[ui,setUi]=useState({phase:'ready',score:0,pose:0}),[error,setError]=useState('');
@@ -28,7 +29,7 @@ function PrototypeApp(){
  const point=e=>{const r=canvas.current.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height,id:e.pointerId};};
  const down=e=>{if(!active.current||e.button>0||(!MULTITOUCH&&pointer.current!==null))return;pointer.current=e.pointerId;try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}audio.unlock();engine.current?.down(point(e));};const move=e=>{if(active.current)engine.current?.move(point(e));};const up=e=>{engine.current?.up(point(e));if(pointer.current===e.pointerId)pointer.current=null;};
  const over=['over','win'].includes(ui.phase);const holdDown=e=>{e.preventDefault();audio.unlock();try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}engine.current?.down(point(e));};const holdUp=e=>engine.current?.up(point(e));
- return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
+ return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}{THEMED_BACKGROUND_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
  {(error||ui.problem)&&<p className="error">{error||ui.problem}</p>}
  {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats and toys">{['Kibble','Biscuits','Tennis ball'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
  {!preview&&!over&&KIND==='cat-stack'&&<button className="toy-reset" type="button" aria-label="Reset stack" onClick={()=>engine.current?.reset()}><ResetGlyph/></button>}
@@ -239,37 +240,39 @@ function heart2(c,x,y,size,color){c.save();c.translate(x,y);c.scale(size/20,size
 function loadToyImage(src,canvas,key){const im=new Image();im.onload=()=>{canvas.dataset[key]='true';};im.onerror=()=>{canvas.dataset[key]='error';};im.src=src;return im;}
 
 const DEFAULTS={GUIDE:'Guide the emerald bird',GUIDE_TOP:27,REPLAY:'Again',WIN:'',POWER:1};
-const DARK=true,MULTITOUCH=false,HUD='none',DESCRIPTION='A luminous emerald bird seen from directly above follows your finger with two layered feather wings, a visible spine and tail fan, shedding green sparks and flowing ribbons across pure black';
+const DARK=true,MULTITOUCH=false,HUD='none',DESCRIPTION='A luminous emerald bird seen directly from above follows your finger, with white-hot emerald energy wings, flowing spectral plumes and fine magical glints, shedding green sparks and fading ribbons across pure black';
 function createEngine(canvas,cfg,active,setUi){
  const surface=effectSurface(canvas),c=surface.ctx,random=seeded(14707);
  const sound=createMagicAudio('constellation',{isActive:()=>active.current,sharedAudio:audio});
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches,power=clamp(Number(cfg.POWER)||1,.6,1.4);
- const glows=['#8df24b','#caff87','#28bd66'].map(color=>glowSprite(color,64));
+ const glows=['#36ffb4','#dbffe2','#02b880'].map(color=>glowSprite(color,64));
  const history=Array.from({length:96},()=>({x:0,y:0,born:0}));
  const points=Array.from({length:96},()=>({x:0,y:0,nx:0,ny:1,u:0,taper:0}));
  const wisps=Array.from({length:3},()=>Array.from({length:96},()=>({x:0,y:0,nx:0,ny:1,width:0,opacity:0,ribbonWidth:0,ribbonOpacity:0})));
  const fireflies=Array.from({length:192},()=>({x:0,y:0,px:0,py:0,vx:0,vy:0,life:0,max:1,size:1,seed:0,color:0,edge:false}));
- const primaryTips=[[-13,1.04],[-20,1.10],[-28,1.04],[-35,.94],[-40,.81],[-42,.66],[-40,.51],[-34,.38]];
- const featherColors=['#a3db79','#95d273','#87c970','#78bf6a','#6bb568','#60ab66','#56a062','#4d965d'];
+ const primaryTips=[[-12,1.12],[-23,1.20],[-35,1.16],[-46,1.05],[-54,.90],[-57,.72],[-53,.54],[-43,.37]];
+ // Spectral flame plumes keep their soft bloom and clean cutouts in small
+ // cached textures. Flight animates their gesture, rather than noisy detail.
+ const featherAtlas=Array.from({length:8},(_,i)=>makeFeatherTexture(i)),mantle=makeMantleTexture();
  const bird={x:0,y:0,vx:0,vy:0,angle:0,wing:0},target={x:0,y:0},releaseGoal={x:0,y:0};
  let phase='ready',pointer=null,raf,last=0,clock=0,head=0,trailCount=0,sampleAge=0,flyCursor=0,emitAge=0,release=0,gestures=0,lastUi=0,ribbonSegments=0,dead=false;
  const scale=()=>clamp(surface.w/390,.72,1.2);
  function idle(time){target.x=surface.w*(.5+Math.sin(time*.48)*.24+Math.sin(time*.91)*.03);target.y=surface.h*(.58+Math.sin(time*.63+.7)*.11);}
  function at(index){return history[(head-index+history.length)%history.length];}
  function pushTrail(x,y,born){head=(head+1)%history.length;const p=history[head];p.x=x;p.y=y;p.born=born;trailCount=Math.min(history.length,trailCount+1);}
- function sync(){Object.assign(canvas.dataset,{ready:'true',phase,pointers:pointer===null?'0':'1',birdx:bird.x.toFixed(1),birdy:bird.y.toFixed(1),wingphase:(bird.wing%(Math.PI*2)).toFixed(3),trailcount:String(trailCount),ribbonSegments:String(ribbonSegments),trailLifetime:'2.15',trailStyle:'particles-and-fading-ribbons',fireflies:String(fireflies.reduce((n,p)=>n+(p.life>0?1:0),0)),gestures:String(gestures),effect:'emerald-flight',background:'black',letters:'0',view:'top',wingFeathers:'28',tailFeathers:'7',particlePool:String(fireflies.length)});}
+ function sync(){Object.assign(canvas.dataset,{ready:'true',phase,pointers:pointer===null?'0':'1',birdx:bird.x.toFixed(1),birdy:bird.y.toFixed(1),wingphase:(bird.wing%(Math.PI*2)).toFixed(3),trailcount:String(trailCount),ribbonSegments:String(ribbonSegments),trailLifetime:'2.15',trailStyle:'particles-and-fading-ribbons',fireflies:String(fireflies.reduce((n,p)=>n+(p.life>0?1:0),0)),gestures:String(gestures),effect:'emerald-flight',background:'black',letters:'0',view:'top',wingFeathers:'30',tailFeathers:'7',plumage:'white-hot-spectral-energy-plumes',particlePool:String(fireflies.length)});}
  function spark(x,y,amount=1,edge=false){for(let i=0;i<amount;i++){const index=flyCursor++,p=fireflies[index%fireflies.length],a=random()*Math.PI*2,v=6+random()*25;p.x=p.px=x;p.y=p.py=y;p.vx=Math.cos(a)*v-bird.vx*.065-Math.cos(bird.angle)*9;p.vy=Math.sin(a)*v-bird.vy*.065-Math.sin(bird.angle)*9;p.life=p.max=.65+random()*.95;p.size=.35+random()*.9;p.seed=random()*Math.PI*2;p.color=index%7===0?1:index%3===0?2:0;p.edge=edge;}}
- function featherSpark(side){const beat=.5+.5*Math.sin(bird.wing),span=32+beat*24,sweep=(1-beat)*12,index=Math.floor(random()*primaryTips.length),tip=primaryTips[index],x=tip[0]-sweep*(.22+index*.065),y=side*span*tip[1],unit=scale(),ca=Math.cos(bird.angle),sa=Math.sin(bird.angle);spark(bird.x+(x*ca-y*sa)*unit,bird.y+(x*sa+y*ca)*unit,1,true);}
+ function featherSpark(side){const beat=wingBeat(side),span=44+beat*28,sweep=(1-beat)*11,index=Math.floor(random()*primaryTips.length),tip=primaryTips[index],x=tip[0]-sweep*(.22+index*.055),y=side*span*tip[1],unit=scale(),ca=Math.cos(bird.angle),sa=Math.sin(bird.angle);spark(bird.x+(x*ca-y*sa)*unit,bird.y+(x*sa+y*ca)*unit,1,true);}
  function reset(){
   sound.cancel();clock=0;phase='ready';pointer=null;release=0;gestures=0;emitAge=sampleAge=0;trailCount=0;head=0;idle(0);bird.x=target.x;bird.y=target.y;bird.vx=bird.vy=0;bird.angle=.35;bird.wing=.9;
-  const unit=scale(),tx=bird.x-Math.cos(bird.angle)*24*unit,ty=bird.y-Math.sin(bird.angle)*24*unit;
+  const unit=scale(),tx=bird.x-Math.cos(bird.angle)*46*unit,ty=bird.y-Math.sin(bird.angle)*46*unit;
   for(let i=history.length-1;i>=0;i--)pushTrail(tx-i*2.45*unit,ty+Math.sin(i*.075)*15*unit,-i*.022);
   for(const p of fireflies)p.life=0;setUi({phase,score:0});sync();
  }
  function inputPoint(p){const unit=scale();target.x=clamp(p.x*surface.w,38*unit,surface.w-38*unit);target.y=clamp(p.y*surface.h,65*unit,surface.h-45*unit);}
  function down(p){if(!active.current||pointer!==null)return;pointer=p.id;phase='running';release=0;inputPoint(p);sound.down(p);setUi({phase,score:0});sync();}
  function move(p){if(pointer!==p.id)return;inputPoint(p);sound.move(p);}
- function up(p){if(pointer!==p.id)return;pointer=null;release=1.15;gestures++;const speed=Math.hypot(bird.vx,bird.vy),ux=speed>1?bird.vx/speed:Math.cos(bird.angle),uy=speed>1?bird.vy/speed:Math.sin(bird.angle),unit=scale();releaseGoal.x=clamp(bird.x+ux*94*unit,45*unit,surface.w-45*unit);releaseGoal.y=clamp(bird.y+uy*70*unit,70*unit,surface.h-55*unit);spark(bird.x-Math.cos(bird.angle)*25*unit,bird.y-Math.sin(bird.angle)*25*unit,14);sound.up(p,.65);sync();}
+ function up(p){if(pointer!==p.id)return;pointer=null;release=1.15;gestures++;const speed=Math.hypot(bird.vx,bird.vy),ux=speed>1?bird.vx/speed:Math.cos(bird.angle),uy=speed>1?bird.vy/speed:Math.sin(bird.angle),unit=scale();releaseGoal.x=clamp(bird.x+ux*94*unit,45*unit,surface.w-45*unit);releaseGoal.y=clamp(bird.y+uy*70*unit,70*unit,surface.h-55*unit);spark(bird.x-Math.cos(bird.angle)*46*unit,bird.y-Math.sin(bird.angle)*46*unit,14);sound.up(p,.65);sync();}
  function cancel(){pointer=null;release=0;sound.cancel();sync();}
  function update(dt){
   clock+=dt*(reduced?.55:1);release=Math.max(0,release-dt);
@@ -278,7 +281,7 @@ function createEngine(canvas,cfg,active,setUi){
   bird.vx=clamp(bird.vx+((target.x-bird.x)*k-bird.vx*damping)*dt,-1050,1050);bird.vy=clamp(bird.vy+((target.y-bird.y)*k-bird.vy*damping)*dt,-1050,1050);bird.x+=bird.vx*dt;bird.y+=bird.vy*dt;
   const speed=Math.hypot(bird.vx,bird.vy);if(speed>5){const goal=Math.atan2(bird.vy,bird.vx);bird.angle+=Math.atan2(Math.sin(goal-bird.angle),Math.cos(goal-bird.angle))*(1-Math.exp(-dt*10));}
   bird.wing+=dt*(reduced?5.5:held?16.5:release>0?18:10.3);
-  const unit=scale(),tx=bird.x-Math.cos(bird.angle)*23*unit,ty=bird.y-Math.sin(bird.angle)*23*unit;sampleAge+=dt;
+  const unit=scale(),tx=bird.x-Math.cos(bird.angle)*46*unit,ty=bird.y-Math.sin(bird.angle)*46*unit;sampleAge+=dt;
   const travel=Math.hypot(tx-at(0).x,ty-at(0).y);
   if(travel>1.7*unit||(sampleAge>.032&&travel>.45*unit)){pushTrail(tx,ty,clock);sampleAge=0;}
   while(trailCount>3&&clock-at(trailCount-1).born>2.15)trailCount--;
@@ -317,7 +320,7 @@ function createEngine(canvas,cfg,active,setUi){
   // Shared edges avoid accumulating bright seams. Two softly lit bands
   // weave independently, taper to wisps, and disappear within 2.15 seconds.
   for(let j=0;j<2;j++){
-   const strand=wisps[j];c.fillStyle=j?'#b6ef78':'#42d795';
+   const strand=wisps[j];c.fillStyle=j?'#b9ffd0':'#36dca1';
    for(let i=0;i+2<trailCount;i+=2){
     const a=strand[i],m=strand[i+1],b=strand[i+2],opacity=(a.ribbonOpacity+m.ribbonOpacity+b.ribbonOpacity)/3;
     if(opacity<.012||a.ribbonWidth+b.ribbonWidth<.3*unit)continue;
@@ -347,45 +350,102 @@ function createEngine(canvas,cfg,active,setUi){
   }
   c.restore();
  }
- function feather(bx,by,tx,ty,width,color,vein=true){
-  const dx=tx-bx,dy=ty-by,length=Math.hypot(dx,dy)||1,nx=-dy/length,ny=dx/length;
-  c.fillStyle=color;c.globalAlpha=.94;c.beginPath();c.moveTo(bx+nx*width*.55,by+ny*width*.55);c.quadraticCurveTo(bx+dx*.58+nx*width*.8,by+dy*.58+ny*width*.8,tx,ty);c.quadraticCurveTo(bx+dx*.52-nx*width*.65,by+dy*.52-ny*width*.65,bx-nx*width*.5,by-ny*width*.5);c.quadraticCurveTo(bx-dx*.10,by-dy*.10,bx+nx*width*.55,by+ny*width*.55);c.closePath();c.fill();
-  if(vein){c.globalAlpha=.32;c.strokeStyle='#d4ed9a';c.lineWidth=.46;c.beginPath();c.moveTo(bx,by);c.quadraticCurveTo(bx+dx*.47+nx*.7,by+dy*.47+ny*.7,bx+dx*.88,by+dy*.88);c.stroke();
-   c.globalAlpha=.20;c.lineWidth=.35;for(let j=0;j<2;j++){const f=.43+j*.19,x=bx+dx*f,y=by+dy*f;c.beginPath();c.moveTo(x-nx*width*.45,y-ny*width*.45);c.lineTo(x+dx*.10,y+dy*.10);c.lineTo(x+nx*width*.42,y+ny*width*.42);c.stroke();}}
+ function makeFeatherTexture(shade){
+  const image=document.createElement('canvas');image.width=240;image.height=96;
+  const g=image.getContext('2d');g.scale(3,3);g.translate(8,16);
+  const lift=(shade%3-1)*1.2;
+  // Long concave flame edges and a hollow vane replace the former literal
+  // feather texture. A narrow white stream carries the energy to its tip.
+  g.beginPath();g.moveTo(0,0);g.bezierCurveTo(14,-1,20,-8.2,35,-7);g.bezierCurveTo(47,-6,49,-2+lift,65,-3.2+lift);g.bezierCurveTo(54,1+lift,48,6.5,33,7.4);g.bezierCurveTo(18,7.5,9,2.8,0,0);g.closePath();
+  const flame=g.createLinearGradient(0,0,66,0);flame.addColorStop(0,'#f2ffe9');flame.addColorStop(.17,'#d8ffe4');flame.addColorStop(.42,shade%2?'#6fffc4':'#8bffca');flame.addColorStop(.78,'#20e9aa');flame.addColorStop(1,'#7dffcf');g.fillStyle=flame;g.shadowColor='#0effa5';g.shadowBlur=10;g.fill();g.shadowBlur=0;
+  g.globalCompositeOperation='destination-out';g.fillStyle='#000';g.beginPath();g.moveTo(15,1.3);g.bezierCurveTo(27,1.6,36,1.1,49,-1);g.bezierCurveTo(37,4.4,26,5.2,15,1.3);g.closePath();g.fill();g.globalCompositeOperation='source-over';
+  g.lineCap='round';g.strokeStyle='rgba(241,255,236,.95)';g.lineWidth=.9;g.beginPath();g.moveTo(1,-.1);g.bezierCurveTo(20,-3,39,-5.4,62,-3.0+lift);g.stroke();
+  g.strokeStyle='rgba(188,255,213,.64)';g.lineWidth=.4;g.beginPath();g.moveTo(7,.6);g.bezierCurveTo(24,7,40,4.9,54,.9+lift);g.stroke();
+  return image;
+ }
+ function featherOn(g,bx,by,tx,ty,width,shade=0,opacity=1){
+  const dx=tx-bx,dy=ty-by,length=Math.hypot(dx,dy);if(length<.01)return;
+  g.save();g.translate(bx,by);g.rotate(Math.atan2(dy,dx));g.scale(length/64,width/8);g.globalAlpha=opacity;g.drawImage(featherAtlas[shade%8],-8,-16,80,32);g.restore();
+ }
+ function makeMantleTexture(){
+  const image=document.createElement('canvas');image.width=240;image.height=108;
+  const g=image.getContext('2d');g.scale(3,3);g.translate(32,18);
+  g.beginPath();g.moveTo(-29,0);g.bezierCurveTo(-16,-5.4,1,-10.1,13,-5.2);g.quadraticCurveTo(21,0,13,5.2);g.bezierCurveTo(1,10.1,-16,5.4,-29,0);g.closePath();
+  const body=g.createLinearGradient(0,-9,0,9);body.addColorStop(0,'#0ce9a1');body.addColorStop(.22,'#7affc1');body.addColorStop(.43,'#f1ffec');body.addColorStop(.58,'#faffed');body.addColorStop(.78,'#a7ffd0');body.addColorStop(1,'#1ddda4');g.fillStyle=body;g.shadowColor='#2bffac';g.shadowBlur=11;g.fill();g.shadowBlur=0;
+  // Two clean, dark channels separate the flowing mantle from the hot spine.
+  g.globalCompositeOperation='destination-out';g.fillStyle='#000';for(const side of [-1,1]){g.beginPath();g.moveTo(-23,side*1.2);g.bezierCurveTo(-9,side*4.1,-1,side*5.9,9,side*4.2);g.bezierCurveTo(-1,side*7.4,-14,side*4.8,-23,side*1.2);g.closePath();g.fill();}g.globalCompositeOperation='source-over';
+  g.strokeStyle='rgba(249,255,236,.95)';g.lineWidth=1.3;g.lineCap='round';g.beginPath();g.moveTo(-25,0);g.bezierCurveTo(-10,-.5,2,-.9,14,0);g.stroke();
+  // A distinct dorsal crown, paired dark eyes and a tapered beak keep the
+  // glowing silhouette readable as an overhead bird at phone scale.
+  const head=g.createRadialGradient(19,-1,.5,19,0,8);head.addColorStop(0,'#fbfff1');head.addColorStop(.45,'#e3ffe3');head.addColorStop(.78,'#81ffbd');head.addColorStop(1,'#20dda6');g.fillStyle=head;g.shadowColor='#32ffb1';g.shadowBlur=8;g.beginPath();g.ellipse(19,0,7.8,5.6,0,0,Math.PI*2);g.fill();g.shadowBlur=0;
+  for(const side of [-1,1]){
+   g.strokeStyle='#15bb8f';g.lineWidth=.65;g.beginPath();g.moveTo(13,side*3.6);g.bezierCurveTo(16,side*4.2,20,side*4.8,24,side*2.6);g.stroke();
+   g.fillStyle='#064a43';g.beginPath();g.ellipse(23.1,side*3.4,1.32,.72,side*.16,0,Math.PI*2);g.fill();g.fillStyle='#f0ffdf';g.beginPath();g.ellipse(23.55,side*3.23,.3,.21,0,0,Math.PI*2);g.fill();
+  }
+  g.fillStyle='#c9ffe0';g.beginPath();g.moveTo(25.7,-1.9);g.quadraticCurveTo(32.3,-1.1,37,0);g.quadraticCurveTo(32.3,1.1,25.7,1.9);g.closePath();g.fill();g.strokeStyle='#faffec';g.lineWidth=.65;g.beginPath();g.moveTo(26,-.3);g.lineTo(36,0);g.stroke();g.strokeStyle='#30bd95';g.lineWidth=.35;g.beginPath();g.moveTo(28,.65);g.lineTo(35.5,.1);g.stroke();
+  for(const side of [-1,1])featherOn(g,24,side*.8,10,side*2.5,1.15,0,.85);
+  return image;
+ }
+ function feather(bx,by,tx,ty,width,shade=0,opacity=1){featherOn(c,bx,by,tx,ty,width,shade,opacity);}
+ function wingBeat(side){return .5+.5*Math.sin(bird.wing+side*.075+Math.sin(clock*1.7+side)*.035);}
+ function jewel(x,y,r,light){
+  if(light<.06)return;c.globalAlpha=light*.32;c.drawImage(glows[1],x-r*3.4,y-r*3.4,r*6.8,r*6.8);c.globalAlpha=light*.9;c.strokeStyle='#efffe9';c.lineWidth=.42;c.beginPath();c.moveTo(x-r,y);c.quadraticCurveTo(x,y-.2,x+r,y);c.moveTo(x,y-r*1.6);c.quadraticCurveTo(x+.15,y,x,y+r*1.6);c.stroke();c.fillStyle='#faffec';c.beginPath();c.arc(x,y,.45,0,Math.PI*2);c.fill();
+ }
+ function energyThread(x,y,a,b,d,e,tx,ty,width,light=1){
+  c.lineCap='round';
+  for(let j=0;j<3;j++){
+   c.globalAlpha=light*[.13,.55,.90][j];c.lineWidth=width*[4.3,1.7,.52][j];c.strokeStyle=['#17eba0','#71ffbc','#f4ffed'][j];c.beginPath();c.moveTo(x,y);c.bezierCurveTo(a,b,d,e,tx,ty);c.stroke();
+  }
  }
  function wing(side,beat){
-  const span=32+beat*24,sweep=(1-beat)*12;c.globalAlpha=.9;c.fillStyle='#3c8954';
-  c.beginPath();c.moveTo(5,side*4);c.quadraticCurveTo(0,side*span*.47,-16-sweep*.25,side*span*.91);c.lineTo(-29-sweep*.4,side*span*.92);c.quadraticCurveTo(-36-sweep*.3,side*span*.45,-13,side*8);c.closePath();c.fill();
-  // Long primaries overlap from the wrist outwards; rounded bases remain
-  // connected to the wing, with separate pointed tips and fine central shafts.
-  for(let i=primaryTips.length-1;i>=0;i--){const tip=primaryTips[i],bx=-6-i*1.1,by=side*span*(.55-i*.04),tx=tip[0]-sweep*(.22+i*.065),ty=side*span*tip[1];feather(bx,by,tx,ty,4.3-i*.20,featherColors[i]);}
-  // A second row of shorter coverts makes the dorsal shoulder read as layered
-  // plumage instead of a single flat wing polygon.
-  for(let i=5;i>=0;i--)feather(1-i*2.5,side*(5+i*span*.055),-16-i*3.3-sweep*.2,side*(8+i*span*.075),3.4,['#82be72','#78b66c','#6eae68'][i%3]);
-  c.globalAlpha=.52;c.strokeStyle='#d6f2a0';c.lineWidth=.7;c.beginPath();c.moveTo(5,side*5);c.quadraticCurveTo(-1,side*span*.48,-13-sweep*.25,side*span*.95);c.stroke();
-  c.globalAlpha=.25;c.strokeStyle='#90d978';c.lineWidth=.45;for(let i=1;i<=3;i++){const tip=primaryTips[i],x=tip[0]-sweep*(.22+i*.065),y=side*span*tip[1];c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x-7,y+side*(3+i),x-16,y+side*(1+i)+Math.sin(clock*4+i)*2);c.stroke();}
+  // Keep the phoenix silhouette broad through the whole flap, including the
+  // upstroke; the light plumes should read as wings instead of a narrow tuft.
+  const span=44+beat*28,sweep=(1-beat)*11,flutter=Math.sin(bird.wing-.65+side*.1)*(1-beat)*2.0;
+  c.save();c.globalCompositeOperation='lighter';
+  // One hot, articulated leading edge gives the wing its sweeping gesture.
+  // Separated flame plumes fan from it, retaining deep black negative space.
+  energyThread(8,side*4,12,side*span*.38,-4-sweep*.15,side*span*.84,-13-sweep*.22,side*span*1.06,2.3,.82);
+  c.restore();
+  for(let i=primaryTips.length-1;i>=0;i--){
+   const tip=primaryTips[i],lag=Math.sin(bird.wing-i*.11+side*.08)*(.45+i*.13),bx=-1-i*.92,by=side*span*(.72-i*.062),tx=tip[0]-sweep*(.22+i*.055)+flutter+lag,ty=side*(span*tip[1]+Math.sin(bird.wing-i*.12)*i*.17);
+   feather(bx,by,tx,ty,4.6-i*.20,i);
+  }
+  for(let i=4;i>=0;i--)feather(7-i*.68,side*(5+span*i*.11),-21-i*3.2-sweep*.22,side*(9+span*i*.135),3.6-i*.22,i+1,.96);
+  for(let i=1;i>=0;i--)feather(10-i*4.5,side*(5+i*span*.12),-7-i*8-sweep*.15,side*(9+i*span*.22),3.2-i*.2,0,.98);
+  c.save();c.globalCompositeOperation='lighter';
+  energyThread(9,side*4,0,side*span*.44,-13-sweep*.16,side*span*.72,-28-sweep*.3,side*span*.93,1.0,.68);
+  // A fine energy filament trails the outer wrist and breaks into glints.
+  const tip=primaryTips[2],x=tip[0]-sweep*.33+flutter,y=side*span*tip[1];
+  energyThread(x+3,y,x-6,y+side*2.5,x-16,y+side*4,x-24,y+side*(4+Math.sin(clock*3+side)*2),.5,.35);
+  jewel(-10-sweep*.2,side*span*.86,1.2,Math.pow(Math.max(0,Math.sin(clock*2.3+side)),14)*.75);c.restore();
+ }
+ function tailPlume(index,flex){
+  const spread=index*5.4,tx=-78+Math.abs(index)*5.4,ty=spread+Math.sin(clock*2.4+index*.7)*2.2,root=index*.65,width=2.7-Math.abs(index)*.28,b=-34,by=spread*.25+flex*2,d=-57+Math.abs(index)*3,dy=spread*.92-flex*2;
+  c.globalAlpha=.72;c.fillStyle=index%2?'#65ffbd':'#a2ffd2';c.beginPath();c.moveTo(-18,root-width*.3);c.bezierCurveTo(b,by-width,d,dy-width*.55,tx,ty);c.bezierCurveTo(d,dy+width*.55,b,by+width,-18,root+width*.3);c.closePath();c.fill();
+  c.save();c.globalCompositeOperation='lighter';energyThread(-18,root,b,by,d,dy,tx,ty,.8,index===0?.95:.62);c.restore();
  }
  function drawBird(){
-  const unit=scale(),beat=.5+.5*Math.sin(bird.wing);c.save();c.translate(bird.x,bird.y);c.rotate(bird.angle);c.scale(unit,unit);
-  c.globalCompositeOperation='lighter';c.globalAlpha=.28;c.drawImage(glows[0],-58,-52,112,104);c.globalCompositeOperation='source-over';
-  for(let i=-3;i<=3;i++)feather(-16,i*.7,-46+Math.abs(i)*2.5,i*4.1,2.9,['#6cba66','#80c96e','#93d277'][Math.abs(i)%3]);
-  wing(-1,beat);wing(1,beat);
-  const body=c.createLinearGradient(-19,-8,14,8);body.addColorStop(0,'#478b55');body.addColorStop(.5,'#6cab68');body.addColorStop(1,'#a0d680');c.globalAlpha=1;c.fillStyle=body;
-  c.beginPath();c.moveTo(-22,0);c.bezierCurveTo(-16,-8,2,-10,11,-5);c.quadraticCurveTo(17,-3,17,0);c.quadraticCurveTo(17,3,11,5);c.bezierCurveTo(2,10,-16,8,-22,0);c.closePath();c.fill();
-  for(const side of [-1,1])for(let i=2;i>=0;i--)feather(5-i*3,side*3,-7-i*4,side*(8+i*1.5),2.8,['#9acc7b','#87bd71','#77ae67'][i],false);
-  c.globalAlpha=.74;c.strokeStyle='#c6e492';c.lineWidth=.75;c.beginPath();c.moveTo(-19,0);c.quadraticCurveTo(-4,-.5,15,0);c.stroke();
-  c.globalAlpha=1;c.fillStyle='#98ce78';c.beginPath();c.ellipse(19,0,7,5.4,0,0,Math.PI*2);c.fill();c.fillStyle='#c4e68f';c.beginPath();c.moveTo(25,-2.2);c.quadraticCurveTo(30,-1.3,33,0);c.quadraticCurveTo(30,1.3,25,2.2);c.closePath();c.fill();
-  // Both eye marks are equally small and visible from above; the beak, skull,
-  // spine, paired shoulders and symmetric wings always retain a dorsal view.
-  c.fillStyle='#355c3d';for(const side of [-1,1]){c.beginPath();c.ellipse(22,side*3.3,.85,.55,side*.2,0,Math.PI*2);c.fill();}c.globalAlpha=.5;c.strokeStyle='#d3eb9b';c.lineWidth=.55;c.beginPath();c.moveTo(15,-3.5);c.quadraticCurveTo(21,-5,24,-2);c.moveTo(15,3.5);c.quadraticCurveTo(21,5,24,2);c.stroke();c.restore();
+  const unit=scale();c.save();c.translate(bird.x,bird.y);c.rotate(bird.angle);c.scale(unit,unit);
+  c.globalCompositeOperation='lighter';c.globalAlpha=.22;c.drawImage(glows[0],-53,-39,89,78);c.globalCompositeOperation='source-over';
+  const tailFlex=Math.sin(bird.wing*.35)*.7;
+  for(let i=-3;i<=3;i++)tailPlume(i,tailFlex);
+  wing(-1,wingBeat(-1));wing(1,wingBeat(1));
+  c.globalAlpha=1;c.drawImage(mantle,-32,-18,80,36);
+  // Scapular flames connect the paired wing roots to the bright spine while
+  // leaving the crown and beak clear. The form remains a dorsal bird view.
+  for(const side of [-1,1])feather(10,side*3,-12,side*9.7,2.7,1,.94);
+  c.save();c.globalCompositeOperation='lighter';
+  energyThread(-28,0,-12,-.5,0,-.9,15,0,1.25,.82);
+  jewel(4,-.65,1.4,Math.pow(Math.max(0,Math.sin(clock*1.8+.6)),14)*.75);
+  jewel(-48,tailFlex*.5,1.1,Math.pow(Math.max(0,Math.sin(clock*2.1+2)),18)*.55);c.restore();c.restore();
  }
  function draw(){
   c.fillStyle='#000000';c.fillRect(0,0,surface.w,surface.h);ribbons();
-  c.save();c.globalCompositeOperation='lighter';for(const p of fireflies)if(p.life>0){const fade=Math.min(1,p.life/.4)*(1-.20*Math.sin(p.seed+clock*3)),r=4+p.size*3;c.globalAlpha=fade*.23;c.drawImage(glows[p.color],p.x-r,p.y-r,r*2,r*2);c.globalAlpha=fade*.80;c.fillStyle=['#9be763','#e2f59a','#54c57b'][p.color];c.beginPath();c.arc(p.x,p.y,p.size,0,Math.PI*2);c.fill();if(p.edge){c.globalAlpha=fade*.38;c.strokeStyle=c.fillStyle;c.lineWidth=.5;c.beginPath();c.moveTo(p.px,p.py);c.lineTo(p.x,p.y);c.stroke();}}c.restore();drawBird();
+  c.save();c.globalCompositeOperation='lighter';for(const p of fireflies)if(p.life>0){const fade=Math.min(1,p.life/.4)*(1-.20*Math.sin(p.seed+clock*3)),r=4+p.size*3;c.globalAlpha=fade*.23;c.drawImage(glows[p.color],p.x-r,p.y-r,r*2,r*2);c.globalAlpha=fade*.80;c.fillStyle=['#75ffbf','#edfff0','#2cdbab'][p.color];c.beginPath();c.arc(p.x,p.y,p.size,0,Math.PI*2);c.fill();if(p.edge){c.globalAlpha=fade*.38;c.strokeStyle=c.fillStyle;c.lineWidth=.5;c.beginPath();c.moveTo(p.px,p.py);c.lineTo(p.x,p.y);c.stroke();}}c.restore();drawBird();
  }
  function frame(now){if(dead)return;raf=requestAnimationFrame(frame);if(!surface.visible()){last=0;sound.cancel();return;}const dt=Math.min(.034,(now-(last||now-16))/1000);last=now;sound.tick(dt);for(let remaining=dt;remaining>0;remaining-=1/120)update(Math.min(remaining,1/120));draw();if(now-lastUi>80){lastUi=now;sync();}}
  reset();raf=requestAnimationFrame(frame);
- return{down,move,up,cancel,key(code,on){if(code==='Space'){if(on)down({x:.5,y:.55,id:-1});else up({id:-1});}},reset,dispose(){dead=true;cancelAnimationFrame(raf);sound.dispose();surface.dispose();for(const image of glows)image.width=image.height=1;pointer=null;}};
+ return{down,move,up,cancel,key(code,on){if(code==='Space'){if(on)down({x:.5,y:.55,id:-1});else up({id:-1});}},reset,dispose(){dead=true;cancelAnimationFrame(raf);sound.dispose();surface.dispose();for(const image of [...glows,...featherAtlas,mantle])image.width=image.height=1;pointer=null;}};
 }
 
 createRoot(document.getElementById('root')).render(<PrototypeApp/>);
