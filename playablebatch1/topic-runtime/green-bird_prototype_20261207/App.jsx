@@ -14,7 +14,7 @@ function Fish(){return <svg viewBox="0 0 40 25" fill="#b88e50" aria-hidden="true
 const TOY_STYLE=`.sandbox-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:6px;justify-content:center;padding:7px;border:1px solid #fff9;border-radius:22px;background:#fbf8eeef;box-shadow:0 8px 25px #44523920}.sandbox-tools button{flex:1;min-width:0;min-height:53px;padding:5px 3px;border:1px solid transparent;border-radius:16px;background:transparent;color:#73765c;font:700 12px Poppins;cursor:pointer}.sandbox-tools button[aria-pressed=true]{background:#dce7cc;border-color:#a5b690;color:#465d3b}.sandbox-tools svg{display:block;margin:0 auto 4px;width:22px;height:18px}.sandbox-tools button.reset-tool{flex:0 0 48px}.toy-reset{position:absolute;top:30px;right:30px;width:50px;height:50px;border:1px solid #b5a486;border-radius:50%;background:#f5f0e6;color:#75654e;cursor:pointer}.toy-reset svg{width:23px;height:23px}.prototype[data-kind=dog-park] .guide{color:#fffdf4;text-shadow:0 1px 4px #243e29,0 0 16px #243e2988}.prototype[data-kind=dog-park] .sandbox-tools{background:#fffdf5ed;border-color:#ffffffe6;box-shadow:0 6px 22px #203e3033}.sandbox-tools button{font-size:13px}.prototype[data-kind=paw-pool] .outcome{background:#e5ddccaa;backdrop-filter:none}.prototype[data-kind=paw-pool] .outcome section{background:#f7f1e5;border-color:#dbc9ab;box-shadow:0 16px 45px #68513c33}.prototype[data-kind=paw-pool] .outcome button{background:#6d8e9d}.prototype[data-kind=paw-pool] .result-value{color:#6d8e9d}.prototype[data-kind=paw-pool] .guide{color:#6f5b48}.prototype[data-kind=cat-stack] .guide{color:#5e5140;text-shadow:0 1px 7px #fffa}.prototype[data-kind=frisbee-fetch] .guide{color:#fffdf4;text-shadow:0 1px 4px #27422a,0 0 14px #27422aaa}.prototype[data-kind=cat-stack] .outcome,.prototype[data-kind=frisbee-fetch] .outcome{backdrop-filter:none;background:#f2eee4db}.prototype[data-kind=cat-stack] .result-value{color:#718a77}.prototype[data-kind=frisbee-fetch] .hud{color:#284a35;text-shadow:0 1px 9px #fff9}.prototype[data-kind=aurora-dragon] .guide,.prototype[data-kind=blooming-spell] .guide{color:#e3e8ee;text-shadow:0 0 10px #0d1a2c}`;
 function ResetGlyph(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 9a8 8 0 1 1 0 6M4 4v5h5"/></svg>;}
 const DOG_TREAT_STYLE=`.prototype[data-kind=dog-park] .treat-photo{position:relative;display:block;width:34px;height:26px;margin:0 auto 4px;pointer-events:none}.prototype[data-kind=dog-park] .treat-photo img,.prototype[data-kind=dog-park] .treat-photo svg{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;object-fit:contain}.prototype[data-kind=dog-park] .treat-photo img{opacity:0}.prototype[data-kind=dog-park] .treat-photo[data-ready=true] img{opacity:1}.prototype[data-kind=dog-park] .treat-photo[data-ready=true] svg{visibility:hidden}`;
-function TreatGlyph({kind}){return <svg viewBox="0 0 30 24" aria-hidden="true">{kind===1?<path d="M7 7C0 1 0 13 7 12l12 0c7 6 10-5 3-5 7-6-5-10-6-3L9 5C7-1 1 2 7 7" fill="#cfac75"/>:kind===2?<><ellipse cx="15" cy="12" rx="12" ry="8" fill="#bc835f"/><ellipse cx="13" cy="10" rx="6" ry="3" fill="#dfb087"/></>:<>{[6,15,24].map((x,i)=><rect key={x} x={x-4} y={i===1?3:12} width="8" height="7" rx="2" fill="#ad8250"/>)}</>}</svg>;}
+function TreatGlyph({kind}){return <svg viewBox="0 0 30 24" aria-hidden="true">{kind===1?<path d="M7 7C0 1 0 13 7 12l12 0c7 6 10-5 3-5 7-6-5-10-6-3L9 5C7-1 1 2 7 7" fill="#cfac75"/>:kind===2?<><circle cx="15" cy="12" r="10" fill="#c7d94a"/><path d="M9 3c8 7 8 11 1 18M21 4c-7 6-7 10-1 16" fill="none" stroke="#fffce7" strokeWidth="1.5"/></>:<>{[6,15,24].map((x,i)=><rect key={x} x={x-4} y={i===1?3:12} width="8" height="7" rx="2" fill="#ad8250"/>)}</>}</svg>;}
 function TreatPhoto({kind,src}){const[loaded,setLoaded]=useState('');return <span className="treat-photo" data-ready={loaded===src}><TreatGlyph kind={kind}/><img src={src} alt="" aria-hidden="true" draggable={false} decoding="async" onLoad={()=>setLoaded(src)} onError={()=>setLoaded('')}/></span>;}
 const SALON_STYLE=`.salon-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:7px;padding:7px;border:1px solid #fffdf5;border-radius:23px;background:#fffdf7f2;box-shadow:0 6px 24px #705c431a}.salon-tools button{flex:1;min-width:0;min-height:58px;padding:6px 3px;border:1px solid transparent;border-radius:17px;background:transparent;color:#7b7a69;font:700 13px Poppins;cursor:pointer}.salon-tools button[aria-pressed=true]{background:#e4eadb;border-color:#bbc9af;color:#53684b}.salon-tools button:disabled{opacity:.4;cursor:default}.salon-tools svg{display:block;width:25px;height:24px;margin:0 auto 4px}.prototype[data-kind=pet-salon] .guide{color:#565b4b;text-shadow:0 1px 8px #fffc}.prototype[data-kind=pet-salon] .outcome{inset:auto 30px 50px;padding:0;background:transparent;backdrop-filter:none;display:block}.prototype[data-kind=pet-salon] .outcome section{max-width:none;padding:12px 16px;border-radius:23px;background:#fffdf7f5;box-shadow:0 6px 24px #705c431a}.prototype[data-kind=pet-salon] .outcome-label{font-size:18px;margin:0 0 8px}.prototype[data-kind=pet-salon] .outcome button{font-size:16px;padding:10px 24px;background:#738866}`;
 function SalonGlyph({kind}){return <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{kind===0?<><rect x="4" y="3" width="20" height="13" rx="5"/><path d="M8 7v5m4-5v5m4-5v5m4-5v5M12 16v8a2 2 0 0 0 4 0v-8"/></>:kind===1?<><path d="M7 24V8a5 5 0 0 1 10 0v1m-5 3h10l-2-3h-6zM13 16v2m4-2v3m4-3v2M13 22v1m4-1v2m4-2v1"/></>:kind===2?<><path d="M4 7h19v17H4zM4 11h19M8 7V4h18v17h-3"/><path d="M8 15h11M8 19h8"/></>:<><path d="M4 8h13a6 6 0 0 1 0 12H4zM4 8v12m13-12v12M12 20l2 6h5l-2-6M22 10h3m-3 4h4m-4 4h3"/><path d="M8 12v4m3-4v4"/></>}</svg>;}
@@ -30,7 +30,7 @@ function PrototypeApp(){
  const over=['over','win'].includes(ui.phase);const holdDown=e=>{e.preventDefault();audio.unlock();try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}engine.current?.down(point(e));};const holdUp=e=>engine.current?.up(point(e));
  return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
  {(error||ui.problem)&&<p className="error">{error||ui.problem}</p>}
- {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats">{['Kibble','Biscuits','Soft treats'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TREAT_SOFT'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TREAT_SOFT'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
+ {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats and toys">{['Kibble','Biscuits','Tennis ball'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
  {!preview&&!over&&KIND==='cat-stack'&&<button className="toy-reset" type="button" aria-label="Reset stack" onClick={()=>engine.current?.reset()}><ResetGlyph/></button>}
  {!preview&&!over&&KIND==='pet-salon'&&<div className="salon-tools" role="group" aria-label="Grooming tools">{['Brush','Wash','Towel','Dryer'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} aria-busy={i===1&&ui.washing?true:undefined} disabled={i!==(ui.step??0)||!!ui.washing} onClick={()=>{audio.unlock();engine.current?.setTool(i);}}><SalonGlyph kind={i}/>{label}</button>)}</div>}
  {!preview&&!over&&KIND==='frisbee-fetch'&&ui.jumpHint&&<p className="guide fetch-jump-hint" style={{top:'27%'}}>{cfg.JUMP_HINT}</p>}
@@ -247,17 +247,17 @@ function createEngine(canvas,cfg,active,setUi){
  const glows=['#8df24b','#caff87','#28bd66'].map(color=>glowSprite(color,64));
  const history=Array.from({length:96},()=>({x:0,y:0,born:0}));
  const points=Array.from({length:96},()=>({x:0,y:0,nx:0,ny:1,u:0,taper:0}));
- const wisps=Array.from({length:3},()=>Array.from({length:96},()=>({x:0,y:0,width:0,opacity:0})));
+ const wisps=Array.from({length:3},()=>Array.from({length:96},()=>({x:0,y:0,nx:0,ny:1,width:0,opacity:0,ribbonWidth:0,ribbonOpacity:0})));
  const fireflies=Array.from({length:192},()=>({x:0,y:0,px:0,py:0,vx:0,vy:0,life:0,max:1,size:1,seed:0,color:0,edge:false}));
  const primaryTips=[[-13,1.04],[-20,1.10],[-28,1.04],[-35,.94],[-40,.81],[-42,.66],[-40,.51],[-34,.38]];
  const featherColors=['#a3db79','#95d273','#87c970','#78bf6a','#6bb568','#60ab66','#56a062','#4d965d'];
  const bird={x:0,y:0,vx:0,vy:0,angle:0,wing:0},target={x:0,y:0},releaseGoal={x:0,y:0};
- let phase='ready',pointer=null,raf,last=0,clock=0,head=0,trailCount=0,sampleAge=0,flyCursor=0,emitAge=0,release=0,gestures=0,lastUi=0,dead=false;
+ let phase='ready',pointer=null,raf,last=0,clock=0,head=0,trailCount=0,sampleAge=0,flyCursor=0,emitAge=0,release=0,gestures=0,lastUi=0,ribbonSegments=0,dead=false;
  const scale=()=>clamp(surface.w/390,.72,1.2);
  function idle(time){target.x=surface.w*(.5+Math.sin(time*.48)*.24+Math.sin(time*.91)*.03);target.y=surface.h*(.58+Math.sin(time*.63+.7)*.11);}
  function at(index){return history[(head-index+history.length)%history.length];}
  function pushTrail(x,y,born){head=(head+1)%history.length;const p=history[head];p.x=x;p.y=y;p.born=born;trailCount=Math.min(history.length,trailCount+1);}
- function sync(){Object.assign(canvas.dataset,{ready:'true',phase,pointers:pointer===null?'0':'1',birdx:bird.x.toFixed(1),birdy:bird.y.toFixed(1),wingphase:(bird.wing%(Math.PI*2)).toFixed(3),trailcount:String(trailCount),fireflies:String(fireflies.reduce((n,p)=>n+(p.life>0?1:0),0)),gestures:String(gestures),effect:'emerald-flight',background:'black',letters:'0',view:'top',wingFeathers:'28',tailFeathers:'7',particlePool:String(fireflies.length)});}
+ function sync(){Object.assign(canvas.dataset,{ready:'true',phase,pointers:pointer===null?'0':'1',birdx:bird.x.toFixed(1),birdy:bird.y.toFixed(1),wingphase:(bird.wing%(Math.PI*2)).toFixed(3),trailcount:String(trailCount),ribbonSegments:String(ribbonSegments),trailLifetime:'2.15',trailStyle:'particles-and-fading-ribbons',fireflies:String(fireflies.reduce((n,p)=>n+(p.life>0?1:0),0)),gestures:String(gestures),effect:'emerald-flight',background:'black',letters:'0',view:'top',wingFeathers:'28',tailFeathers:'7',particlePool:String(fireflies.length)});}
  function spark(x,y,amount=1,edge=false){for(let i=0;i<amount;i++){const index=flyCursor++,p=fireflies[index%fireflies.length],a=random()*Math.PI*2,v=6+random()*25;p.x=p.px=x;p.y=p.py=y;p.vx=Math.cos(a)*v-bird.vx*.065-Math.cos(bird.angle)*9;p.vy=Math.sin(a)*v-bird.vy*.065-Math.sin(bird.angle)*9;p.life=p.max=.65+random()*.95;p.size=.35+random()*.9;p.seed=random()*Math.PI*2;p.color=index%7===0?1:index%3===0?2:0;p.edge=edge;}}
  function featherSpark(side){const beat=.5+.5*Math.sin(bird.wing),span=32+beat*24,sweep=(1-beat)*12,index=Math.floor(random()*primaryTips.length),tip=primaryTips[index],x=tip[0]-sweep*(.22+index*.065),y=side*span*tip[1],unit=scale(),ca=Math.cos(bird.angle),sa=Math.sin(bird.angle);spark(bird.x+(x*ca-y*sa)*unit,bird.y+(x*sa+y*ca)*unit,1,true);}
  function reset(){
@@ -279,7 +279,8 @@ function createEngine(canvas,cfg,active,setUi){
   const speed=Math.hypot(bird.vx,bird.vy);if(speed>5){const goal=Math.atan2(bird.vy,bird.vx);bird.angle+=Math.atan2(Math.sin(goal-bird.angle),Math.cos(goal-bird.angle))*(1-Math.exp(-dt*10));}
   bird.wing+=dt*(reduced?5.5:held?16.5:release>0?18:10.3);
   const unit=scale(),tx=bird.x-Math.cos(bird.angle)*23*unit,ty=bird.y-Math.sin(bird.angle)*23*unit;sampleAge+=dt;
-  if(Math.hypot(tx-at(0).x,ty-at(0).y)>1.7*unit||sampleAge>.032){pushTrail(tx,ty,clock);sampleAge=0;}
+  const travel=Math.hypot(tx-at(0).x,ty-at(0).y);
+  if(travel>1.7*unit||(sampleAge>.032&&travel>.45*unit)){pushTrail(tx,ty,clock);sampleAge=0;}
   while(trailCount>3&&clock-at(trailCount-1).born>2.15)trailCount--;
   emitAge+=dt;const interval=reduced?.12:held?.028:.055;if(emitAge>=interval&&trailCount>10){emitAge-=interval;const p=at(Math.min(trailCount-1,6+Math.floor(random()*25)));spark(p.x,p.y);featherSpark(-1);featherSpark(1);}
   for(const p of fireflies)if(p.life>0){p.life=Math.max(0,p.life-dt);p.px=p.x;p.py=p.y;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=Math.exp(-dt*.9);p.vy-=dt*2;}
@@ -299,10 +300,35 @@ function createEngine(canvas,cfg,active,setUi){
    // Travelling pockets of light leave soft gaps, rather than a continuous
    // filled sheet with two hard material edges.
    const dissolve=Math.max(0,Math.min(1,(Math.sin(flow)+.55)/1.55));p.opacity=q.taper*dissolve*dissolve;
+   // A twisting, translucent band remains readable beneath the scattered
+   // sparks. Its narrow folds travel along the wake and fade by sample age.
+   const twist=.22+.78*Math.abs(Math.sin(clock*2.1-u*8+j*1.9));
+   p.ribbonWidth=unit*[13.5,8,4][j]*twist*q.taper;
+   p.ribbonOpacity=Math.pow(q.taper,1.2)*(.72+.28*Math.sin(flow*.55+j));
+  }
+  for(const strand of wisps)for(let i=0;i<trailCount;i++){
+   const p=strand[i],a=strand[Math.max(0,i-1)],b=strand[Math.min(trailCount-1,i+1)],dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);
+   p.nx=length>.1?-dy/length:points[i].nx;p.ny=length>.1?dx/length:points[i].ny;
   }
  }
  function ribbons(){
   buildTrail();c.save();c.globalCompositeOperation='lighter';const unit=scale(),strength=Math.sqrt(power);
+  ribbonSegments=0;
+  // Shared edges avoid accumulating bright seams. Two softly lit bands
+  // weave independently, taper to wisps, and disappear within 2.15 seconds.
+  for(let j=0;j<2;j++){
+   const strand=wisps[j];c.fillStyle=j?'#b6ef78':'#42d795';
+   for(let i=0;i+2<trailCount;i+=2){
+    const a=strand[i],m=strand[i+1],b=strand[i+2],opacity=(a.ribbonOpacity+m.ribbonOpacity+b.ribbonOpacity)/3;
+    if(opacity<.012||a.ribbonWidth+b.ribbonWidth<.3*unit)continue;
+    c.globalAlpha=(j?.48:.42)*opacity*strength;
+    c.beginPath();c.moveTo(a.x+a.nx*a.ribbonWidth,a.y+a.ny*a.ribbonWidth);
+    c.quadraticCurveTo(m.x+m.nx*m.ribbonWidth,m.y+m.ny*m.ribbonWidth,b.x+b.nx*b.ribbonWidth,b.y+b.ny*b.ribbonWidth);
+    c.lineTo(b.x-b.nx*b.ribbonWidth,b.y-b.ny*b.ribbonWidth);
+    c.quadraticCurveTo(m.x-m.nx*m.ribbonWidth,m.y-m.ny*m.ribbonWidth,a.x-a.nx*a.ribbonWidth,a.y-a.ny*a.ribbonWidth);
+    c.closePath();c.fill();ribbonSegments++;
+   }
+  }
   // Cached transparent brushes overlap into airy vapour. Their centres curl
   // independently while their age, width and brightness dissolve downstream.
   for(let j=0;j<2;j++)for(let i=2;i<trailCount;i+=3){

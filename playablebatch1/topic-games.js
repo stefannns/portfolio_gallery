@@ -187,7 +187,7 @@ window.PlayableTopicBatch={
       "name": "Emerald Flight",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/green-bird_prototype_20261207/game.html?v=bfe486775b49",
+      "src": "/playablebatch1/topic-runtime/green-bird_prototype_20261207/game.html?v=7df49de7b0bf",
       "zip": null,
       "config": true,
       "bundle": true,

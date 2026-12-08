@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-bloom-20261208",
+  "version": "topics-ribbons-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -232,14 +232,14 @@
       "name": "Emerald Flight",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/green-bird_prototype_20261207/game.html?v=bfe486775b49",
+      "src": "/playablebatch1/topic-runtime/green-bird_prototype_20261207/game.html?v=7df49de7b0bf",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 147,
-      "revision": "bfe486775b49",
-      "bundleSha256": "bfe486775b49075752471329ac0179b897b68477b5a8b183e447d7cf26f4c1fa",
-      "sourceSha256": "b2439af2c5bd1fd051c6993e3795416b3b90bff445c4ee34b546267ae25dd239"
+      "revision": "7df49de7b0bf",
+      "bundleSha256": "7df49de7b0bf673161a286c23b7ac766a44caa115a93ed60eb88f042bbc32a65",
+      "sourceSha256": "6f07bd34d8b318cb29fbaee057fe159f5b691dac612f92cbf891ce970256a60e"
     },
     {
       "base": "personal-cat-survival-20261202",
