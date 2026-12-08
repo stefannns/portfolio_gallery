@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-light-cat-heads-20261208",
+  "version": "topics-narrow-standing-gap-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -52,14 +52,14 @@
       "name": "Cat Through the Gap",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=8148809143ce",
+      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=cb0aae2d6a9f",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 131,
-      "revision": "8148809143ce",
-      "bundleSha256": "8148809143ce1858b626270aad406248e639d1b70821445318394b1ef06ab000",
-      "sourceSha256": "733de0a447574a87214fc58f63396278d99599652cc3e7f438e54abab1171587"
+      "revision": "cb0aae2d6a9f",
+      "bundleSha256": "cb0aae2d6a9f2239e41b5be74eabaf7585afc876aebae32e270af560812d8a4c",
+      "sourceSha256": "381ed39a4e9c25ed8cef898a0629cebc931daa73cd84dd39d3f66ef31e0fa4a7"
     },
     {
       "base": "dog-park_prototype_20261206",

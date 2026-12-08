@@ -191,7 +191,9 @@ function createEngine(canvas,cfg,active,setUi){
  for(let i=0;i<16;i++)box(scene,seam,0,.006,-i*3,11.8,.012,.014);
  for(const side of[-1,1])box(scene,skirting,side*5.85,.12,-25,.12,.24,90);
  const walls=[];for(let i=0;i<12;i++){
-  const type=i===0?0:[1,2,0,1,0,2][(i-1)%6],x=i===0?0:[-1.4,1.3,0,1.4,-1.3][(i-1)%5],hw=type===1?2.55:2.15,bottom=type===2?.58:0,hh=type===1?1.05:type===2?2.62:2.15;const g=new THREE.Group();scene.add(g);const l=x-hw/2,r=x+hw/2,m=kraft[type];
+  // The standing slot clears the 1.2-wide upright cat but is narrower than
+  // the 1.8-wide crouch. Rendering and collision use this same aperture width.
+  const type=i===0?0:[1,2,0,1,0,2][(i-1)%6],x=i===0?0:[-1.4,1.3,0,1.4,-1.3][(i-1)%5],hw=type===0?1.65:type===1?2.55:2.15,bottom=type===2?.58:0,hh=type===1?1.05:type===2?2.62:2.15;const g=new THREE.Group();scene.add(g);const l=x-hw/2,r=x+hw/2,m=kraft[type];
   // One continuous panel gives the opening a clean cut edge, without overlapping
   // boxes, floating trim or seams through the front face. Its aperture keeps the
   // same dimensions as the gameplay collision checks below.
