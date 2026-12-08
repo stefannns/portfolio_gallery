@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-20261208",
+  "version": "topics-round2-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -22,14 +22,14 @@
       "name": "Cloud Paws 3D",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/parkour_prototype_20261203/game.html?v=9b0f022b0cc0",
+      "src": "/playablebatch1/topic-runtime/parkour_prototype_20261203/game.html?v=ec7eb6ecca1f",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 128,
-      "revision": "9b0f022b0cc0",
-      "bundleSha256": "9b0f022b0cc0e226ed9f593727e9aa7d0acc417c00922a5a92f4735678fa4aba",
-      "sourceSha256": "898751dbe57c436eec1e1f1a943b5c3a1fa7fa11eba588e7101527d7b26855e3"
+      "revision": "ec7eb6ecca1f",
+      "bundleSha256": "ec7eb6ecca1fc6950a33d77f327c35fbecb92025f2878d933467e0f3aa1f1211",
+      "sourceSha256": "7a65c57ef30c515a80f33c10efbf0777baff99abb0417159034d6915ada69051"
     },
     {
       "base": "ladder_prototype_20261203",
@@ -52,14 +52,14 @@
       "name": "Cat Through the Gap",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=eec4e8bdaa05",
+      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=e9360ffe4364",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 131,
-      "revision": "eec4e8bdaa05",
-      "bundleSha256": "eec4e8bdaa0511ce2f4ccdf11e461badc6e0a7d4bd196be8ae4fcaa69817f47d",
-      "sourceSha256": "48b6d0268a0676f88c87c434dadefc76b1005050f81a0ae9ae7086fd332ac00c"
+      "revision": "e9360ffe4364",
+      "bundleSha256": "e9360ffe43645242ff14b0d1119904c6b0023c2ee7b3cbbedbd8ed633f871cf0",
+      "sourceSha256": "8de29cac2e89c3b0a4e11e102f61402812944aa870bf7d249c0e7085e09a947b"
     },
     {
       "base": "dog-park_prototype_20261206",
@@ -67,14 +67,14 @@
       "name": "Treat Street",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/dog-park_prototype_20261206/game.html?v=034d575229ea",
+      "src": "/playablebatch1/topic-runtime/dog-park_prototype_20261206/game.html?v=7452187c7803",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 132,
-      "revision": "034d575229ea",
-      "bundleSha256": "034d575229ea75f90d608c3f5d18ab66c7e7c5fc9f0fdd7d9c456033a8e9ac25",
-      "sourceSha256": "bedc2ff79239e23868c425aaebe29a7c3b9996d44a93c59cff34d5b501032f06"
+      "revision": "7452187c7803",
+      "bundleSha256": "7452187c780381ab94045dc3fc3ea5d8a34a586c2cdb4ee297e65d00d7809c1d",
+      "sourceSha256": "38637fbe79cfccadefa66b7d0e950e3ecd60533a40e1efba73dc6a5f993be911"
     },
     {
       "base": "cat-stack_prototype_20261206",
@@ -82,14 +82,14 @@
       "name": "Purrfect Pile",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=0c1970a424b0",
+      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=a6a2f1a5d287",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 134,
-      "revision": "0c1970a424b0",
-      "bundleSha256": "0c1970a424b0ffe63de7345be93cf6a3a4913288297e988e790632a3498fe8fb",
-      "sourceSha256": "4398500d6fb02fb62b4fad0f290cb389bd35c7bf4ed390c3fa3d2513b0303c5e"
+      "revision": "a6a2f1a5d287",
+      "bundleSha256": "a6a2f1a5d287492a632e901fc27db1e0229253fdfecbf12910657a1db01c86f8",
+      "sourceSha256": "4c6f36db4756ce0e6dd800412396839a0d4f4a10e66d063d8705e44a52e9ce8d"
     },
     {
       "base": "personal-name-magic-20261202",
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=91d7d393c784",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=bdd66f76ce4d",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "91d7d393c784",
-      "bundleSha256": "91d7d393c784ccdc4421f36880a37e95fd11c7a1b2241392e666fa2052a97312",
-      "sourceSha256": "c3b2fec71a0fe3eccf752bef6ddf43f9ec355f15c83e88798b0872a153d3316b"
+      "revision": "bdd66f76ce4d",
+      "bundleSha256": "bdd66f76ce4de164eded7b7811799a4db7c7e15c2ab248f259c40513854bd088",
+      "sourceSha256": "8cf85f4cbe9b51ec2efba31a01ccf528c01400389e0502c9077e9b8144a81f23"
     },
     {
       "base": "constellation_prototype_20261203",
@@ -127,14 +127,14 @@
       "name": "Pocket Galaxy",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/constellation_prototype_20261203/game.html?v=413ebd9d3270",
+      "src": "/playablebatch1/topic-runtime/constellation_prototype_20261203/game.html?v=13dbd5d270ac",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 138,
-      "revision": "413ebd9d3270",
-      "bundleSha256": "413ebd9d327083d68a1f7330f35f8d210197280f2a386df4051eea08bdf65a19",
-      "sourceSha256": "af8947d1dacc83d9b625fb7d6ab89d4a18012f81cc3e29e8ba62fb9619ff06ea"
+      "revision": "13dbd5d270ac",
+      "bundleSha256": "13dbd5d270ace22a0f34cb8b4d4b8c4b8cd1eb87decf3a48c90ecfcaca707a61",
+      "sourceSha256": "03406087c87458f52d87fff3853f96270cd89eb0162a8aaa2065cb5738391317"
     },
     {
       "base": "pixel-fire_prototype_20261203",
@@ -157,14 +157,14 @@
       "name": "Star Eater",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/pixel-void_prototype_20261203/game.html?v=b5674cb38b5c",
+      "src": "/playablebatch1/topic-runtime/pixel-void_prototype_20261203/game.html?v=9decffc6f35d",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 140,
-      "revision": "b5674cb38b5c",
-      "bundleSha256": "b5674cb38b5c62730fc4afb5d4f9d52bb0a280e459a23f6c2750ff5d5272dd05",
-      "sourceSha256": "3f8b354a5cb46203031906c82bb3ba8cb6f0a35e7fe62d18a219916d7c3f97f9"
+      "revision": "9decffc6f35d",
+      "bundleSha256": "9decffc6f35d87b4d519df0c9b57faff2b0fe5e579060b3879063f5e7593ecbd",
+      "sourceSha256": "420398f514683f40f70e9e378f660798b4e6cf05e5c7d6a40a3e12e22d632c57"
     },
     {
       "base": "pixel-frost_prototype_20261203",
@@ -202,14 +202,14 @@
       "name": "Puppy Snack Catch",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=8a84199ef0d8",
+      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=6e03ec4ca174",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 145,
-      "revision": "8a84199ef0d8",
-      "bundleSha256": "8a84199ef0d89005d2b60ad75bd2278e4c63c294212843aebe00c014b6da4034",
-      "sourceSha256": "b47f0f2424b7744cdec1368ccf743d1ac935326a65c5416c6a8eba72cbdb2612"
+      "revision": "6e03ec4ca174",
+      "bundleSha256": "6e03ec4ca17489a1cd4a629eddbfada43f367d5d675b1e120ba9f1678fb38e49",
+      "sourceSha256": "1a5201c85109a2043cc4ae2280ac28380e3ae3d9f852afb111152fa8f5f58ddf"
     },
     {
       "base": "pet-salon_prototype_20261207",
@@ -217,14 +217,14 @@
       "name": "Pet Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=0d40713f642b",
+      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=758efce40fb8",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 146,
-      "revision": "0d40713f642b",
-      "bundleSha256": "0d40713f642b22af5eb4aa58fcbdc3e9e2855c9ccc5001e74ecd1a1d30f1dd92",
-      "sourceSha256": "ac2d23c2c3b08011240964789532e46fae28c14faef091cd31f086c0fd044f8f"
+      "revision": "758efce40fb8",
+      "bundleSha256": "758efce40fb8144481e1e451e5fad466e93453d3f89ed4a9d7b44bf31b06ca3e",
+      "sourceSha256": "f0b736fbded5a997c4e8a23c05a0aa3292a67903bce70e75585c0abb2730f42a"
     },
     {
       "base": "green-bird_prototype_20261207",

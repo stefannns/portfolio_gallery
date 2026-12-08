@@ -11,8 +11,8 @@
     {
       "id": "GUIDE",
       "label": "Instruction",
-      "value": "Scatter treats for the dogs",
-      "default": "Scatter treats for the dogs",
+      "value": "Feed the dogs · Throw a ball",
+      "default": "Feed the dogs · Throw a ball",
       "max_length": 70
     },
     {
@@ -74,9 +74,9 @@
       "replaceable": true
     },
     {
-      "id": "TREAT_SOFT",
-      "label": "Photographic soft training treat",
-      "path": "./assets/treat-soft-v1.webp",
+      "id": "TENNIS_BALL",
+      "label": "Photographic tennis ball",
+      "path": "./assets/tennis-ball-v1.webp",
       "replaceable": true
     },
     {
