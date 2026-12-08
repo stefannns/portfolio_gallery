@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-round2-20261208",
+  "version": "topics-bloom-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -187,14 +187,14 @@
       "name": "Midnight Garden",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=d29a1d54a536",
+      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=84a0d89aabc3",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 143,
-      "revision": "d29a1d54a536",
-      "bundleSha256": "d29a1d54a5366fc83fbda04d95eb2d9d0dc4ef68bafd8d3e24a8596738ab9017",
-      "sourceSha256": "e2facb5fccf7b848e982fad7ab675e8d22d00fb1a2de0a956f1251c4032cb00c"
+      "revision": "84a0d89aabc3",
+      "bundleSha256": "84a0d89aabc3632b7e58653f3ce69752d56094cb8b0514919682491b3dde5d49",
+      "sourceSha256": "13220d0c75fe6601271cdc91d0ff2c2a6d821782ee7c565fa98aea19e9f6740e"
     },
     {
       "base": "puppy-snack_prototype_20261207",

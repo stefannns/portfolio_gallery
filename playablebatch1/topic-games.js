@@ -151,7 +151,7 @@ window.PlayableTopicBatch={
       "name": "Midnight Garden",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=d29a1d54a536",
+      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=84a0d89aabc3",
       "zip": null,
       "config": true,
       "bundle": true,
