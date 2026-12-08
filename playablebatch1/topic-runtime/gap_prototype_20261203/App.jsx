@@ -179,8 +179,10 @@ function gapPawPrintTexture(){
  const paper=document.createElement('canvas');paper.width=paper.height=512;const c=paper.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,512,512);
  for(const [x,y,angle] of [[126,132,-.26],[382,386,.22]]){
   c.save();c.translate(x,y);c.rotate(angle);c.fillStyle='#b99b7e';
-  for(const [tx,ty,rx,ry,rotation] of [[-49,-33,16,22,-.43],[-19,-59,17,23,-.13],[18,-59,17,23,.13],[48,-33,16,22,.43]]){c.beginPath();c.ellipse(tx,ty,rx,ry,rotation,0,Math.PI*2);c.fill();}
-  c.beginPath();c.moveTo(0,-27);c.bezierCurveTo(20,-27,25,-12,39,4);c.bezierCurveTo(61,32,35,47,16,37);c.quadraticCurveTo(0,30,-16,37);c.bezierCurveTo(-35,47,-61,32,-39,4);c.bezierCurveTo(-25,-12,-20,-27,0,-27);c.fill();c.restore();
+  // Feline tracks: four short rounded toes, asymmetric middle toes, no claws,
+  // and a broad heel pad with two upper lobes and three distinct lower lobes.
+  for(const [tx,ty,rx,ry,rotation] of [[-46,-34,17,19,-.38],[-17,-59,18,20,-.12],[20,-64,18,20,.12],[48,-35,16,18,.38]]){c.beginPath();c.ellipse(tx,ty,rx,ry,rotation,0,Math.PI*2);c.fill();}
+  c.beginPath();c.moveTo(0,-17);c.bezierCurveTo(10,-31,27,-30,31,-14);c.bezierCurveTo(34,-3,49,8,47,21);c.bezierCurveTo(46,36,28,43,18,31);c.bezierCurveTo(12,45,-12,45,-18,31);c.bezierCurveTo(-29,43,-46,36,-47,21);c.bezierCurveTo(-49,8,-34,-3,-31,-14);c.bezierCurveTo(-27,-30,-10,-31,0,-17);c.closePath();c.fill();c.restore();
  }
  const texture=new THREE.CanvasTexture(paper);texture.colorSpace=THREE.SRGBColorSpace;texture.wrapS=texture.wrapT=THREE.RepeatWrapping;return texture;
 }

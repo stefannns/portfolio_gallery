@@ -246,20 +246,20 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  const dust=Array.from({length:70},()=>({x:random(),y:random(),a:random(),r:.3+random()*.65}));
  const networkSites=[[.12,.13],[.73,.11],[.44,.30],[.90,.36],[.10,.48],[.60,.54],[.89,.72],[.30,.75],[.57,.91],[.10,.89]];
  const nodes=networkSites.map(([u,v],i)=>({x:surface.w*u,y:surface.h*v,u,v,a:i*2.399,charge:.15}));
- const arcs=[],waves=[],sparks=[],activePointers=[],cloudFlashes=[];
+ const arcs=[],waves=[],sparks=[],activePointers=[],cloudFlashes=[],cloudLayers=[];
  const stormGlow=lightning?glowSprite('#b3d9ff',96):null,sky=lightning?new Image():null;
- if(sky){sky.crossOrigin='anonymous';sky.onload=()=>{canvas.dataset.skyReady='true';};sky.onerror=()=>{canvas.dataset.skyReady='fallback';};sky.src=cfg.STORM_SKY||'./assets/storm-sky-v1.webp';}
+ if(sky){sky.crossOrigin='anonymous';sky.onload=()=>{cacheCloudLayers();canvas.dataset.skyReady='true';};sky.onerror=()=>{canvas.dataset.skyReady='fallback';};sky.src=cfg.STORM_SKY||'./assets/storm-sky-v1.webp';}
  const strikeKinds=new Set();let strikeCount=0;
  const buckets=colors.map((_,i)=>stars.filter(s=>s.color===i));
  const nebulaCanvas=document.createElement('canvas');nebulaCanvas.width=nebulaCanvas.height=320;
  if(!lightning){const nc=nebulaCanvas.getContext('2d');nc.globalCompositeOperation='lighter';for(let arm=0;arm<4;arm++)for(let j=0;j<64;j++){const r=j/64,a=arm*Math.PI/2+r*5.9,brush=20+(1-r)*30;nc.globalAlpha=.035*(1-r*.5);nc.drawImage(glows[arm%3],160+Math.cos(a)*r*143-brush/2,160+Math.sin(a)*r*143-brush/2,brush,brush);}}
- let phase='ready',raf,last=0,clock=0,lastUi=0,arcTimer=0,trailW=0,trailH=0,boot=true;
+ let phase='ready',raf,last=0,clock=0,lastUi=0,trailW=0,trailH=0,boot=true;
  let center={x:0,y:0},energy=0,motion=0,totalLinks=0,lastPhase=null;
  const quality=Number(cfg[lightning?'INTENSITY':'PULL'])||1;
  function sync(){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
-  if(lightning)Object.assign(canvas.dataset,{network:'varied-storm',background:'moving-cloud-sky',strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
+  if(lightning)Object.assign(canvas.dataset,{network:'varied-storm',background:'moving-cloud-sky',autoFire:'false',cloudLayers:String(cloudLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -332,7 +332,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function down(p){
   if(!active.current||pointers.size>=4)return;
   phase='running';
-  const at={x:p.x*surface.w,y:p.y*surface.h,vx:0,vy:0,last:performance.now(),charge:0};
+  const at={x:p.x*surface.w,y:p.y*surface.h,vx:0,vy:0,last:performance.now(),charge:0};at.strikeX=at.x;at.strikeY=at.y;at.strikeAt=at.last;
   pointers.set(p.id,at);wave(at.x,at.y,.35);scatter(at,18);
   sound.down(p);if(lightning)storm(at,1.05);sync();
  }
@@ -342,16 +342,17 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   at.vx=mix(at.vx,clamp((x-at.x)/dt,-1300,1300),.6);
   at.vy=mix(at.vy,clamp((y-at.y)/dt,-1300,1300),.6);
   at.x=x;at.y=y;at.last=now;sound.move(p);
+  if(lightning&&Math.hypot(x-at.strikeX,y-at.strikeY)>surface.w*.095&&now-at.strikeAt>240){storm(at,.95+at.charge*.3);if(pointers.size>1){const other=[...pointers.values()].find(q=>q!==at);if(other)bolt(at,other,1.1,1,0,'bridge',false);}at.strikeX=x;at.strikeY=y;at.strikeAt=now;}
  }
  function up(p){
   const at=pointers.get(p.id);if(!at)return;
   wave(at.x,at.y,.7+at.charge*.55);scatter(at,lightning?36:50);
-  if(lightning)storm(at,1.15);pointers.delete(p.id);
+  pointers.delete(p.id);
   sound.up(p,at.charge);sync();
  }
  function cancel(){pointers.clear();sound.cancel();sync();}
  function key(code,on){if(code==='Space'){if(on)down({x:.5,y:.55,id:-1});else up({id:-1});}}
- function reset(){phase='ready';pointers.clear();sound.cancel();arcs.length=waves.length=sparks.length=cloudFlashes.length=0;strikeKinds.clear();strikeCount=0;arcTimer=.2;energy=0;boot=true;trail.clearRect(0,0,surface.w,surface.h);sync();}
+ function reset(){phase='ready';pointers.clear();sound.cancel();arcs.length=waves.length=sparks.length=cloudFlashes.length=0;strikeKinds.clear();strikeCount=0;energy=0;boot=true;trail.clearRect(0,0,surface.w,surface.h);sync();}
  function home(s){
   const {w,h}=surface,spin=reduced?0:clock*.045;
   if(lightning){
@@ -451,17 +452,24 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   }
   ctx.restore();
  }
+ function cacheCloudLayers(){
+  for(const [u,v,size,seed] of [[.08,.02,.72,1.2],[.53,.22,.8,3.7],[.1,.55,.95,5.6],[.5,.68,.8,8.4]]){
+   const image=document.createElement('canvas');image.width=image.height=256;const c=image.getContext('2d'),sw=sky.naturalWidth*.48,sh=sky.naturalHeight*.3;
+   c.drawImage(sky,u*sky.naturalWidth,v*sky.naturalHeight,sw,sh,0,0,256,256);c.globalCompositeOperation='destination-in';const mask=c.createRadialGradient(128,128,30,128,128,128);mask.addColorStop(0,'#fff');mask.addColorStop(.4,'rgba(255,255,255,.75)');mask.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=mask;c.fillRect(0,0,256,256);cloudLayers.push({image,u:u+.15,v:v+.12,size,seed});
+  }
+ }
  function drawStormSky(){
   const {w,h}=surface;
   ctx.fillStyle='#1c3549';ctx.fillRect(0,0,w,h);
   if(sky?.complete&&sky.naturalWidth){
    const unit=Math.max(w/sky.naturalWidth,h/sky.naturalHeight),zoom=reduced?1.07:1.12+Math.sin(clock*.035)*.025,iw=sky.naturalWidth*unit*zoom,ih=sky.naturalHeight*unit*zoom;
-   const x=(w-iw)*.5+(reduced?0:Math.sin(clock*.048)*w*.028),y=(h-ih)*.5+(reduced?0:Math.cos(clock*.039)*h*.025);
+   const x=(w-iw)*.5+(reduced?0:Math.sin(clock*.075)*w*.035),y=(h-ih)*.5+(reduced?0:Math.cos(clock*.063)*h*.03);
    ctx.drawImage(sky,x,y,iw,ih);
    // A second, slower cloud bank gives the photographic sky depth without
    // regenerating large noise textures or applying a per-frame blur.
    ctx.save();ctx.globalAlpha=.13;ctx.translate(w*.5,h*.5);ctx.scale(-1,1);
    ctx.drawImage(sky,-iw*.7+Math.sin(clock*.025)*w*.05,-ih*.7+Math.cos(clock*.03)*h*.035,iw*1.4,ih*1.4);ctx.restore();
+   if(!reduced)for(const layer of cloudLayers){const t=clock*.15+layer.seed,x=w*(layer.u+Math.sin(t)*.075),y=h*(layer.v+Math.cos(t*.73)*.037),size=w*layer.size*(1+Math.sin(t*.8)*.06);ctx.save();ctx.globalAlpha=.26+Math.sin(t*.6)*.035;ctx.drawImage(layer.image,x-size*.5,y-size*.42,size,size*.84);ctx.restore();}
   }
   const shade=ctx.createLinearGradient(0,0,0,h);shade.addColorStop(0,'rgba(3,13,25,.25)');shade.addColorStop(.5,'rgba(3,13,25,.10)');shade.addColorStop(1,'rgba(3,13,25,.3)');ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);
   ctx.save();ctx.globalCompositeOperation='screen';
@@ -492,17 +500,6 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    n.x=w*(n.u+Math.sin(n.a+clock*.17)*.022*drift);
    n.y=h*(n.v+Math.cos(i*1.81+clock*.15)*.018*drift);
    n.charge=Math.max(.08,n.charge-dt*1.5);if(n.pending>=0){n.pending-=dt;if(n.pending<0)n.charge=1;}
-  }
-  arcTimer-=dt;
-  if(arcTimer<=0){
-   if(pointers.size&&active.current){
-    arcTimer=reduced?1.2:.52+random()*.5;
-    const ps=[...pointers.values()];for(const p of ps)storm(p,.9+p.charge*.35);
-    if(ps.length>1)for(let i=1;i<ps.length;i++)bolt(ps[i-1],ps[i],1.15,1,.03,'bridge',false);
-   }else{
-    arcTimer=reduced?1.7:.8+random()*1.1;
-    storm(null,.8+random()*.35);
-   }
   }
   ctx.save();ctx.globalCompositeOperation='lighter';ctx.lineCap='round';ctx.lineJoin='round';
   for(let i=arcs.length-1;i>=0;i--){
@@ -549,7 +546,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   if(now-lastUi>100){lastUi=now;sync();}
  }
  reset();raf=requestAnimationFrame(frame);
- return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
+ return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;for(const layer of cloudLayers)layer.image.width=layer.image.height=1;cloudLayers.length=0;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
 }
 
 // One short electrical crack and a delayed, low rolling rumble per visible
