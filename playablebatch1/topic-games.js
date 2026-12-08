@@ -91,7 +91,7 @@ window.PlayableTopicBatch={
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=e6333507a60a",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=5d9cb6e6db29",
       "zip": null,
       "config": true,
       "bundle": true,

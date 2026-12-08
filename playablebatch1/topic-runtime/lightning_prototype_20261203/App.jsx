@@ -263,7 +263,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
   if(lightning)Object.assign(canvas.dataset,{network:'touch-radial-fan',background:'moving-cloud-sky',foreground:'twilight-layered-billows',autoFire:'false',cloudLayers:String(cloudLayers.length),smokeLayers:String(smokeLayers.length),cloudMotion:'independent-drift-and-billow',boltRendering:'rounded-core-cached-soft-bloom',boltGlowPixels:String(boltGlowPixels),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-thunder-and-rain',rain:String(sound.stats.rain),cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
-  if(orbs)Object.assign(canvas.dataset,{orbCount:String(orbs.stats.count),orbFilaments:String(orbs.stats.filaments),orbStyle:'layered-plasma-sphere',orbProfile:orbs.stats.profile,dischargeProfiles:[...strikeKinds].join(',')});
+  if(orbs)Object.assign(canvas.dataset,{orbCount:String(orbs.stats.count),orbFilaments:String(orbs.stats.filaments),orbStyle:'layered-plasma-sphere',orbProfile:orbs.stats.profile,dischargeProfiles:[...strikeKinds].join(','),lightningAnchor:'live-orb-center'});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -291,9 +291,25 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   boltGlowPixels+=pw*ph;return{image,x,y,w,h,pixels:pw*ph};
  }
  function releaseBolt(a){if(a.glow){boltGlowPixels-=a.glow.pixels;a.glow.image.width=a.glow.image.height=1;a.glow=null;}}
- function bolt(a,b,power=1,forks=2,delay=0,kind='chain',audible=true){
+ function bindBolt(start,end,kind){
+  const dx=end.x-start.x,dy=end.y-start.y;
+  return{start,target:kind==='bridge'?end:null,x:start.x,y:start.y,endX:end.x,endY:end.y,dx,dy,inv:1/(dx*dx+dy*dy||1),rigid:kind==='spark'};
+ }
+ function followBolt(c,binding){
+  if(!binding)return;
+  const b=binding,sx=b.start.x-b.x,sy=b.start.y-b.y,ex=b.rigid?sx:b.target?b.target.x-b.endX:0,ey=b.rigid?sy:b.target?b.target.y-b.endY:0,dx=ex-sx,dy=ey-sy;
+  // One affine deformation moves the live root immediately and keeps a
+  // screen-edge endpoint fixed. Branches inherit it, so their junctions and
+  // the cached soft bloom stay attached without a delayed geometry rebuild.
+  c.translate(b.start.x,b.start.y);
+  c.transform(1+dx*b.dx*b.inv,dy*b.dx*b.inv,dx*b.dy*b.inv,1+dy*b.dy*b.inv,0,0);
+  c.translate(-b.x,-b.y);
+ }
+ function bolt(a,b,power=1,forks=2,delay=0,kind='chain',audible=true,binding=null){
   if(arcs.length>=48)return;
   const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
+  if(d<1)return;
+  const liveBinding=binding||(a.orb?bindBolt(a,b,kind):null);
   // Subdivide unevenly at several scales, so a bolt has a few long bends
   // followed by sharp fine forks instead of the same evenly spaced zigzag.
   let points=[{x:a.x,y:a.y},{x:b.x,y:b.y}],roughness=d*(kind==='crawler'?.19:.08+random()*.08);
@@ -307,11 +323,11 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   }
   const small=kind==='spark',steps=points.length-1,life=small?.11+random()*.14:(forks?.21:.13)+random()*(kind==='crawler'?.20:.23);
   const width=(small?.22+random()*.38:forks?.9+Math.pow(random(),.65)*1.4:.3+random()*.55)*Math.sqrt(power);
-  arcs.push({points,power,life,max:life,delay,color:forks?0:1,kind,audible,sounded:false,width,glow:!small&&forks?cacheBoltGlow(points,width):null,size:small?'small':forks&&power>=.75?'large':'branch'});
+  arcs.push({points,power,life,max:life,delay,color:forks?0:1,kind,audible,sounded:false,width,binding:liveBinding,glow:!small&&forks?cacheBoltGlow(points,width):null,size:small?'small':forks&&power>=.75?'large':'branch'});
   if(forks&&d>70){
    for(let i=0;i<forks&&arcs.length<45;i++){
     const at=points[Math.min(steps-1,Math.floor(steps*(.18+random()*.65)))],side=random()<.5?1:-1,length=Math.min(150,d*(.12+random()*.3)),ux=dx/Math.max(1,d),uy=dy/Math.max(1,d);
-    bolt(at,{x:clamp(at.x+ux*length*.4-uy*side*length,6,surface.w-6),y:clamp(at.y+uy*length*.4+ux*side*length,8,surface.h-8)},power*(.25+random()*.35),0,delay+.008+random()*.03,kind,false);
+    bolt(at,{x:clamp(at.x+ux*length*.4-uy*side*length,6,surface.w-6),y:clamp(at.y+uy*length*.4+ux*side*length,8,surface.h-8)},power*(.25+random()*.35),0,delay+.008+random()*.03,kind,false,liveBinding);
    }
   }
  }
@@ -563,10 +579,12 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    if(!a.sounded){a.sounded=true;if(a.audible){strikeCount++;strikeKinds.add(a.kind);const middle=a.points[Math.floor(a.points.length*.45)];if(cloudFlashes.length>=4)cloudFlashes.shift();cloudFlashes.push({x:middle.x,y:middle.y,r:w*(.55+random()*.25),life:.48,max:.48,power:a.power});if(phase==='running')sound.strike(a.power,middle.x/w,a.kind);}}
    a.life-=dt;if(a.life<=0){releaseBolt(a);arcs.splice(i,1);continue;}
    const alpha=Math.pow(a.life/a.max,.72)*a.power;
+   ctx.save();followBolt(ctx,a.binding);
    if(a.glow){ctx.globalAlpha=Math.min(1,alpha);ctx.drawImage(a.glow.image,a.glow.x,a.glow.y,a.glow.w,a.glow.h);ctx.globalAlpha=1;}
    traceBolt(ctx,a.points);ctx.strokeStyle=`rgba(135,200,255,${Math.min(.42,alpha*.25)})`;ctx.lineWidth=3.2*a.width;ctx.stroke();
    ctx.strokeStyle=`rgba(224,246,255,${Math.min(1,alpha*1.05)})`;ctx.lineWidth=(a.color===0?1.15:.68)*a.width;ctx.stroke();
    ctx.strokeStyle=`rgba(255,255,255,${Math.min(.95,alpha*.85)})`;ctx.lineWidth=.24+.23*a.width;ctx.stroke();
+   ctx.restore();
   }
   orbs.draw();
   ctx.restore();totalLinks=arcs.length;
