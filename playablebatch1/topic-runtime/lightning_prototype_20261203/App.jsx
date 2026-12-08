@@ -226,12 +226,12 @@ function radialWash(ctx,w,h,inner,outer){ctx.fillStyle=outer;ctx.fillRect(0,0,w,
 // A bounded particle field with persistent luminous trails. No text, workers or sensors.
 function createEnergyEngine(canvas,cfg,active,setUi,mode){
  const surface=effectSurface(canvas),{ctx}=surface;
- const sound=createMagicAudio(mode,{isActive:()=>active.current,sharedAudio:audio});
+ const sound=mode==='lightning'?createStormAudio({isActive:()=>active.current,sharedAudio:audio}):createMagicAudio(mode,{isActive:()=>active.current,sharedAudio:audio});
  const random=seeded(mode==='lightning'?913:729),pointers=new Map();
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const coarse=window.matchMedia('(pointer: coarse)').matches;
  const lightning=mode==='lightning';
- const count=reduced?650:lightning?(coarse?900:1200):(coarse?1550:2100);
+ const count=lightning?(reduced?60:coarse?140:180):(reduced?650:coarse?1550:2100);
  const colors=lightning?['#54dfff','#8a8bff','#b977ff','#f7b5f0']:['#55dfff','#8999ff','#c477ed','#ffc87d','#84efdf'];
  const rgb=lightning?['84,223,255','138,139,255','185,119,255','247,181,240']:['85,223,255','137,153,255','196,119,237','255,200,125','132,239,223'];
  const glows=colors.map(c=>glowSprite(c));
@@ -246,7 +246,10 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  const dust=Array.from({length:70},()=>({x:random(),y:random(),a:random(),r:.3+random()*.65}));
  const networkSites=[[.12,.13],[.73,.11],[.44,.30],[.90,.36],[.10,.48],[.60,.54],[.89,.72],[.30,.75],[.57,.91],[.10,.89]];
  const nodes=networkSites.map(([u,v],i)=>({x:surface.w*u,y:surface.h*v,u,v,a:i*2.399,charge:.15}));
- const arcs=[],waves=[],sparks=[],activePointers=[];
+ const arcs=[],waves=[],sparks=[],activePointers=[],cloudFlashes=[];
+ const stormGlow=lightning?glowSprite('#b3d9ff',96):null,sky=lightning?new Image():null;
+ if(sky){sky.crossOrigin='anonymous';sky.onload=()=>{canvas.dataset.skyReady='true';};sky.onerror=()=>{canvas.dataset.skyReady='fallback';};sky.src=cfg.STORM_SKY||'./assets/storm-sky-v1.webp';}
+ const strikeKinds=new Set();let strikeCount=0;
  const buckets=colors.map((_,i)=>stars.filter(s=>s.color===i));
  const nebulaCanvas=document.createElement('canvas');nebulaCanvas.width=nebulaCanvas.height=320;
  if(!lightning){const nc=nebulaCanvas.getContext('2d');nc.globalCompositeOperation='lighter';for(let arm=0;arm<4;arm++)for(let j=0;j<64;j++){const r=j/64,a=arm*Math.PI/2+r*5.9,brush=20+(1-r)*30;nc.globalAlpha=.035*(1-r*.5);nc.drawImage(glows[arm%3],160+Math.cos(a)*r*143-brush/2,160+Math.sin(a)*r*143-brush/2,brush,brush);}}
@@ -256,7 +259,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function sync(){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
-  if(lightning){let minX=Infinity,maxX=-Infinity,minY=Infinity,maxY=-Infinity;for(const s of stars){minX=Math.min(minX,s.x);maxX=Math.max(maxX,s.x);minY=Math.min(minY,s.y);maxY=Math.max(maxY,s.y);}Object.assign(canvas.dataset,{network:'viewport-spanning',nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1),fieldSpanX:(maxX-minX).toFixed(1),fieldSpanY:(maxY-minY).toFixed(1)});}
+  if(lightning)Object.assign(canvas.dataset,{network:'varied-storm',background:'moving-cloud-sky',strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -265,29 +268,51 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   trailCanvas.width=Math.ceil(trailW*scale);trailCanvas.height=Math.ceil(trailH*scale);
   trail.setTransform(scale,0,0,scale,0,0);boot=true;
  }
- function bolt(a,b,power=1,forks=2,delay=0){
+ function bolt(a,b,power=1,forks=2,delay=0,kind='chain',audible=true){
   if(arcs.length>=48)return;
   const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
-  const steps=Math.max(5,Math.min(56,Math.ceil(d/11))),points=[{x:a.x,y:a.y}];
-  for(let i=1;i<steps;i++){
-   const t=i/steps,j=(random()-.5)*Math.min(42,d*.16)*Math.sin(t*Math.PI);
-   points.push({x:mix(a.x,b.x,t)+dy/Math.max(d,1)*j,y:mix(a.y,b.y,t)-dx/Math.max(d,1)*j});
+  // Subdivide unevenly at several scales, so a bolt has a few long bends
+  // followed by sharp fine forks instead of the same evenly spaced zigzag.
+  let points=[{x:a.x,y:a.y},{x:b.x,y:b.y}],roughness=d*(kind==='crawler'?.19:.08+random()*.08);
+  const levels=Math.max(2,Math.min(6,Math.ceil(Math.log2(Math.max(2,d/12)))));
+  for(let level=0;level<levels;level++){
+   const next=[points[0]];
+   for(let i=0;i<points.length-1;i++){
+    const p=points[i],q=points[i+1],vx=q.x-p.x,vy=q.y-p.y,length=Math.hypot(vx,vy)||1,k=.38+random()*.24,j=(random()-.5)*roughness;
+    next.push({x:mix(p.x,q.x,k)-vy/length*j,y:mix(p.y,q.y,k)+vx/length*j},q);
+   }points=next;roughness*=.53;
   }
-  points.push({x:b.x,y:b.y});
-  const life=forks?.43:.34;arcs.push({points,power,life,max:life,delay,color:forks?0:1});
+  const steps=points.length-1,life=(forks?.20:.13)+random()*(kind==='crawler'?.20:.14);
+  arcs.push({points,power,life,max:life,delay,color:forks?0:1,kind,audible,sounded:false,width:.72+random()*.68});
   if(forks&&d>70){
    for(let i=0;i<forks&&arcs.length<45;i++){
-    const at=points[Math.floor(steps*(.28+i*.31))],side=i%2?1:-1,length=Math.min(150,d*(.22+random()*.13)),ux=dx/Math.max(1,d),uy=dy/Math.max(1,d);
-    bolt(at,{x:clamp(at.x+ux*length*.3-uy*side*length,14,surface.w-14),y:clamp(at.y+uy*length*.3+ux*side*length,22,surface.h-22)},power*.46,0,delay+.018);
+    const at=points[Math.min(steps-1,Math.floor(steps*(.18+random()*.65)))],side=random()<.5?1:-1,length=Math.min(150,d*(.12+random()*.3)),ux=dx/Math.max(1,d),uy=dy/Math.max(1,d);
+    bolt(at,{x:clamp(at.x+ux*length*.4-uy*side*length,6,surface.w-6),y:clamp(at.y+uy*length*.4+ux*side*length,8,surface.h-8)},power*(.25+random()*.35),0,delay+.008+random()*.03,kind,false);
    }
   }
  }
  function circuit(at,power=1){
   let first=0,best=Infinity;for(let i=0;i<nodes.length;i++){const d=Math.hypot(nodes[i].x-at.x,nodes[i].y-at.y);if(d<best){best=d;first=i;}}
-  const sequence=[first];
-  for(let hop=1;hop<3;hop++){const from=nodes[sequence[hop-1]];let next=-1,span=-1;for(let i=0;i<nodes.length;i++){if(sequence.includes(i))continue;const d=Math.hypot(nodes[i].x-from.x,nodes[i].y-from.y);if(d>span){span=d;next=i;}}sequence.push(next);}
+  const sequence=[first],hops=1+Math.floor(random()*3);
+  for(let hop=1;hop<hops;hop++){const from=nodes[sequence[hop-1]],candidates=nodes.map((n,i)=>({i,d:Math.hypot(n.x-from.x,n.y-from.y)})).filter(n=>!sequence.includes(n.i)&&n.d>surface.w*.3);sequence.push(candidates[Math.floor(random()*candidates.length)]?.i??(first+hop+3)%nodes.length);}
   let from=at;
-  for(let i=0;i<3;i++){const n=nodes[sequence[i]];bolt(from,n,power*(1-i*.08),pointers.size>2?1:2,i*.042);n.pending=i*.042+.001;from=n;}
+  for(let i=0;i<hops;i++){const n=nodes[sequence[i]];bolt(from,n,power*(1-i*.08),1+Math.floor(random()*3),i*.025,'chain',i===0);n.pending=i*.025+.001;from=n;}
+ }
+ function storm(at=null,power=1){
+  const {w,h}=surface,roll=random();
+  if(at&&roll<.42){circuit(at,power);return;}
+  if(roll<.72){
+   const start={x:at?clamp(at.x+(random()-.5)*w*.6,0,w):w*(.1+random()*.8),y:h*(random()*.14-.04)},end=at||{x:w*(.08+random()*.84),y:h*(.65+random()*.3)};
+   bolt(start,end,power*(.85+random()*.4),2+Math.floor(random()*3),0,'fork');
+   if(random()<.3)bolt(start,end,power*.62,1,.065+random()*.06,'return',false);
+  }else{
+   let from=at||{x:w*(random()<.5?.05:.95),y:h*(.22+random()*.5)};
+   const direction=from.x>w*.5?-1:1,hops=2+Math.floor(random()*2);
+   for(let i=0;i<hops;i++){
+    const end={x:clamp(from.x+direction*w*(.24+random()*.25),0,w),y:clamp(from.y+(random()-.5)*h*.28,h*.1,h*.9)};
+    bolt(from,end,power*(1-i*.14),1+Math.floor(random()*2),i*.05,'crawler',i===0);from=end;
+   }
+  }
  }
  function wave(x,y,power=1){
   if(waves.length>=6)waves.shift();waves.push({x,y,age:0,power});
@@ -309,8 +334,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   phase='running';
   const at={x:p.x*surface.w,y:p.y*surface.h,vx:0,vy:0,last:performance.now(),charge:0};
   pointers.set(p.id,at);wave(at.x,at.y,.35);scatter(at,18);
-  if(lightning)circuit(at,1.05);
-  sound.down(p);sync();
+  sound.down(p);if(lightning)storm(at,1.05);sync();
  }
  function move(p){
   const at=pointers.get(p.id);if(!at)return;
@@ -322,12 +346,12 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function up(p){
   const at=pointers.get(p.id);if(!at)return;
   wave(at.x,at.y,.7+at.charge*.55);scatter(at,lightning?36:50);
-  if(lightning)circuit(at,1.35);pointers.delete(p.id);
+  if(lightning)storm(at,1.15);pointers.delete(p.id);
   sound.up(p,at.charge);sync();
  }
  function cancel(){pointers.clear();sound.cancel();sync();}
  function key(code,on){if(code==='Space'){if(on)down({x:.5,y:.55,id:-1});else up({id:-1});}}
- function reset(){phase='ready';pointers.clear();sound.cancel();arcs.length=waves.length=sparks.length=0;energy=0;boot=true;trail.clearRect(0,0,surface.w,surface.h);sync();}
+ function reset(){phase='ready';pointers.clear();sound.cancel();arcs.length=waves.length=sparks.length=cloudFlashes.length=0;strikeKinds.clear();strikeCount=0;arcTimer=.2;energy=0;boot=true;trail.clearRect(0,0,surface.w,surface.h);sync();}
  function home(s){
   const {w,h}=surface,spin=reduced?0:clock*.045;
   if(lightning){
@@ -400,6 +424,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  }
  function drawField(){
   const {w,h}=surface;
+  if(lightning){drawStormSky();return;}
   ctx.fillStyle=lightning?'#030610':'#04040d';ctx.fillRect(0,0,w,h);
   ctx.save();ctx.globalCompositeOperation='lighter';
   // Galaxy haze stays local to that scene. Lightning gets only small node coronas.
@@ -426,6 +451,23 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   }
   ctx.restore();
  }
+ function drawStormSky(){
+  const {w,h}=surface;
+  ctx.fillStyle='#1c3549';ctx.fillRect(0,0,w,h);
+  if(sky?.complete&&sky.naturalWidth){
+   const unit=Math.max(w/sky.naturalWidth,h/sky.naturalHeight),zoom=reduced?1.07:1.12+Math.sin(clock*.035)*.025,iw=sky.naturalWidth*unit*zoom,ih=sky.naturalHeight*unit*zoom;
+   const x=(w-iw)*.5+(reduced?0:Math.sin(clock*.048)*w*.028),y=(h-ih)*.5+(reduced?0:Math.cos(clock*.039)*h*.025);
+   ctx.drawImage(sky,x,y,iw,ih);
+   // A second, slower cloud bank gives the photographic sky depth without
+   // regenerating large noise textures or applying a per-frame blur.
+   ctx.save();ctx.globalAlpha=.13;ctx.translate(w*.5,h*.5);ctx.scale(-1,1);
+   ctx.drawImage(sky,-iw*.7+Math.sin(clock*.025)*w*.05,-ih*.7+Math.cos(clock*.03)*h*.035,iw*1.4,ih*1.4);ctx.restore();
+  }
+  const shade=ctx.createLinearGradient(0,0,0,h);shade.addColorStop(0,'rgba(3,13,25,.25)');shade.addColorStop(.5,'rgba(3,13,25,.10)');shade.addColorStop(1,'rgba(3,13,25,.3)');ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);
+  ctx.save();ctx.globalCompositeOperation='screen';
+  for(const flash of cloudFlashes){const k=flash.life/flash.max,r=flash.r*(1+(1-k)*.18);ctx.globalAlpha=(reduced?.035:.16)*k*k*flash.power;ctx.drawImage(stormGlow,flash.x-r,flash.y-r,r*2,r*2);}
+  ctx.restore();
+ }
  function drawGalaxy(){
   ctx.save();ctx.globalCompositeOperation='lighter';totalLinks=0;
   // Only a few larger stars connect. Dense coloured dust supplies the flowing body.
@@ -444,6 +486,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  }
  function updateLightning(dt){
   const {w,h}=surface;
+  for(let i=cloudFlashes.length-1;i>=0;i--){cloudFlashes[i].life-=dt;if(cloudFlashes[i].life<=0)cloudFlashes.splice(i,1);}
   for(let i=0;i<nodes.length;i++){
    const n=nodes[i],drift=reduced?.006:1;
    n.x=w*(n.u+Math.sin(n.a+clock*.17)*.022*drift);
@@ -453,30 +496,25 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   arcTimer-=dt;
   if(arcTimer<=0){
    if(pointers.size&&active.current){
-    arcTimer=reduced?.85:.32;
-    const ps=[...pointers.values()];for(const p of ps)circuit(p,1.05+p.charge*.48);
-    if(ps.length>1)for(let i=1;i<ps.length;i++)bolt(ps[i-1],ps[i],1.4);
+    arcTimer=reduced?1.2:.52+random()*.5;
+    const ps=[...pointers.values()];for(const p of ps)storm(p,.9+p.charge*.35);
+    if(ps.length>1)for(let i=1;i<ps.length;i++)bolt(ps[i-1],ps[i],1.15,1,.03,'bridge',false);
    }else{
-    arcTimer=reduced?1.2:.42;
-    const i=Math.floor(clock*1.7)%nodes.length,j=(i+4)%nodes.length;
-    let far=i,span=-1;for(let k=0;k<nodes.length;k++){const d=Math.hypot(nodes[k].x-nodes[i].x,nodes[k].y-nodes[i].y);if(d>span){span=d;far=k;}}
-    bolt(nodes[i],nodes[far],.92,2);bolt(nodes[j],nodes[(j+5)%nodes.length],.78,2,.055);nodes[i].charge=.85;nodes[far].charge=.75;nodes[j].charge=.65;
+    arcTimer=reduced?1.7:.8+random()*1.1;
+    storm(null,.8+random()*.35);
    }
   }
   ctx.save();ctx.globalCompositeOperation='lighter';ctx.lineCap='round';ctx.lineJoin='round';
   for(let i=arcs.length-1;i>=0;i--){
-   const a=arcs[i];if(a.delay>0){a.delay-=dt;continue;}a.life-=dt;if(a.life<=0){arcs.splice(i,1);continue;}
-   const alpha=Math.pow(a.life/a.max,.55)*a.power*(reduced?1:.9+.1*Math.sin(a.life*48));
+   const a=arcs[i];if(a.delay>0){a.delay-=dt;continue;}
+   if(!a.sounded){a.sounded=true;if(a.audible){strikeCount++;strikeKinds.add(a.kind);const middle=a.points[Math.floor(a.points.length*.45)];if(cloudFlashes.length>=4)cloudFlashes.shift();cloudFlashes.push({x:middle.x,y:middle.y,r:w*(.55+random()*.25),life:.48,max:.48,power:a.power});if(phase==='running')sound.strike(a.power,middle.x/w,a.kind);}}
+   a.life-=dt;if(a.life<=0){arcs.splice(i,1);continue;}
+   const alpha=Math.pow(a.life/a.max,.72)*a.power;
    ctx.beginPath();a.points.forEach((p,j)=>j?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));
-   ctx.strokeStyle=`rgba(${rgb[a.color]},${Math.min(.36,alpha*.16)})`;ctx.lineWidth=12;ctx.stroke();
-   ctx.strokeStyle=`rgba(83,189,255,${Math.min(.78,alpha*.56)})`;ctx.lineWidth=4.5;ctx.stroke();
-   ctx.strokeStyle=`rgba(230,250,255,${Math.min(1,alpha*1.05)})`;ctx.lineWidth=a.color===0?1.9:1.2;ctx.stroke();
+   ctx.strokeStyle=`rgba(103,177,255,${Math.min(.36,alpha*.16)})`;ctx.lineWidth=11*a.width;ctx.stroke();
+   ctx.strokeStyle=`rgba(135,200,255,${Math.min(.78,alpha*.56)})`;ctx.lineWidth=3.5*a.width;ctx.stroke();
+   ctx.strokeStyle=`rgba(230,250,255,${Math.min(1,alpha*1.05)})`;ctx.lineWidth=(a.color===0?1.8:.85)*a.width;ctx.stroke();
    ctx.strokeStyle=`rgba(255,255,255,${Math.min(.92,alpha*.76)})`;ctx.lineWidth=.55;ctx.stroke();
-  }
-  for(const n of nodes){
-   const r=8+n.charge*11;ctx.globalAlpha=.25+n.charge*.42;
-   ctx.drawImage(glows[0],n.x-r,n.y-r,r*2,r*2);ctx.globalAlpha=1;
-   ctx.fillStyle='#e9fcff';ctx.beginPath();ctx.arc(n.x,n.y,1.2+n.charge*1.6,0,Math.PI*2);ctx.fill();
   }
   for(const p of pointers.values()){
    const r=12+p.charge*9;ctx.globalAlpha=.45;ctx.drawImage(glows[0],p.x-r,p.y-r,r*2,r*2);ctx.globalAlpha=1;
@@ -506,16 +544,62 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   if(!surface.visible()){sound.cancel();last=0;return;}
   const dt=Math.min(.034,(now-(last||now-16))/1000);last=now;clock+=dt;
   sound.tick(dt);
-  resizeTrails();simulate(reduced?dt*.6:dt);drawTrails(dt);drawField();
+  resizeTrails();simulate(reduced?dt*.6:dt);if(!lightning)drawTrails(dt);drawField();
   if(lightning)updateLightning(dt);else drawGalaxy();drawRelease(dt);
   if(now-lastUi>100){lastUi=now;sync();}
  }
  reset();raf=requestAnimationFrame(frame);
- return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
+ return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
 }
 
-const DEFAULTS={GUIDE:'Drag to summon lightning',GUIDE_TOP:28,REPLAY:'Again',WIN:'',INTENSITY:1};
-const DARK=true,MULTITOUCH=true,HUD='none',DESCRIPTION='Dense flowing plasma, branching lightning chains and charged shockwaves that follow your fingers';
+// One short electrical crack and a delayed, low rolling rumble per visible
+// strike. Cached noise buffers, gesture unlock, a limiter and a six-voice cap.
+function createStormAudio(options){
+ let ctx=null,bus=null,noise=null,rumble=null,armed=false,dead=false,lastCrack=-10,lastThunder=-10,pending=null;
+ const voices=new Set(),stats={cracks:0,thunder:0,denied:0};
+ const allowed=()=>!dead&&!document.hidden&&options.isActive();
+ function finish(v){voices.delete(v);for(const n of v.nodes)try{n.disconnect();}catch(_){} }
+ function stop(v){if(v.stopping)return;v.stopping=true;try{const now=ctx.currentTime;v.gain.gain.cancelScheduledValues(now);v.gain.gain.setTargetAtTime(.0001,now,.012);v.source.stop(now+.05);}catch(_){finish(v);} }
+ function ensure(){
+  if(bus)return true;if(!ctx||ctx.state!=='running')return false;
+  try{
+   const input=ctx.createGain(),limit=ctx.createDynamicsCompressor(),output=ctx.createGain();input.gain.value=.7;output.gain.value=.8;
+   limit.threshold.value=-14;limit.knee.value=15;limit.ratio.value=5;limit.attack.value=.003;limit.release.value=.22;input.connect(limit);limit.connect(output);output.connect(ctx.destination);bus={input,limit,output};
+   noise=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*.4),ctx.sampleRate);rumble=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*3.4),ctx.sampleRate);
+   const rand=seeded(137128),crackData=noise.getChannelData(0),thunderData=rumble.getChannelData(0);let brown=0;
+   for(let i=0;i<crackData.length;i++){const t=i/ctx.sampleRate;crackData[i]=(rand()*2-1)*(.4+.6*Math.pow(Math.sin(t*173),4));}
+   for(let i=0;i<thunderData.length;i++){brown=(brown+(rand()*2-1)*.025)/1.025;const t=i/ctx.sampleRate;thunderData[i]=Math.max(-1,Math.min(1,brown*4.2))*(.6+.4*Math.sin(t*8.3)*Math.sin(t*3.7));}
+   return true;
+  }catch(_){stats.denied++;return false;}
+ }
+ function voice(buffer,start,duration,peak,cutoff,highpass,rate,pan){
+  if(!ensure())return;
+  const live=[...voices].filter(v=>!v.stopping);if(live.length>=6){const old=live[0];stop(old);}
+  try{
+   const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain(),panner=ctx.createStereoPanner?.();source.buffer=buffer;source.playbackRate.value=rate;filter.type=highpass?'highpass':'lowpass';filter.frequency.value=cutoff;filter.Q.value=.5;
+   gain.gain.setValueAtTime(.0001,start);gain.gain.linearRampToValueAtTime(peak,start+(highpass?.003:.055));gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
+   source.connect(filter);filter.connect(gain);if(panner){panner.pan.value=pan;gain.connect(panner);panner.connect(bus.input);}else gain.connect(bus.input);
+   const v={source,gain,nodes:[source,filter,gain,...(panner?[panner]:[])],stopping:false};voices.add(v);source.onended=()=>finish(v);source.start(start);source.stop(start+duration+.02);
+  }catch(_){stats.denied++;}
+ }
+ function strike(power=1,x=.5,kind='fork'){
+  if(!allowed()||!armed)return;
+  if(!ctx||ctx.state!=='running'){pending={power,x,kind,born:performance.now()};return;}
+  if(!ensure())return;const now=ctx.currentTime,force=Math.max(.35,Math.min(1.4,power)),pan=Math.max(-.75,Math.min(.75,(x-.5)*1.3));
+  if(now-lastCrack>.30){lastCrack=now;voice(noise,now,.13+force*.065,.22+force*.075,kind==='crawler'?900:1450,true,.85+force*.17,pan);stats.cracks++;}
+  if(now-lastThunder>1.05){lastThunder=now;voice(rumble,now+.12,kind==='crawler'?1.5:2.25,.23+force*.07,kind==='crawler'?260:180,false,.82+force*.12,pan*.35);stats.thunder++;}
+ }
+ function down(){
+  if(!allowed())return;armed=true;
+  try{options.sharedAudio.unlock();ctx=options.sharedAudio.ctx;if(!ctx)return;const resume=ctx.resume();if(ctx.state==='running')ensure();resume?.then(()=>{if(allowed()&&armed&&pending){const request=pending;pending=null;if(performance.now()-request.born<500)strike(request.power,request.x,request.kind);}}).catch(()=>{stats.denied++;});}catch(_){stats.denied++;}
+ }
+ function cancel(){armed=false;pending=null;for(const v of voices)stop(v);}
+ function dispose(){cancel();dead=true;for(const n of bus?Object.values(bus):[])try{n.disconnect();}catch(_){}bus=null;noise=rumble=null;}
+ return{down,move(){},up(){},strike,tick(){if(!allowed())cancel();},cancel,dispose,get stats(){return{...stats,voices:[...voices].filter(v=>!v.stopping).length};}};
+}
+
+const DEFAULTS={GUIDE:'Drag to summon lightning',GUIDE_TOP:28,REPLAY:'Again',WIN:'',INTENSITY:1,STORM_SKY:'./assets/storm-sky-v1.webp'};
+const DARK=true,MULTITOUCH=true,HUD='none',DESCRIPTION='Summon varied branching lightning and cloud-to-cloud flashes in a rolling storm sky, with electrical crackles and deep thunder following each strike';
 function createEngine(canvas,cfg,active,setUi){return createEnergyEngine(canvas,cfg,active,setUi,'lightning');}
 
 createRoot(document.getElementById('root')).render(<PrototypeApp/>);

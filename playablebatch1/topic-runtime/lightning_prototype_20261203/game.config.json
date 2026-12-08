@@ -42,5 +42,12 @@
       "step": 0.05
     }
   ],
-  "images": []
+  "images": [
+    {
+      "id": "STORM_SKY",
+      "label": "Photographic blue-gray rolling storm clouds",
+      "path": "./assets/storm-sky-v1.webp",
+      "replaceable": true
+    }
+  ]
 }

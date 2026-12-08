@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-ribbons-20261208",
+  "version": "topics-storm-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=bdd66f76ce4d",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=f8dba1414e91",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "bdd66f76ce4d",
-      "bundleSha256": "bdd66f76ce4de164eded7b7811799a4db7c7e15c2ab248f259c40513854bd088",
-      "sourceSha256": "8cf85f4cbe9b51ec2efba31a01ccf528c01400389e0502c9077e9b8144a81f23"
+      "revision": "f8dba1414e91",
+      "bundleSha256": "f8dba1414e913ef20b6422bef0439196bfd909d82ad70cd1bece001fee95c5b7",
+      "sourceSha256": "621b36894a7397ffc84df3fc83b4de01042f4e00d3b791a8bdc17a194bbc47c5"
     },
     {
       "base": "constellation_prototype_20261203",
