@@ -240,7 +240,7 @@ function heart2(c,x,y,size,color){c.save();c.translate(x,y);c.scale(size/20,size
 function loadToyImage(src,canvas,key){const im=new Image();im.onload=()=>{canvas.dataset[key]='true';};im.onerror=()=>{canvas.dataset[key]='error';};im.src=src;return im;}
 
 const DEFAULTS={GUIDE:'Drag to grow · Release to shimmer',GUIDE_TOP:27,REPLAY:'Again',WIN:'',POWER:1,FLOWER_PARTS:'./assets/fantasy-flower-parts-v1.webp'};
-const DARK=true,MULTITOUCH=false,HUD='none',DESCRIPTION='Drag living tapered vines and watch silk flower buds unfold into glowing, gently moving five-petal blooms. Release a quiet golden shimmer.';
+const DARK=true,MULTITOUCH=false,HUD='none',DESCRIPTION='Drag smooth living vines with abundant leaves and varied small and large glowing silk flowers. Release a quiet golden shimmer.';
 function createEngine(canvas,cfg,active,setUi){
  const sound=createMagicAudio('bloom',{isActive:()=>active.current,sharedAudio:audio,bed:false,autoAccents:false,brightOnly:true});
  const s=toySurface(canvas),c=s.ctx,rand=seeded(14361207),flowers=[],pollen=[],vines=[],maxFlowers=12;
@@ -249,14 +249,14 @@ function createEngine(canvas,cfg,active,setUi){
  const power=clamp(Number(cfg.POWER)||1,.6,1.4),root={x:193,y:486},goldGlow=glowSprite('#ffeac0',48);
  const colors=['#9ce6f4','#cdbbf5','#f0c9db'],flowerGlows=colors.map(color=>glowSprite(color,64));
  const lights=[{x:112,y:282,p:1.1},{x:287,y:407,p:3.8},{x:142,y:477,p:5.2},{x:327,y:334,p:7.3}];
- const leafSites=[{branch:0,u:.25,side:1,len:44},{branch:0,u:.55,side:-1,len:43},{branch:1,u:.43,side:-1,len:42},{branch:1,u:.76,side:-1,len:39},{branch:2,u:.37,side:1,len:40},{branch:2,u:.70,side:-1,len:36}];
+ const leafSites=Array.from({length:3},(_,branch)=>[.14,.29,.45,.63,.80].map((u,i)=>({branch,u,side:(i+branch)%2?1:-1,len:25+(i*7+branch*3)%11}))).flat();
  const petalOrder=[0,4,1,3,2],petalAngles=[-.035,.045,-.038,.042,-.025],petalLengths=[1.05,.98,1.035,.96,1],petalWidths=[.98,1.02,.97,1.025,.96],petalDelays=[0,.105,.045,.16,.075];
  const previewStems=Array.from({length:3},()=>Array.from({length:29},()=>({x:0,y:0})));
  let t=0,last=0,raf=0,dead=false,held=false,phase='ready',selected=null,pointer={x:210,y:367},pressPoint=null,activeVine=null,releases=0,replacements=0,gestures=0,plantings=0,nextVine=1;
  function init(){
   sound.cancel();flowers.length=pollen.length=vines.length=0;held=false;selected=null;pressPoint=activeVine=null;releases=replacements=gestures=plantings=0;nextVine=1;t=0;phase='ready';
-  flowers.push({x:210,y:218,r:30,hue:0,grow:1,open:.04,pulse:0,seed:1.5,previewDelay:0},{x:90,y:321,r:26,hue:1,grow:1,open:.04,pulse:0,seed:4.1,previewDelay:.12},{x:305,y:376,r:23,hue:2,grow:1,open:.04,pulse:0,seed:6.4,previewDelay:.24});
-  for(const[i,u]of[[0,.28],[0,.52],[1,.70],[2,.40],[2,.70]]){const p=curveAt(branch(i),u),j=flowers.length;flowers.push({x:p.x,y:p.y,r:22+j%3,hue:j%3,grow:1,open:.04,pulse:0,seed:1.5+j*.83,previewDelay:j*.12});}setUi({phase,score:0});
+  flowers.push({x:210,y:218,r:37,hue:0,grow:1,open:.04,pulse:0,seed:1.5,previewDelay:0},{x:90,y:321,r:21,hue:1,grow:1,open:.04,pulse:0,seed:4.1,previewDelay:.12},{x:305,y:376,r:30,hue:2,grow:1,open:.04,pulse:0,seed:6.4,previewDelay:.24});
+  for(const[i,u]of[[0,.28],[0,.52],[1,.70],[2,.40],[2,.70]]){const p=curveAt(branch(i),u),j=flowers.length;flowers.push({x:p.x,y:p.y,r:[17,28,19,33,22][j-3],hue:j%3,grow:1,open:.04,pulse:0,seed:1.5+j*.83,previewDelay:j*.12});}setUi({phase,score:0});
  }
  function tip(f){return{x:f.x+(reduced?0:Math.sin(t*.48+f.seed)*1.25),y:f.y+(reduced?0:Math.cos(t*.41+f.seed)*.7)};}
  function branch(i){const end=tip(flowers[i]);return i===0?[root,{x:164,y:468},{x:end.x-40,y:end.y+52},end]:i===1?[root,{x:145,y:442},{x:end.x+1,y:end.y+125},end]:[root,{x:245,y:520},{x:end.x-5,y:end.y+65},end];}
@@ -282,18 +282,33 @@ function createEngine(canvas,cfg,active,setUi){
   }
   traceStem(points);c.lineWidth=.95;c.strokeStyle='rgba(194,244,203,'+(.54+pulse*.16)+')';c.stroke();c.restore();
  }
- function vineAttachment(vine,p){return flowers.some(f=>f.vineId===vine.id&&f.bornAt===p.arc)||vine.leaves.some(leaf=>leaf.x===p.x&&leaf.y===p.y);}
+ function vineAttachment(vine,p){return flowers.some(f=>f.vineId===vine.id&&f.bornAt===p.arc)||vine.leaves.some(leaf=>leaf.bornAt===p.arc);}
+ function stemAt(vine,arc){
+  const raw=vine.points,stem=vine.stem;let i=1;while(i<raw.length-1&&(raw[i].arc||0)<arc)i++;
+  const a=Math.max(0,i-1),b=Math.min(stem.length-1,i),u=clamp((arc-(raw[a].arc||0))/((raw[b].arc||0)-(raw[a].arc||0)||1),0,1),p=stem[a],q=stem[b];
+  return{x:mix(p.x,q.x,u),y:mix(p.y,q.y,u),dx:q.x-p.x,dy:q.y-p.y};
+ }
  function shapeVine(vine){
-  const raw=vine.points,points=vine.stem;while(points.length<raw.length)points.push({x:0,y:0});points.length=raw.length;
-  for(let i=0;i<raw.length;i++){
-   const p=raw[i],a=raw[Math.max(0,i-1)],b=raw[Math.min(raw.length-1,i+1)],dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy)||1,u=i/Math.max(1,raw.length-1);
-   const pinned=i===0||i===raw.length-1||vineAttachment(vine,p),along=Math.hypot(p.x-a.x,p.y-a.y)/(Math.hypot(p.x-a.x,p.y-a.y)+Math.hypot(b.x-p.x,b.y-p.y)||1);
-   const sx=(mix(a.x,b.x,along)-p.x)*.65,sy=(mix(a.y,b.y,along)-p.y)*.65,soften=Math.min(1,7/(Math.hypot(sx,sy)||1));
-   const bend=(Math.sin((p.arc||0)/26+vine.id)*1.8+Math.sin((p.arc||0)/63+vine.id*.7)*.9)*Math.sin(Math.PI*u);
-   // Spatial smoothing responds in the same pointer event; attachments and
-   // both endpoints stay exact, with limited handles keeping corners rounded.
-   points[i].x=p.x+(pinned?0:sx*soften-dy/length*bend);points[i].y=p.y+(pinned?0:sy*soften+dx/length*bend);
+  const raw=vine.points,points=vine.stem,scratch=vine.smooth;
+  while(points.length<raw.length)points.push({x:0,y:0});while(scratch.length<raw.length)scratch.push({x:0,y:0});points.length=scratch.length=raw.length;
+  for(let i=0;i<raw.length;i++){points[i].x=raw[i].x;points[i].y=raw[i].y;}
+  // Three spatial passes round jitter and corners immediately, without a
+  // delayed follower. Root and live tip stay exact; the overall path can bend
+  // by at most 20 px. Attachments follow the finished curve rather than
+  // pinning every leaf and flower into a kink in the stem.
+  for(let pass=0;pass<3;pass++){
+   for(let i=0;i<raw.length;i++){
+    const p=raw[i],arc=p.arc||0,edge=Math.min(1,arc/22,(vine.length-arc)/22);let x=0,y=0,total=0;
+    for(let j=Math.max(0,i-4);j<=Math.min(raw.length-1,i+4);j++){
+     const d=Math.abs((raw[j].arc||0)-arc),weight=Math.pow(Math.max(0,1-d/34),2);x+=points[j].x*weight;y+=points[j].y*weight;total+=weight;
+    }
+    const strength=edge*(pass===2?.75:.9),sx=mix(points[i].x,x/(total||1),strength)-p.x,sy=mix(points[i].y,y/(total||1),strength)-p.y,limit=Math.min(1,20/(Math.hypot(sx,sy)||1));
+    scratch[i].x=p.x+sx*limit;scratch[i].y=p.y+sy*limit;
+   }
+   for(let i=0;i<raw.length;i++){points[i].x=scratch[i].x;points[i].y=scratch[i].y;}
   }
+  for(const f of flowers)if(f.vineId===vine.id){const p=stemAt(vine,f.bornAt);f.x=p.x;f.y=p.y;}
+  for(const leaf of vine.leaves){const p=stemAt(vine,leaf.bornAt),length=Math.hypot(p.dx,p.dy)||1,nx=-p.dy/length*leaf.side*.92+p.dx/length*.34,ny=p.dx/length*leaf.side*.92+p.dy/length*.34;leaf.x=p.x;leaf.y=p.y;leaf.angle=Math.atan2(ny,nx)+Math.PI/2+leaf.tilt;}
  }
  function drawStems(){
   if(phase!=='ready'){
@@ -358,7 +373,7 @@ function createEngine(canvas,cfg,active,setUi){
   drawStamens(f,r);c.restore();
  }
  function placeBloom(vine,p){
-  const hue=plantings%3,r=[29,25,22][hue],extent=r*1.18+2;
+  const hue=plantings%3,r=[34,20,27,17,30,22][plantings%6]+(rand()-.5)*3,extent=r*1.18+2;
   if(p.x<30+extent||p.x>360-extent||p.y<65+extent||p.y>548-extent)return false;
   const retained=flowers.length>=maxFlowers?flowers.slice(1):flowers;
   if(!retained.every(f=>Math.hypot(f.x-p.x,f.y-p.y)>(f.r+r)*1.08+8))return false;
@@ -386,7 +401,7 @@ function createEngine(canvas,cfg,active,setUi){
    if(vine.length>=vine.nextFlower){const planted=placeBloom(vine,at);vine.nextFlower=vine.length+(planted?54:12);}
    if(vine.length>=vine.nextLeaf){
     const length=Math.hypot(dx,dy)||1,side=vine.leafSerial++%2?1:-1,nx=-dy/length*side*.92+dx/length*.34,ny=dx/length*side*.92+dy/length*.34;
-    vine.leaves.push({x:at.x,y:at.y,angle:Math.atan2(ny,nx)+Math.PI/2,len:28+rand()*10,seed:rand()*7,age:0});if(vine.leaves.length>2)vine.leaves.shift();vine.nextLeaf=vine.length+85;
+    vine.leaves.push({x:at.x,y:at.y,bornAt:vine.length,side,tilt:(rand()-.5)*.24,angle:Math.atan2(ny,nx)+Math.PI/2,len:23+rand()*12,seed:rand()*7,age:0});if(vine.leaves.length>10)vine.leaves.shift();vine.nextLeaf=vine.length+34+rand()*12;
    }
    compactVine(vine);
   }
@@ -395,8 +410,8 @@ function createEngine(canvas,cfg,active,setUi){
  function beginVine(p){
   if(phase==='ready'){flowers.length=pollen.length=vines.length=0;phase='running';setUi({phase,score:0});}
   if(vines.length>=3){const old=vines.shift();for(let i=flowers.length-1;i>=0;i--)if(flowers[i].vineId===old.id)flowers.splice(i,1);}
-  const first={x:clamp(pressPoint.x,18,372),y:clamp(pressPoint.y,44,550)};
-  activeVine={id:nextVine++,points:[first],stem:[],length:0,nextFlower:18,nextLeaf:56,leafSerial:0,leaves:[],pulse:0};vines.push(activeVine);gestures++;sound.down(p);
+  const first={x:clamp(pressPoint.x,18,372),y:clamp(pressPoint.y,44,550),arc:0};
+  activeVine={id:nextVine++,points:[first],stem:[],smooth:[],length:0,nextFlower:18,nextLeaf:30,leafSerial:0,leaves:[],pulse:0};vines.push(activeVine);gestures++;sound.down(p);
  }
  function specks(f,n){for(let i=0;i<n&&pollen.length<24;i++){const a=rand()*Math.PI*2,v=3+rand()*8;pollen.push({x:f.x+(rand()-.5)*9,y:f.y-4,vx:Math.cos(a)*v,vy:Math.sin(a)*v-4,age:0,life:1.4+rand()*1.1,r:.45+rand()*.45});}}
  function update(dt){
@@ -414,7 +429,7 @@ function createEngine(canvas,cfg,active,setUi){
   drawStems();drawLeaves();flowers.forEach(drawFlower);
   c.save();for(const light of lights){const x=light.x+(reduced?0:Math.sin(t*.17+light.p)*2),y=light.y+(reduced?0:Math.cos(t*.21+light.p)*1.6),alpha=.24+(Math.sin(t*.6+light.p)+1)*.10;c.globalAlpha=alpha;c.drawImage(goldGlow,x-3,y-3,6,6);ellipse2(c,x,y,.6,.6,'#f7dfad');}
   for(const p of pollen){const alpha=Math.sin(Math.min(1,p.age/.18)*Math.PI/2)*(1-p.age/p.life);c.globalAlpha=alpha*.48;c.drawImage(goldGlow,p.x-3,p.y-3,6,6);ellipse2(c,p.x,p.y,p.r,p.r,'#f7dfb4');}c.restore();
-  Object.assign(canvas.dataset,{phase,flowers:String(flowers.length),petals:String(flowers.length*5),leafCount:String(phase==='ready'?leafSites.length:vines.reduce((n,v)=>n+v.leaves.length,0)),meadowPatches:'0',releases:String(releases),held:String(held),flowerKinds:String(new Set(flowers.map(f=>f.hue)).size),selectedFlower:String(selected?flowers.indexOf(selected):-1),selectedOpen:selected?selected.open.toFixed(3):'0',bloomOpenings:flowers.map(f=>f.open.toFixed(3)).join(','),bloomingFlowers:String(flowers.filter(f=>f.open<.99).length),vineBaseWidth:'4.6',pollen:String(pollen.length),replacements:String(replacements),gestures:String(gestures),plantings:String(plantings),vines:String(vines.length),vinePoints:String(vines.reduce((n,v)=>n+v.points.length,0)),vineLength:vines.reduce((n,v)=>n+v.length,0).toFixed(2),maxFlowers:String(maxFlowers),trailSmoothing:'spatial-pinned-spline',audioLoops:String(sound.stats?.loopVoices??0),audioMode:'bright-chimes-only'});
+  Object.assign(canvas.dataset,{phase,flowers:String(flowers.length),petals:String(flowers.length*5),flowerSizes:flowers.map(f=>f.r.toFixed(1)).join(','),leafCount:String(phase==='ready'?leafSites.length:vines.reduce((n,v)=>n+v.leaves.length,0)),maxLeavesPerVine:'10',meadowPatches:'0',releases:String(releases),held:String(held),flowerKinds:String(new Set(flowers.map(f=>f.hue)).size),selectedFlower:String(selected?flowers.indexOf(selected):-1),selectedOpen:selected?selected.open.toFixed(3):'0',bloomOpenings:flowers.map(f=>f.open.toFixed(3)).join(','),bloomingFlowers:String(flowers.filter(f=>f.open<.99).length),vineBaseWidth:'4.6',pollen:String(pollen.length),replacements:String(replacements),gestures:String(gestures),plantings:String(plantings),vines:String(vines.length),vinePoints:String(vines.reduce((n,v)=>n+v.points.length,0)),vineLength:vines.reduce((n,v)=>n+v.length,0).toFixed(2),maxFlowers:String(maxFlowers),trailSmoothing:'three-pass-spatial-curve',audioLoops:String(sound.stats?.loopVoices??0),audioMode:'bright-chimes-only'});
  }
  function tick(now){if(dead)return;const dt=Math.min(.035,(now-last)/1000||.016);last=now;if(s.visible()){sound.tick(dt);update(dt);draw();}else sound.cancel();raf=requestAnimationFrame(tick);}
  init();raf=requestAnimationFrame(tick);

@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-counter-emerald-fire-20261208",
+  "version": "topics-garden-storm-links-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=41af2f30e6ab",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=133a16293f09",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "41af2f30e6ab",
-      "bundleSha256": "41af2f30e6ab06e3c60447f239802200f7da6dd0f10aea0c203bc9c5378e6525",
-      "sourceSha256": "d7242f47bb3894fbbbdfc32219cda512b7c21864aa8f08a486fa71ecdd7cc8ce"
+      "revision": "133a16293f09",
+      "bundleSha256": "133a16293f0981cd1af6708d557ba920b404711b4ed33b49bf220b9bf0cee67b",
+      "sourceSha256": "e18a88b07e029cec6b1461c7fc20d24b7eb1ae1c1b632b1621ee56599a3103f6"
     },
     {
       "base": "constellation_prototype_20261203",
@@ -187,14 +187,14 @@
       "name": "Midnight Garden",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=b307fe094a94",
+      "src": "/playablebatch1/topic-runtime/blooming-spell_prototype_20261206/game.html?v=fbcdf450fa8b",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 143,
-      "revision": "b307fe094a94",
-      "bundleSha256": "b307fe094a9481a3ad436252100a17a6706e1e1787de979caf0ba1178aba4076",
-      "sourceSha256": "e13fdc538cdf7260cca5722bf4917da5c829418f933bb637c422243fe05f9228"
+      "revision": "fbcdf450fa8b",
+      "bundleSha256": "fbcdf450fa8b6a49a2bd64ba55acd287d1b8611522d17c69d9cd404e09394a40",
+      "sourceSha256": "50ce839a78b3463d818209c4d6d70eff8f3a5acb35baf4a3de20818a16c5d45d"
     },
     {
       "base": "puppy-snack_prototype_20261207",

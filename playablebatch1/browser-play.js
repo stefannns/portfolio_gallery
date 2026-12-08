@@ -5,6 +5,7 @@
     ? script.dataset.localBrowserBase
     : scriptUrl;
   const pageUrl = new URL('./browser-play.html', base);
+  const runtimeVersion = scriptUrl.searchParams.get('v') || 'fyp-2';
 
   function urlFor(game, feedUrl, restrictToPool) {
     const url = new URL(pageUrl);
@@ -13,7 +14,8 @@
     url.searchParams.set('lang', feed.searchParams.get('lang') === 'it' ? 'it' : 'en');
     const pool = feed.searchParams.get('reviewPool');
     if (restrictToPool && pool) url.searchParams.set('reviewPool', pool);
-    url.searchParams.set('v', 'fyp-1');
+    const entry = new URL(game.src, pageUrl);
+    url.searchParams.set('v', entry.searchParams.get('v') || entry.searchParams.get('revision') || runtimeVersion);
     return url.href;
   }
   window.PlayableBrowser = {urlFor};
@@ -37,6 +39,7 @@
   feed.searchParams.set('review', 'batch');
   feed.searchParams.set('feed', 'playable-batch-' + task);
   feed.searchParams.set('lang', language);
+  feed.searchParams.set('v', params.get('v') || runtimeVersion);
   if (pool) feed.searchParams.set('reviewPool', pool);
 
   const logicalWidth = 390;
