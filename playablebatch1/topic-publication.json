@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-clouds-cat-paws-20261208",
+  "version": "topics-lightning-scale-mix-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=a2b573ef7224",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=8a4727c1085d",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "a2b573ef7224",
-      "bundleSha256": "a2b573ef7224563a8287306db6eeaed044c7da0828b304e07443518bc86161a1",
-      "sourceSha256": "02857dfbea0b3a3fbc0c40dc5bc9c0eb1832250340e85efc06961c9a631a97d9"
+      "revision": "8a4727c1085d",
+      "bundleSha256": "8a4727c1085d929979a9e6a165fcc4569bb52859e10a8ae0e031ad09fe8d7a3b",
+      "sourceSha256": "f193bb307a778cc1c969de6c362474db455632bd561a0af75627425f8e629221"
     },
     {
       "base": "constellation_prototype_20261203",

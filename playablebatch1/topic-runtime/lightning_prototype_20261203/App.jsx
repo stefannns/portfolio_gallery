@@ -259,7 +259,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function sync(){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
-  if(lightning)Object.assign(canvas.dataset,{network:'varied-storm',background:'moving-cloud-sky',autoFire:'false',cloudLayers:String(cloudLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
+  if(lightning)Object.assign(canvas.dataset,{network:'varied-storm',background:'moving-cloud-sky',autoFire:'false',cloudLayers:String(cloudLayers.length),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-cracks-and-thunder',cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -282,8 +282,9 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
     next.push({x:mix(p.x,q.x,k)-vy/length*j,y:mix(p.y,q.y,k)+vx/length*j},q);
    }points=next;roughness*=.53;
   }
-  const steps=points.length-1,life=(forks?.20:.13)+random()*(kind==='crawler'?.20:.14);
-  arcs.push({points,power,life,max:life,delay,color:forks?0:1,kind,audible,sounded:false,width:.72+random()*.68});
+  const small=kind==='spark',steps=points.length-1,life=small?.15+random()*.10:(forks?.23:.13)+random()*(kind==='crawler'?.20:.14);
+  const width=(small?.28+random()*.27:forks?1.1+random()*.65:.36+random()*.4)*Math.sqrt(power);
+  arcs.push({points,power,life,max:life,delay,color:forks?0:1,kind,audible,sounded:false,width,size:small?'small':forks&&power>=.75?'large':'branch'});
   if(forks&&d>70){
    for(let i=0;i<forks&&arcs.length<45;i++){
     const at=points[Math.min(steps-1,Math.floor(steps*(.18+random()*.65)))],side=random()<.5?1:-1,length=Math.min(150,d*(.12+random()*.3)),ux=dx/Math.max(1,d),uy=dy/Math.max(1,d);
@@ -293,13 +294,20 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  }
  function circuit(at,power=1){
   let first=0,best=Infinity;for(let i=0;i<nodes.length;i++){const d=Math.hypot(nodes[i].x-at.x,nodes[i].y-at.y);if(d<best){best=d;first=i;}}
-  const sequence=[first],hops=1+Math.floor(random()*3);
+  const sequence=[first],hops=2+Math.floor(random()*2);
   for(let hop=1;hop<hops;hop++){const from=nodes[sequence[hop-1]],candidates=nodes.map((n,i)=>({i,d:Math.hypot(n.x-from.x,n.y-from.y)})).filter(n=>!sequence.includes(n.i)&&n.d>surface.w*.3);sequence.push(candidates[Math.floor(random()*candidates.length)]?.i??(first+hop+3)%nodes.length);}
   let from=at;
   for(let i=0;i<hops;i++){const n=nodes[sequence[i]];bolt(from,n,power*(1-i*.08),1+Math.floor(random()*3),i*.025,'chain',i===0);n.pending=i*.025+.001;from=n;}
  }
  function storm(at=null,power=1){
   const {w,h}=surface,roll=random();
+  // Every gesture mixes a broad main discharge with a few separate, fine
+  // cloud sparks. All belong to this gesture and expire without a timer loop.
+  const origin=at||{x:w*.5,y:h*.5},smallCount=reduced?2:3+Math.floor(random()*2);
+  for(let i=0;i<smallCount;i++){
+   const angle=random()*Math.PI*2,radius=w*(.10+random()*.30),start={x:clamp(origin.x+Math.cos(angle)*radius,12,w-12),y:clamp(origin.y+Math.sin(angle)*radius,22,h-22)},direction=angle+(random()-.5)*1.7,length=w*(.075+random()*.18);
+   bolt(start,{x:clamp(start.x+Math.cos(direction)*length,8,w-8),y:clamp(start.y+Math.sin(direction)*length,16,h-16)},power*(.42+random()*.25),0,.018+random()*.10,'spark',false);
+  }
   if(at&&roll<.42){circuit(at,power);return;}
   if(roll<.72){
    const start={x:at?clamp(at.x+(random()-.5)*w*.6,0,w):w*(.1+random()*.8),y:h*(random()*.14-.04)},end=at||{x:w*(.08+random()*.84),y:h*(.65+random()*.3)};
@@ -511,7 +519,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    ctx.strokeStyle=`rgba(103,177,255,${Math.min(.36,alpha*.16)})`;ctx.lineWidth=11*a.width;ctx.stroke();
    ctx.strokeStyle=`rgba(135,200,255,${Math.min(.78,alpha*.56)})`;ctx.lineWidth=3.5*a.width;ctx.stroke();
    ctx.strokeStyle=`rgba(230,250,255,${Math.min(1,alpha*1.05)})`;ctx.lineWidth=(a.color===0?1.8:.85)*a.width;ctx.stroke();
-   ctx.strokeStyle=`rgba(255,255,255,${Math.min(.92,alpha*.76)})`;ctx.lineWidth=.55;ctx.stroke();
+   ctx.strokeStyle=`rgba(255,255,255,${Math.min(.92,alpha*.76)})`;ctx.lineWidth=.28+.28*a.width;ctx.stroke();
   }
   for(const p of pointers.values()){
    const r=12+p.charge*9;ctx.globalAlpha=.45;ctx.drawImage(glows[0],p.x-r,p.y-r,r*2,r*2);ctx.globalAlpha=1;
@@ -560,8 +568,8 @@ function createStormAudio(options){
  function ensure(){
   if(bus)return true;if(!ctx||ctx.state!=='running')return false;
   try{
-   const input=ctx.createGain(),limit=ctx.createDynamicsCompressor(),output=ctx.createGain();input.gain.value=.7;output.gain.value=.8;
-   limit.threshold.value=-14;limit.knee.value=15;limit.ratio.value=5;limit.attack.value=.003;limit.release.value=.22;input.connect(limit);limit.connect(output);output.connect(ctx.destination);bus={input,limit,output};
+   const input=ctx.createGain(),limit=ctx.createDynamicsCompressor(),output=ctx.createGain();input.gain.value=.82;output.gain.value=.87;
+   limit.threshold.value=-12;limit.knee.value=15;limit.ratio.value=5;limit.attack.value=.003;limit.release.value=.22;input.connect(limit);limit.connect(output);output.connect(ctx.destination);bus={input,limit,output};
    noise=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*.4),ctx.sampleRate);rumble=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*3.4),ctx.sampleRate);
    const rand=seeded(137128),crackData=noise.getChannelData(0),thunderData=rumble.getChannelData(0);let brown=0;
    for(let i=0;i<crackData.length;i++){const t=i/ctx.sampleRate;crackData[i]=(rand()*2-1)*(.4+.6*Math.pow(Math.sin(t*173),4));}
@@ -583,8 +591,8 @@ function createStormAudio(options){
   if(!allowed()||!armed)return;
   if(!ctx||ctx.state!=='running'){pending={power,x,kind,born:performance.now()};return;}
   if(!ensure())return;const now=ctx.currentTime,force=Math.max(.35,Math.min(1.4,power)),pan=Math.max(-.75,Math.min(.75,(x-.5)*1.3));
-  if(now-lastCrack>.30){lastCrack=now;voice(noise,now,.13+force*.065,.22+force*.075,kind==='crawler'?900:1450,true,.85+force*.17,pan);stats.cracks++;}
-  if(now-lastThunder>1.05){lastThunder=now;voice(rumble,now+.12,kind==='crawler'?1.5:2.25,.23+force*.07,kind==='crawler'?260:180,false,.82+force*.12,pan*.35);stats.thunder++;}
+  if(now-lastCrack>.30){lastCrack=now;voice(noise,now,.14+force*.075,.25+force*.09,kind==='crawler'?900:1450,true,.85+force*.17,pan);voice(noise,now+.025,.27,.075*force,950,false,.68,pan*.65);stats.cracks++;}
+  if(now-lastThunder>1.05){lastThunder=now;voice(rumble,now+.10,kind==='crawler'?1.7:2.5,.25+force*.085,kind==='crawler'?280:205,false,.82+force*.12,pan*.35);stats.thunder++;}
  }
  function down(){
   if(!allowed())return;armed=true;
