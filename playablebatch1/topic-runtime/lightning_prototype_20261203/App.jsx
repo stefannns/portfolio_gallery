@@ -251,17 +251,19 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  const stormGlow=lightning?glowSprite('#b3d9ff',96):null,sky=lightning?new Image():null;
  if(sky){sky.crossOrigin='anonymous';sky.onload=()=>{cacheCloudLayers();canvas.dataset.skyReady='true';};sky.onerror=()=>{canvas.dataset.skyReady='fallback';};sky.src=cfg.STORM_SKY||'./assets/storm-sky-v1.webp';}
  if(lightning)cacheSmokeLayers();
- const strikeKinds=new Set();let strikeCount=0,boltGlowPixels=0;
+ const strikeKinds=new Set();let strikeCount=0,boltGlowPixels=0,lastStormProfile=-1;
  const buckets=colors.map((_,i)=>stars.filter(s=>s.color===i));
  const nebulaCanvas=document.createElement('canvas');nebulaCanvas.width=nebulaCanvas.height=320;
  if(!lightning){const nc=nebulaCanvas.getContext('2d');nc.globalCompositeOperation='lighter';for(let arm=0;arm<4;arm++)for(let j=0;j<64;j++){const r=j/64,a=arm*Math.PI/2+r*5.9,brush=20+(1-r)*30;nc.globalAlpha=.035*(1-r*.5);nc.drawImage(glows[arm%3],160+Math.cos(a)*r*143-brush/2,160+Math.sin(a)*r*143-brush/2,brush,brush);}}
  let phase='ready',raf,last=0,clock=0,lastUi=0,trailW=0,trailH=0,boot=true;
  let center={x:0,y:0},energy=0,motion=0,totalLinks=0,lastPhase=null;
  const quality=Number(cfg[lightning?'INTENSITY':'PULL'])||1;
+ const orbs=lightning?createLightningOrbs(surface,random,reduced,coarse):null;
  function sync(){
   if(lastPhase!==phase){lastPhase=phase;setUi({phase});}
   Object.assign(canvas.dataset,{ready:'true',phase,pointers:String(pointers.size),particles:String(count),arcs:String(arcs.length),links:String(totalLinks),motion:motion.toFixed(1),letters:'0',effect:lightning?'plasma-chains':'living-galaxy'});
   if(lightning)Object.assign(canvas.dataset,{network:'touch-radial-fan',background:'moving-cloud-sky',foreground:'twilight-layered-billows',autoFire:'false',cloudLayers:String(cloudLayers.length),smokeLayers:String(smokeLayers.length),cloudMotion:'independent-drift-and-billow',boltRendering:'rounded-core-cached-soft-bloom',boltGlowPixels:String(boltGlowPixels),strikeKinds:[...strikeKinds].join(','),strikes:String(strikeCount),largeBolts:String(arcs.filter(a=>a.size==='large').length),smallBolts:String(arcs.filter(a=>a.size==='small').length),audioMode:'lightning-thunder-and-rain',rain:String(sound.stats.rain),cracks:String(sound.stats.cracks),thunder:String(sound.stats.thunder),audioVoices:String(sound.stats.voices),nodeSpanX:(Math.max(...nodes.map(n=>n.x))-Math.min(...nodes.map(n=>n.x))).toFixed(1),nodeSpanY:(Math.max(...nodes.map(n=>n.y))-Math.min(...nodes.map(n=>n.y))).toFixed(1)});
+  if(orbs)Object.assign(canvas.dataset,{orbCount:String(orbs.stats.count),orbFilaments:String(orbs.stats.filaments),orbStyle:'layered-plasma-sphere',orbProfile:orbs.stats.profile,dischargeProfiles:[...strikeKinds].join(',')});
  }
  function resizeTrails(){
   if(trailW===surface.w&&trailH===surface.h)return;
@@ -303,8 +305,8 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
     next.push({x:clamp(mix(p.x,q.x,k)-vy/length*j,0,surface.w),y:clamp(mix(p.y,q.y,k)+vx/length*j,0,surface.h)},q);
    }points=next;roughness*=.53;
   }
-  const small=kind==='spark',steps=points.length-1,life=small?.15+random()*.10:(forks?.23:.13)+random()*(kind==='crawler'?.20:.14);
-  const width=(small?.28+random()*.27:forks?1.1+random()*.65:.36+random()*.4)*Math.sqrt(power);
+  const small=kind==='spark',steps=points.length-1,life=small?.11+random()*.14:(forks?.21:.13)+random()*(kind==='crawler'?.20:.23);
+  const width=(small?.22+random()*.38:forks?.9+Math.pow(random(),.65)*1.4:.3+random()*.55)*Math.sqrt(power);
   arcs.push({points,power,life,max:life,delay,color:forks?0:1,kind,audible,sounded:false,width,glow:!small&&forks?cacheBoltGlow(points,width):null,size:small?'small':forks&&power>=.75?'large':'branch'});
   if(forks&&d>70){
    for(let i=0;i<forks&&arcs.length<45;i++){
@@ -315,11 +317,14 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  }
  function storm(at,power=1){
   if(!at)return;
+  const profiles=[{name:'fork',large:7,local:19,forks:2},{name:'crown',large:9,local:17,forks:1},{name:'whip',large:5,local:21,forks:3},{name:'double-pulse',large:8,local:18,forks:2}];
+  lastStormProfile=(lastStormProfile+1+Math.floor(random()*3))%profiles.length;const profile=profiles[lastStormProfile];
+  power*=clamp(quality,.5,1.5);orbs?.kick(at,lastStormProfile,power);
   const {w,h}=surface,span=Math.min(w,h),rotation=random()*Math.PI*2;
-  const largeCount=reduced?4+Math.floor(random()*2):7+Math.floor(random()*2),smallCount=reduced?10+Math.floor(random()*4):18+Math.floor(random()*5),forks=reduced?1:2;
+  const largeCount=reduced?4+Math.floor(random()*2):profile.large+Math.floor(random()*2),smallCount=reduced?10+Math.floor(random()*4):profile.local+Math.floor(random()*3),forks=reduced?1:profile.forks;
   // Reserve a complete new fan even during rapid taps. Old tails can linger
   // in the spare slots, but can never consume the next gesture's discharge.
-  const budget=largeCount*(1+forks)+smallCount;
+  const budget=Math.min(48,largeCount*(1+forks)+smallCount);
   if(arcs.length>48-budget)for(const old of arcs.splice(0,arcs.length-(48-budget)))releaseBolt(old);
   const reach=angle=>{
    const ux=Math.cos(angle),uy=Math.sin(angle),tx=Math.abs(ux)<.00001?Infinity:(ux>0?w-at.x:-at.x)/ux,ty=Math.abs(uy)<.00001?Infinity:(uy>0?h-at.y:-at.y)/uy;
@@ -328,11 +333,12 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   // Sampling the available rays first keeps a wide inward fan at an edge or
   // corner instead of wasting half the bolts immediately outside the canvas.
   const directions=Array.from({length:72},(_,i)=>{const angle=rotation+i/72*Math.PI*2;return{angle,distance:reach(angle)};}),longRays=directions.filter(ray=>ray.distance>span*.48),localRays=directions.filter(ray=>ray.distance>span*.055);
+  const aim=Math.atan2(at.vy||Math.sin(rotation),at.vx||Math.cos(rotation)),focused=longRays.filter(ray=>Math.cos(ray.angle-aim)>.15),rays=profile.name==='whip'&&focused.length?focused:longRays;
   for(let i=0;i<largeCount;i++){
-   const ray=longRays[Math.floor((i+.18+random()*.64)*longRays.length/largeCount)],end={x:clamp(at.x+Math.cos(ray.angle)*ray.distance,0,w),y:clamp(at.y+Math.sin(ray.angle)*ray.distance,0,h)};
+   const ray=rays[Math.floor((i+.18+random()*.64)*rays.length/largeCount)],end={x:clamp(at.x+Math.cos(ray.angle)*ray.distance,0,w),y:clamp(at.y+Math.sin(ray.angle)*ray.distance,0,h)},delay=i===0?0:profile.name==='double-pulse'&&i>=Math.ceil(largeCount/2)?.075+random()*.045:random()*.055;
    // Every independent strike starts at the exact finger position; only its
    // attached secondary forks begin farther along the lightning path.
-   bolt(at,end,power*(.84+random()*.36),forks,i===0?0:random()*.045,'fan',i===0);
+   bolt(at,end,power*(.72+Math.pow(random(),.65)*.72),forks,delay,profile.name,i===0);
   }
   for(let i=0;i<smallCount;i++){
    const ray=localRays[Math.floor((i+random())*localRays.length/smallCount)],length=Math.min(ray.distance*.9,span*(.035+Math.pow(random(),1.3)*.31)),end={x:at.x+Math.cos(ray.angle)*length,y:at.y+Math.sin(ray.angle)*length};
@@ -359,7 +365,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   phase='running';
   const at={x:(lightning?clamp(p.x,0,1):p.x)*surface.w,y:(lightning?clamp(p.y,0,1):p.y)*surface.h,vx:0,vy:0,last:performance.now(),charge:0};at.strikeX=at.x;at.strikeY=at.y;at.strikeAt=at.last;
   pointers.set(p.id,at);wave(at.x,at.y,.35);scatter(at,18);
-  sound.down(p);if(lightning)storm(at,1.05);sync();
+  sound.down(p);if(lightning){orbs.begin(at);storm(at,1.05);}sync();
  }
  function move(p){
   const at=pointers.get(p.id);if(!at)return;
@@ -372,12 +378,13 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  function up(p){
   const at=pointers.get(p.id);if(!at)return;
   wave(at.x,at.y,.7+at.charge*.55);scatter(at,lightning?36:50);
+  orbs?.release(at);
   pointers.delete(p.id);
   sound.up(p,at.charge);sync();
  }
- function cancel(){pointers.clear();sound.cancel();sync();}
+ function cancel(){pointers.clear();orbs?.clear();sound.cancel();sync();}
  function key(code,on){if(code==='Space'){if(on)down({x:.5,y:.55,id:-1});else up({id:-1});}}
- function reset(){phase='ready';pointers.clear();sound.cancel();for(const arc of arcs)releaseBolt(arc);arcs.length=waves.length=sparks.length=cloudFlashes.length=0;strikeKinds.clear();strikeCount=0;energy=0;boot=true;trail.clearRect(0,0,surface.w,surface.h);sync();}
+ function reset(){phase='ready';pointers.clear();orbs?.clear();sound.cancel();for(const arc of arcs)releaseBolt(arc);arcs.length=waves.length=sparks.length=cloudFlashes.length=0;strikeKinds.clear();strikeCount=0;lastStormProfile=-1;energy=0;boot=true;trail.clearRect(0,0,surface.w,surface.h);sync();}
  function home(s){
   const {w,h}=surface,spin=reduced?0:clock*.045;
   if(lightning){
@@ -542,6 +549,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
  }
  function updateLightning(dt){
   const {w,h}=surface;
+  orbs.tick(dt,clock);
   for(let i=cloudFlashes.length-1;i>=0;i--){cloudFlashes[i].life-=dt;if(cloudFlashes[i].life<=0)cloudFlashes.splice(i,1);}
   for(let i=0;i<nodes.length;i++){
    const n=nodes[i],drift=reduced?.006:1;
@@ -560,10 +568,7 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
    ctx.strokeStyle=`rgba(224,246,255,${Math.min(1,alpha*1.05)})`;ctx.lineWidth=(a.color===0?1.15:.68)*a.width;ctx.stroke();
    ctx.strokeStyle=`rgba(255,255,255,${Math.min(.95,alpha*.85)})`;ctx.lineWidth=.24+.23*a.width;ctx.stroke();
   }
-  for(const p of pointers.values()){
-   const r=12+p.charge*9;ctx.globalAlpha=.45;ctx.drawImage(glows[0],p.x-r,p.y-r,r*2,r*2);ctx.globalAlpha=1;
-   ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(p.x,p.y,2.8,0,Math.PI*2);ctx.fill();
-  }
+  orbs.draw();
   ctx.restore();totalLinks=arcs.length;
  }
  function drawRelease(dt){
@@ -593,7 +598,71 @@ function createEnergyEngine(canvas,cfg,active,setUi,mode){
   if(now-lastUi>100){lastUi=now;sync();}
  }
  reset();raf=requestAnimationFrame(frame);
- return{down,move,up,cancel,key,reset,dispose(){sound.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;for(const arc of arcs)releaseBolt(arc);for(const layer of [...cloudLayers,...smokeLayers])layer.image.width=layer.image.height=1;cloudLayers.length=smokeLayers.length=0;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
+ return{down,move,up,cancel,key,reset,dispose(){sound.dispose();orbs?.dispose();cancelAnimationFrame(raf);surface.dispose();if(sky)sky.onload=sky.onerror=null;for(const arc of arcs)releaseBolt(arc);for(const layer of [...cloudLayers,...smokeLayers])layer.image.width=layer.image.height=1;cloudLayers.length=smokeLayers.length=0;if(stormGlow)stormGlow.width=stormGlow.height=1;trailCanvas.width=trailCanvas.height=nebulaCanvas.width=nebulaCanvas.height=1;pointers.clear();}};
+}
+
+// Reference direction: plasma-globe filaments, an energy-orb silhouette and
+// staggered electrical restrikes. All geometry is original and gesture-led.
+function createLightningOrbs(surface,random,reduced,coarse){
+ const c=surface.ctx,orbs=[],profiles=['fork','crown','whip','double-pulse'];
+ const palettes=[{rgb:'80,200,255',edge:'#51c8ff'},{rgb:'151,139,255',edge:'#978bff'},{rgb:'86,242,255',edge:'#56f2ff'},{rgb:'111,164,255',edge:'#6fa4ff'}];
+ const corona=palettes.map(p=>glowSprite(p.edge,128)),white=glowSprite('#effcff',128),filamentCount=reduced?8:coarse?13:17;
+ let time=0,lastProfile='none';
+ function refresh(f,age){
+  f.phase=random()*Math.PI*2;f.rotation=random()*Math.PI*2;f.tilt=.24+random()*.7;f.sweep=.8+random()*2.9;f.radius=.66+random()*.53;f.seed=random()*60;f.width=.48+random()*.8;f.radial=random()<.3;f.gain=.5+random()*.5;f.speed=(random()<.5?-1:1)*(.8+random()*2.1);f.born=age;f.duration=(reduced?.22:.075)+random()*(reduced?.3:.15);f.next=age+f.duration;
+ }
+ function begin(pointer){
+  if(orbs.length>=6){const old=orbs.findIndex(o=>!o.pointer);orbs.splice(old<0?0:old,1);}
+  const orb={pointer,x:pointer.x,y:pointer.y,age:0,charge:0,pulse:1,remaining:0,life:.62,profile:0,power:1,seed:random()*20,r:1,alpha:1,filaments:Array.from({length:filamentCount},()=>({points:Array.from({length:19},()=>({x:0,y:0})),depth:0}))};
+  for(const f of orb.filaments)refresh(f,0);orbs.push(orb);pointer.orb=orb;
+ }
+ function kick(pointer,profile,power){if(!pointer.orb)return;const orb=pointer.orb;orb.profile=profile;orb.pulse=1;orb.power=power;lastProfile=profiles[profile];for(let i=0;i<orb.filaments.length;i++)if(i%3===0)refresh(orb.filaments[i],orb.age);}
+ function release(pointer){const orb=pointer.orb;if(!orb)return;orb.x=pointer.x;orb.y=pointer.y;orb.charge=pointer.charge;orb.pointer=null;orb.remaining=orb.life;orb.pulse=Math.max(.5,orb.pulse);pointer.orb=null;}
+ function tick(dt,clock){
+  time=clock;const unit=clamp(surface.w/390,.7,1.4);
+  for(let i=orbs.length-1;i>=0;i--){
+   const o=orbs[i];o.age+=dt;o.pulse*=Math.exp(-dt*6.5);
+   if(o.pointer){o.x=o.pointer.x;o.y=o.pointer.y;o.charge=o.pointer.charge;o.alpha=1;}else{o.remaining-=dt;if(o.remaining<=0){orbs.splice(i,1);continue;}o.alpha=Math.pow(o.remaining/o.life,.8);}
+   const expansion=o.pointer?1:1+(1-o.remaining/o.life)*.4,heartbeat=1+Math.sin(o.age*10+o.seed)*.035+Math.sin(o.age*17+o.seed)*.018;
+   o.r=(26+o.charge*15+o.pulse*7)*unit*expansion*heartbeat*Math.sqrt(clamp(o.power,.5,1.7));
+   for(const f of o.filaments){
+    if(o.age>=f.next)refresh(f,o.age);f.opacity=(.32+.68*Math.sin(clamp((o.age-f.born)/f.duration,0,1)*Math.PI))*f.gain;let depth=0;
+    const angle=f.rotation+o.age*f.speed*.26,cs=Math.cos(angle),sn=Math.sin(angle);
+    for(let j=0;j<f.points.length;j++){
+     const u=j/(f.points.length-1),a=f.phase+u*f.sweep+o.age*f.speed,jitter=(Math.sin(u*37+f.seed)+Math.sin(u*73+f.seed*.63)*.42)*o.r*.026*Math.sin(u*Math.PI),stretch=f.radial?u*1.45:1,rx=Math.cos(a)*o.r*f.radius*stretch+jitter,ry=Math.sin(a)*o.r*f.radius*f.tilt*stretch-jitter,z=Math.sin(a)*Math.sqrt(1-f.tilt*f.tilt);
+     f.points[j].x=rx*cs-ry*sn;f.points[j].y=rx*sn+ry*cs;depth+=z;
+    }f.depth=depth/f.points.length;
+   }
+  }
+ }
+ function line(points){c.beginPath();c.moveTo(points[0].x,points[0].y);for(let j=1;j<points.length;j++)c.lineTo(points[j].x,points[j].y);}
+ function filaments(o,front){
+  const p=palettes[o.profile];c.lineCap=c.lineJoin='round';
+  for(let i=0;i<o.filaments.length;i++){
+   const f=o.filaments[i];if((f.depth>=0)!==front)continue;const alpha=o.alpha*f.opacity*(front?1:.29),width=f.width*(.8+o.charge*.3);
+   line(f.points);c.globalAlpha=alpha*.16;c.strokeStyle=p.edge;c.lineWidth=width*5;c.stroke();c.globalAlpha=alpha*.75;c.lineWidth=width*1.6;c.stroke();c.globalAlpha=alpha;c.strokeStyle=i%3?'#e2f9ff':'#ffffff';c.lineWidth=Math.max(.4,width*.48);c.stroke();
+   if(front&&i%3===0){const q=f.points[f.points.length-1],r=2+f.width*2;c.globalAlpha=alpha*.65;c.drawImage(white,q.x-r,q.y-r,r*2,r*2);}
+  }
+ }
+ function veil(o,index){
+  const p=palettes[o.profile],r=o.r*(index?.67:.86);c.beginPath();
+  for(let j=0;j<=40;j++){
+   const a=j/40*Math.PI*2,k=1+Math.sin(a*3+o.age*2.2+o.seed)*.13+Math.sin(a*7-o.age*3+index*2)*.065,x=Math.cos(a)*r*k,y=Math.sin(a)*r*k*(index?.83:.96);if(j)c.lineTo(x,y);else c.moveTo(x,y);
+  }c.closePath();const g=c.createRadialGradient(-r*.14,-r*.16,r*.04,0,0,r*1.18);g.addColorStop(0,'rgba(234,251,255,.65)');g.addColorStop(.24,`rgba(${p.rgb},.31)`);g.addColorStop(.65,`rgba(${p.rgb},.09)`);g.addColorStop(1,`rgba(${p.rgb},0)`);c.globalAlpha=o.alpha*(index?.7:.8);c.fillStyle=g;c.fill();
+ }
+ function draw(){
+  for(const o of orbs){
+   const r=o.r,p=palettes[o.profile];c.save();c.translate(o.x,o.y);c.globalCompositeOperation='lighter';
+   c.globalAlpha=o.alpha*(.54+o.pulse*.12);c.drawImage(corona[o.profile],-r*2,-r*2,r*4,r*4);filaments(o,false);veil(o,0);veil(o,1);filaments(o,true);
+   c.globalAlpha=o.alpha*(.8+o.pulse*.2);const core=r*(.26+o.pulse*.1);c.drawImage(white,-core,-core,core*2,core*2);
+   // Four unequal rays read as an energetic core flash, with a small centre
+   // and transparent shell so the sphere never turns into a flat white disc.
+   if(o.pulse>.08){c.save();c.rotate(o.seed+time*.3);c.lineCap='round';for(let k=0;k<4;k++){const a=k*Math.PI*.5,length=r*(k%2?.65:1.25);c.globalAlpha=o.alpha*o.pulse*.48;c.lineWidth=k%2?.7:1.15;c.strokeStyle=k%2?p.edge:'#effcff';c.beginPath();c.moveTo(Math.cos(a)*core*.3,Math.sin(a)*core*.3);c.lineTo(Math.cos(a)*length,Math.sin(a)*length);c.stroke();}c.restore();}
+   c.restore();
+  }
+ }
+ function clear(){for(const o of orbs)if(o.pointer)o.pointer.orb=null;orbs.length=0;lastProfile='none';}
+ return{begin,kick,release,tick,draw,clear,get stats(){return{count:orbs.length,filaments:orbs.reduce((n,o)=>n+o.filaments.length,0),profile:lastProfile};},dispose(){clear();for(const image of [...corona,white])image.width=image.height=1;}};
 }
 
 // Gesture-unlocked rainfall under electrical cracks and full-bodied thunder.
@@ -671,7 +740,7 @@ function createStormAudio(options){
 }
 
 const DEFAULTS={GUIDE:'Drag to summon lightning',GUIDE_TOP:28,REPLAY:'Again',WIN:'',INTENSITY:1,STORM_SKY:'./assets/storm-sky-v1.webp'};
-const DARK=true,MULTITOUCH=true,HUD='none',DESCRIPTION='Summon varied branching lightning and cloud-to-cloud flashes in a rolling storm sky, with electrical crackles and deep thunder following each strike';
+const DARK=true,MULTITOUCH=true,HUD='none',DESCRIPTION='Guide a white-hot plasma orb with crawling electrical filaments, varied branching discharges and double pulses through drifting storm clouds, with thunder and rain';
 function createEngine(canvas,cfg,active,setUi){return createEnergyEngine(canvas,cfg,active,setUi,'lightning');}
 
 createRoot(document.getElementById('root')).render(<PrototypeApp/>);

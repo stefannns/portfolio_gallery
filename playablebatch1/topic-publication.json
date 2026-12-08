@@ -1,6 +1,6 @@
 {
   "published": "2026-12-08",
-  "version": "topics-garden-storm-links-20261208",
+  "version": "topics-lightning-orb-20261208",
   "topics": 16,
   "existingGames": 100,
   "sections": [
@@ -112,14 +112,14 @@
       "name": "Chain Lightning",
       "topicSection": "magic",
       "sourceLabel": "话题运营 · 名字魔法特效话题",
-      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=133a16293f09",
+      "src": "/playablebatch1/topic-runtime/lightning_prototype_20261203/game.html?v=e6333507a60a",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 137,
-      "revision": "133a16293f09",
-      "bundleSha256": "133a16293f0981cd1af6708d557ba920b404711b4ed33b49bf220b9bf0cee67b",
-      "sourceSha256": "e18a88b07e029cec6b1461c7fc20d24b7eb1ae1c1b632b1621ee56599a3103f6"
+      "revision": "e6333507a60a",
+      "bundleSha256": "e6333507a60a9aa3d50a40874339114b377786c64c687e24d47076ca57b44e6b",
+      "sourceSha256": "32e6da449fe53a9b332aa638bf3f87d285f47e9f7bf04fa9b57e3e5a0088df84"
     },
     {
       "base": "constellation_prototype_20261203",
