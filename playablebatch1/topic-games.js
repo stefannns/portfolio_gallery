@@ -4,6 +4,10 @@ window.PlayableTopicBatch={
   "label": "话题运营",
   "sections": [
     {
+      "id": "pet-parkour",
+      "label": "宠物跑酷"
+    },
+    {
       "id": "pets",
       "label": "宠物话题"
     },
@@ -17,8 +21,8 @@ window.PlayableTopicBatch={
       "base": "parkour_prototype_20261203",
       "taskId": "parkour_prototype_20261203",
       "name": "Cloud Paws 3D",
-      "topicSection": "pets",
-      "sourceLabel": "话题运营 · 宠物话题",
+      "topicSection": "pet-parkour",
+      "sourceLabel": "话题运营 · 宠物跑酷",
       "src": "/playablebatch1/topic-runtime/parkour_prototype_20261203/game.html?v=ec7eb6ecca1f",
       "zip": null,
       "config": true,
@@ -204,6 +208,18 @@ window.PlayableTopicBatch={
       "config": true,
       "bundle": true,
       "number": 148
+    },
+    {
+      "base": "personal-cat-parkour-20261202",
+      "taskId": "personal-cat-parkour-20261202",
+      "name": "My Cat Has No Brakes",
+      "topicSection": "pet-parkour",
+      "sourceLabel": "话题运营 · 宠物跑酷",
+      "src": "/playablebatch1/topic-runtime/personal-cat-parkour-20261202/game.html?v=32db6c581153",
+      "zip": null,
+      "config": true,
+      "bundle": true,
+      "number": 149
     }
   ]
 };

@@ -1,13 +1,18 @@
 {
   "published": "2026-12-09",
-  "version": "catalogue-resource-recovery-20261209",
-  "topics": 16,
+  "version": "pet-parkour-section-20261209",
+  "topics": 17,
   "existingGames": 100,
   "sections": [
     {
+      "id": "pet-parkour",
+      "label": "宠物跑酷",
+      "count": 2
+    },
+    {
       "id": "pets",
       "label": "宠物话题",
-      "count": 8
+      "count": 7
     },
     {
       "id": "magic",
@@ -20,8 +25,8 @@
       "base": "parkour_prototype_20261203",
       "taskId": "parkour_prototype_20261203",
       "name": "Cloud Paws 3D",
-      "topicSection": "pets",
-      "sourceLabel": "话题运营 · 宠物话题",
+      "topicSection": "pet-parkour",
+      "sourceLabel": "话题运营 · 宠物跑酷",
       "src": "/playablebatch1/topic-runtime/parkour_prototype_20261203/game.html?v=ec7eb6ecca1f",
       "zip": null,
       "config": true,
@@ -255,6 +260,21 @@
       "revision": "297fbb6378f0",
       "bundleSha256": "297fbb6378f090cf6309f538cdd8a995a2f6167e4bf6f164bcb5e92828e5a0b0",
       "sourceSha256": "dc06b6abda1f3e8aec6d06d28730c19bc65e68ee782f2b364c2646d92e78517a"
+    },
+    {
+      "base": "personal-cat-parkour-20261202",
+      "taskId": "personal-cat-parkour-20261202",
+      "name": "My Cat Has No Brakes",
+      "topicSection": "pet-parkour",
+      "sourceLabel": "话题运营 · 宠物跑酷",
+      "src": "/playablebatch1/topic-runtime/personal-cat-parkour-20261202/game.html?v=32db6c581153",
+      "zip": null,
+      "config": true,
+      "bundle": true,
+      "number": 149,
+      "revision": "32db6c581153",
+      "bundleSha256": "32db6c58115353842d5a827068aea7b789cc20027d1bf9939b848b54c85e1e97",
+      "sourceSha256": "106bb7ac1a0b606e424d855ad26996ee4f1d46c09c470ae3657a78aff3bcfdc1"
     }
   ]
 }
