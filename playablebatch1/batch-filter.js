@@ -114,10 +114,11 @@
   const topicBatch = root.PlayableTopicBatch || (typeof module === 'object' && module.exports ? require('./topic-games.js') : {games: [], sections: []});
   const topicTaskIds = Object.freeze(topicBatch.games.filter(game => game.batchCategory !== 'other').map(game => game.taskId));
   const topicMembership = new Set(topicTaskIds);
-  const otherPetMembership = new Set(topicBatch.games.filter(game => game.batchCategory === 'other').map(game => game.taskId));
+  const outsideMembership = new Set(topicBatch.games.filter(game => game.batchCategory === 'other').map(game => game.taskId));
   const topicSections = Object.freeze(topicBatch.sections);
   const outsideSections = Object.freeze(topicBatch.outsideSections || []);
   const topicSectionOrder = new Map(topicSections.map((section, index) => [section.id, index]));
+  const outsideSectionOrder = new Map(outsideSections.map((section, index) => [section.id, index]));
   const topicSectionByTask = new Map(topicBatch.games.map(game => [game.taskId, game.topicSection]));
   const normalizeSection = value => {
     const section = topicBatch.sectionAliases?.[value] || value;
@@ -140,15 +141,17 @@
   };
   const filterGames = (games, state = {}) => {
     const filtered = games.filter(game => matchesBatch(game, state.batch) && matchesQuery(game, state.query) && (state.batch !== 'topics' || normalizeSection(state.section) === 'all' || sectionOf(game) === normalizeSection(state.section)));
-    if (state.batch !== 'topics') return filtered;
-    // Group the sidebar and FYP pool by topic, keeping each game's stable number.
+    if (state.batch !== 'topics' && state.batch !== 'other') return filtered;
+    const order = state.batch === 'topics' ? topicSectionOrder : outsideSectionOrder;
+    const sectionCount = state.batch === 'topics' ? topicSections.length : outsideSections.length;
+    // Keep both category sidebars and FYP pools grouped without renumbering games.
     return filtered.sort((a, b) =>
-      (topicSectionOrder.get(sectionOf(a)) ?? topicSections.length) -
-      (topicSectionOrder.get(sectionOf(b)) ?? topicSections.length));
+      (order.get(sectionOf(a)) ?? sectionCount) -
+      (order.get(sectionOf(b)) ?? sectionCount));
   };
   // Only an explicit deep link may widen a saved category. Search is list-only.
   const reveal = (game, state = {}) => ({
-    batch: matchesBatch(game, state.batch) ? normalizeBatch(state.batch) : otherPetMembership.has(game?.taskId) ? 'other' : 'all',
+    batch: matchesBatch(game, state.batch) ? normalizeBatch(state.batch) : outsideMembership.has(game?.taskId) ? 'other' : 'all',
     query: String(state.query || ''),
     section: state.batch === 'topics' && normalizeSection(state.section) !== 'all' ? sectionOf(game) || 'all' : 'all'
   });

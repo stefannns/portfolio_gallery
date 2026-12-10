@@ -227,7 +227,7 @@ function radialWash(ctx,w,h,inner,outer){ctx.fillStyle=outer;ctx.fillRect(0,0,w,
 /*
 Selected PixelFX source: https://github.com/patch-gg/pixelfx
 Commit: 5294518ce7c72e48b6100a744596e0acf57f2826
-Adaptation: local namespaces, character-free effect runtime; original visual algorithms retained.
+Adaptation: custom split-crown flame geometry, breathing tilted iris, octagonal frost crown and wider ice fans; local character-free runtime. Original credits retained.
 MIT License
 
 Copyright (c) 2026 Patch
@@ -2422,7 +2422,7 @@ function draw(p, t, o) {
   const GLOW = mix(mix(H[3], H[4], 0.5), WHITE, 0.25), SMOKE = mix(SMOKE1, H[6], 0.25), EMB = [H[1], H[2], H[4], H[6]];
   // the funnel: narrow at the foot, flaring at the top, its spine snaking as it turns
   const cx = (v, tt = t) => (o.lean ?? 0) * HT * v + 3.2 * Math.sin(v * 4.2 - (tt / D) * TAU * 2) * v + 2 * Math.sin((tt / D) * TAU) * v;
-  const rad = (v) => 3.5 + 15 * Math.pow(v, 1.35);
+  const rad = (v) => 4.5 + 16 * Math.pow(Math.sin(Math.min(1, v) * Math.PI * .86), .95) * (.62 + .38 * v);
   const spin = (v, tt = t) => (tt / D) * TAU * SPIN + v * 5.5; // the surface turns, twisted up the column
 
   // embers orbiting: behind the column first, in front after it
@@ -2472,13 +2472,16 @@ function draw(p, t, o) {
       const dx = (x + 0.5 - c) / r, edge = 1 + (dx < 0 ? lickL : lickR);
       if (Math.abs(dx) > edge) continue;
       const th = Math.asin(clamp(dx, -1, 1)), depth = Math.cos(th), tear = 0.18 * pnoise(y * 0.45 + dx * 2 - ph * 30, 30, S + 6);
-      const band = 0.5 + 0.5 * Math.sin((th + sp + tear) * 3), streak = band * band * band;
+      const band = 0.5 + 0.5 * Math.sin((th + sp + tear) * 2), streak = band * band * band;
       const breakupNoise = pnoise(x * 0.24 + ph * 8, 8, S + 12);
       const dissolve = smooth(0.54, 0.99, v + breakupNoise * 0.045);
       const strand = smooth(0.04, 0.8, band + 0.12 * pnoise(x * 0.7 + ph * 20, 20, S + 5));
       const tipFade = 1 - smooth(0.93 + breakupNoise * 0.045, 1.18, v);
       const rimFade = 1 - smooth(edge - 0.13, edge + 0.02, Math.abs(dx));
-      const flameAlpha = (1 - dissolve * (1 - strand)) * tipFade * rimFade;
+      // A tapering split crown: two moving plumes, with a softly opening
+      // dark channel. No horizontal cutoff or hard clipped inner shelf.
+      const split = smooth(.42, .91, v) * (1 - smooth(.04, .33, Math.abs(dx))) * .92;
+      const flameAlpha = (1 - dissolve * (1 - strand)) * tipFade * rimFade * (1 - split);
       if (flameAlpha <= 0.004) continue;
       // a darker body with thin bright streaks spiralling up it, hottest where it faces us, cooling up the column
       let heat = 0.22 + 0.36 * depth + 0.5 * streak - 0.22 * vv + 0.1 * (1 - vv) - 0.25 * cut;
@@ -2690,7 +2693,7 @@ const meta = {
 
 // the hole's centre, its shadow, how hard it bends light; the disk's tilt (screen angle, and how open it is)
 // light bent over the top left the far side's upper face, so the arch sees the disk more face-on (SI_ARCH)
-const Y = -70, RS = 13.5, E = 17.5, SI = 0.25, SI_ARCH = 0.46, TILT = -0.14, D = 4;
+const Y = -70, RS = 13.5, E = 17.5, SI = 0.36, SI_ARCH = 0.58, TILT = -0.27, D = 4;
 const CT = Math.cos(TILT), ST = Math.sin(TILT);
 // rings with gaps between them, inner ones hotter and turning faster (whole turns of pattern a loop)
 const BANDS = [
@@ -2705,11 +2708,12 @@ const ICE = hex("#e4f7ff");
 
 // brightness of the disk at a point of its plane (X across, Z away from us), banded, streaked, turning
 function disk(X, Z, t) {
-  const rho = Math.sqrt(X * X + Z * Z);
+  // Authored breathing iris: paired oval lobes turn through the disk.
+  const theta = Math.atan2(Z, X), rho = Math.sqrt(X * X + Z * Z) / (1 + .09 * Math.cos(theta * 2 - TAU * t / D));
   for (const b of BANDS) {
     if (rho < b.r0 || rho > b.r1) continue;
     const w = (rho - b.r0) / (b.r1 - b.r0), ph = Math.atan2(Z, X) - (TAU * b.n * t) / D;
-    const streak = 0.62 + 0.22 * Math.cos(7 * ph + rho * 0.8 + b.k) + 0.16 * Math.cos(13 * ph - rho * 1.6 + b.k * 2);
+    const streak = 0.62 + 0.22 * Math.cos(4 * ph + rho * 0.72 + b.k) + 0.16 * Math.cos(11 * ph - rho * 1.4 + b.k * 2);
     const lane = 0.72 + 0.28 * Math.cos(rho * 2.3 + b.k);
     const edge = smooth(0, 0.18, w) * (1 - smooth(0.78, 1, w));
     return { I: b.hot * streak * lane * (0.35 + 0.65 * edge), dop: -X / rho };
@@ -2859,11 +2863,11 @@ function norm([x, y, z]) {
 function crystalFaces(th, R) {
   const ct = Math.cos(TIP), st = Math.sin(TIP);
   const P = (x, y, z) => [x, y * ct - z * st, y * st + z * ct]; // tip toward the viewer (z toward us is negative)
-  const ring = (y) => Array.from({ length: 6 }, (_, k) => P(Math.cos(th + (k * TAU) / 6) * R, y, Math.sin(th + (k * TAU) / 6) * R));
-  const top = ring(-R * 0.45), bot = ring(R * 0.45), A = P(0, -R * 2.2, 0), Z = P(0, R * 1.7, 0);
+  const ring = (y) => Array.from({ length: 8 }, (_, k) => P(Math.cos(th + (k * TAU) / 8) * R, y, Math.sin(th + (k * TAU) / 8) * R));
+  const top = ring(-R * 0.45), bot = ring(R * 0.45), A = P(0, -R * 1.65, 0), Z = P(0, R * 1.45, 0);
   const faces = [];
-  for (let k = 0; k < 6; k++) {
-    const j = (k + 1) % 6;
+  for (let k = 0; k < 8; k++) {
+    const j = (k + 1) % 8;
     faces.push([A, top[j], top[k]], [top[k], top[j], bot[j], bot[k]], [bot[k], bot[j], Z]);
   }
   const out = [];
@@ -2925,11 +2929,18 @@ function motes(p, C, t, o, Y, front) {
 
 function draw(p, t, o) {
   const C = fit(o.palette, 8), ph = t / meta.duration, bob = Math.sin(TAU * ph) * 2.5, Y = -o.height + bob, R = o.radius ?? 8;
+  // Authored side facets form a compact frost crown, attached to the
+  // same single moving jewel rather than planted along the drag trail.
+  for (const side of [-1, 1]) {
+    const points = [[side*R*.45,Y-R*.65],[side*R*1.75,Y-R*.18],[side*R*.9,Y+R*.52],[side*R*.2,Y+R*.12]];
+    p.poly(points,C[3]);p.poly([points[0],points[1],[side*R*.55,Y+R*.02]],C[5]);
+    p.line(points[0][0],points[0][1],points[1][0],points[1][1],C[7]);
+  }
   // its own cold light
   p.glow(0, Y, 34, C[3], 0.26);
   p.glow(0, Y, 14, C[5], 0.18 + 0.08 * Math.sin(TAU * ph * 3));
   // a sixth of a turn a loop: a hexagon looks the same after it, so the loop never seams
-  const faces = crystalFaces((TAU / 6) * ph, R);
+  const faces = crystalFaces((TAU / 8) * ph, R);
   // a dark rim round the silhouette, then the facets: deep in shadow, pale toward the light, white in a glint
   const hull = hullOf(faces.flatMap((f) => f.pts));
   let mx = 0, my = 0;
@@ -2950,7 +2961,7 @@ function draw(p, t, o) {
   for (const f of faces) if (f.spec > 0.96) sparkle(p, f.cx, f.cy + Y, Math.round(2 + (f.spec - 0.96) * 150), C[6], C[4], 0.5);
   // a glint at the tip now and then
   const g = (ph * 2) % 1;
-  if (g < 0.12) sparkle(p, 0, Y - R * 2.2 * Math.cos(TIP), Math.round(5 * Math.sin((g / 0.12) * Math.PI)), C[6], C[4], 0.6);
+  if (g < 0.12) sparkle(p, 0, Y - R * 1.65 * Math.cos(TIP), Math.round(5 * Math.sin((g / 0.12) * Math.PI)), C[6], C[4], 0.6);
   motes(p, C, t, o, Y, true);
 }
 
@@ -2982,9 +2993,9 @@ const EASE = { turn: 1, crouch: 2, fx: -8, fy: -17, bx: 9, by: -17, ffx: -4, fbx
 const CHARGE = 0.42, SPREAD = 0.62, HOLD = 1.95, MELT = 0.7, CORE_Y = -24;
 // three rings of crystals: tall ones hugging the caster, smaller ones further out
 const RINGS = [
-  { q: [0.15, 0.24], h: [24, 32], w: [10, 13], n: 2, kids: 2 },
-  { q: [0.36, 0.52], h: [13, 19], w: [7, 9], n: 3, kids: 1 },
-  { q: [0.62, 0.9], h: [5, 10], w: [4, 6], n: 4, kids: 0 },
+  { q: [0.12, 0.28], h: [22, 36], w: [13, 17], n: 2, kids: 1 },
+  { q: [0.38, 0.65], h: [14, 24], w: [10, 13], n: 2, kids: 1 },
+  { q: [0.70, 0.95], h: [9, 14], w: [6, 9], n: 3, kids: 0 },
 ];
 
 // frost on the floor: a white crust, little tufts, a dithered bloom under the surface
@@ -3032,7 +3043,7 @@ function create(o) {
     RINGS.forEach((ring, ri) => {
       for (let i = 0; i < ring.n; i++) {
         const q = ring.q[0] + ((ring.q[1] - ring.q[0]) * (i + R.range(0.2, 0.8))) / ring.n, h = R.range(...ring.h), w = R.range(...ring.w);
-        const parts = [{ dx: 0, h, w, lean: side * h * R.range(0.1, 0.28) }];
+        const parts = [{ dx: 0, h, w, lean: side * h * R.range(0.25, 0.50) }];
         for (let k = 0; k < ring.kids; k++) {
           const s = k % 2 ? -side : side, kh = h * R.range(0.4, 0.62);
           parts.unshift({ dx: s * R.range(0.3, 0.5) * w, h: kh, w: w * 0.62, lean: s * kh * R.range(0.35, 0.6) });
@@ -3167,9 +3178,9 @@ function createPixelMagic(canvas,cfg,active,setUi,theme){
  if(!ctx)throw Error('Pixel canvas is unavailable');
  const pointers=new Map(),random=seeded(theme==='fire'?937:theme==='void'?451:203),sound=theme==='fire'?createFireAudio({isActive:()=>active.current,sharedAudio:audio}):createMagicAudio(theme,{isActive:()=>active.current,sharedAudio:audio});
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const fireColors=['#28101c','#651b27','#a82b26','#e34d26','#fa8934','#ffc759','#ffe8a0','#fff5cf','#ffffff'];
- const voidColors=['#06040e','#230c2c','#4a183f','#86334c','#cf5c62','#f59772','#ffd5a5','#fff4db'];
- const iceColors=['#0c1935','#1d3463','#315b9e','#428dcb','#6dc7e9','#a6e8f5','#e0fbff','#ffffff'];
+ const fireColors=['#1d092d','#4a153f','#8b2754','#cd4763','#ef766d','#ffac81','#ffdeb1','#fff2d5','#ffffff'];
+ const voidColors=['#040811','#162444','#2a4269','#465b9a','#8578c4','#c1b8ec','#b9e8ee','#fff2da'];
+ const iceColors=['#171d39','#30395f','#526b8a','#76a9ad','#a0d9cc','#c9f2de','#e5f0fa','#fffdf4'];
  const palette=(theme==='fire'?fireColors:theme==='void'?voidColors:iceColors).map(PX.hex);
  const background=PX.hex(theme==='fire'?'#100a15':theme==='void'?'#07050f':'#081624');
  const motes=Array.from({length:theme==='void'?42:38},()=>({x:random(),y:random(),vx:0,vy:0,shine:random(),color:Math.floor(random()*4),size:2.1+random()*1.7,trail:[]}));
