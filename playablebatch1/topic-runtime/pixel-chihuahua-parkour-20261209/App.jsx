@@ -2,6 +2,8 @@ import React, {useEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
 
 
+
+
 const PIXEL = true;
 const COLLECTIBLE = "biscuit";
 const SUBJECT = "tan Chihuahua in crisp 16-bit pixel art";
@@ -9,10 +11,11 @@ const SUBJECT = "tan Chihuahua in crisp 16-bit pixel art";
 const COURSE_THEME = "pixel-chihuahua";
 // Source helpers are merged into App.jsx during preparation; never loaded as an external script.
 const COURSE_PROFILES = {
-  'pixel-chihuahua': {intro:'box', routes:['cactus','crate-stairs','hurdle-pair','planter','log','basket','rest']},
-  'tuxedo-cat': {intro:'cushion', routes:['cushion','basket','basket-stack','yarn','stool','crate-stairs','rest']},
-  'corgi': {intro:'hurdle', routes:['hurdle-pair','log','puddle-step','basket','planter','timber-stairs','rest']},
-  'lop-rabbit': {intro:'planter', routes:['planter','planter-pair','basket','log','puddle','crate-stairs','rest']},
+  'ragdoll-cat': {intro:'box', routes:['box','crate-stairs','stool','cactus','rest']},
+  'pixel-chihuahua': {intro:'table', routes:['box','chair','table-chair','cactus','timber-stairs','planter','log','basket','rest']},
+  'tuxedo-cat': {intro:'cushion', routes:['cushion','basket','basket-stack','puddle','stool','crate-stairs','rest']},
+  'corgi': {intro:'box', routes:['crate-stairs','log','puddle-step','cactus','timber-stairs','puddle','stool','rest']},
+  'lop-rabbit': {intro:'box', routes:['planter','planter-pair','basket','log','puddle','crate-stairs','rest']},
 };
 
 function nextCoursePattern(state, random, theme, index){
@@ -34,6 +37,9 @@ function coursePattern(kind,x,jumpPower){
   switch(kind){
     case 'rest':span=120;[0,58,116].forEach(dx=>pickups.push({x:x+dx,elevation:31}));break;
     case 'box':span=64;obstacle('box',0,64,44);peak=125;break;
+    case 'table':span=104;obstacle('table',0,104,56);peak=140;break;
+    case 'chair':span=54;obstacle('chair',0,54,42);peak=132;break;
+    case 'table-chair':span=180;obstacle('table',0,104,62);obstacle('chair',130,50,42);peak=155;complex=true;break;
     case 'cushion':span=100;obstacle('cushion',0,100,34);peak=122;break;
     case 'basket':span=94;obstacle('basket',0,94,44);peak=130;break;
     case 'planter':span=58;obstacle('planter',0,58,50);peak=132;break;
@@ -55,22 +61,41 @@ function coursePattern(kind,x,jumpPower){
 }
 
 // Shared by the live runner and the pickup planner, so their motion cannot drift apart.
+function canLandOnObstacle(obstacle){
+  return ['box','stack','table','chair','cushion','basket','log','stool','tree','tunnel'].includes(obstacle.kind);
+}
+function landingSurfaces(obstacle){
+  const parts=obstacle.parts||[];
+  if(!canLandOnObstacle(obstacle))return [];
+  // Tabletops, seats and lids support paws. Legs, trim and crossbars do not.
+  const top=Math.max(...parts.map(part=>part.top));
+  return parts.filter(part=>part.top===top);
+}
 function advanceParkourBody(body,objects,cfg,dt,floorY){
   const previousY=body.y;
   body.x+=body.speed*dt;body.holdTime+=dt;
   const gravity=body.vy>=0?2200:body.jumpHeld&&body.holdTime<.20?650:1200;
   body.vy+=gravity*dt;body.y+=body.vy*dt;body.grounded=false;body.landing=Math.max(0,(body.landing||0)-dt);
+  const broken=[];
+  for(const o of objects){
+    if(o.kind!=='planter'||o.broken)continue;
+    const rect={x:o.x,y:floorY-(o.base||0)-o.h,w:o.w,h:o.h};
+    if(bodyTouchesRect(body,rect,true)){o.broken=true;broken.push(o);}
+  }
   let landing=floorY,onPlatform=false,landingSpeed=0;
   for(const o of objects){
-    for(const part of o.parts||[]){
+    if(o.broken)continue;
+    for(const part of landingSurfaces(o)){
       const left=o.x+part.left,top=floorY-(o.base||0)-part.top;
-      if(body.x+18>left&&body.x-18<left+part.width&&body.vy>=0&&previousY<=top+(part.step?18:2)&&body.y>=top&&top<landing){landing=top;onPlatform=true;}
+      // Keep the rear paw supported until the body clears the back edge. A shorter
+      // footprint let long jumps fall into a box's edge immediately after landing.
+      if(body.x+22>left&&body.x-27<left+part.width&&body.vy>=0&&previousY<=top+2&&body.y>=top&&top<landing){landing=top;onPlatform=true;}
     }
   }
   if(body.y>=landing&&body.vy>=0){landingSpeed=body.vy;body.y=landing;body.vy=0;body.grounded=true;if(landingSpeed>270)body.landing=.09;}
   let hit='';
   for(const o of objects){
-    if(o.kind==='fish')continue;
+    if(o.kind==='fish'||o.broken)continue;
     if(o.kind==='puddle'){
       if(body.y>floorY-9&&body.x+18>o.x+8&&body.x-18<o.x+o.w-8){hit=o.kind;break;}continue;
     }
@@ -87,11 +112,11 @@ function advanceParkourBody(body,objects,cfg,dt,floorY){
     }
     for(const part of o.parts||[]){
       if(part.step)continue;
-      if(bodyTouchesRect(body,{x:o.x+part.left,y:floorY-(o.base||0)-part.top,w:part.width,h:part.height})){hit=o.kind;break;}
+      if(bodyTouchesRect(body,{x:o.x+part.left,y:floorY-(o.base||0)-part.top,w:part.width,h:part.height},!canLandOnObstacle(o))){hit=o.kind;break;}
     }
     if(hit)break;
   }
-  return {hit,landingSpeed,onPlatform};
+  return {hit,landingSpeed,onPlatform,broken};
 }
 
 function courseTimeAt(x,cfg){
@@ -118,9 +143,9 @@ function traceCourseJump(pattern,cfg,launchX,hold){
 function reachableCoursePath(pattern,cfg,intro=false){
   if(pattern.kind==='rest')return {...pattern,landingX:pattern.x+pattern.span,route:null};
   const speed=Math.min(Number(cfg.MAX_SPEED),Number(cfg.START_SPEED)+courseTimeAt(pattern.x,cfg)*Number(cfg.SPEED_RAMP));
-  const leads=intro?[pattern.x-80]:[speed*.32+34,speed*.26+34,speed*.38+34,80,100,120,140];
+  const leads=intro?[pattern.x-80]:[speed*.32+34,speed*.26+34,80,68,58,100,120,140];
   let route=null;
-  for(const hold of [.18,.20,.14,.10]){
+  for(const hold of (intro?[0,.04,.08,.12,.18,.20]:[.18,.20,.14,.10])){
     for(const lead of leads){
       route=traceCourseJump(pattern,cfg,pattern.x-Math.max(58,lead),hold);
       if(route)break;
@@ -168,11 +193,11 @@ const Sfx = {
   unlock(){try{if(!this.context)this.context=new(window.AudioContext||window.webkitAudioContext)();this.context.resume()?.catch(()=>{});}catch(_){}},
   play(kind){
     const ctx=this.context;if(!ctx||ctx.state!=='running'||document.hidden)return;
-    const now=ctx.currentTime,losing=kind==='lose';
+    const now=ctx.currentTime,losing=kind==='lose',breaking=kind==='break';
     // Failure feedback must not be swallowed by a pickup or landing in the same frame.
-    if(!losing&&now-this.last<.075)return;
+    if(!losing&&!breaking&&now-this.last<.075)return;
     const ordinary={jump:[0,340,640,.15],fish:[0,780,1050,.12],land:[0,125,85,.075]}[kind];
-    const notes=losing?[[0,330,260,.12],[.11,260,196,.13],[.23,196,90,.24]]:ordinary?[ordinary]:[];
+    const notes=losing?[[0,330,260,.12],[.11,260,196,.13],[.23,196,90,.24]]:breaking?[[0,1600,480,.035],[.016,940,260,.04],[.04,420,90,.075]]:ordinary?[ordinary]:[];
     if(!notes.length)return;this.last=now;
     try{
       for(const [delay,from,to,duration] of notes){
@@ -199,6 +224,10 @@ function freshRun(startSpeed=DEFAULTS.START_SPEED) {
 function solidParts(kind,w,h){
   const part=(left,top,width,height,step=false)=>({left,top,width,height,step});
 
+  if(kind==='table')return [part(0,h,w,8),part(w*.08,h-8,8,h-8),part(w*.84,h-8,8,h-8),part(w*.08,18,w*.84,4)];
+  // The chair faces the camera: its tall back is behind the running lane.
+  // The seat and front legs are physical, with no hidden post above the seat.
+  if(kind==='chair')return [part(0,h,w,8),part(w*.12,h-8,6,h-8),part(w*.76,h-8,6,h-8)];
   if(kind==='cushion')return [part(w*.06,h,w*.88,h*.9),part(0,h*.82,w,h*.64)];
   if(kind==='basket')return [part(w*.025,h,w*.95,h)];
   if(kind==='planter')return [part(0,h,w,h*.22),part(w*.12,h*.78,w*.76,h*.78)];
@@ -249,7 +278,14 @@ function createParkour(canvas,cfg,active,onUi) {
     if(state.particles.length>70)state.particles.splice(0,state.particles.length-70);
   }
   function addObstacle(kind,x,w,h,base=0,levels=1){state.objects.push({kind,x,w,h,base,levels,parts:solidParts(kind,w,h),passed:false});}
+  function emitPotBreak(o){
+    const x=o.x+o.w/2,y=floor()-(o.base||0)-o.h*.48;
+    for(let i=0;i<12;i++)state.particles.push({kind:'terracotta',x:x+(visualRandom()-.5)*o.w*.8,y:y+(visualRandom()-.5)*o.h*.7,vx:(visualRandom()-.5)*220,vy:-65-visualRandom()*150,life:.45+visualRandom()*.25,color:['#b36b4d','#db9970','#8e503d'][i%3],size:3+visualRandom()*4,angle:visualRandom()*Math.PI*2,spin:(visualRandom()-.5)*18});
+    emit(x,y,'#d2b09b',9);Sfx.play('break');
+  }
   function addFish(x,elevation){state.objects.push({kind:'fish',x,elevation,collected:false});}
+
+
 
   function ensureWorld(){
     while(state.nextPattern<state.x+1400){
@@ -289,6 +325,8 @@ function createParkour(canvas,cfg,active,onUi) {
   function release(){state.jumpHeld=false;}
   function reset(){Sfx.stop();state=freshRun(Number(cfg.START_SPEED));state.y=floor();ensureWorld();accumulator=0;syncUi();}
 
+
+
   function step(dt){
     if(state.phase!=='running')return;
     state.elapsed+=dt;state.speed=Math.min(Number(cfg.MAX_SPEED),Number(cfg.START_SPEED)+state.elapsed*Number(cfg.SPEED_RAMP));
@@ -296,6 +334,7 @@ function createParkour(canvas,cfg,active,onUi) {
     if(state.buffer>0&&state.coyote>0)jump();
     ensureWorld();
     const move=advanceParkourBody(state,state.objects,cfg,dt,floor());
+    for(const o of move.broken)emitPotBreak(o);
     if(move.landingSpeed>270){emit(state.x,state.y,'#d8c29b',7);Sfx.play('land');if(move.onPlatform)state.platforms++;}
     for(const o of state.objects){
       if(o.kind==='fish'){
@@ -377,6 +416,22 @@ function createParkour(canvas,cfg,active,onUi) {
     const rect=(dx,dy,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(x+Math.round(dx/2)*2,y+Math.round(dy/2)*2,Math.round(w/2)*2,Math.round(h/2)*2);};
     const crate=(dy,h)=>{rect(0,-dy-h,o.w,h,'#694638');rect(3,-dy-h+3,o.w-6,h-6,'#c88655');rect(o.w*.43,-dy-h+3,8,h-6,'#f1c581');rect(5,-dy-8,o.w-10,3,'#985c40');};
 
+    if(o.kind==='table'){
+      rect(o.w*.08,-o.h+6,8,o.h-6,'#634439');rect(o.w*.84,-o.h+6,8,o.h-6,'#634439');
+      rect(o.w*.08+2,-o.h+10,2,o.h-12,'#bc8958');rect(o.w*.84+2,-o.h+10,2,o.h-12,'#bc8958');
+      rect(o.w*.08,-18,o.w*.84,4,'#956744');
+      rect(0,-o.h,o.w,8,'#694638');rect(2,-o.h+2,o.w-4,3,'#d8ad75');rect(4,-o.h+6,o.w-8,2,'#a47148');
+      rect(o.w*.22,-o.h+2,o.w*.12,1,'#efd19a');rect(o.w*.62,-o.h+2,o.w*.2,1,'#bc8958');return;
+    }
+    if(o.kind==='chair'){
+      // Muted backrest sits behind the dog; the bright seat is the landing top.
+      rect(o.w*.1,-o.h-34,6,40,'#50776d');rect(o.w*.8,-o.h-34,6,40,'#50776d');
+      rect(o.w*.1,-o.h-34,o.w*.82,10,'#42695e');rect(o.w*.1+2,-o.h-32,o.w*.82-4,4,'#91b69c');
+      for(const q of[.3,.5,.7])rect(o.w*q,-o.h-24,4,23,'#6e9c86');
+      rect(o.w*.12,-o.h+6,6,o.h-6,'#634439');rect(o.w*.76,-o.h+6,6,o.h-6,'#634439');
+      rect(o.w*.12+2,-o.h+10,2,o.h-12,'#b98a60');rect(o.w*.76+2,-o.h+10,2,o.h-12,'#b98a60');
+      rect(0,-o.h,o.w,8,'#694638');rect(2,-o.h+2,o.w-4,3,'#d9af79');rect(4,-o.h+6,o.w-8,2,'#a47148');return;
+    }
     if(o.kind==='cushion'){
       rect(0,-o.h,o.w,o.h,'#3f675c');rect(3,-o.h+3,o.w-6,o.h-6,'#8eaf82');rect(5,-o.h+5,o.w-10,3,'#c5d2a1');return;
     }
@@ -408,9 +463,11 @@ function createParkour(canvas,cfg,active,onUi) {
   }
 
   function obstacle(o,camera){
+    if(o.broken)return;
     if(o.kind==='puddle'){puddle(o,camera);return;}
     if(!props[o.kind]&&['cushion','basket','hurdle','planter','log','yarn'].includes(o.kind)){pixelObstacle(o,camera);return;}
     if(PIXEL){pixelObstacle(o,camera);return;}
+    if(o.broken)return;
     const x=o.x-camera,y=floor()-(o.base||0);
     if(o.kind==='stack'&&props.box){
       ctx.fillStyle='#5f4c3424';ctx.beginPath();ctx.ellipse(x+o.w/2,y+1,o.w*.43,2.5,0,0,Math.PI*2);ctx.fill();
@@ -455,6 +512,10 @@ function createParkour(canvas,cfg,active,onUi) {
     room(camera);
     for(const o of state.objects){const x=o.x-camera;if(x+(o.w||0)<-90||x>width+100||o.collected)continue;if(o.kind==='fish')pickup(x,floor()-o.elevation+(reduced?0:Math.sin((state.phase==='ready'?now*.001:state.elapsed)*3+o.x*.03)*2));else obstacle(o,camera);}
     for(const p of state.particles){
+      if(p.kind==='terracotta'){
+        ctx.save();ctx.translate(p.x-camera,p.y);ctx.rotate(p.angle);ctx.globalAlpha=Math.min(1,p.life/.16);ctx.fillStyle=p.color;
+        ctx.beginPath();ctx.moveTo(-p.size,-p.size*.55);ctx.lineTo(p.size*.75,-p.size*.85);ctx.lineTo(p.size*.4,p.size);ctx.lineTo(-p.size*.7,p.size*.35);ctx.closePath();ctx.fill();ctx.restore();continue;
+      }
       const fade=Math.max(0,p.life/.5);ctx.fillStyle=p.color;ctx.globalAlpha=fade*.16;ctx.beginPath();ctx.arc(p.x-camera,p.y,p.size*1.8,0,Math.PI*2);ctx.fill();
       ctx.globalAlpha=fade*.40;ctx.beginPath();ctx.arc(p.x-camera,p.y,p.size*.65,0,Math.PI*2);ctx.fill();
     }ctx.globalAlpha=1;
@@ -468,7 +529,7 @@ function createParkour(canvas,cfg,active,onUi) {
     const dt=Math.min(.05,Math.max(0,(now-(last||now-16))/1000));last=now;
     if(active.current){
       accumulator+=dt;while(accumulator>=1/120){step(1/120);accumulator-=1/120;}
-      for(let i=state.particles.length-1;i>=0;i--){const p=state.particles[i];p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=160*dt;if(p.life<=0)state.particles.splice(i,1);}
+      for(let i=state.particles.length-1;i>=0;i--){const p=state.particles[i];p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=(p.kind==='terracotta'?900:160)*dt;if(p.kind==='terracotta')p.angle+=p.spin*dt;if(p.life<=0)state.particles.splice(i,1);}
     }else accumulator=0;
     render(now);
     if(now-lastUi>80){lastUi=now;canvas.dataset.phase=state.phase;canvas.dataset.distance=String(Math.floor((state.x-80)/10));canvas.dataset.score=String(state.score);canvas.dataset.jumps=String(state.jumps);canvas.dataset.cleared=String(state.cleared);canvas.dataset.platforms=String(state.platforms);canvas.dataset.course=COURSE_THEME;canvas.dataset.nextObstacle=state.objects.find(o=>o.kind!=='fish'&&o.x+(o.w||0)>state.x)?.kind||'';canvas.dataset.catFrame=String(state.frame);canvas.dataset.playerY=state.y.toFixed(2);canvas.dataset.grounded=String(state.grounded);canvas.dataset.impact=state.impact;syncUi();}

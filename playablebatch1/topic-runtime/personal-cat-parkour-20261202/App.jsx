@@ -1,6 +1,167 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
 
+
+// BEGIN PARKOUR COURSE HELPERS
+const COURSE_THEME='ragdoll-cat';
+// Source helpers are merged into App.jsx during preparation; never loaded as an external script.
+const COURSE_PROFILES = {
+  'ragdoll-cat': {intro:'box', routes:['box','crate-stairs','stool','cactus','rest']},
+  'pixel-chihuahua': {intro:'box', routes:['cactus','crate-stairs','timber-stairs','planter','log','basket','rest']},
+  'tuxedo-cat': {intro:'cushion', routes:['cushion','basket','basket-stack','puddle','stool','crate-stairs','rest']},
+  'corgi': {intro:'box', routes:['crate-stairs','log','puddle-step','cactus','timber-stairs','puddle','stool','rest']},
+  'lop-rabbit': {intro:'box', routes:['planter','planter-pair','basket','log','puddle','crate-stairs','rest']},
+};
+
+function nextCoursePattern(state, random, theme, index){
+  const profile=COURSE_PROFILES[theme];
+  if(index===0){state.lastPattern=profile.intro;return profile.intro;}
+  if(!state.courseBag.length){
+    state.courseBag=[...profile.routes];
+    for(let i=state.courseBag.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[state.courseBag[i],state.courseBag[j]]=[state.courseBag[j],state.courseBag[i]];}
+    const last=state.courseBag.length-1;
+    if(state.courseBag[last]===state.lastPattern)[state.courseBag[0],state.courseBag[last]]=[state.courseBag[last],state.courseBag[0]];
+  }
+  const chosen=state.courseBag.pop();state.lastPattern=chosen;return chosen;
+}
+
+function coursePattern(kind,x,jumpPower){
+  const obstacles=[],pickups=[];
+  const obstacle=(type,dx,w,h,base=0,levels=1)=>obstacles.push({kind:type,x:x+dx,w,h,base,levels});
+  let span=0,complex=false,peak=125;
+  switch(kind){
+    case 'rest':span=120;[0,58,116].forEach(dx=>pickups.push({x:x+dx,elevation:31}));break;
+    case 'box':span=64;obstacle('box',0,64,44);peak=125;break;
+    case 'cushion':span=100;obstacle('cushion',0,100,34);peak=122;break;
+    case 'basket':span=94;obstacle('basket',0,94,44);peak=130;break;
+    case 'planter':span=58;obstacle('planter',0,58,50);peak=132;break;
+    case 'planter-pair':span=142;obstacle('planter',0,48,42);obstacle('planter',94,48,42);peak=144;complex=true;break;
+    case 'hurdle':span=82;obstacle('hurdle',0,82,44);peak=132;break;
+    case 'hurdle-pair':span=180;obstacle('hurdle',0,64,34);obstacle('hurdle',116,64,34);peak=151;complex=true;break;
+    case 'log':span=112;obstacle('log',0,112,46);peak=133;break;
+    case 'yarn':span=44;obstacle('yarn',0,44,44);peak=125;break;
+    case 'puddle':span=96;obstacle('puddle',0,96,8);peak=110;break;
+    case 'puddle-step':span=194;obstacle('puddle',0,88,8);obstacle('box',138,56,34);peak=140;complex=true;break;
+    case 'cactus':span=42;obstacle('cactus',0,42,80);peak=155;break;
+    case 'stool':span=78;obstacle('stool',0,78,72);peak=153;break;
+    case 'basket-stack':span=72;obstacle('box',0,72,50);obstacle('basket',2,68,30,50);peak=154;complex=true;break;
+    case 'crate-stairs':span=192;obstacle('stack',0,64,44,0,1);obstacle('stack',64,64,88,0,2);obstacle('stack',128,64,44,0,1);peak=165;complex=true;break;
+    case 'timber-stairs':span=184;obstacle('log',0,92,38);obstacle('log',92,92,38);obstacle('log',46,92,38,38);peak=160;complex=true;break;
+    default:throw new Error('Unknown course pattern: '+kind);
+  }
+  return {kind,x,span,complex,obstacles,pickups};
+}
+
+// Shared by the live runner and the pickup planner, so their motion cannot drift apart.
+function canLandOnObstacle(obstacle){
+  return ['box','stack','cushion','basket','log','stool','tree','tunnel'].includes(obstacle.kind);
+}
+function landingSurfaces(obstacle){
+  const parts=obstacle.parts||[];
+  if(!canLandOnObstacle(obstacle))return [];
+  // Seat tops, lids and pot rims support paws. Legs, trim and crossbars do not.
+  const top=Math.max(...parts.map(part=>part.top));
+  return parts.filter(part=>part.top===top);
+}
+function advanceParkourBody(body,objects,cfg,dt,floorY){
+  const previousY=body.y;
+  body.x+=body.speed*dt;body.holdTime+=dt;
+  const gravity=body.vy>=0?2200:body.jumpHeld&&body.holdTime<.20?650:1200;
+  body.vy+=gravity*dt;body.y+=body.vy*dt;body.grounded=false;body.landing=Math.max(0,(body.landing||0)-dt);
+  const broken=[];
+  for(const o of objects){
+    if(o.kind!=='planter'||o.broken)continue;
+    const rect={x:o.x,y:floorY-(o.base||0)-o.h,w:o.w,h:o.h};
+    if(bodyTouchesRect(body,rect,true)){o.broken=true;broken.push(o);}
+  }
+  let landing=floorY,onPlatform=false,landingSpeed=0;
+  for(const o of objects){
+    if(o.broken)continue;
+    for(const part of landingSurfaces(o)){
+      const left=o.x+part.left,top=floorY-(o.base||0)-part.top;
+      // Keep the rear paw supported until the body clears the back edge. A shorter
+      // footprint let long jumps fall into a box's edge immediately after landing.
+      if(body.x+22>left&&body.x-27<left+part.width&&body.vy>=0&&previousY<=top+2&&body.y>=top&&top<landing){landing=top;onPlatform=true;}
+    }
+  }
+  if(body.y>=landing&&body.vy>=0){landingSpeed=body.vy;body.y=landing;body.vy=0;body.grounded=true;if(landingSpeed>270)body.landing=.09;}
+  let hit='';
+  for(const o of objects){
+    if(o.kind==='fish'||o.broken)continue;
+    if(o.kind==='puddle'){
+      if(body.y>floorY-9&&body.x+18>o.x+8&&body.x-18<o.x+o.w-8){hit=o.kind;break;}continue;
+    }
+    if(o.kind==='yarn'){
+      const cx=o.x+o.w/2,cy=floorY-(o.base||0)-o.h/2;
+      if([[2,-28,27,22],[29,-42,14,15],[4,-6,23,7]].some(([ox,oy,rx,ry])=>
+        ((body.x+ox-cx)/(rx+o.w*.44))**2+((body.y+oy-cy)/(ry+o.h*.44))**2<1)){hit=o.kind;break;}continue;
+    }
+    if(o.kind==='cactus'){
+      if(bodyTouchesRect(body,{x:o.x+4,y:floorY-(o.base||0)-o.h+4,w:o.w-8,h:o.h-5},true)){hit=o.kind;break;}continue;
+    }
+    if(o.kind==='bowl'){
+      if(bodyTouchesRect(body,{x:o.x+3,y:floorY-o.h+3,w:o.w-6,h:o.h-3})){hit=o.kind;break;}continue;
+    }
+    for(const part of o.parts||[]){
+      if(part.step)continue;
+      if(bodyTouchesRect(body,{x:o.x+part.left,y:floorY-(o.base||0)-part.top,w:part.width,h:part.height},!canLandOnObstacle(o))){hit=o.kind;break;}
+    }
+    if(hit)break;
+  }
+  return {hit,landingSpeed,onPlatform,broken};
+}
+
+function courseTimeAt(x,cfg){
+  const start=Number(cfg.START_SPEED),max=Number(cfg.MAX_SPEED),ramp=Number(cfg.SPEED_RAMP),distance=Math.max(0,x-80);
+  if(ramp<=0)return distance/start;
+  const acceleratingDistance=(max*max-start*start)/(2*ramp);
+  return distance<=acceleratingDistance?(Math.sqrt(start*start+2*ramp*distance)-start)/ramp:(max-start)/ramp+(distance-acceleratingDistance)/max;
+}
+
+function traceCourseJump(pattern,cfg,launchX,hold){
+  const obstacles=pattern.obstacles.map(o=>({...o,parts:solidParts(o.kind,o.w,o.h)}));
+  const body={x:launchX,y:0,vy:-Number(cfg.JUMP_POWER),elapsed:courseTimeAt(launchX,cfg),speed:0,holdTime:0,jumpHeld:true,landing:0,grounded:false};
+  const frames=[];let flight=0;
+  for(let i=0;i<420;i++){
+    const dt=1/120;body.elapsed+=dt;body.speed=Math.min(Number(cfg.MAX_SPEED),Number(cfg.START_SPEED)+body.elapsed*Number(cfg.SPEED_RAMP));body.jumpHeld=flight<hold;
+    const move=advanceParkourBody(body,obstacles,cfg,dt,0);flight+=dt;
+    if(move.hit)return null;
+    frames.push({x:body.x,elevation:27-body.y,time:flight,grounded:body.grounded});
+    if(body.grounded&&Math.abs(body.y)<.1&&body.x>pattern.x+pattern.span+34&&flight>.25)return {frames,landingX:body.x,launchX,hold};
+  }
+  return null;
+}
+
+function reachableCoursePath(pattern,cfg,intro=false){
+  if(pattern.kind==='rest')return {...pattern,landingX:pattern.x+pattern.span,route:null};
+  const speed=Math.min(Number(cfg.MAX_SPEED),Number(cfg.START_SPEED)+courseTimeAt(pattern.x,cfg)*Number(cfg.SPEED_RAMP));
+  const leads=intro?[pattern.x-80]:[speed*.32+34,speed*.26+34,80,68,58,100,120,140];
+  let route=null;
+  for(const hold of (intro?[0,.04,.08,.12,.18,.20]:[.18,.20,.14,.10])){
+    for(const lead of leads){
+      route=traceCourseJump(pattern,cfg,pattern.x-Math.max(58,lead),hold);
+      if(route)break;
+    }
+    if(route)break;
+  }
+  if(!route){
+    // Unsupported editor settings get a clear recovery section instead of an impossible jump.
+    return {...pattern,kind:'rest',span:140,obstacles:[],pickups:[0,58,116].map(dx=>({x:pattern.x+dx,elevation:31})),landingX:pattern.x+140,route:null};
+  }
+  // Every coin is sampled on the same collision-free trajectory. No ground coins
+  // sit underneath the takeoff, airborne phase or platform descent.
+  const eligible=route.frames.filter(p=>p.time>=.14);
+  const first=eligible[0],last=eligible[eligible.length-1],pickups=[];
+  for(let i=0;i<5;i++){
+    const x=first.x+(last.x-first.x)*i/4;
+    const p=eligible.reduce((best,p)=>Math.abs(p.x-x)<Math.abs(best.x-x)?p:best,first);
+    pickups.push({x:p.x,elevation:p.elevation});
+  }
+  return {...pattern,pickups,landingX:route.landingX,route:{launchX:route.launchX,hold:route.hold}};
+}
+
+// END PARKOUR COURSE HELPERS
+
 const DEFAULTS = {
   START_SPEED:225, MAX_SPEED:365, SPEED_RAMP:4.2, JUMP_POWER:590,
   GUIDE:'Tap to jump · Hold to go higher', REPLAY:'Run again',
@@ -26,11 +187,11 @@ const Sfx = {
   unlock(){try{if(!this.context)this.context=new(window.AudioContext||window.webkitAudioContext)();this.context.resume()?.catch(()=>{});}catch(_){}},
   play(kind){
     const ctx=this.context;if(!ctx||ctx.state!=='running'||document.hidden)return;
-    const now=ctx.currentTime,losing=kind==='lose';
+    const now=ctx.currentTime,losing=kind==='lose',breaking=kind==='break';
     // Failure feedback must not be swallowed by a pickup or landing in the same frame.
-    if(!losing&&now-this.last<.075)return;
+    if(!losing&&!breaking&&now-this.last<.075)return;
     const ordinary={jump:[0,340,640,.15],fish:[0,780,1050,.12],land:[0,125,85,.075]}[kind];
-    const notes=losing?[[0,330,260,.12],[.11,260,196,.13],[.23,196,90,.24]]:ordinary?[ordinary]:[];
+    const notes=losing?[[0,330,260,.12],[.11,260,196,.13],[.23,196,90,.24]]:breaking?[[0,1600,480,.035],[.016,940,260,.04],[.04,420,90,.075]]:ordinary?[ordinary]:[];
     if(!notes.length)return;this.last=now;
     try{
       for(const [delay,from,to,duration] of notes){
@@ -52,7 +213,7 @@ const Sfx = {
 function freshRun(startSpeed=DEFAULTS.START_SPEED) {
   return {phase:'ready',x:80,y:0,vy:0,elapsed:0,score:0,speed:startSpeed,grounded:true,
     jumpHeld:false,holdTime:0,coyote:.09,buffer:0,jumps:0,cleared:0,platforms:0,
-    landing:0,objects:[],nextPattern:160,pattern:0,seed:2503,fxSeed:9127,particles:[],impact:'',frame:0};
+    landing:0,objects:[],nextPattern:220,pattern:0,courseBag:[],lastPattern:'',seed:2503,fxSeed:9127,particles:[],impact:'',frame:0};
 }
 function solidParts(kind,w,h){
   const part=(left,top,width,height,step=false)=>({left,top,width,height,step});
@@ -100,33 +261,28 @@ function createParkour(canvas,cfg,active,onUi) {
     if(state.particles.length>70)state.particles.splice(0,state.particles.length-70);
   }
   function addObstacle(kind,x,w,h,base=0,levels=1){state.objects.push({kind,x,w,h,base,levels,parts:solidParts(kind,w,h),passed:false});}
+  function emitPotBreak(o){
+    const x=o.x+o.w/2,y=floor()-(o.base||0)-o.h*.48;
+    for(let i=0;i<12;i++)state.particles.push({kind:'terracotta',x:x+(visualRandom()-.5)*o.w*.8,y:y+(visualRandom()-.5)*o.h*.7,vx:(visualRandom()-.5)*220,vy:-65-visualRandom()*150,life:.45+visualRandom()*.25,color:['#b36b4d','#db9970','#8e503d'][i%3],size:3+visualRandom()*4,angle:visualRandom()*Math.PI*2,spin:(visualRandom()-.5)*18});
+    emit(x,y,'#d2b09b',9);Sfx.play('break');
+  }
   function addFish(x,elevation){state.objects.push({kind:'fish',x,elevation,collected:false});}
+
+
   function ensureWorld(){
     while(state.nextPattern<state.x+1400){
-      const x=state.nextPattern,index=state.pattern++,first=index===0;
-      const kind=['cactus','steps','rest','tree','rest','cactus','box','rest','stool','rest','steps','rest'][index%12];
-      const fishShift=(Number(cfg.JUMP_POWER)-590)*.7;
-      let span=0;
-      if(kind==='rest'){
-        [24,80,136].forEach(dx=>addFish(x+dx,31));
-        span=160;
-      }else if(kind==='steps'){
-        for(let level=1;level<=2;level++)addObstacle('stack',x+(level-1)*60,64,level*44,0,level);
-        [[-38,110],[15,183],[68,195],[120,125],[180,90],[240,31]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
-        span=124;
-      }else if(kind==='tree'){
-        addObstacle('tree',x,230,132);
-        [[-38,110],[15,183],[70,206],[120,175],[180,159],[235,145],[295,110],[355,31]].forEach(([dx,h])=>addFish(x+dx,h+fishShift));
-        span=230;
-      }else{
-        const h=kind==='cactus'?(index%2?96:88):kind==='box'?44:kind==='stool'?72:18;
-        const w=kind==='cactus'?Math.round(h*170/320):kind==='box'?64:kind==='stool'?78:40;
-        addObstacle(kind,x,w,h);
-        const lift=Math.max(0,Number(cfg.JUMP_POWER)-490)*.7;
-        for(let i=0;i<3;i++)addFish(x+8+i*31,(kind==='stool'?112:104)+lift+(i===1?20:0));
-        span=w;
-      }
-      state.nextPattern+=first?385:span+Math.max(360+random()*70,state.speed*1.7);
+      const x=state.nextPattern,index=state.pattern++;
+      const pattern=reachableCoursePath(coursePattern(nextCoursePattern(state,random,COURSE_THEME,index),x,Number(cfg.JUMP_POWER)),cfg,index===0);
+      for(const o of pattern.obstacles)addObstacle(o.kind,o.x,o.w,o.h,o.base,o.levels);
+      for(const p of pattern.pickups)addFish(p.x,p.elevation);
+      const predictedSpeed=Math.min(Number(cfg.MAX_SPEED),Math.sqrt(Number(cfg.START_SPEED)**2+2*Number(cfg.SPEED_RAMP)*Math.max(0,x-80)));
+      const recovery=Math.max(340+random()*90,predictedSpeed*(pattern.complex?1.7:1.4));
+      // A flat run-out between combinations: enough room to land before another jump.
+      if(pattern.kind!=='rest'){
+        const groundStart=Math.max(x+pattern.span+recovery*.45,pattern.landingX+70);
+        addFish(groundStart,31);addFish(groundStart+66,31);
+        state.nextPattern=Math.max(x+pattern.span+recovery,groundStart+66+Math.max(210,predictedSpeed*.7));
+      }else state.nextPattern+=pattern.span+recovery;
     }
     state.objects=state.objects.filter(object=>object.x+(object.w||0)>state.x-220&&!object.collected);
   }
@@ -150,51 +306,24 @@ function createParkour(canvas,cfg,active,onUi) {
   }
   function release(){state.jumpHeld=false;}
   function reset(){Sfx.stop();state=freshRun(Number(cfg.START_SPEED));state.y=floor();ensureWorld();accumulator=0;syncUi();}
-  function cactusTouched(o){
-    return bodyTouchesRect(state,{x:o.x+4,y:floor()-(o.base||0)-o.h+4,w:o.w-8,h:o.h-5},true);
-  }
+
+
   function step(dt){
     if(state.phase!=='running')return;
     state.elapsed+=dt;state.speed=Math.min(Number(cfg.MAX_SPEED),Number(cfg.START_SPEED)+state.elapsed*Number(cfg.SPEED_RAMP));
     state.buffer=Math.max(0,state.buffer-dt);state.coyote=state.grounded?.09:Math.max(0,state.coyote-dt);
     if(state.buffer>0&&state.coyote>0)jump();
-    const previousY=state.y;
-    state.x+=state.speed*dt;state.holdTime+=dt;
-    const gravity=state.vy>=0?2200:state.jumpHeld&&state.holdTime<.20?650:1200;
-    state.vy+=gravity*dt;state.y+=state.vy*dt;state.grounded=false;state.landing=Math.max(0,state.landing-dt);
     ensureWorld();
-    let landing=floor(),onPlatform=false;
-    for(const o of state.objects){
-      for(const part of o.parts||[]){
-        const left=o.x+part.left,top=floor()-(o.base||0)-part.top;
-        if(state.x+18>left&&state.x-18<left+part.width&&state.vy>=0&&previousY<=top+(part.step?18:2)&&state.y>=top&&top<landing){landing=top;onPlatform=true;}
-      }
-    }
-    if(state.y>=landing&&state.vy>=0){
-      const fallSpeed=state.vy;state.y=landing;state.vy=0;state.grounded=true;
-      if(fallSpeed>270){state.landing=.09;emit(state.x,state.y,'#d8c29b',7);Sfx.play('land');if(onPlatform)state.platforms++;}
-    }
+    const move=advanceParkourBody(state,state.objects,cfg,dt,floor());
+    for(const o of move.broken)emitPotBreak(o);
+    if(move.landingSpeed>270){emit(state.x,state.y,'#d8c29b',7);Sfx.play('land');if(move.onPlatform)state.platforms++;}
     for(const o of state.objects){
       if(o.kind==='fish'){
         const y=floor()-o.elevation+Math.sin(state.elapsed*3+o.x*.03)*2;
         if(!o.collected&&Math.abs(state.x-o.x)<27&&Math.abs(state.y-27-y)<31){o.collected=true;state.score++;emit(o.x,y,'#edbd5e',9);Sfx.play('fish');}
-        continue;
-      }
-      if(!o.passed&&state.x-18>o.x+o.w){o.passed=true;state.cleared++;}
-      // Cacti are never platforms: side, top and descending contacts all end the run.
-      if(o.kind==='cactus'){if(cactusTouched(o)){finish('cactus');break;}continue;}
-      if(o.kind==='bowl'){
-        if(bodyTouchesRect(state,{x:o.x+3,y:floor()-o.h+3,w:o.w-6,h:o.h-3})){finish('bowl');break;}
-        continue;
-      }
-      let struck=false;
-      for(const part of o.parts||[]){
-        if(part.step)continue;
-        const rect={x:o.x+part.left,y:floor()-(o.base||0)-part.top,w:part.width,h:part.height};
-        if(bodyTouchesRect(state,rect)){struck=true;break;}
-      }
-      if(struck){finish(o.kind);break;}
+      }else if(!o.passed&&state.x-18>o.x+o.w){o.passed=true;state.cleared++;}
     }
+    if(move.hit)finish(move.hit);
   }
   function fish(x,y,scale=1){
     ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);ctx.imageSmoothingEnabled=true;
@@ -235,6 +364,7 @@ function createParkour(canvas,cfg,active,onUi) {
   }
   function roundedPath(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.quadraticCurveTo(x+w,y,x+w,y+r);ctx.lineTo(x+w,y+h-r);ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);ctx.lineTo(x+r,y+h);ctx.quadraticCurveTo(x,y+h,x,y+h-r);ctx.lineTo(x,y+r);ctx.quadraticCurveTo(x,y,x+r,y);ctx.closePath();}
   function obstacle(o,camera){
+    if(o.broken)return;
     const x=o.x-camera,y=floor()-(o.base||0);
     if(o.kind==='stack'&&props.box){
       ctx.fillStyle='#5f4c3424';ctx.beginPath();ctx.ellipse(x+o.w/2,y+1,o.w*.43,2.5,0,0,Math.PI*2);ctx.fill();
@@ -279,6 +409,10 @@ function createParkour(canvas,cfg,active,onUi) {
     room(camera);
     for(const o of state.objects){const x=o.x-camera;if(x+(o.w||0)<-90||x>width+100||o.collected)continue;if(o.kind==='fish')fish(x,floor()-o.elevation+(reduced?0:Math.sin((state.phase==='ready'?now*.001:state.elapsed)*3+o.x*.03)*2));else obstacle(o,camera);}
     for(const p of state.particles){
+      if(p.kind==='terracotta'){
+        ctx.save();ctx.translate(p.x-camera,p.y);ctx.rotate(p.angle);ctx.globalAlpha=Math.min(1,p.life/.16);ctx.fillStyle=p.color;
+        ctx.beginPath();ctx.moveTo(-p.size,-p.size*.55);ctx.lineTo(p.size*.75,-p.size*.85);ctx.lineTo(p.size*.4,p.size);ctx.lineTo(-p.size*.7,p.size*.35);ctx.closePath();ctx.fill();ctx.restore();continue;
+      }
       const fade=Math.max(0,p.life/.5);ctx.fillStyle=p.color;ctx.globalAlpha=fade*.16;ctx.beginPath();ctx.arc(p.x-camera,p.y,p.size*1.8,0,Math.PI*2);ctx.fill();
       ctx.globalAlpha=fade*.40;ctx.beginPath();ctx.arc(p.x-camera,p.y,p.size*.65,0,Math.PI*2);ctx.fill();
     }ctx.globalAlpha=1;
@@ -292,7 +426,7 @@ function createParkour(canvas,cfg,active,onUi) {
     const dt=Math.min(.05,Math.max(0,(now-(last||now-16))/1000));last=now;
     if(active.current){
       accumulator+=dt;while(accumulator>=1/120){step(1/120);accumulator-=1/120;}
-      for(let i=state.particles.length-1;i>=0;i--){const p=state.particles[i];p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=160*dt;if(p.life<=0)state.particles.splice(i,1);}
+      for(let i=state.particles.length-1;i>=0;i--){const p=state.particles[i];p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=(p.kind==='terracotta'?900:160)*dt;if(p.kind==='terracotta')p.angle+=p.spin*dt;if(p.life<=0)state.particles.splice(i,1);}
     }else accumulator=0;
     render(now);
     if(now-lastUi>80){lastUi=now;canvas.dataset.phase=state.phase;canvas.dataset.distance=String(Math.floor((state.x-80)/10));canvas.dataset.score=String(state.score);canvas.dataset.jumps=String(state.jumps);canvas.dataset.cleared=String(state.cleared);canvas.dataset.platforms=String(state.platforms);canvas.dataset.catFrame=String(state.frame);canvas.dataset.playerY=state.y.toFixed(2);canvas.dataset.grounded=String(state.grounded);canvas.dataset.impact=state.impact;syncUi();}

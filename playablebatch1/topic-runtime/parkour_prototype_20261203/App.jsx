@@ -20,6 +20,7 @@ function TreatPhoto({kind,src}){const[loaded,setLoaded]=useState('');return <spa
 const SALON_STYLE=`.salon-tools{position:absolute;left:30px;right:30px;bottom:50px;display:flex;gap:7px;padding:7px;border:1px solid #fffdf5;border-radius:23px;background:#fffdf7f2;box-shadow:0 6px 24px #705c431a}.salon-tools button{flex:1;min-width:0;min-height:58px;padding:6px 3px;border:1px solid transparent;border-radius:17px;background:transparent;color:#7b7a69;font:700 13px Poppins;cursor:pointer}.salon-tools button[aria-pressed=true]{background:#e4eadb;border-color:#bbc9af;color:#53684b}.salon-tools button:disabled{opacity:.4;cursor:default}.salon-tools svg{display:block;width:25px;height:24px;margin:0 auto 4px}.prototype[data-kind=pet-salon] .guide{color:#565b4b;text-shadow:0 1px 8px #fffc}.prototype[data-kind=pet-salon] .outcome{inset:auto 30px 50px;padding:0;background:transparent;backdrop-filter:none;display:block}.prototype[data-kind=pet-salon] .outcome section{max-width:none;padding:12px 16px;border-radius:23px;background:#fffdf7f5;box-shadow:0 6px 24px #705c431a}.prototype[data-kind=pet-salon] .outcome-label{font-size:18px;margin:0 0 8px}.prototype[data-kind=pet-salon] .outcome button{font-size:16px;padding:10px 24px;background:#738866}`;
 function SalonGlyph({kind}){return <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{kind===0?<><rect x="4" y="3" width="20" height="13" rx="5"/><path d="M8 7v5m4-5v5m4-5v5m4-5v5M12 16v8a2 2 0 0 0 4 0v-8"/></>:kind===1?<><path d="M7 24V8a5 5 0 0 1 10 0v1m-5 3h10l-2-3h-6zM13 16v2m4-2v3m4-3v2M13 22v1m4-1v2m4-2v1"/></>:kind===2?<><path d="M4 7h19v17H4zM4 11h19M8 7V4h18v17h-3"/><path d="M8 15h11M8 19h8"/></>:<><path d="M4 8h13a6 6 0 0 1 0 12H4zM4 8v12m13-12v12M12 20l2 6h5l-2-6M22 10h3m-3 4h4m-4 4h3"/><path d="M8 12v4m3-4v4"/></>}</svg>;}
 function Arrow(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 13l7-7 7 7M12 6v14"/></svg>;}
+const THEMED_BACKGROUND_STYLE=`.prototype[data-kind=puppy-snack] .guide,.prototype[data-kind=pet-salon] .guide{color:#fffdf5;text-shadow:0 1px 3px #273b2e,0 0 9px #273b2eb3}`;
 function PrototypeApp(){
  const canvas=useRef(null),engine=useRef(null),active=useRef(window.parent===window),pointer=useRef(null);
  const [cfg,setCfg]=useState(DEFAULTS),[preview,setPreview]=useState(window.parent!==window),[ui,setUi]=useState({phase:'ready',score:0,pose:0}),[error,setError]=useState('');
@@ -29,7 +30,7 @@ function PrototypeApp(){
  const point=e=>{const r=canvas.current.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height,id:e.pointerId};};
  const down=e=>{if(!active.current||e.button>0||(!MULTITOUCH&&pointer.current!==null))return;pointer.current=e.pointerId;try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}audio.unlock();engine.current?.down(point(e));};const move=e=>{if(active.current)engine.current?.move(point(e));};const up=e=>{engine.current?.up(point(e));if(pointer.current===e.pointerId)pointer.current=null;};
  const over=['over','win'].includes(ui.phase);const holdDown=e=>{e.preventDefault();audio.unlock();try{e.currentTarget.setPointerCapture(e.pointerId);}catch(_){}engine.current?.down(point(e));};const holdUp=e=>engine.current?.up(point(e));
- return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
+ return <main className={'prototype '+(DARK?'dark':'')} data-kind={KIND} data-preview={preview}><style>{STYLE}{TOY_STYLE}{SALON_STYLE}{DOG_TREAT_STYLE}{THEMED_BACKGROUND_STYLE}</style><canvas ref={canvas} tabIndex="0" role="img" aria-label={DESCRIPTION} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={()=>{pointer.current=null;engine.current?.cancel();}} onLostPointerCapture={up}/>
  {(error||ui.problem)&&<p className="error">{error||ui.problem}</p>}
  {!preview&&KIND==='dog-park'&&<div className="sandbox-tools" role="group" aria-label="Dog treats and toys">{['Kibble','Biscuits','Tennis ball'].map((label,i)=><button key={label} type="button" aria-label={label} aria-pressed={(ui.tool??0)===i} onClick={()=>engine.current?.setTool(i)}><TreatPhoto kind={i} src={cfg[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]||DEFAULTS[['TREAT_KIBBLE','TREAT_BISCUIT','TENNIS_BALL'][i]]}/>{label}</button>)}<button className="reset-tool" type="button" aria-label="Reset park" onClick={()=>engine.current?.reset()}><ResetGlyph/></button></div>}
  {!preview&&!over&&KIND==='cat-stack'&&<button className="toy-reset" type="button" aria-label="Reset stack" onClick={()=>engine.current?.reset()}><ResetGlyph/></button>}
@@ -267,6 +268,30 @@ function createFishPickupFX(scene){
  function reset(){cursor=labelCursor=bursts=0;for(const p of [...sparks,...labels]){p.life=0;p.o.visible=false;p.o.material.opacity=0;}}
  return{emit,step,reset,get bursts(){return bursts;},get active(){return labels.reduce((n,p)=>n+(p.life>0?1:0),0);},dispose(){reset();scene.remove(root);for(const p of [...sparks,...labels])p.o.material.dispose();sparkMap.dispose();labelMap.dispose();}};
 }
+// Solid tops use the same dimensions as the visible cardboard models.
+const RUNNER_SOLIDS={box:{w:1.72,h:.72,top:.744,d:.64},stack:{w:1.75,h:2.72,top:2.744,d:1.95}};
+function advanceLaneRunnerBody(s,rows,lanes,dt){
+ const previousY=s.y,wasGrounded=s.grounded;
+ s.vy-=20*dt;s.y+=s.vy*dt;s.grounded=false;
+ let support=0,platform=false;
+ for(const row of rows)for(let i=0;i<lanes.length;i++){
+  const solid=RUNNER_SOLIDS[row.models[i].type];if(!solid)continue;
+  const overlaps=Math.abs(s.x-lanes[i])<solid.w/2+.25&&Math.abs(s.travel-row.distance-s.z)<solid.d/2+.18;
+  if(overlaps&&s.vy<=0&&previousY>=solid.top-.025&&s.y<=solid.top&&solid.top>support){support=solid.top;platform=true;}
+ }
+ if(s.y<=support&&s.vy<=0){s.y=support;s.vy=0;s.grounded=true;}
+ let hit='';
+ for(const row of rows)for(let i=0;i<lanes.length;i++){
+  const type=row.models[i].type;if(type==='none')continue;
+  const solid=RUNNER_SOLIDS[type],dx=Math.abs(s.x-lanes[i]),dz=Math.abs(s.travel-row.distance-s.z);
+  if(solid){
+   if(dx<solid.w/2+.25&&dz<solid.d/2+.18&&s.y<solid.top-.025){hit=type;break;}
+  }else if(type==='tunnel'&&dx<1.12&&dz<.50){
+   if(s.y<1.825&&(s.y+(s.slide>0?.58:1.5)>1.16||dx>.34)){hit=type;break;}
+  }
+ }
+ return{hit,landed:s.grounded&&!wasGrounded,platform:s.grounded&&platform};
+}
 function createEngine(canvas,cfg,active,setUi){
  const viewport=watchCanvas(canvas),view=sceneBase(canvas,{bg:'#f2ead9'}),{scene,camera,renderer,sun}=view;
  scene.fog=new THREE.Fog('#f2ead9',36,100);
@@ -338,7 +363,7 @@ function createEngine(canvas,cfg,active,setUi){
   const stack=new THREE.Group(),lowBox=new THREE.Group(),tunnel=new THREE.Group();group.add(stack,lowBox,tunnel);
   cardboardBox(stack,0,0,0,1.75,1.42,1.95);
   const upper=cardboardBox(stack,.06,1.42,-.04,1.55,1.30,1.72);upper.rotation.y=-.035;
-  cardboardBox(lowBox,0,0,0,1.72,.72,.64);
+  cardboardBox(lowBox,0,0,0,RUNNER_SOLIDS.box.w,RUNNER_SOLIDS.box.h,RUNNER_SOLIDS.box.d);
   const arch=new THREE.Shape();arch.moveTo(-.90,0);arch.lineTo(-.90,1.20);
   arch.quadraticCurveTo(-.90,1.80,0,1.80);arch.quadraticCurveTo(.90,1.80,.90,1.20);arch.lineTo(.90,0);
   arch.lineTo(.73,0);arch.lineTo(.73,.86);arch.quadraticCurveTo(.73,1.18,0,1.18);
@@ -375,16 +400,12 @@ function createEngine(canvas,cfg,active,setUi){
   s.speed=Math.min(22,Number(cfg.SPEED)+s.travel*.03);s.travel+=s.speed*dt;s.distance=Math.floor(s.travel);
   s.x=mix(s.x,lanes[s.lane],1-Math.exp(-dt*22));s.slide=Math.max(0,s.slide-dt);s.landing=Math.max(0,s.landing-dt);s.buffer=Math.max(0,s.buffer-dt);
   s.z=mix(s.z,s.slide>0?-.55:0,1-Math.exp(-dt*20));
-  if(!s.grounded){s.vy-=20*dt;s.y+=s.vy*dt;if(s.y<=0){s.y=0;s.vy=0;s.grounded=true;s.landing=.12;audio.play('land');if(s.buffer>0)jump();}}
+  const motion=advanceLaneRunnerBody(s,rows,lanes,dt);
+  if(motion.hit){s.phase='over';s.impactCount++;s.impactSound=impact.play(motion.hit)?'played':'unavailable';sync();return;}
+  if(motion.landed){s.landing=.12;audio.play('land');if(s.buffer>0)jump();}
   for(const row of rows){
    const z=s.travel-row.distance;
    if(z>7){assignRow(row,row.index+rows.length);continue;}
-   for(let i=0;i<3;i++){
-    const type=row.models[i].type;if(type==='none'||Math.abs(s.x-lanes[i])>1.12)continue;
-    const reach=type==='stack'?1.18:.50;if(Math.abs(z-s.z)>reach)continue;
-    const hit=type==='stack'?s.y<2.72:type==='box'?s.y<.78:s.y+(s.slide>0?.58:1.5)>1.16||Math.abs(s.x-lanes[i])>.34;
-    if(hit){s.phase='over';s.impactCount++;s.impactSound=impact.play(type)?'played':'unavailable';sync();return;}
-   }
   }
   for(const c of coins){const z=s.travel-c.distance;if(z>5){assignCoin(c,c.distance+coins.length*cookieSpacing);continue;}if(!c.collected&&Math.abs(z-s.z)<.6&&Math.abs(s.x-lanes[c.lane])<.7&&s.y<1.3){c.collected=true;s.score++;pickups.emit(lanes[c.lane],.65+Math.sin(clock*3+c.distance)*.06,z);audio.play('treat',s.score);}}
  }

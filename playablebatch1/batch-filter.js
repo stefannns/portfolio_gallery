@@ -112,9 +112,11 @@
   const batch2Membership = new Set(batch2TaskIds);
   const batch3Membership = new Set(batch3TaskIds);
   const topicBatch = root.PlayableTopicBatch || (typeof module === 'object' && module.exports ? require('./topic-games.js') : {games: [], sections: []});
-  const topicTaskIds = Object.freeze(topicBatch.games.map(game => game.taskId));
+  const topicTaskIds = Object.freeze(topicBatch.games.filter(game => game.batchCategory !== 'other').map(game => game.taskId));
   const topicMembership = new Set(topicTaskIds);
+  const otherPetMembership = new Set(topicBatch.games.filter(game => game.batchCategory === 'other').map(game => game.taskId));
   const topicSections = Object.freeze(topicBatch.sections);
+  const outsideSections = Object.freeze(topicBatch.outsideSections || []);
   const topicSectionOrder = new Map(topicSections.map((section, index) => [section.id, index]));
   const topicSectionByTask = new Map(topicBatch.games.map(game => [game.taskId, game.topicSection]));
   const normalizeSection = value => {
@@ -146,7 +148,7 @@
   };
   // Only an explicit deep link may widen a saved category. Search is list-only.
   const reveal = (game, state = {}) => ({
-    batch: matchesBatch(game, state.batch) ? normalizeBatch(state.batch) : 'all',
+    batch: matchesBatch(game, state.batch) ? normalizeBatch(state.batch) : otherPetMembership.has(game?.taskId) ? 'other' : 'all',
     query: String(state.query || ''),
     section: state.batch === 'topics' && normalizeSection(state.section) !== 'all' ? sectionOf(game) || 'all' : 'all'
   });
@@ -155,7 +157,7 @@
     if (index < 0) return null;
     return games[index + (direction === 'next' ? 1 : -1)] || null;
   };
-  const model = Object.freeze({batch1TaskIds, batch2TaskIds, batch3TaskIds, topicTaskIds, topicSections, normalizeSection, sectionOf, storageKey, normalizeBatch, categoryOf, batchLabels, publicationStatusOf, matchesBatch, matchesQuery, filterGames, reveal, neighbor});
+  const model = Object.freeze({batch1TaskIds, batch2TaskIds, batch3TaskIds, topicTaskIds, topicSections, outsideSections, normalizeSection, sectionOf, storageKey, normalizeBatch, categoryOf, batchLabels, publicationStatusOf, matchesBatch, matchesQuery, filterGames, reveal, neighbor});
   if (typeof module === 'object' && module.exports) module.exports = model;
   else root.PlayableBatchFilter = model;
 })(typeof window === 'object' ? window : globalThis);
