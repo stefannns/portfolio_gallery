@@ -1,0 +1,170 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "START_SPEED",
+      "kind": "number",
+      "label": "Starting run speed",
+      "value": 220,
+      "default": 220,
+      "min": 150,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "MAX_SPEED",
+      "kind": "number",
+      "label": "Maximum run speed",
+      "value": 350,
+      "default": 350,
+      "min": 300,
+      "max": 450,
+      "step": 5
+    },
+    {
+      "id": "SPEED_RAMP",
+      "kind": "number",
+      "label": "Speed increase per second",
+      "value": 4.2,
+      "default": 4.2,
+      "min": 0.5,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "JUMP_POWER",
+      "kind": "number",
+      "label": "Jump strength",
+      "value": 610,
+      "default": 610,
+      "min": 420,
+      "max": 700,
+      "step": 5
+    },
+    {
+      "id": "SCENE_SPLIT",
+      "kind": "number",
+      "label": "Wall and floor junction",
+      "value": 0.798,
+      "default": 0.798,
+      "min": 0.6,
+      "max": 0.9,
+      "step": 0.001
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Tap to jump \u00b7 Hold for height",
+      "default": "Tap to jump \u00b7 Hold for height",
+      "max_length": 64
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Run again",
+      "default": "Run again",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "CAT_RUN",
+      "label": "Pet run and jump atlas (3 \u00d7 2)",
+      "path": "./assets/pet-run-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CAT_STILL",
+      "label": "Pet fallback pose",
+      "path": "./assets/pet-still.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "Side-view themed scene",
+      "path": "./assets/scene.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BOWL",
+      "label": "Ceramic water bowl",
+      "path": "./assets/bowl-ceramic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BOX",
+      "label": "Kraft cardboard box",
+      "path": "./assets/box-kraft.webp",
+      "replaceable": true
+    },
+    {
+      "id": "STOOL",
+      "label": "Oak step stool",
+      "path": "./assets/stool-oak.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FISH_TREAT",
+      "label": "Collectible",
+      "path": "./assets/pickup.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CACTUS",
+      "label": "Prickly potted cactus \u2014 avoid all contact",
+      "path": "./assets/cactus-pot.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TREE",
+      "label": "Two-tier cat climbing tree",
+      "path": "./assets/cat-tree-two-tier.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CUSHION",
+      "label": "Cushion obstacle",
+      "path": "./assets/cushion.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BASKET",
+      "label": "Basket obstacle",
+      "path": "./assets/basket.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HURDLE",
+      "label": "Hurdle obstacle",
+      "path": "./assets/hurdle.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PLANTER",
+      "label": "Planter obstacle",
+      "path": "./assets/planter.webp",
+      "replaceable": true
+    },
+    {
+      "id": "LOG",
+      "label": "Log obstacle",
+      "path": "./assets/log.webp",
+      "replaceable": true
+    },
+    {
+      "id": "YARN",
+      "label": "Yarn obstacle",
+      "path": "./assets/yarn.webp",
+      "replaceable": true
+    }
+  ]
+}

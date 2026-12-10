@@ -45,13 +45,6 @@
       "value": "Drag to swirl the ink",
       "default": "Drag to swirl the ink",
       "max_length": 30
-    },
-    {
-      "id": "MAGIC_NAME",
-      "label": "Name",
-      "value": "Aurelia",
-      "default": "Aurelia",
-      "max_length": 16
     }
   ],
   "images": [],

@@ -13,3 +13,13 @@
 .topic-section-filter select:focus-visible{outline:3px solid #478462;outline-offset:3px}
 .topic-section-heading{margin:0;padding:15px 14px 9px;font-size:14px;line-height:1.4;font-weight:750;color:var(--review-accent,#294f3d);border-top:1px solid var(--review-line,#dfe5de)}
 .topic-section-heading:first-child{border-top:0}
+
+/* Publication is curated by batch membership; topic prototypes have no badge. */
+.published-badge{display:inline-flex;align-items:center;flex-shrink:0;vertical-align:middle;white-space:nowrap;margin-inline-start:7px;padding:2px 6px;border:1px solid #cfe0d2;border-radius:5px;background:#edf5ee;color:#426b4b;font-size:10px;line-height:1.4;font-weight:650;letter-spacing:0}
+.row .name{display:flex;align-items:center;gap:6px}
+.row .name-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .published-badge{margin-inline-start:0}
+#preview-title .published-badge{font-size:11px;transform:translateY(-1px)}
+.review-batch-filter select{max-width:210px}
+@media(max-width:900px){.review-batch-filter select{width:164px;max-width:164px}}
+@media(max-width:570px){.review-batch-filter select{width:164px;max-width:164px}}

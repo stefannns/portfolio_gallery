@@ -117,11 +117,16 @@
   const topicSections = Object.freeze(topicBatch.sections);
   const topicSectionOrder = new Map(topicSections.map((section, index) => [section.id, index]));
   const topicSectionByTask = new Map(topicBatch.games.map(game => [game.taskId, game.topicSection]));
-  const normalizeSection = value => topicSections.some(section => section.id === value) ? value : 'all';
+  const normalizeSection = value => {
+    const section = topicBatch.sectionAliases?.[value] || value;
+    return topicSections.some(item => item.id === section) ? section : 'all';
+  };
   const sectionOf = game => topicSectionByTask.get(game?.taskId) || null;
   const storageKey = 'playable-review-batch-v1';
   const normalizeBatch = value => ['all', 'batch1', 'batch2', 'batch3', 'topics', 'other'].includes(value) ? value : 'all';
   const categoryOf = game => topicMembership.has(game?.taskId) ? 'topics' : membership.has(game?.taskId) ? 'batch1' : batch2Membership.has(game?.taskId) ? 'batch2' : batch3Membership.has(game?.taskId) ? 'batch3' : 'other';
+  const batchLabels = Object.freeze({all:'All',batch1:'Batch 1 · 已发布',batch2:'Batch 2 · 已发布',batch3:'Batch 3 · 已发布',topics:'话题运营',other:'Other'});
+  const publicationStatusOf = game => ['batch1','batch2','batch3'].includes(categoryOf(game)) ? 'published' : null;
   const matchesBatch = (game, value) => {
     if (root.PlayableReviewCatalog?.removedTaskIds.includes(game?.taskId)) return false;
     const batch = normalizeBatch(value);
@@ -132,7 +137,7 @@
     return !q || [game.name, game.spreadsheetName, game.base, game.taskId, game.spreadsheetTaskId, game.number].filter(value => value != null).join(' ').toLowerCase().includes(q);
   };
   const filterGames = (games, state = {}) => {
-    const filtered = games.filter(game => matchesBatch(game, state.batch) && matchesQuery(game, state.query) && (state.batch !== 'topics' || normalizeSection(state.section) === 'all' || sectionOf(game) === state.section));
+    const filtered = games.filter(game => matchesBatch(game, state.batch) && matchesQuery(game, state.query) && (state.batch !== 'topics' || normalizeSection(state.section) === 'all' || sectionOf(game) === normalizeSection(state.section)));
     if (state.batch !== 'topics') return filtered;
     // Group the sidebar and FYP pool by topic, keeping each game's stable number.
     return filtered.sort((a, b) =>
@@ -150,7 +155,7 @@
     if (index < 0) return null;
     return games[index + (direction === 'next' ? 1 : -1)] || null;
   };
-  const model = Object.freeze({batch1TaskIds, batch2TaskIds, batch3TaskIds, topicTaskIds, topicSections, normalizeSection, sectionOf, storageKey, normalizeBatch, categoryOf, matchesBatch, matchesQuery, filterGames, reveal, neighbor});
+  const model = Object.freeze({batch1TaskIds, batch2TaskIds, batch3TaskIds, topicTaskIds, topicSections, normalizeSection, sectionOf, storageKey, normalizeBatch, categoryOf, batchLabels, publicationStatusOf, matchesBatch, matchesQuery, filterGames, reveal, neighbor});
   if (typeof module === 'object' && module.exports) module.exports = model;
   else root.PlayableBatchFilter = model;
 })(typeof window === 'object' ? window : globalThis);
