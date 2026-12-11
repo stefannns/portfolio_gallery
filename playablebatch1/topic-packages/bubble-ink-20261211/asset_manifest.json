@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "Pastel ink with refractive soap bubbles carried by its actual flow; bubbles displace and swirl the ink, gently separate on contact, and send ripples through it as they pop. Pure black background; no lettering or HUD.",
+  "assets": [
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    }
+  ]
+}

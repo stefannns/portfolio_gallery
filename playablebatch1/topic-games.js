@@ -104,7 +104,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 136
+      "number": 136,
+      "packageRoot": "/playablebatch1/topic-packages/personal-name-magic-20261202/",
+      "assetManifestSha256": "49f7ad331596b7fe9d6d2989af402446fa5b4d8185aab6cf8c2f7865f3a16531",
+      "checkSha256": "bdeed1d38a3a91d2832d460221a683c410c40cd67e099c9c85ceabc748c15733"
     },
     {
       "base": "lightning_prototype_20261203",
@@ -169,7 +172,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 141
+      "number": 141,
+      "packageRoot": "/playablebatch1/topic-packages/pixel-frost_prototype_20261203/",
+      "assetManifestSha256": "a2399f6eb7086eb2d6b1611fbcd056f29ac22b532a25980885005ed50e1dbec6",
+      "checkSha256": "9dbdd3e078060846ed1689bf0ea1bc7690b0b0a51c0b978908f92f39b1b576d8"
     },
     {
       "base": "blooming-spell_prototype_20261206",
@@ -207,7 +213,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 146
+      "number": 146,
+      "packageRoot": "/playablebatch1/topic-packages/pet-salon_prototype_20261207/",
+      "assetManifestSha256": "d6f2f52cec0e5605342eaa1ce26214cb8340bab646c22ed985fffdf7c80ca232",
+      "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1"
     },
     {
       "base": "green-bird_prototype_20261207",
@@ -245,7 +254,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 149
+      "number": 149,
+      "packageRoot": "/playablebatch1/topic-packages/personal-cat-parkour-20261202/",
+      "assetManifestSha256": "82265f10081aadd0685a0c7b62a39be70bd60ce824246160fd57e0f01cea209a",
+      "checkSha256": "068534117d7615a8464ef6ae1f6f0efff7ab0a66f0dd59dcf87c16d598ee0ff7"
     },
     {
       "base": "pixel-chihuahua-parkour-20261209",
@@ -257,7 +269,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 150
+      "number": 150,
+      "packageRoot": "/playablebatch1/topic-packages/pixel-chihuahua-parkour-20261209/",
+      "assetManifestSha256": "349a4af02a82b31f839efbafcc7223a96c4272637908349552cb24ea5a7c9d95",
+      "checkSha256": "d139d68d27663b9af809357a091d3a9fcd36b299cbb5eb20cb0ec202327a7b0a"
     },
     {
       "base": "tuxedo-cat-parkour-20261209",
@@ -269,7 +284,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 151
+      "number": 151,
+      "packageRoot": "/playablebatch1/topic-packages/tuxedo-cat-parkour-20261209/",
+      "assetManifestSha256": "b2e38e075aa2e6e9d83153ed29461fb92eb1427eb3c81dda9fd5b659400455de",
+      "checkSha256": "acd358446ad50077f8210159e54a3a0529762c1354b4e3f45ccc667195698d57"
     },
     {
       "base": "corgi-parkour-20261209",
@@ -281,7 +299,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 152
+      "number": 152,
+      "packageRoot": "/playablebatch1/topic-packages/corgi-parkour-20261209/",
+      "assetManifestSha256": "62daf8c47d2c06b29dd700386070b4336d0dd9e31ee5f8f800755af1b24eff82",
+      "checkSha256": "d139d68d27663b9af809357a091d3a9fcd36b299cbb5eb20cb0ec202327a7b0a"
     },
     {
       "base": "lop-rabbit-parkour-20261209",
@@ -293,7 +314,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 153
+      "number": 153,
+      "packageRoot": "/playablebatch1/topic-packages/lop-rabbit-parkour-20261209/",
+      "assetManifestSha256": "5ba5c00e6383ecb7d199e4c74933dcd8982c8502cc5b3740b667ce0772aa7078",
+      "checkSha256": "c7049e8ace2dededf2ae8cd59b6889db5fb3840cc5e5ecea0fdd356a4d354a8e"
     },
     {
       "base": "capybara-salon-20261209",
@@ -305,7 +329,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 154
+      "number": 154,
+      "packageRoot": "/playablebatch1/topic-packages/capybara-salon-20261209/",
+      "assetManifestSha256": "faff87855f1136f84fb9574040bdc71b360f77abb0d4213feda99f91753aeba4",
+      "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1"
     },
     {
       "base": "bichon-salon-20261209",
@@ -317,7 +344,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 155
+      "number": 155,
+      "packageRoot": "/playablebatch1/topic-packages/bichon-salon-20261209/",
+      "assetManifestSha256": "fd446622cb63484a9f62669378e4a286cb948f1b6c591c5901ac68bc18eab2ed",
+      "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1"
     },
     {
       "base": "blue-cat-salon-20261209",
@@ -329,7 +359,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 156
+      "number": 156,
+      "packageRoot": "/playablebatch1/topic-packages/blue-cat-salon-20261209/",
+      "assetManifestSha256": "8e764d32d419606a0314b9e5c2680d6a32dbe770b57885242636cab9018090f6",
+      "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1"
     },
     {
       "base": "crystal-ember-20261210",
@@ -342,7 +375,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 157
+      "number": 157,
+      "packageRoot": "/playablebatch1/topic-packages/crystal-ember-20261210/",
+      "assetManifestSha256": "67c8dfea18c8e76de109a5f6e3765c22ea7680b038c59bad4dd86091b9fd98e4",
+      "checkSha256": "b627f0db5e52dad6089c884dde1e3d0f41c702c9a5790d4abca8de89b0fc0936"
     },
     {
       "base": "crystal-nature-20261210",
@@ -355,7 +391,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 158
+      "number": 158,
+      "packageRoot": "/playablebatch1/topic-packages/crystal-nature-20261210/",
+      "assetManifestSha256": "da80c890405c360592705c8db17aa688c7055a6285d03d7be71060d20275fc4f",
+      "checkSha256": "b627f0db5e52dad6089c884dde1e3d0f41c702c9a5790d4abca8de89b0fc0936"
     },
     {
       "base": "crystal-storm-20261210",
@@ -368,7 +407,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 159
+      "number": 159,
+      "packageRoot": "/playablebatch1/topic-packages/crystal-storm-20261210/",
+      "assetManifestSha256": "373ff4d5ee35e42fc78b27a362a0c8868c7ea08a6131f551a01ef921df2bcd9f",
+      "checkSha256": "b627f0db5e52dad6089c884dde1e3d0f41c702c9a5790d4abca8de89b0fc0936"
     },
     {
       "base": "crystal-arcane-20261210",
@@ -381,7 +423,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 160
+      "number": 160,
+      "packageRoot": "/playablebatch1/topic-packages/crystal-arcane-20261210/",
+      "assetManifestSha256": "95c3a2eeba1f46bbd1c37e2fba663220d51cddd2397422ce71178d5f06fce9ac",
+      "checkSha256": "b627f0db5e52dad6089c884dde1e3d0f41c702c9a5790d4abca8de89b0fc0936"
     },
     {
       "base": "liquid-glass-ink-20261210",
@@ -394,7 +439,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 161
+      "number": 161,
+      "packageRoot": "/playablebatch1/topic-packages/liquid-glass-ink-20261210/",
+      "assetManifestSha256": "79f61befe9c1ef291a5c331b7522e48ebcdf65320046c4a3b0ceb57bcdcdd098",
+      "checkSha256": "65ec631642a210737bfb2ec7ce40aec3f3eb71cfa301c2a3de051d1c10a7015f"
     },
     {
       "base": "crystal-void-20261210",
@@ -407,7 +455,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 162
+      "number": 162,
+      "packageRoot": "/playablebatch1/topic-packages/crystal-void-20261210/",
+      "assetManifestSha256": "9671a330fcb547fb4f62f861059d3301925f1c6c448d67360c015b0e7a86af58",
+      "checkSha256": "b627f0db5e52dad6089c884dde1e3d0f41c702c9a5790d4abca8de89b0fc0936"
     },
     {
       "base": "moonlit-ink-20261211",
@@ -420,7 +471,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 163
+      "number": 163,
+      "packageRoot": "/playablebatch1/topic-packages/moonlit-ink-20261211/",
+      "assetManifestSha256": "5c2c2c657dd8b4bc8901555c923e45e0dc541594b11ec6cc42d0d296bb1bb2ae",
+      "checkSha256": "5a410cf84a590ae74958d6ad7febc4d3860e2678c46592e1536fead780bfb037"
     },
     {
       "base": "pixel-ink-20261211",
@@ -433,7 +487,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 164
+      "number": 164,
+      "packageRoot": "/playablebatch1/topic-packages/pixel-ink-20261211/",
+      "assetManifestSha256": "2ab8030eb3c2f62901476ac5f3e776df2513ab254d69a589812f7659d64e32d4",
+      "checkSha256": "5a410cf84a590ae74958d6ad7febc4d3860e2678c46592e1536fead780bfb037"
     },
     {
       "base": "stardust-ink-20261211",
@@ -446,7 +503,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 165
+      "number": 165,
+      "packageRoot": "/playablebatch1/topic-packages/stardust-ink-20261211/",
+      "assetManifestSha256": "fd3a97bc951a7f8bcf7128133924ab4c743ace765576796f0d2f15c01f0ea8da",
+      "checkSha256": "5a410cf84a590ae74958d6ad7febc4d3860e2678c46592e1536fead780bfb037"
     },
     {
       "base": "chrome-ink-20261211",
@@ -459,7 +519,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 166
+      "number": 166,
+      "packageRoot": "/playablebatch1/topic-packages/chrome-ink-20261211/",
+      "assetManifestSha256": "911cfd6c33f1509d3e4438d966c3626ca84f9e223f3285b18eca4dc556f1ed5a",
+      "checkSha256": "5a410cf84a590ae74958d6ad7febc4d3860e2678c46592e1536fead780bfb037"
     },
     {
       "base": "bubble-ink-20261211",
@@ -472,7 +535,10 @@ window.PlayableTopicBatch={
       "zip": null,
       "config": true,
       "bundle": true,
-      "number": 167
+      "number": 167,
+      "packageRoot": "/playablebatch1/topic-packages/bubble-ink-20261211/",
+      "assetManifestSha256": "b88cae61c45ae2a19c6128c144e42fce1a7cce1e5d2e61e00281a04dc0a1c475",
+      "checkSha256": "5a410cf84a590ae74958d6ad7febc4d3860e2678c46592e1536fead780bfb037"
     }
   ]
 };

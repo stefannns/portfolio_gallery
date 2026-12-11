@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "Photographic Bichon Frise grooming, matched dry and realistically soaked coats. Peach dog-and-bone wallpaper, powder blue mat and soft blue grooming bottles.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/pet-states.webp",
+      "description": "Matched Bichon Frise grooming states: four poses selected from the generated six-cell atlas and registered to one paw baseline",
+      "produced_prompt": "Use case: identity-preserve. Input reference is a pet identity reference only; do not copy its environment. Create a premium PHOTOREALISTIC grooming transformation sprite sheet for a mobile pet salon game. Subject: the WHITE BICHON FRISE DOG from the reference, round fluffy head, black eyes and button nose, little pink tongue, compact body, white curly fur. Maintain this dog's recognizable appearance. The final groom should have a lovely round head and soft cloud-like clean coat. Exactly SIX full-body portraits of the SAME pet in a strict 3-column by 2-row grid on a landscape 1536x1024 canvas. The pet is seated or standing in the same natural stable FRONT / slight three-quarter pose, looking toward the viewer, with paws visible. Fix its camera angle, face direction, body position, size, and paw baseline identically in all six cells so the images can crossfade without shifting. All body parts stay inside their cell with at least 12 percent empty transparent margins. Cell order reading left to right: 1 messy lightly tousled dry coat before grooming; 2 brushed smooth tidy dry coat; 3 FULLY WET after a shower, including wet HEAD, cheeks and ears as well as body, realistic darker clumped soaked fur and an endearingly surprised expression, no bubbles covering the animal; 4 towel-dried slightly damp tidy coat; 5 beautifully clean fully dry soft fluffed coat, happy relaxed expression; 6 same finished fluffy pet with a gentle blink. Render realistic animal anatomy, beautiful fine fur detail, soft frontal studio daylight and crisp natural edges. No accessories, clothes, towels, tools, people, other animals, counter, ground, background, shadows, water streams, labels, text or grid lines. Absolutely genuine alpha-zero transparent background outside the pets, no white matte or colored glow.",
+      "produced_by": "image_gen",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1024:1024",
+      "recommended_size": "1024x1024",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-wet.webp",
+      "description": "Realistically soaked Bichon Frise with wet head and body, registered to the same dry-pose baseline",
+      "produced_prompt": "Use case: identity-preserve. Asset type: realistic wet pet sprite for a mobile grooming game.\nInput image 1 is the exact pet identity and pose to preserve. Input image 2 is a real photograph showing the physical behavior of soaked fur; use it only for fur wetness, not its identity, pose, scene or props.\nCreate one full body cutout of a small white Bichon Frise. When fully soaked its big round powderpuff head and body collapse into a much slimmer natural dog silhouette, with a visible slim neck, thin drooping wet ears, small tight wet curls pressed close to the body, and tiny glistening droplets. Preserve its black nose, dark eyes, short muzzle and happy gentle expression. No remaining dry fluffy halo.\nKeep the same camera angle, body pose, skeletal proportions, paw positions and lighting as input 1. The whole head AND body are thoroughly wet. Wet fur is naturally darker and compressed rather than stylized sharp spikes. Anatomically convincing, photographic detail, neutral soft daylight. Complete ears, tail and paws visible.\nIsolated on genuinely transparent alpha-zero background. No floor, cast shadow, bathtub, water bucket, people, towels, bubbles, text or added props. One animal only, comfortably centered with clear margin.",
+      "produced_by": "image_gen",
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "recommended_size": "512x512",
+      "ok": true
+    },
+    {
+      "path": "assets/salon-counter-v2.webp",
+      "description": "Peach dog-and-bone wallpaper, powder blue mat and soft blue grooming bottles; photographic counter preserving the original perspective and pet contact area",
+      "produced_prompt": "Use case: precise-object-edit. Edit this photographic pet-store grooming counter background for a mobile game. Make only a subtle species-themed variation: A cheerful grooming salon for a white Bichon dog: pale peach/blush wallpaper with very subtle small dog head silhouettes and bones (not cat shapes), muted blue pegboard, folded pale blue, cream and coral towels, softly colored blue and peach bottles. Retain the light oak countertop; change the central mat to a soft muted powder blue.\nKeep the SAME frontal camera, composition, perspective, shelf height, open central wall, counter height, mat footprint, counter front edge and empty space as the reference. The wall meets the countertop at 54 percent image height; mat contact area near 68 percent; countertop front edge at 80 percent. Preserve these registration points. Keep the shelf and pegboard in their existing locations. Crisp photographic materials, soft neutral daylight, realistic wood and fabric texture, the same warm friendly quality. Vertical 2:3 frame. No animals, people, lettering, logos, labels, UI or foreground tools. No new objects on the open center of the mat.",
+      "produced_by": "image_gen",
+      "width": 780,
+      "height": 1170,
+      "aspect_ratio": "780:1170",
+      "recommended_size": "780x1170",
+      "ok": true
+    }
+  ]
+}

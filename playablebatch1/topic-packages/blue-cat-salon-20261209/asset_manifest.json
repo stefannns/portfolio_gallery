@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "Photographic blue-eyed blue-point cat grooming, matched dry and realistically soaked coats. Lavender cat-and-star wallpaper, slate blue mat and lilac towels.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/pet-states.webp",
+      "description": "Matched blue-eyed blue-point cat grooming states: four poses selected from the generated six-cell atlas and registered to one paw baseline",
+      "produced_prompt": "Use case: identity-preserve. Input reference is a pet identity reference only; do not copy its environment. Create a premium PHOTOREALISTIC grooming transformation sprite sheet for a mobile pet salon game. Subject: the BLUE-EYED BLUE-POINT CAT from the reference, pale cream body, gray face mask, gray ears and paws, huge blue eyes, round face, natural short plush fur. Keep its markings, face, eye color, and cat identity consistent. Exactly SIX full-body portraits of the SAME pet in a strict 3-column by 2-row grid on a landscape 1536x1024 canvas. The pet is seated or standing in the same natural stable FRONT / slight three-quarter pose, looking toward the viewer, with paws visible. Fix its camera angle, face direction, body position, size, and paw baseline identically in all six cells so the images can crossfade without shifting. All body parts stay inside their cell with at least 12 percent empty transparent margins. Cell order reading left to right: 1 messy lightly tousled dry coat before grooming; 2 brushed smooth tidy dry coat; 3 FULLY WET after a shower, including wet HEAD, cheeks and ears as well as body, realistic darker clumped soaked fur and an endearingly surprised expression, no bubbles covering the animal; 4 towel-dried slightly damp tidy coat; 5 beautifully clean fully dry soft fluffed coat, happy relaxed expression; 6 same finished fluffy pet with a gentle blink. Render realistic animal anatomy, beautiful fine fur detail, soft frontal studio daylight and crisp natural edges. No accessories, clothes, towels, tools, people, other animals, counter, ground, background, shadows, water streams, labels, text or grid lines. Absolutely genuine alpha-zero transparent background outside the pets, no white matte or colored glow.",
+      "produced_by": "image_gen",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1024:1024",
+      "recommended_size": "1024x1024",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-wet.webp",
+      "description": "Realistically soaked blue-eyed blue-point cat with wet head and body, registered to the same dry-pose baseline",
+      "produced_prompt": "Use case: identity-preserve. Asset type: realistic wet pet sprite for a mobile grooming game.\nInput image 1 is the exact pet identity and pose to preserve. Input image 2 is a real photograph showing the physical behavior of soaked fur; use it only for fur wetness, not its identity, pose, scene or props.\nCreate one full body cutout of a young blue-point blue-eyed cat. The fully soaked cream coat must lie close to its slim body; cheeks and neck lose their fluffy volume, short fur forms small natural damp clumps, grey ears, face points, paws and tail remain visible. Preserve the wide round blue eyes, face proportions and tilted curious head. Do not copy the orange color or lanky anatomy of the wet reference. No long dangling wet hair.\nKeep the same camera angle, body pose, skeletal proportions, paw positions and lighting as input 1. The whole head AND body are thoroughly wet. Wet fur is naturally darker and compressed rather than stylized sharp spikes. Anatomically convincing, photographic detail, neutral soft daylight. Complete ears, tail and paws visible.\nIsolated on genuinely transparent alpha-zero background. No floor, cast shadow, bathtub, water bucket, people, towels, bubbles, text or added props. One animal only, comfortably centered with clear margin.\n\nFollow-up refinement prompt:\nUse case: precise-object-edit. Edit target is this wet blue-point cat sprite. Make the coat genuinely short and fully soaked, pressed close to its body, rather than long wavy hanging hair. Keep the same blue eyes, grey points, curious head tilt, seated body pose and paws. Wet short hairs should form fine small clumps with subtle water glints. Head and entire body wet. Photographic realism.\nZoom out so the ENTIRE cat including both ear tips fits comfortably with at least 8 percent transparent margin on every side, especially above the ears and under the paws. Same neutral daylight. One complete animal isolated on true alpha-zero transparency. No background, floor, shadow or props.",
+      "produced_by": "image_gen",
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "recommended_size": "512x512",
+      "ok": true
+    },
+    {
+      "path": "assets/salon-counter-v2.webp",
+      "description": "Lavender cat-and-star wallpaper, slate blue mat and lilac towels; photographic counter preserving the original perspective and pet contact area",
+      "produced_prompt": "Use case: precise-object-edit. Edit this photographic pet-store grooming counter background for a mobile game. Make only a subtle species-themed variation: A gentle grooming salon for a blue-eyed cat: soft pale lavender wallpaper with small cream cat-head silhouettes and tiny stars, dusty pink pegboard, folded lilac, cream and pale blue towels, soft lavender and ivory bottles. Retain the light oak counter; change the central mat to a muted slate blue.\nKeep the SAME frontal camera, composition, perspective, shelf height, open central wall, counter height, mat footprint, counter front edge and empty space as the reference. The wall meets the countertop at 54 percent image height; mat contact area near 68 percent; countertop front edge at 80 percent. Preserve these registration points. Keep the shelf and pegboard in their existing locations. Crisp photographic materials, soft neutral daylight, realistic wood and fabric texture, the same warm friendly quality. Vertical 2:3 frame. No animals, people, lettering, logos, labels, UI or foreground tools. No new objects on the open center of the mat.",
+      "produced_by": "image_gen",
+      "width": 780,
+      "height": 1170,
+      "aspect_ratio": "780:1170",
+      "recommended_size": "780x1170",
+      "ok": true
+    }
+  ]
+}

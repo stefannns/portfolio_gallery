@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "A real full-body fluffy cat is brushed, washed, towel-dried and fluffed on a sage grooming mat on a light oak pet-store countertop, backed by mint pet-pattern wallpaper, retail shelves and a collar pegboard. Paws and contact shadow sit on the counter.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/pet-salon-cat-v1.webp",
+      "description": "Matched photographic Persian cat grooming states in a 2 by 2 atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: transparent 2 by 2 game character state atlas for a mobile pet grooming game, high quality real camera photography. Exactly four complete seated golden chinchilla Persian cats, the SAME adorable real cat in precisely the SAME front facing upright sitting pose, identity, framing, head position and scale, one per equal quadrant. Round large dark glossy eyes, pink nose, cream white long fluffy fur with golden silver shaded forehead and ears, visible two front paws and full tail resting on floor around right side. Each cat fits entirely inside its own quadrant with at least 8 percent transparent padding all around, no overlap, no cut off fur, no props, no towel, no tools, no furniture. Uniform fixed soft daylight from upper left. Top left: slightly tousled coat with a few naturally clumped tangles, alert eyes. Top right: same cat with brushed smoother slightly damp coat, calm eyes. Bottom left: same cat towel-dried, smoother soft coat, relaxed half blink. Bottom right: same cat freshly blow dried with luxuriant fluffy full coat, content half closed eyes, beautiful fine wispy fur. Body and face stay coherent and same size between states; all four cats face directly at camera, complete body visible, realistic anatomy. Actual transparent background, no contact shadow, no text or dividing lines or numbers, no checkerboard. Sharp readable photographic fur silhouette, never cartoon or painted or plastic.",
+      "produced_by": "image_gen",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254",
+      "recommended_size": "1254x1254",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-salon-wet-v2.webp",
+      "description": "The same Persian cat with its head and entire body fully soaked",
+      "produced_prompt": "Use case: identity-preserve. Asset type: transparent photorealistic mobile pet-grooming game sprite. Edit target: the supplied full-body golden Persian/chinchilla cat cutout. Primary request: make this SAME cat completely soaking wet, INCLUDING ITS ENTIRE HEAD, FOREHEAD, CHEEKS AND EARS. The current head still looks dry and fluffy: replace that dry halo with slicked-down wet fur and separated narrow clumped strands following the skull. Wet fur lies flatter between the ears, on both cheeks, around the muzzle and along the ears; retain the big round dark eyes, pink nose and recognizable sweet bemused expression, with no hair covering its eyes. The whole neck, chest, legs, paws and tail are also visibly wet with clumped strands and a few realistic tiny droplets. Preserve identity, golden cream markings, frontal sitting pose, paw placement, tail extending right, camera angle, realistic anatomy, image framing and soft natural daylight. Slightly comical bedraggled look but a calm comfortable cat. All of the cat, ears to paws and tail, fits inside the same square canvas with a small clear margin. Single cat only; genuine transparent background. No shower, bath, props, floor, cast shadow, checkerboard, text, outline, glow, cartoon treatment, colored fringe, dry fluffy head or dry fluffy ear tufts.",
+      "produced_by": "image_gen",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254",
+      "recommended_size": "1254x1254",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-store-counter-v1.webp",
+      "description": "Photographic pet-store grooming counter, empty central sage mat and mint wallpaper",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: portrait 2:3 mobile cat grooming game's pet-store COUNTER background, the cat is added separately by game code. Photorealistic boutique pet shop with a shallow straight-on mint / turquoise pet-pattern wallpaper wall, a short shelf of colorful pet shampoo bottles, folded towels and treat jars at the far left, and a slim coral pegboard of pastel collars and a grooming brush at far right. Few retail props, not a deep room or aisle. In front of this wall is a wide waist-height pet-store service counter, spanning the entire frame. Composition is crucial: the counter's back edge is at 63 percent of image height and its rounded FRONT EDGE is at 82 percent, so a broad matte honey-oak countertop surface is clearly visible between 63 and 82 percent. The lower 18 percent is the counter's simple pale sage front panel, NOT a floor. A flat neutral sage non-slip grooming mat lies centered on the countertop, centered around 73 percent image height, covering about 65 percent image width; its front and back edges are subtly foreshortened and physically rest on the counter. This mat will hold a large realistic Persian cat, so keep the entire mat and central counter surface empty. Countertop must look solid, flat and real, not paper-thin, not a bathtub rim. Camera nearly straight on but slightly looking down enough to see the top surface; mild believable perspective only. Soft diffuse daylight, natural material texture and gentle contact shadows, cheerful colorful pet retail palette. No actual cat or other animals, people, readable words, logos, watermark, UI, border, deep background, doorway or floor. No objects crossing the central pet space. Full-screen portrait photo background.",
+      "produced_by": "image_gen",
+      "width": 780,
+      "height": 1170,
+      "aspect_ratio": "780:1170",
+      "recommended_size": "780x1170",
+      "ok": true
+    }
+  ]
+}

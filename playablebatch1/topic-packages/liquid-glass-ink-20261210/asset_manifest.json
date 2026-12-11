@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "A single large gliding liquid-glass blob with dark transparent interiors, sharp white studio-light reflections and cyan/rose refraction on black; no lettering.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    }
+  ]
+}

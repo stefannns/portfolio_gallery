@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "photorealistic black and white tuxedo cat in a themed side-view parkour scene.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/basket.webp",
+      "description": "Basket; extracted and alpha-trimmed from the matching six-object obstacle atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: SIX isolated obstacle sprites for a realistic side-scrolling pet parkour game. Landscape canvas 1536x1024, exact 3 columns x 2 rows, equal cells, no drawn grid. One separate full object per cell with generous empty margins, TRUE straight-on SIDE ELEVATION as a small pet sees it, almost no top surface visible, horizontal level bases, soft natural daylight, consistent scale and lighting. Row 1 left: low rectangular thick sage-green fabric sofa cushion, subtly rounded corners, no sofa. Row 1 middle: low rectangular woven wicker storage basket, closed flat lid which a pet could stand on, no handles rising above lid. Row 1 right: small powder-blue wooden garden agility hurdle, one horizontal wooden top bar and two slim vertical legs, clear opening beneath, no rear perspective legs. Row 2 left: short empty terracotta plant pot with a thick horizontal rim and tapered body, no plant or dirt spilling. Row 2 middle: low horizontal chunky oak timber block with bark along bottom and a gently rounded top, like a small log to hop over, no branches. Row 2 right: single plum-colored yarn ball with detailed wool texture, no loose yarn strand. All six objects entirely contained in their cells, no overlap. Real photographic materials, crisp cutouts, grounded believable construction. No animals, people, shadows, floor, environment, text, labels, logos, glow, white backdrop or haze. GENUINE alpha-zero transparent background outside each object.",
+      "produced_by": "image_gen",
+      "width": 320,
+      "height": 141,
+      "aspect_ratio": "320:141",
+      "recommended_size": "320x141",
+      "ok": true
+    },
+    {
+      "path": "assets/bowl-ceramic.webp",
+      "description": "Blue ceramic water bowl; existing photographic prop supplied with the original cat parkour baseline. Original creation prompt not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 116,
+      "aspect_ratio": "256:116",
+      "recommended_size": "256x116",
+      "ok": true
+    },
+    {
+      "path": "assets/box-kraft.webp",
+      "description": "Kraft cardboard box; existing photographic prop supplied with the original cat parkour baseline. Original creation prompt not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 177,
+      "aspect_ratio": "256:177",
+      "recommended_size": "256x177",
+      "ok": true
+    },
+    {
+      "path": "assets/cactus-pot.webp",
+      "description": "Photographic prickly cactus in a terracotta pot",
+      "produced_prompt": "Use case: product-mockup.\nAsset type: realistic transparent obstacle sprite for a side-scrolling photographic cat parkour game.\nPrimary request: one compact prickly green cactus with a short thick central stem and two small upward-curving arms, planted in a small warm terracotta flowerpot. Clearly visible pale spines make this an obstacle the cat should jump over rather than stand on. Real plant and real matte clay photographed in soft natural daylight from the upper left, matching a cream cottage interior with a wooden floor. Rounded natural silhouette, believable fine detail readable at small mobile size. No illustration, pixel art, cartoon outline or plastic 3D look.\nComposition: front/side elevation with only a slight view into the pot rim, not top-down. Whole object centered, about 0.7 times as wide as tall. Flat pot base for ground contact; no saucer, extra plants or props. Generous transparent padding around the complete silhouette. No floor plane, backdrop, cast shadow, glow, text, logo or watermark. Genuine alpha-zero transparent background.",
+      "produced_by": "provided_asset",
+      "width": 170,
+      "height": 320,
+      "aspect_ratio": "170:320",
+      "recommended_size": "170x320",
+      "ok": true
+    },
+    {
+      "path": "assets/cat-tree-two-tier.webp",
+      "description": "Two-tier photographic oak and sisal climbing tree, inherited from the original cat parkour baseline",
+      "produced_prompt": "Use case: precise-object-edit.\nEdit target: the attached photographic two-tier cat tree. Keep its real oak, beige felt, sisal rope, daylight and photographic style. Correct the layout for a side-scrolling platform game: make the base wider, with overall object width about 1.6 times its total height. The lower LEFT shelf should be only 45 percent of the full height above the floor, and span x=0 to 48 percent of the total width. The upper RIGHT shelf should remain at the full height, and span x=60 to 100 percent of the width. Leave a clear horizontal gap between the shelf ends; do not overlap them horizontally. Each shelf has its own slim vertical sisal post centered under it, extending to the shared thin base plate. This leaves headroom above the lower shelf so a cat can stand there before jumping up. Keep shelf edges straight and horizontal. Use a straight-on orthographic front elevation, with almost no visible top surfaces, not a tilted perspective.\nClean the cutout: remove all stray floating white flecks above and around the tree. Only the two shelves, their posts and one thin wooden base should remain, fully visible and centered with padding. Preserve real textures, no drawing/pixel/cartoon style, no cat, plants, toys, background, floor, shadows, text or logos. Genuine alpha-zero transparent background.",
+      "produced_by": "provided_asset",
+      "width": 512,
+      "height": 286,
+      "aspect_ratio": "512:286",
+      "recommended_size": "512x286",
+      "ok": true
+    },
+    {
+      "path": "assets/cushion.webp",
+      "description": "Cushion; extracted and alpha-trimmed from the matching six-object obstacle atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: SIX isolated obstacle sprites for a realistic side-scrolling pet parkour game. Landscape canvas 1536x1024, exact 3 columns x 2 rows, equal cells, no drawn grid. One separate full object per cell with generous empty margins, TRUE straight-on SIDE ELEVATION as a small pet sees it, almost no top surface visible, horizontal level bases, soft natural daylight, consistent scale and lighting. Row 1 left: low rectangular thick sage-green fabric sofa cushion, subtly rounded corners, no sofa. Row 1 middle: low rectangular woven wicker storage basket, closed flat lid which a pet could stand on, no handles rising above lid. Row 1 right: small powder-blue wooden garden agility hurdle, one horizontal wooden top bar and two slim vertical legs, clear opening beneath, no rear perspective legs. Row 2 left: short empty terracotta plant pot with a thick horizontal rim and tapered body, no plant or dirt spilling. Row 2 middle: low horizontal chunky oak timber block with bark along bottom and a gently rounded top, like a small log to hop over, no branches. Row 2 right: single plum-colored yarn ball with detailed wool texture, no loose yarn strand. All six objects entirely contained in their cells, no overlap. Real photographic materials, crisp cutouts, grounded believable construction. No animals, people, shadows, floor, environment, text, labels, logos, glow, white backdrop or haze. GENUINE alpha-zero transparent background outside each object.",
+      "produced_by": "image_gen",
+      "width": 320,
+      "height": 105,
+      "aspect_ratio": "320:105",
+      "recommended_size": "320x105",
+      "ok": true
+    },
+    {
+      "path": "assets/hurdle.webp",
+      "description": "Hurdle; extracted and alpha-trimmed from the matching six-object obstacle atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: SIX isolated obstacle sprites for a realistic side-scrolling pet parkour game. Landscape canvas 1536x1024, exact 3 columns x 2 rows, equal cells, no drawn grid. One separate full object per cell with generous empty margins, TRUE straight-on SIDE ELEVATION as a small pet sees it, almost no top surface visible, horizontal level bases, soft natural daylight, consistent scale and lighting. Row 1 left: low rectangular thick sage-green fabric sofa cushion, subtly rounded corners, no sofa. Row 1 middle: low rectangular woven wicker storage basket, closed flat lid which a pet could stand on, no handles rising above lid. Row 1 right: small powder-blue wooden garden agility hurdle, one horizontal wooden top bar and two slim vertical legs, clear opening beneath, no rear perspective legs. Row 2 left: short empty terracotta plant pot with a thick horizontal rim and tapered body, no plant or dirt spilling. Row 2 middle: low horizontal chunky oak timber block with bark along bottom and a gently rounded top, like a small log to hop over, no branches. Row 2 right: single plum-colored yarn ball with detailed wool texture, no loose yarn strand. All six objects entirely contained in their cells, no overlap. Real photographic materials, crisp cutouts, grounded believable construction. No animals, people, shadows, floor, environment, text, labels, logos, glow, white backdrop or haze. GENUINE alpha-zero transparent background outside each object.",
+      "produced_by": "image_gen",
+      "width": 320,
+      "height": 171,
+      "aspect_ratio": "320:171",
+      "recommended_size": "320x171",
+      "ok": true
+    },
+    {
+      "path": "assets/log.webp",
+      "description": "Log; extracted and alpha-trimmed from the matching six-object obstacle atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: SIX isolated obstacle sprites for a realistic side-scrolling pet parkour game. Landscape canvas 1536x1024, exact 3 columns x 2 rows, equal cells, no drawn grid. One separate full object per cell with generous empty margins, TRUE straight-on SIDE ELEVATION as a small pet sees it, almost no top surface visible, horizontal level bases, soft natural daylight, consistent scale and lighting. Row 1 left: low rectangular thick sage-green fabric sofa cushion, subtly rounded corners, no sofa. Row 1 middle: low rectangular woven wicker storage basket, closed flat lid which a pet could stand on, no handles rising above lid. Row 1 right: small powder-blue wooden garden agility hurdle, one horizontal wooden top bar and two slim vertical legs, clear opening beneath, no rear perspective legs. Row 2 left: short empty terracotta plant pot with a thick horizontal rim and tapered body, no plant or dirt spilling. Row 2 middle: low horizontal chunky oak timber block with bark along bottom and a gently rounded top, like a small log to hop over, no branches. Row 2 right: single plum-colored yarn ball with detailed wool texture, no loose yarn strand. All six objects entirely contained in their cells, no overlap. Real photographic materials, crisp cutouts, grounded believable construction. No animals, people, shadows, floor, environment, text, labels, logos, glow, white backdrop or haze. GENUINE alpha-zero transparent background outside each object.",
+      "produced_by": "image_gen",
+      "width": 320,
+      "height": 134,
+      "aspect_ratio": "320:134",
+      "recommended_size": "320x134",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-run-atlas.webp",
+      "description": "Six matching side-profile photorealistic black and white tuxedo cat poses, alpha-bounded and normalized into the runtime atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: transparent six-frame side-view game animation sprite atlas. Subject: a beautiful realistic short-haired TUXEDO CAT, glossy black fur, crisp white chest bib, white paws, green eyes, long black tail, natural feline proportions. Exactly SIX isolated full-body poses in a strict 3-column x 2-row equal-cell grid on a landscape 1536x1024 canvas. All tuxedo poses face RIGHT, in true 90-degree SIDE PROFILE, never toward viewer. Same individual animal, same lighting, same body scale in every cell, identity preserved. Each full animal including ears and tail entirely inside its cell with generous 12% transparent margins. No overlap between cells. Row 1 cells and first cell of row 2: FOUR clearly different successive running/hopping gait poses, from stretched to gathered to opposite stretched to push-off. Second cell row 2: airborne jump forward with paws reaching. Final cell: descending landing pose, paws down. High quality photographic cutout, crisp natural fur, leg anatomy, visible near and far limbs, believable motion. Neutral soft studio lighting. No environment, no floor, no contact shadow, no text, no frame, no grid lines. Genuine transparent background.",
+      "produced_by": "image_gen",
+      "width": 768,
+      "height": 512,
+      "aspect_ratio": "768:512",
+      "recommended_size": "768x512",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-still.webp",
+      "description": "Still pose cropped from the matching generated pet animation atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: transparent six-frame side-view game animation sprite atlas. Subject: a beautiful realistic short-haired TUXEDO CAT, glossy black fur, crisp white chest bib, white paws, green eyes, long black tail, natural feline proportions. Exactly SIX isolated full-body poses in a strict 3-column x 2-row equal-cell grid on a landscape 1536x1024 canvas. All tuxedo poses face RIGHT, in true 90-degree SIDE PROFILE, never toward viewer. Same individual animal, same lighting, same body scale in every cell, identity preserved. Each full animal including ears and tail entirely inside its cell with generous 12% transparent margins. No overlap between cells. Row 1 cells and first cell of row 2: FOUR clearly different successive running/hopping gait poses, from stretched to gathered to opposite stretched to push-off. Second cell row 2: airborne jump forward with paws reaching. Final cell: descending landing pose, paws down. High quality photographic cutout, crisp natural fur, leg anatomy, visible near and far limbs, believable motion. Neutral soft studio lighting. No environment, no floor, no contact shadow, no text, no frame, no grid lines. Genuine transparent background.",
+      "produced_by": "image_gen",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256",
+      "recommended_size": "256x256",
+      "ok": true
+    },
+    {
+      "path": "assets/pickup.webp",
+      "description": "Photographic fish-shaped baked treat, provided from the original cat parkour",
+      "produced_prompt": "Use case: product-mockup.\nAsset type: photorealistic transparent collectible sprite for a realistic cat parkour game.\nOne tiny golden-brown baked cat biscuit shaped like a fish, head on the LEFT and tail on the RIGHT. Natural rounded contours, a small impressed eye and subtle baked grain. It must look like a real small pet treat photographed in soft daylight, not a drawing, not pixel art, not an icon, not a living fish. A simple clean fish silhouette readable at small mobile size, roughly twice as wide as tall. Front/side view with a little natural thickness, tasteful warm tan color, no exaggerated gloss or outline.\nEntire biscuit centered with generous padding. Genuine alpha-zero transparent background, no floor, no backdrop, no cast/contact shadow, no package, no text, no logos or watermark.",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 105,
+      "aspect_ratio": "256:105",
+      "recommended_size": "256x105",
+      "ok": true
+    },
+    {
+      "path": "assets/planter.webp",
+      "description": "Planter; extracted and alpha-trimmed from the matching six-object obstacle atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: SIX isolated obstacle sprites for a realistic side-scrolling pet parkour game. Landscape canvas 1536x1024, exact 3 columns x 2 rows, equal cells, no drawn grid. One separate full object per cell with generous empty margins, TRUE straight-on SIDE ELEVATION as a small pet sees it, almost no top surface visible, horizontal level bases, soft natural daylight, consistent scale and lighting. Row 1 left: low rectangular thick sage-green fabric sofa cushion, subtly rounded corners, no sofa. Row 1 middle: low rectangular woven wicker storage basket, closed flat lid which a pet could stand on, no handles rising above lid. Row 1 right: small powder-blue wooden garden agility hurdle, one horizontal wooden top bar and two slim vertical legs, clear opening beneath, no rear perspective legs. Row 2 left: short empty terracotta plant pot with a thick horizontal rim and tapered body, no plant or dirt spilling. Row 2 middle: low horizontal chunky oak timber block with bark along bottom and a gently rounded top, like a small log to hop over, no branches. Row 2 right: single plum-colored yarn ball with detailed wool texture, no loose yarn strand. All six objects entirely contained in their cells, no overlap. Real photographic materials, crisp cutouts, grounded believable construction. No animals, people, shadows, floor, environment, text, labels, logos, glow, white backdrop or haze. GENUINE alpha-zero transparent background outside each object.",
+      "produced_by": "image_gen",
+      "width": 287,
+      "height": 240,
+      "aspect_ratio": "287:240",
+      "recommended_size": "287x240",
+      "ok": true
+    },
+    {
+      "path": "assets/scene.webp",
+      "description": "Side-view tuxedo-cat environment with a clear running lane and matching scrolling edges",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: tileable wide BACKGROUND plate for a SIDE VIEW mobile pet runner. Photorealistic stylish sunlit apartment, warm pale sage plaster wall, clean oak skirting and honey oak floor. Simple framed minimalist botanical prints and soft window-light shadows only HIGH on the wall, lots of calm blank wall at pet height. Beautiful material texture, neutral warm daylight, editorial interior photograph, no furniture. Wide landscape 1536x1024 composition. STRICT flat straight-on side elevation: wall extends over top 76.4 percent of image, perfectly horizontal wall-floor seam at y=782 out of 1024, floor occupies bottom 23.6 percent. Camera low at a small pet's height, floor seen with very shallow perspective. All verticals straight, no tilted camera, no deep vanishing point. LEFT AND RIGHT EDGES MUST MATCH so panorama can loop seamlessly. Keep the entire lower half of the wall and all of the floor completely free of objects. Do not draw pets, people, furniture, chairs, tables, pots, crates, text, HUD, doors reaching the floor, obstacles, collectibles or logos. No baked-in objects that a player would expect to collide with. High visual quality, clear quiet midsection where a moving pet reads clearly.",
+      "produced_by": "image_gen",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024",
+      "recommended_size": "1536x1024",
+      "ok": true
+    },
+    {
+      "path": "assets/stool-oak.webp",
+      "description": "Oak step stool; existing photographic prop supplied with the original cat parkour baseline. Original creation prompt not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 195,
+      "aspect_ratio": "256:195",
+      "recommended_size": "256x195",
+      "ok": true
+    },
+    {
+      "path": "assets/yarn.webp",
+      "description": "Yarn; extracted and alpha-trimmed from the matching six-object obstacle atlas",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: SIX isolated obstacle sprites for a realistic side-scrolling pet parkour game. Landscape canvas 1536x1024, exact 3 columns x 2 rows, equal cells, no drawn grid. One separate full object per cell with generous empty margins, TRUE straight-on SIDE ELEVATION as a small pet sees it, almost no top surface visible, horizontal level bases, soft natural daylight, consistent scale and lighting. Row 1 left: low rectangular thick sage-green fabric sofa cushion, subtly rounded corners, no sofa. Row 1 middle: low rectangular woven wicker storage basket, closed flat lid which a pet could stand on, no handles rising above lid. Row 1 right: small powder-blue wooden garden agility hurdle, one horizontal wooden top bar and two slim vertical legs, clear opening beneath, no rear perspective legs. Row 2 left: short empty terracotta plant pot with a thick horizontal rim and tapered body, no plant or dirt spilling. Row 2 middle: low horizontal chunky oak timber block with bark along bottom and a gently rounded top, like a small log to hop over, no branches. Row 2 right: single plum-colored yarn ball with detailed wool texture, no loose yarn strand. All six objects entirely contained in their cells, no overlap. Real photographic materials, crisp cutouts, grounded believable construction. No animals, people, shadows, floor, environment, text, labels, logos, glow, white backdrop or haze. GENUINE alpha-zero transparent background outside each object.",
+      "produced_by": "image_gen",
+      "width": 244,
+      "height": 240,
+      "aspect_ratio": "244:240",
+      "recommended_size": "244x240",
+      "ok": true
+    }
+  ]
+}

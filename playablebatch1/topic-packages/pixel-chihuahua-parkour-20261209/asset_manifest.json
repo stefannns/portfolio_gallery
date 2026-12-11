@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "silkscreen",
+  "style_anchor": "tan Chihuahua in crisp 16-bit pixel art in a themed side-view parkour scene.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Silkscreen-Regular.ttf",
+      "description": "Silkscreen Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/pet-run-atlas.webp",
+      "description": "Six matching side-profile tan Chihuahua in crisp 16-bit pixel art poses, alpha-bounded and normalized into the runtime atlas",
+      "produced_prompt": "Use case: stylized-concept. Asset type: transparent sprite atlas for a mobile SIDE VIEW platform runner. Make a charming tiny tan Chihuahua in crisp authentic 16-bit pixel art, with large upright ears, cream belly, lively eyes and a red bandana. Exactly SIX isolated full-body sprites in a strict 3-column by 2-row grid, no grid lines. Every dog faces RIGHT in a pure side profile, same size and identity, horizontal running body, all body parts inside its own cell with 12% transparent margin. First 4 cells reading left-to-right: four distinct sequential running gait poses (extended legs, gathering legs, opposite extended, pushing off). Cell 5: airborne jump with forepaws reaching forward. Cell 6: descending landing pose with paws under body. Clean silhouette readable at 90px wide. No text, no floor, no shadows, no extra objects. Genuine transparent background. Landscape canvas approximately 1536x1024.",
+      "produced_by": "image_gen",
+      "width": 768,
+      "height": 512,
+      "aspect_ratio": "768:512",
+      "recommended_size": "768x512",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-still.webp",
+      "description": "Still pose cropped from the matching generated pet animation atlas",
+      "produced_prompt": "Use case: stylized-concept. Asset type: transparent sprite atlas for a mobile SIDE VIEW platform runner. Make a charming tiny tan Chihuahua in crisp authentic 16-bit pixel art, with large upright ears, cream belly, lively eyes and a red bandana. Exactly SIX isolated full-body sprites in a strict 3-column by 2-row grid, no grid lines. Every dog faces RIGHT in a pure side profile, same size and identity, horizontal running body, all body parts inside its own cell with 12% transparent margin. First 4 cells reading left-to-right: four distinct sequential running gait poses (extended legs, gathering legs, opposite extended, pushing off). Cell 5: airborne jump with forepaws reaching forward. Cell 6: descending landing pose with paws under body. Clean silhouette readable at 90px wide. No text, no floor, no shadows, no extra objects. Genuine transparent background. Landscape canvas approximately 1536x1024.",
+      "produced_by": "image_gen",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256",
+      "recommended_size": "256x256",
+      "ok": true
+    },
+    {
+      "path": "assets/pickup.webp",
+      "description": "Photographic bone-shaped biscuit, provided from the dog-park asset set",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: mobile overhead dog-park game food sprite. Create ONE small bone-shaped baked dog biscuit. A clearly defined dog-bone silhouette with two rounded lobes on each end and a gently narrow middle, golden oatmeal tan, matte baked surface, fine porous crumb texture, a few darker toasted flecks, a softly raised edge and simple shallow stamped dots. True birds-eye / orthographic top-down product photograph, slight natural thickness, soft sunlight from upper left matching a real sunlit grass park. Long bone oriented horizontally. It must remain instantly legible when reduced to about 14px wide. Single biscuit only, centered, occupies about 72% width of a square image, completely transparent padding on all sides. Actual transparent background. No grass, bowl, packaging, hands, dog, plate, text, branding, watermark or props. No cartoon outline, no illustration, no plastic gloss. Almost no cast shadow; a subtle close contact shadow only.",
+      "produced_by": "provided_asset",
+      "width": 320,
+      "height": 213,
+      "aspect_ratio": "320:213",
+      "recommended_size": "320x213",
+      "ok": true
+    },
+    {
+      "path": "assets/scene.webp",
+      "description": "Side-view pixel-chihuahua environment with a clear running lane and matching scrolling edges",
+      "produced_prompt": "Use case: stylized-concept. Asset type: tileable wide BACKGROUND plate for a SIDE VIEW mobile pet runner. Crisp 16-bit pixel-art sunlit Mexican courtyard: pale peach plaster wall, simple faded turquoise doors high on the wall, tasteful colorful bunting across the upper wall, low patterned tile dado, warm terracotta floor. Sparse charming tile detail. All forms aligned to a clean pixel grid, no smooth gradients, no realistic photography. No cacti in background because cacti are gameplay obstacles. Wide landscape 1536x1024 composition. STRICT flat straight-on side elevation: wall extends over top 76.4 percent of image, perfectly horizontal wall-floor seam at y=782 out of 1024, floor occupies bottom 23.6 percent. Camera low at a small pet's height, floor seen with very shallow perspective. All verticals straight, no tilted camera, no deep vanishing point. LEFT AND RIGHT EDGES MUST MATCH so panorama can loop seamlessly. Keep the entire lower half of the wall and all of the floor completely free of objects. Do not draw pets, people, furniture, chairs, tables, pots, crates, text, HUD, doors reaching the floor, obstacles, collectibles or logos. No baked-in objects that a player would expect to collide with. High visual quality, clear quiet midsection where a moving pet reads clearly.",
+      "produced_by": "image_gen",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024",
+      "recommended_size": "1536x1024",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "An asymmetrical molten stone releases the original expanding ring of orange-gold flames, hot fragments and rising embers on near-black.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    }
+  ]
+}

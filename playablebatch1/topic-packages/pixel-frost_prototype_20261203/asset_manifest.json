@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "A single faceted pixel ice crystal follows the gesture and bursts into shards on release. PixelFX reference, blue and pale mint.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Bundled font",
+      "produced_by": "existing_font",
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Bundled font",
+      "produced_by": "existing_font",
+      "ok": true
+    }
+  ]
+}

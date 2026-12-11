@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "An obsidian-violet crystal opens into a short-lived black hole: a bright tilted accretion disk, a dark center, inward-spiraling debris and a final photon-ring collapse on black.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Bundled Poppins font",
+      "produced_by": "existing_font",
+      "ok": true
+    }
+  ]
+}

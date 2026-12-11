@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "Photographic fluffy ragdoll cat in a sunlit cottage room. Real plaster, linen, ceramic and oak textures; natural fish-shaped treats; smooth Poppins typography and soft light UI.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/bowl-ceramic.webp",
+      "description": "Blue ceramic water bowl; existing photographic prop supplied with the original cat parkour baseline. Original creation prompt not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 116,
+      "aspect_ratio": "256:116",
+      "recommended_size": "256x116",
+      "ok": true
+    },
+    {
+      "path": "assets/box-kraft.webp",
+      "description": "Kraft cardboard box; existing photographic prop supplied with the original cat parkour baseline. Original creation prompt not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 177,
+      "aspect_ratio": "256:177",
+      "recommended_size": "256x177",
+      "ok": true
+    },
+    {
+      "path": "assets/cactus-pot.webp",
+      "description": "Photographic prickly cactus in a terracotta pot",
+      "produced_prompt": "Use case: product-mockup.\nAsset type: realistic transparent obstacle sprite for a side-scrolling photographic cat parkour game.\nPrimary request: one compact prickly green cactus with a short thick central stem and two small upward-curving arms, planted in a small warm terracotta flowerpot. Clearly visible pale spines make this an obstacle the cat should jump over rather than stand on. Real plant and real matte clay photographed in soft natural daylight from the upper left, matching a cream cottage interior with a wooden floor. Rounded natural silhouette, believable fine detail readable at small mobile size. No illustration, pixel art, cartoon outline or plastic 3D look.\nComposition: front/side elevation with only a slight view into the pot rim, not top-down. Whole object centered, about 0.7 times as wide as tall. Flat pot base for ground contact; no saucer, extra plants or props. Generous transparent padding around the complete silhouette. No floor plane, backdrop, cast shadow, glow, text, logo or watermark. Genuine alpha-zero transparent background.",
+      "produced_by": "provided_asset",
+      "width": 170,
+      "height": 320,
+      "aspect_ratio": "170:320",
+      "recommended_size": "170x320",
+      "ok": true
+    },
+    {
+      "path": "assets/cat-run-atlas.webp",
+      "description": "Photorealistic ragdoll run and jump atlas; transparent background preserved in a follow-up extraction",
+      "produced_prompt": "Use case: identity-preserve.\nAsset type: photorealistic transparent cat animation sprite atlas for a side-scrolling parkour game.\nReference image: exact ragdoll identity, fur pattern and photographic appearance. The finished cat must be REALISTIC like a high-quality animal photograph, with soft detailed natural fur and believable feline anatomy. No pixel art, no outlines, no illustration, no cartoon, no 3D toy rendering.\nCreate one precise 3-column by 2-row grid containing six equally sized square animation cells, 1536×1024 overall (512×512 per cell). Every cell has the same entire fluffy cream-and-white ragdoll cat, strict SIDE PROFILE facing RIGHT, blue visible eye, brown ears and face mask, white face blaze and white chest ruff, cream/brown saddle fur, long fluffy tail sweeping up and back to the left. A lively but anatomically natural cat running on all four legs. No clothes, props or accessories.\nUse identical scale, side camera, diffuse photographic light and body registration across all six cells. Full nose-to-tail outline inside each cell with generous transparent padding. Cat spans roughly 82% of each cell width. Run-frame paws stand on the same exact baseline at 82% cell height; back, head and tail root stay in approximately the same position so frame switches do not jump. Four distinct clearly different natural running leg poses.\nFrames in reading order:\n1 top left: running contact, near front paw reaching forward, far hind paw extended backward.\n2 top middle: running compression, feet gathering under the body with bent elbows and knees.\n3 top right: running extension, opposite front/hind paws reaching forward and backward.\n4 bottom left: running passing/up phase, legs crossing under the belly and small natural shoulder rise.\n5 bottom middle: airborne jump, body horizontal, all four paws neatly tucked underneath, tail lifted for balance.\n6 bottom right: landing crouch with softly bent legs, paws on the same 82% baseline, slight body compression.\nGenuine transparent background, no gray or colored backdrop, no ground plane, no cast shadow, no frame borders, no labels, no numbers, no text, no motion blur or trails. Preserve fine semi-transparent photographic fur edges. No extra legs.\n\nBackground extraction prompt:\nUse case: background-extraction.\nEdit target: the attached EXISTING six-frame photographic ragdoll cat sprite atlas.\nRemove the white background and all white empty space between the six cats completely. Output an actual RGBA image with ALPHA ZERO for every background/empty pixel. The outer border and the padding between all cells must be fully transparent, not translucent white. Keep the cats opaque, detailed and photographic, including their white fur, whiskers and fine fur alpha edges.\nDo NOT regenerate or restyle any cat. Preserve all six cat poses, original framing, scale, registration, colors, side profiles and exact 3-column by 2-row cell arrangement. No shadow, no background color, no gray or checkerboard pattern, no text. This will be drawn over a dark and cream game environment, so no white rectangular halos may remain. Only remove the background.",
+      "produced_by": "image_gen",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024",
+      "recommended_size": "1536x1024",
+      "ok": true
+    },
+    {
+      "path": "assets/cat-still.webp",
+      "description": "Existing photographic ragdoll fallback pose supplied with the parkour baseline; original generation record not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 814,
+      "height": 1000,
+      "aspect_ratio": "814:1000",
+      "recommended_size": "814x1000",
+      "ok": true
+    },
+    {
+      "path": "assets/cat-tree-two-tier.webp",
+      "description": "Two-tier photographic oak and sisal climbing tree, inherited from the original cat parkour baseline",
+      "produced_prompt": "Use case: precise-object-edit.\nEdit target: the attached photographic two-tier cat tree. Keep its real oak, beige felt, sisal rope, daylight and photographic style. Correct the layout for a side-scrolling platform game: make the base wider, with overall object width about 1.6 times its total height. The lower LEFT shelf should be only 45 percent of the full height above the floor, and span x=0 to 48 percent of the total width. The upper RIGHT shelf should remain at the full height, and span x=60 to 100 percent of the width. Leave a clear horizontal gap between the shelf ends; do not overlap them horizontally. Each shelf has its own slim vertical sisal post centered under it, extending to the shared thin base plate. This leaves headroom above the lower shelf so a cat can stand there before jumping up. Keep shelf edges straight and horizontal. Use a straight-on orthographic front elevation, with almost no visible top surfaces, not a tilted perspective.\nClean the cutout: remove all stray floating white flecks above and around the tree. Only the two shelves, their posts and one thin wooden base should remain, fully visible and centered with padding. Preserve real textures, no drawing/pixel/cartoon style, no cat, plants, toys, background, floor, shadows, text or logos. Genuine alpha-zero transparent background.",
+      "produced_by": "provided_asset",
+      "width": 512,
+      "height": 286,
+      "aspect_ratio": "512:286",
+      "recommended_size": "512x286",
+      "ok": true
+    },
+    {
+      "path": "assets/fish-treat.webp",
+      "description": "Photographic fish-shaped baked cat treat",
+      "produced_prompt": "Use case: product-mockup.\nAsset type: photorealistic transparent collectible sprite for a realistic cat parkour game.\nOne tiny golden-brown baked cat biscuit shaped like a fish, head on the LEFT and tail on the RIGHT. Natural rounded contours, a small impressed eye and subtle baked grain. It must look like a real small pet treat photographed in soft daylight, not a drawing, not pixel art, not an icon, not a living fish. A simple clean fish silhouette readable at small mobile size, roughly twice as wide as tall. Front/side view with a little natural thickness, tasteful warm tan color, no exaggerated gloss or outline.\nEntire biscuit centered with generous padding. Genuine alpha-zero transparent background, no floor, no backdrop, no cast/contact shadow, no package, no text, no logos or watermark.",
+      "produced_by": "image_gen",
+      "width": 256,
+      "height": 105,
+      "aspect_ratio": "256:105",
+      "recommended_size": "256x105",
+      "ok": true
+    },
+    {
+      "path": "assets/room-photographic.webp",
+      "description": "Photographic sunlit cottage panorama",
+      "produced_prompt": "Use case: style-transfer.\nEdit target: the attached cozy room panorama.\nMake the room look like an actual high-quality interior photograph: real matte painted plaster and wood paneling, natural woven blue linen curtains, true oak grain, believable glass reflections and outdoor garden bokeh. Remove the painted/paper illustration feeling. Photographic realism, natural daylight and balanced exposure, no orange/yellow color cast, no HDR or plastic 3D rendering.\nPreserve the EXACT composition and geometry: same window, curtains, botanical frame, quiet cream wall, ivory wainscoting, horizontal trim, open wooden floor. Keep the wall/floor contact line at precisely the same pixel height (782/1024 of the image height). Keep the middle band calm and empty. Keep the same wide 1536×1024 framing, straight-on camera with flattened perspective, and horizontally matching left/right edges for side scrolling.\nNo people, cats, extra furniture, new objects, text, logos, UI or watermark. Full opaque image. Change photographic material realism and lighting only, not layout.",
+      "produced_by": "image_gen",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024",
+      "recommended_size": "1536x1024",
+      "ok": true
+    },
+    {
+      "path": "assets/stool-oak.webp",
+      "description": "Oak step stool; existing photographic prop supplied with the original cat parkour baseline. Original creation prompt not retained.",
+      "produced_prompt": "",
+      "produced_by": "provided_asset",
+      "width": 256,
+      "height": 195,
+      "aspect_ratio": "256:195",
+      "recommended_size": "256x195",
+      "ok": true
+    }
+  ]
+}
