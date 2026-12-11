@@ -114,8 +114,8 @@
     },
     {
       "id": "FISH_TREAT",
-      "label": "Collectible",
-      "path": "./assets/pickup.webp",
+      "label": "Realistic carrot collectible",
+      "path": "./assets/carrot-real-v1.webp",
       "replaceable": true
     },
     {

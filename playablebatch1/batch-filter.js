@@ -120,6 +120,7 @@
   const topicSectionOrder = new Map(topicSections.map((section, index) => [section.id, index]));
   const outsideSectionOrder = new Map(outsideSections.map((section, index) => [section.id, index]));
   const topicSectionByTask = new Map(topicBatch.games.map(game => [game.taskId, game.topicSection]));
+  const topicItemOrder = new Map(topicBatch.games.filter(game => Number.isFinite(game.topicOrder)).map(game => [game.taskId, game.topicOrder]));
   const normalizeSection = value => {
     const section = topicBatch.sectionAliases?.[value] || value;
     return topicSections.some(item => item.id === section) ? section : 'all';
@@ -147,7 +148,9 @@
     // Keep both category sidebars and FYP pools grouped without renumbering games.
     return filtered.sort((a, b) =>
       (order.get(sectionOf(a)) ?? sectionCount) -
-      (order.get(sectionOf(b)) ?? sectionCount));
+      (order.get(sectionOf(b)) ?? sectionCount) ||
+      (topicItemOrder.get(a.taskId) ?? Number.MAX_SAFE_INTEGER) -
+      (topicItemOrder.get(b.taskId) ?? Number.MAX_SAFE_INTEGER));
   };
   // Only an explicit deep link may widen a saved category. Search is list-only.
   const reveal = (game, state = {}) => ({

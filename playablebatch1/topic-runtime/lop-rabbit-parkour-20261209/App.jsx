@@ -170,7 +170,7 @@ const DEFAULTS = {
   GUIDE:'Tap to jump · Hold for height', REPLAY:'Run again',
   CAT_RUN:'./assets/pet-run-atlas.webp', CAT_STILL:'./assets/pet-still.webp',
   CUSHION:'./assets/cushion.webp', BASKET:'./assets/basket.webp', HURDLE:'./assets/hurdle.webp', PLANTER:'./assets/planter.webp', LOG:'./assets/log.webp', YARN:'./assets/yarn.webp',
-  ROOM:'./assets/scene.webp', BOWL:'./assets/bowl-ceramic.webp', BOX:'./assets/box-kraft.webp', STOOL:'./assets/stool-oak.webp', CACTUS:'./assets/cactus-pot.webp', TREE:'./assets/cat-tree-two-tier.webp', FISH_TREAT:'./assets/pickup.webp',
+  ROOM:'./assets/scene.webp', BOWL:'./assets/bowl-ceramic.webp', BOX:'./assets/box-kraft.webp', STOOL:'./assets/stool-oak.webp', CACTUS:'./assets/cactus-pot.webp', TREE:'./assets/cat-tree-two-tier.webp', FISH_TREAT:'./assets/carrot-real-v1.webp',
 };
 async function readConfig() {
   let timer;
@@ -353,7 +353,8 @@ function createParkour(canvas,cfg,active,onUi) {
   function pickup(x,y,scale=1){
     if(COLLECTIBLE==='fish'){fish(x,y,scale);return;}
     ctx.save();ctx.translate(PIXEL?Math.round(x/2)*2:x,PIXEL?Math.round(y/2)*2:y);ctx.scale(scale,scale);
-    if(COLLECTIBLE==='biscuit'&&treatArt&&!PIXEL){ctx.drawImage(treatArt,-14,-9,28,18);}
+    if(COLLECTIBLE==='carrot'&&treatArt){ctx.drawImage(treatArt,-16,-16,32,32);}
+    else if(COLLECTIBLE==='biscuit'&&treatArt&&!PIXEL){ctx.drawImage(treatArt,-14,-9,28,18);}
     else if(COLLECTIBLE==='biscuit'){
       const block=(a,b,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(a,b,w,h);};
       block(-10,-5,20,10,'#75472c');block(-12,-7,6,14,'#75472c');block(6,-7,6,14,'#75472c');block(-10,-5,4,10,'#efd09b');block(-6,-3,12,6,'#d9a96d');block(6,-5,4,10,'#efd09b');
@@ -518,7 +519,7 @@ function createParkour(canvas,cfg,active,onUi) {
 
 
 function PickupIcon({src}){
- if(COLLECTIBLE==='carrot')return <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 11Q4 15 10 29Q26 20 22 13Z" fill="#df873e"/><path d="m17 13-3-9m3 9 6-10m-6 10 11-4" fill="none" stroke="#5d8549" strokeWidth="3" strokeLinecap="round"/></svg>;
+ if(COLLECTIBLE==='carrot')return <img src={src} className="carrot-icon" alt="" aria-hidden="true"/>;
  return <img src={src} alt="" aria-hidden="true"/>;
 }
 
@@ -564,6 +565,7 @@ html,body,#root{margin:0;width:100%;height:100%;overflow:hidden;background:#f8f5
 .result button{font:inherit;font-weight:700;font-size:18px;line-height:1.4;cursor:pointer;background:#738a53;color:#fff;border:0;border-radius:24px;padding:13px 24px;box-shadow:0 5px 15px #526c7526;touch-action:manipulation}
 .result button:active{transform:translateY(1px);box-shadow:0 2px 8px #526c7526}
 .result button:focus-visible{outline:3px solid #b5c8cc;outline-offset:4px}
+.fish-count img.carrot-icon{width:28px;height:28px}.result-score img.carrot-icon{width:48px;height:48px}
 @keyframes breathe{50%{opacity:.7}}
 @media(prefers-reduced-motion:reduce){.guide{animation:none}}
 @media(max-width:350px){.guide{font-size:16px}.hud{font-size:25px}}
