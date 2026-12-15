@@ -1,0 +1,30 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "camera_doodle_booth",
+    "title": "らくがきフォト",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "遊び方",
+      "value": "ポーズを決めて3枚撮ろう",
+      "default": "ポーズを決めて3枚撮ろう",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "PAPER_BACKDROP",
+      "label": "紙のテクスチャ背景",
+      "path": "./assets/paper-print-v1.svg",
+      "replaceable": true
+    }
+  ]
+}

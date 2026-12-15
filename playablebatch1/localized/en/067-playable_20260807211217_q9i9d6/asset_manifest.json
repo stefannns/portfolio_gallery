@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "bangers",
+  "style_anchor": "A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text.",
+  "assets": [
+    {
+      "path": "assets/bg_main.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text. Asset requirement: Existing bg main artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing bg main artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "29:36",
+      "size_tier": "full",
+      "recommended_size": "928x1152",
+      "width": 928,
+      "height": 1152,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/bangers/Bangers-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Bangers Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/ui/Rubik-Bold.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Rubik Bold font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/ui/Rubik-Regular.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Rubik Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/item_coconut.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text. Asset requirement: Existing item coconut artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item coconut artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/item_fish.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text. Asset requirement: Existing item fish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item fish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/item_leaf.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text. Asset requirement: Existing item leaf artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item leaf artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/item_shell.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text. Asset requirement: Existing item shell artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item shell artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/item_starfish.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A hidden-object scene with illustrated objects blended into similar surrounding colors. Preserve the current scene artwork, object scale, thick guide capsule and unobtrusive completion text. Asset requirement: Existing item starfish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item starfish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

@@ -1,0 +1,84 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "fallSpeed",
+      "kind": "number",
+      "label": "fallSpeed",
+      "value": 900,
+      "default": 900,
+      "min": 200,
+      "max": 900,
+      "step": 10
+    },
+    {
+      "id": "wigFitFactor",
+      "kind": "number",
+      "label": "wigFitFactor",
+      "value": 2.05,
+      "default": 2.05,
+      "min": 1.2,
+      "max": 3.2,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "開始時の案内",
+      "value": "タップでかつらを止めよう",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "PERSON",
+      "label": "坊主頭の人物",
+      "path": "./assets/person.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BACKGROUND",
+      "label": "黄色の背景",
+      "path": "./assets/background.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HAIR_0",
+      "label": "ヘアスタイル1",
+      "path": "./assets/hair_0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HAIR_1",
+      "label": "ヘアスタイル2",
+      "path": "./assets/hair_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HAIR_2",
+      "label": "ヘアスタイル3",
+      "path": "./assets/hair_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HAIR_3",
+      "label": "ヘアスタイル4",
+      "path": "./assets/hair_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HAIR_4",
+      "label": "ヘアスタイル5",
+      "path": "./assets/hair_4.webp",
+      "replaceable": true
+    }
+  ]
+}

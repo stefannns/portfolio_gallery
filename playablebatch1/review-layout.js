@@ -28,6 +28,7 @@
     if (game) api.select(game, {reveal: true});
   });
   window.addEventListener('playable-review-filter-change', () => { refreshPicker(); reflect(api.getCurrent()); });
+  window.addEventListener('playable-review-language-change', () => { refreshPicker(); reflect(api.getCurrent()); });
   trigger.addEventListener('click', () => {
     dialog.querySelector('.review-drawer-body').append(content);
     dialog.showModal();

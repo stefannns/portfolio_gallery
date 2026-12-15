@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "system_safe",
+  "style_anchor": "A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face.",
+  "assets": [
+    {
+      "path": "assets/bg_a.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with clothing item A worn; match the person, framing and lighting of the other outfit states.",
+      "description": "The approved outdoor selfie with clothing item A worn; match the person, framing and lighting of the other outfit states.",
+      "aspect_ratio": "3:4",
+      "size_tier": "full",
+      "recommended_size": "1086x1448",
+      "width": 1086,
+      "height": 1448,
+      "ok": true
+    },
+    {
+      "path": "assets/bg_ab.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with both clothing items worn; match the base photo framing and person.",
+      "description": "The approved outdoor selfie with both clothing items worn; match the base photo framing and person.",
+      "aspect_ratio": "3:4",
+      "size_tier": "full",
+      "recommended_size": "1086x1448",
+      "width": 1086,
+      "height": 1448,
+      "ok": true
+    },
+    {
+      "path": "assets/bg_b.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with clothing item B worn; match the person, framing and lighting of the other outfit states.",
+      "description": "The approved outdoor selfie with clothing item B worn; match the person, framing and lighting of the other outfit states.",
+      "aspect_ratio": "3:4",
+      "size_tier": "full",
+      "recommended_size": "1086x1448",
+      "width": 1086,
+      "height": 1448,
+      "ok": true
+    },
+    {
+      "path": "assets/bg_base.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved base outdoor selfie without either selectable clothing item; retain the current person and background framing.",
+      "description": "The approved base outdoor selfie without either selectable clothing item; retain the current person and background framing.",
+      "aspect_ratio": "3:4",
+      "size_tier": "full",
+      "recommended_size": "1086x1448",
+      "width": 1086,
+      "height": 1448,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/ui/DMSans.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled DMSans font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/item_a.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: Existing item a artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item a artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/item_b.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: Existing item b artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing item b artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/japanese-ui.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Noto Sans JP, per-game Japanese glyph subset; SIL Open Font License 1.1 notice in App.jsx and font metadata.",
+      "aspect_ratio": "n/a",
+      "size_tier": "font",
+      "recommended_size": "original",
+      "width": 0,
+      "height": 0,
+      "ok": true,
+      "license": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+    }
+  ],
+  "content_locale": "ja"
+}

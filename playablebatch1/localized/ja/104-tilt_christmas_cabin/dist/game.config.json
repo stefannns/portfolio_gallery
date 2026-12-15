@@ -1,0 +1,30 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "tilt_christmas_cabin",
+    "title": "クリスマスの部屋",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "遊び方",
+      "value": "スマホを動かして見回そう",
+      "default": "スマホを動かして見回そう",
+      "max_length": 60
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "PANORAMA",
+      "label": "クリスマスの部屋のパノラマ",
+      "path": "./assets/christmas-panorama.webp",
+      "replaceable": true
+    }
+  ]
+}

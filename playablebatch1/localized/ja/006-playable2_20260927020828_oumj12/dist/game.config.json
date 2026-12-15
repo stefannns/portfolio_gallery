@@ -1,0 +1,80 @@
+{
+  "tweaks": [
+    {
+      "id": "DRAW_SPEED",
+      "kind": "number",
+      "label": "描画速度",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MIN_RADIUS",
+      "kind": "number",
+      "label": "最小半径",
+      "value": 50,
+      "default": 50,
+      "min": 30,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "id": "MAX_RADIUS",
+      "kind": "number",
+      "label": "最大半径",
+      "value": 140,
+      "default": 140,
+      "min": 100,
+      "max": 180,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TXT_PROMPT",
+      "label": "案内文",
+      "value": "長押しで糸を描こう",
+      "default": "長押しで糸を描こう",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_PERFECT",
+      "label": "パーフェクト時の文言",
+      "value": "パーフェクト！🎯",
+      "default": "パーフェクト！🎯",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_GOOD",
+      "label": "成功時の文言",
+      "value": "いいね！👍",
+      "default": "いいね！👍",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_OK",
+      "label": "通常時の文言",
+      "value": "なかなか！🤔",
+      "default": "なかなか！🤔",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_MISS",
+      "label": "失敗時の文言",
+      "value": "おしい！",
+      "default": "おしい！",
+      "max_length": 15
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

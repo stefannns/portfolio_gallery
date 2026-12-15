@@ -1,0 +1,169 @@
+{
+  "tweaks": [
+    {
+      "id": "PARTICLE_DENSITY",
+      "kind": "number",
+      "label": "サンプル間隔（小さいほど多い）",
+      "value": 4,
+      "default": 4,
+      "min": 2,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "SPRING_FORCE",
+      "kind": "number",
+      "label": "ばねの力",
+      "value": 0.05,
+      "default": 0.05,
+      "min": 0.01,
+      "max": 0.2,
+      "step": 0.01
+    },
+    {
+      "id": "FRICTION",
+      "kind": "number",
+      "label": "摩擦",
+      "value": 0.85,
+      "default": 0.85,
+      "min": 0.7,
+      "max": 0.98,
+      "step": 0.01
+    },
+    {
+      "id": "POINTER_RADIUS",
+      "kind": "number",
+      "label": "操作の影響範囲",
+      "value": 150,
+      "default": 150,
+      "min": 50,
+      "max": 300,
+      "step": 10
+    },
+    {
+      "id": "REPULSE_STRENGTH",
+      "kind": "number",
+      "label": "はじく力",
+      "value": 5,
+      "default": 5,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "SPIRAL_STRENGTH",
+      "kind": "number",
+      "label": "渦の強さ",
+      "value": 8,
+      "default": 8,
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "MAX_PARTICLES",
+      "kind": "number",
+      "label": "粒の最大数",
+      "value": 6000,
+      "default": 6000,
+      "min": 1000,
+      "max": 10000,
+      "step": 500
+    }
+  ],
+  "texts": [
+    {
+      "id": "TXT_TITLE",
+      "label": "タイトル",
+      "value": "パーティクルスタジオ",
+      "default": "パーティクルスタジオ",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_SHOW_CTRL",
+      "label": "設定を開くボタン",
+      "value": "設定",
+      "default": "設定",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_HIDE_CTRL",
+      "label": "設定を閉じるボタン",
+      "value": "隠す",
+      "default": "隠す",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_TAB_TEXT",
+      "label": "テキストタブ",
+      "value": "テキスト",
+      "default": "テキスト",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_TAB_MEDIA",
+      "label": "画像タブ",
+      "value": "画像",
+      "default": "画像",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_INPUT_PLACEHOLDER",
+      "label": "入力欄の案内",
+      "value": "文字を入力…",
+      "default": "文字を入力…",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_UPLOAD_BTN",
+      "label": "アップロードボタンの文言",
+      "value": "写真・動画を選ぶ",
+      "default": "写真・動画を選ぶ",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_DEFAULT_INPUT",
+      "label": "初期テキスト",
+      "value": "ハロー",
+      "default": "ハロー",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_LBL_COLOR",
+      "label": "カラーテーマのラベル",
+      "value": "カラーテーマ",
+      "default": "カラーテーマ",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_LBL_SHAPE",
+      "label": "形のラベル",
+      "value": "形",
+      "default": "形",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_LBL_FONT",
+      "label": "フォントのラベル",
+      "value": "フォント",
+      "default": "フォント",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_LBL_FILTER",
+      "label": "フィルターのラベル",
+      "value": "フィルター",
+      "default": "フィルター",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

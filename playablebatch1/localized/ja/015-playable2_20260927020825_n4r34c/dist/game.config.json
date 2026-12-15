@@ -1,0 +1,63 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "ゲームタイトル",
+      "value": "まんまるチャレンジ",
+      "default": "まんまるチャレンジ",
+      "max_length": 25
+    },
+    {
+      "id": "GUIDE_TEXT",
+      "label": "操作案内",
+      "value": "きれいな円を描こう",
+      "default": "きれいな円を描こう",
+      "max_length": 60
+    },
+    {
+      "id": "BTN_RETRY",
+      "label": "再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "SCORE_PERFECT",
+      "label": "パーフェクト時のコメント",
+      "value": "パーフェクト",
+      "default": "パーフェクト",
+      "max_length": 20
+    },
+    {
+      "id": "SCORE_GOOD",
+      "label": "成功時のコメント",
+      "value": "いいね",
+      "default": "いいね",
+      "max_length": 20
+    },
+    {
+      "id": "SCORE_AGAIN",
+      "label": "再挑戦のコメント",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "SCORE_SHORT",
+      "label": "短すぎる時のコメント",
+      "value": "短すぎます",
+      "default": "短すぎます",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

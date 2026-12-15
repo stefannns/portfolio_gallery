@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "bangers",
+  "style_anchor": "A fuse bead toy that reveals the same duck design after ironing. Preserve the current bead grid, fused pixel image, enlarged top-down iron and soft realistic steam.",
+  "assets": [
+    {
+      "path": "assets/bg_bead.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A fuse bead toy that reveals the same duck design after ironing. Preserve the current bead grid, fused pixel image, enlarged top-down iron and soft realistic steam. Asset requirement: Unfused bead rendering of the duck design. Keep the grid aligned with the fused result image.",
+      "description": "Unfused bead rendering of the duck design. Keep the grid aligned with the fused result image.",
+      "aspect_ratio": "1:1",
+      "size_tier": "full",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/bg_pixel.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A fuse bead toy that reveals the same duck design after ironing. Preserve the current bead grid, fused pixel image, enlarged top-down iron and soft realistic steam. Asset requirement: Fused duck result matching the unfused bead grid. Preserve the design and registration during ironing.",
+      "description": "Fused duck result matching the unfused bead grid. Preserve the design and registration during ironing.",
+      "aspect_ratio": "1:1",
+      "size_tier": "full",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/cursor_iron.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A fuse bead toy that reveals the same duck design after ironing. Preserve the current bead grid, fused pixel image, enlarged top-down iron and soft realistic steam. Asset requirement: Existing Iron Cursor artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing Iron Cursor artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "small",
+      "recommended_size": "1254x1254",
+      "width": 1254,
+      "height": 1254,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/bangers/Bangers-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Bangers Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/ui/NunitoSans.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled NunitoSans font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

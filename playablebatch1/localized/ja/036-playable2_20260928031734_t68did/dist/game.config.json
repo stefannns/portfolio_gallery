@@ -1,0 +1,74 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_OXYGEN",
+      "kind": "number",
+      "label": "酸素の上限（ミリ秒）",
+      "value": 45000,
+      "default": 45000,
+      "min": 10000,
+      "max": 120000,
+      "step": 1000
+    }
+  ],
+  "texts": [
+    {
+      "id": "INSTRUCTION_MAIN",
+      "label": "案内の見出し",
+      "value": "長押しで潜ろう",
+      "default": "長押しで潜ろう",
+      "max_length": 30
+    },
+    {
+      "id": "INSTRUCTION_SUB",
+      "label": "案内の補足",
+      "value": "大きく息を吸って",
+      "default": "大きく息を吸って",
+      "max_length": 50
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "結果の見出し",
+      "value": "潜った時間",
+      "default": "潜った時間",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_DESC_NORMAL",
+      "label": "結果の説明",
+      "value": "水面に戻った！",
+      "default": "水面に戻った！",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT_DESC_O2",
+      "label": "酸素切れの説明",
+      "value": "酸素がなくなった！",
+      "default": "酸素がなくなった！",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_REPLAY",
+      "label": "再プレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "ICON_MASK",
+      "label": "シュノーケルのアイコン",
+      "path": "./assets/icon_mask.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

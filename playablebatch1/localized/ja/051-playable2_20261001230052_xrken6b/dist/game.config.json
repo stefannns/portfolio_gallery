@@ -1,0 +1,90 @@
+{
+  "tweaks": [
+    {
+      "id": "GRAVITY",
+      "kind": "number",
+      "label": "成長速度",
+      "value": 1.2,
+      "default": 1.2,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.1
+    },
+    {
+      "id": "CREATURE_FORCE",
+      "kind": "number",
+      "label": "虫の移動速度",
+      "value": 0.05,
+      "default": 0.05,
+      "min": 0.01,
+      "max": 0.2,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "いきものガーデン",
+      "default": "いきものガーデン",
+      "max_length": 25
+    },
+    {
+      "id": "BTN_ADD_CREATURE",
+      "label": "虫を呼ぶボタン",
+      "value": "虫を呼ぶ",
+      "default": "虫を呼ぶ",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_ADD_BLOCK",
+      "label": "草を植えるボタン",
+      "value": "草を植える",
+      "default": "草を植える",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_CLEAR",
+      "label": "消去ボタン",
+      "value": "リセット",
+      "default": "リセット",
+      "max_length": 15
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_MAIN",
+      "label": "背景",
+      "path": "./assets/meadow_topdown.svg",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_CREATURE",
+      "label": "てんとう虫の画像",
+      "path": "./assets/ladybug.svg",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_FOOD",
+      "label": "ハチの画像",
+      "path": "./assets/bee_topdown.svg",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BLOCK",
+      "label": "花の画像",
+      "path": "./assets/flower_topdown.svg",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "99279393805132897",
+    "version_id": "99279393805126700",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

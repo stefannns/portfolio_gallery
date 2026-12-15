@@ -1,0 +1,96 @@
+{
+  "tweaks": [
+    {
+      "id": "SPEED_INIT",
+      "kind": "number",
+      "label": "初期速度",
+      "value": 0.5,
+      "default": 0.5,
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.05
+    },
+    {
+      "id": "SPEED_INC",
+      "kind": "number",
+      "label": "速度の増分",
+      "value": 0.015,
+      "default": 0.015,
+      "min": 0.005,
+      "max": 0.05,
+      "step": 0.005
+    },
+    {
+      "id": "PERFECT_TOL",
+      "kind": "number",
+      "label": "パーフェクトの判定幅",
+      "value": 5,
+      "default": 5,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "ゲームタイトル",
+      "value": "タワー",
+      "default": "タワー",
+      "max_length": 20
+    },
+    {
+      "id": "SCORE_TXT",
+      "label": "スコアのラベル",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 15
+    },
+    {
+      "id": "PERFECT_TXT",
+      "label": "パーフェクト時の文言",
+      "value": "パーフェクト！",
+      "default": "パーフェクト！",
+      "max_length": 20
+    },
+    {
+      "id": "GAMEOVER",
+      "label": "終了画面の見出し",
+      "value": "ゲームオーバー",
+      "default": "ゲームオーバー",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RETRY",
+      "label": "再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_POST",
+      "label": "シェアボタン",
+      "value": "シェア",
+      "default": "シェア",
+      "max_length": 25
+    }
+  ],
+  "images": [
+    {
+      "id": "BLOCK_IMG",
+      "label": "ブロックの表面",
+      "path": "./assets/block_surface.svg",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "99280234071180629",
+    "version_id": "99280234071098749",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "A single-stroke node puzzle with clean connecting lines and clearly separated nodes. Preserve the current board spacing, node states, line weight and compact puzzle controls.",
+  "assets": [
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Poppins Bold font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Poppins Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/japanese-ui.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Noto Sans JP, per-game Japanese glyph subset; SIL Open Font License 1.1 notice in App.jsx and font metadata.",
+      "aspect_ratio": "n/a",
+      "size_tier": "font",
+      "recommended_size": "original",
+      "width": 0,
+      "height": 0,
+      "ok": true,
+      "license": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+    }
+  ],
+  "content_locale": "ja"
+}

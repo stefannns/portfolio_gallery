@@ -1,0 +1,128 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SPEED",
+      "kind": "number",
+      "label": "最高速度",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.05
+    },
+    {
+      "id": "ACCELERATION",
+      "kind": "number",
+      "label": "加速",
+      "value": 0.0008,
+      "default": 0.0008,
+      "min": 0.0002,
+      "max": 0.002,
+      "step": 0.0001
+    },
+    {
+      "id": "STEER_SPEED",
+      "kind": "number",
+      "label": "ハンドルの速さ",
+      "value": 0.003,
+      "default": 0.003,
+      "min": 0.001,
+      "max": 0.006,
+      "step": 0.0005
+    }
+  ],
+  "texts": [
+    {
+      "id": "TXT_LEVEL_CLEAR",
+      "label": "駐車成功！",
+      "value": "駐車成功！",
+      "default": "駐車成功！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_NEXT_LEVEL",
+      "label": "次のステージ",
+      "value": "次のステージ",
+      "default": "次のステージ",
+      "max_length": 18
+    },
+    {
+      "id": "TXT_GAME_OVER",
+      "label": "ぶつかった！",
+      "value": "ぶつかった！",
+      "default": "ぶつかった！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_RESTART",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_ALL_CLEAR",
+      "label": "駐車の達人！",
+      "value": "駐車の達人！",
+      "default": "駐車の達人！",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_RESTART_ALL",
+      "label": "もう一度遊ぶ",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_POST_PLAY",
+      "label": "プレイを投稿",
+      "value": "プレイを投稿",
+      "default": "プレイを投稿",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_PLAYER",
+      "label": "プレイヤーの車",
+      "path": "./assets/cartoon-v4/player-coral.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PARKED",
+      "label": "駐車中の車",
+      "path": "./assets/cartoon-v4/car-lavender.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BG",
+      "label": "カートゥーンのアスファルト",
+      "path": "./assets/cartoon-v4/asphalt-lot.svg",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAN",
+      "label": "水色のバン",
+      "path": "./assets/cartoon-v4/van-sky.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_SUV",
+      "label": "黄色いSUV",
+      "path": "./assets/cartoon-v4/suv-yellow.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "103312816458762873",
+    "version_id": "103312816458754163",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1,
+    "title": "ぴったりパーキング"
+  }
+}

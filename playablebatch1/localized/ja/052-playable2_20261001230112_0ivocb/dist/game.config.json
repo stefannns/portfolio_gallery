@@ -1,0 +1,158 @@
+{
+  "tweaks": [
+    {
+      "id": "TIME_LIMIT",
+      "kind": "number",
+      "label": "一回の質問数",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "id": "DECAY_RATE",
+      "kind": "number",
+      "label": "運命の変化",
+      "value": 1,
+      "default": 1,
+      "min": 0.1,
+      "max": 5,
+      "step": 0.1
+    },
+    {
+      "id": "CLICK_POWER",
+      "kind": "number",
+      "label": "基本の力ボーナス",
+      "value": 5,
+      "default": 5,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "あなたの物語",
+      "value": "あなたの物語",
+      "default": "あなたの物語",
+      "max_length": 30
+    },
+    {
+      "id": "TEXT_WEAK",
+      "label": "かよわい",
+      "value": "かよわい",
+      "default": "かよわい",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_AVERAGE",
+      "label": "ふつう",
+      "value": "ふつう",
+      "default": "ふつう",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_STRONG",
+      "label": "力持ち",
+      "value": "力持ち",
+      "default": "力持ち",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_SUPER",
+      "label": "超人的",
+      "value": "超人的",
+      "default": "超人的",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_ABSURD",
+      "label": "伝説の強さ",
+      "value": "伝説の強さ",
+      "default": "伝説の強さ",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RETRY",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_MAIN",
+      "label": "おとぎの森の紙",
+      "path": "./assets/fantasy-v1/forest-paper.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_TITLE",
+      "label": "運命の紋章",
+      "path": "./assets/destiny_emblem.svg",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_SHIELD",
+      "label": "守護者の紋章",
+      "path": "./assets/fantasy-v1/crest-shield.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_AXE",
+      "label": "戦士の紋章",
+      "path": "./assets/fantasy-v1/crest-axe.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_WAND",
+      "label": "魔法使いの紋章",
+      "path": "./assets/fantasy-v1/crest-wand.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_MASK",
+      "label": "策士の紋章",
+      "path": "./assets/fantasy-v1/crest-mask.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_BOW",
+      "label": "探索者の紋章",
+      "path": "./assets/fantasy-v1/crest-bow.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_EYE",
+      "label": "予言者の紋章",
+      "path": "./assets/fantasy-v1/crest-eye.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_COMPASS",
+      "label": "旅人の紋章",
+      "path": "./assets/fantasy-v1/crest-compass.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CREST_CROWN",
+      "label": "王の紋章",
+      "path": "./assets/fantasy-v1/crest-crown.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "99279478907671513",
+    "version_id": "99279478907604667",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1,
+    "title": "あなたの物語"
+  }
+}

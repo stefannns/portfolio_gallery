@@ -48,3 +48,7 @@ kitchen-src/public/
 # Required runtime files in checked-in downloadable templates.
 !/playablebatch1/templates/**/dist/
 !/playablebatch1/templates/**/dist/**
+
+# Localized Batch 1–3 editable packages and their compiled runtimes.
+!/playablebatch1/localized/**/dist/
+!/playablebatch1/localized/**/dist/**

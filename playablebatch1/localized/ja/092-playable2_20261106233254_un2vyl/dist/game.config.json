@@ -1,0 +1,145 @@
+{
+  "tweaks": [
+    {
+      "id": "RUN_LENGTH",
+      "kind": "number",
+      "label": "コースの長さ",
+      "value": 435,
+      "default": 435,
+      "min": 100,
+      "max": 650,
+      "step": 5
+    },
+    {
+      "id": "CRUISE_SPEED",
+      "kind": "number",
+      "label": "滑走速度",
+      "value": 28,
+      "default": 28,
+      "min": 10,
+      "max": 35,
+      "step": 1
+    },
+    {
+      "id": "BRAKE_SPEED",
+      "kind": "number",
+      "label": "ブレーキ時の速度",
+      "value": 9,
+      "default": 9,
+      "min": 5,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "GATE_POINTS",
+      "kind": "number",
+      "label": "ゲート成功ポイント",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "MISS_PENALTY",
+      "kind": "number",
+      "label": "ゲート失敗ペナルティ",
+      "value": 30,
+      "default": 30,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "ドラッグして曲がろう",
+      "value": "ドラッグして曲がろう",
+      "default": "ドラッグして曲がろう",
+      "max_length": 30
+    },
+    {
+      "id": "BRAKE",
+      "label": "ブレーキ",
+      "value": "ブレーキ",
+      "default": "ブレーキ",
+      "max_length": 12
+    },
+    {
+      "id": "FINISH",
+      "label": "滑走クリア",
+      "value": "滑走クリア",
+      "default": "滑走クリア",
+      "max_length": 25
+    },
+    {
+      "id": "TIME",
+      "label": "タイム",
+      "value": "タイム",
+      "default": "タイム",
+      "max_length": 12
+    },
+    {
+      "id": "POINTS",
+      "label": "ポイント",
+      "value": "ポイント",
+      "default": "ポイント",
+      "max_length": 12
+    },
+    {
+      "id": "BEST",
+      "label": "自己ベスト",
+      "value": "自己ベスト",
+      "default": "自己ベスト",
+      "max_length": 25
+    },
+    {
+      "id": "REPLAY",
+      "label": "もう一度滑る",
+      "value": "もう一度滑る",
+      "default": "もう一度滑る",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "ブルーコース",
+      "value": "ブルーコース",
+      "default": "ブルーコース",
+      "max_length": 15
+    },
+    {
+      "id": "BLACK",
+      "label": "ブラックコース",
+      "value": "ブラックコース",
+      "default": "ブラックコース",
+      "max_length": 15
+    },
+    {
+      "id": "CLEAN",
+      "label": "ぴったり！",
+      "value": "ぴったり！",
+      "default": "ぴったり！",
+      "max_length": 15
+    },
+    {
+      "id": "MISSED",
+      "label": "ミス",
+      "value": "ミス",
+      "default": "ミス",
+      "max_length": 15
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "112333418863614193",
+    "version_id": "112333418863563862",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1,
+    "title": "アルペンスキー"
+  }
+}

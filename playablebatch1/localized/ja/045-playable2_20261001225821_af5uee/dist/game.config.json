@@ -1,0 +1,75 @@
+{
+  "tweaks": [
+    {
+      "id": "TOLERANCE_FACTOR",
+      "kind": "number",
+      "label": "判定の許容度",
+      "value": 0.15,
+      "default": 0.15,
+      "min": 0.05,
+      "max": 0.5,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "START_TITLE",
+      "label": "開始画面の見出し",
+      "value": "長押しで星を彫ろう。ゲージが満ちる前に離して刃を冷まそう。",
+      "default": "長押しで星を彫ろう。ゲージが満ちる前に離して刃を冷まそう。",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "スタートボタン",
+      "value": "彫り始める",
+      "default": "彫り始める",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RETRY",
+      "label": "再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_HOLD_CARVE",
+      "label": "ヒント文",
+      "value": "長押しで彫る・離して冷ます",
+      "default": "長押しで彫る・離して冷ます",
+      "max_length": 30
+    },
+    {
+      "id": "MSG_SCORE",
+      "label": "スコアのラベル",
+      "value": "星が彫れた",
+      "default": "星が彫れた",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_MAIN",
+      "label": "背景",
+      "path": "./assets/beach-sand-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCONUT",
+      "label": "ココナッツ",
+      "path": "./assets/img_coconut_uncarved.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "99278764042931231",
+    "version_id": "99278764043067602",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

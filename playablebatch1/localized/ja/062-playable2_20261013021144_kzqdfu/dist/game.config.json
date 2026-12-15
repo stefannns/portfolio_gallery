@@ -1,0 +1,218 @@
+{
+  "tweaks": [
+    {
+      "id": "KOI_COUNT",
+      "kind": "number",
+      "label": "コイの数",
+      "value": 4,
+      "default": 4,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "KOI_BASE_SPEED",
+      "kind": "number",
+      "label": "コイの基本速度",
+      "value": 0.08,
+      "default": 0.08,
+      "min": 0.02,
+      "max": 0.2,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "TXT_SCORE_LABEL",
+      "label": "スコアのラベル",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_FOOD_PELLETS",
+      "label": "エサの名前",
+      "value": "エサ",
+      "default": "エサ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_CHILI",
+      "label": "唐辛子の名前",
+      "value": "唐辛子",
+      "default": "唐辛子",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_ICE",
+      "label": "氷の名前",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_GHOST",
+      "label": "おばけの名前",
+      "value": "おばけ",
+      "default": "おばけ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_DISCO",
+      "label": "ディスコの名前",
+      "value": "ディスコ",
+      "default": "ディスコ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_DONUT",
+      "label": "ドーナツの名前",
+      "value": "ドーナツ",
+      "default": "ドーナツ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_STAR",
+      "label": "星の名前",
+      "value": "星",
+      "default": "星",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_SODA",
+      "label": "ソーダの名前",
+      "value": "ソーダ",
+      "default": "ソーダ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_SOAP",
+      "label": "せっけんの名前",
+      "value": "せっけん",
+      "default": "せっけん",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_MAGNET",
+      "label": "磁石の名前",
+      "value": "磁石",
+      "default": "磁石",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FOOD_MIX",
+      "label": "ミックスの名前",
+      "value": "ミックス",
+      "default": "ミックス",
+      "max_length": 15
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_WATER",
+      "label": "水面の背景",
+      "path": "./assets/cartoon-pond-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "KOI_FISH",
+      "label": "コイの画像",
+      "path": "./assets/cartoon-koi-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "LILY_PAD",
+      "label": "スイレンの葉",
+      "path": "./assets/cartoon-lily-pad-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FX_STAR_HALO",
+      "label": "星の光エフェクト",
+      "path": "./assets/cartoon-star-halo-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FX_ICE",
+      "label": "氷のエフェクト",
+      "path": "./assets/cartoon-ice-effect-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_PELLET",
+      "label": "エサのアイコン",
+      "path": "./assets/cartoon-pellets-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_CHILI",
+      "label": "唐辛子のアイコン",
+      "path": "./assets/cartoon-chili-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_ICE",
+      "label": "氷のアイコン",
+      "path": "./assets/cartoon-ice-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_GHOST",
+      "label": "おばけのアイコン",
+      "path": "./assets/cartoon-ghost-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_DISCO",
+      "label": "ディスコのアイコン",
+      "path": "./assets/cartoon-disco-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_DONUT",
+      "label": "ドーナツのアイコン",
+      "path": "./assets/cartoon-donut-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_STAR",
+      "label": "星のアイコン",
+      "path": "./assets/cartoon-star-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_SODA",
+      "label": "ソーダのアイコン",
+      "path": "./assets/cartoon-soda-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_SOAP",
+      "label": "せっけんのアイコン",
+      "path": "./assets/cartoon-soap-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_MAGNET",
+      "label": "磁石のアイコン",
+      "path": "./assets/cartoon-magnet-v1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ICON_MIX",
+      "label": "ミックスのアイコン",
+      "path": "./assets/cartoon-mix-v1.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "103313693563206036",
+    "version_id": "103313693563295272",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

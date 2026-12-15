@@ -1,0 +1,42 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "mic_karate_shout",
+    "title": "声で空手",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "遊び方",
+      "value": "タイミングよく声を出そう",
+      "default": "タイミングよく声を出そう",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "KARATE_CHOP",
+      "label": "空手のチョップ",
+      "path": "./assets/karate-chop.webp",
+      "replaceable": true
+    },
+    {
+      "id": "KARATE_READY",
+      "label": "空手の構え",
+      "path": "./assets/karate-ready.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOJO_INTERIOR_V1",
+      "label": "道場の背景",
+      "path": "./assets/dojo-interior-v1.webp",
+      "replaceable": true
+    }
+  ]
+}

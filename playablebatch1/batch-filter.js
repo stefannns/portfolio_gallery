@@ -103,7 +103,7 @@
     'friends_crystal_fortune',
     'friends_personality_quiz',
     'meme_klondike',
-    'acupuncture_friends_r2',
+    // 125b is the finalized Batch 3 version; original 125 remains in Other.
     'acupuncture_flick_125b',
     'neon_ufo_runner_r1',
     'orbit_switch_r1',

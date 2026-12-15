@@ -1,0 +1,145 @@
+{
+  "tweaks": [
+    {
+      "id": "RUN_LENGTH",
+      "kind": "number",
+      "label": "Run length (world units)",
+      "value": 435,
+      "default": 435,
+      "min": 100,
+      "max": 650,
+      "step": 5
+    },
+    {
+      "id": "CRUISE_SPEED",
+      "kind": "number",
+      "label": "Speed (world units per second)",
+      "value": 28,
+      "default": 28,
+      "min": 10,
+      "max": 35,
+      "step": 1
+    },
+    {
+      "id": "BRAKE_SPEED",
+      "kind": "number",
+      "label": "Braking speed (world units per second)",
+      "value": 9,
+      "default": 9,
+      "min": 5,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "GATE_POINTS",
+      "kind": "number",
+      "label": "Clean gate points",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "MISS_PENALTY",
+      "kind": "number",
+      "label": "Missed gate penalty",
+      "value": 30,
+      "default": 30,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Drag to steer",
+      "value": "Drag to steer",
+      "default": "Drag to steer",
+      "max_length": 30
+    },
+    {
+      "id": "BRAKE",
+      "label": "Brake",
+      "value": "Brake",
+      "default": "Brake",
+      "max_length": 12
+    },
+    {
+      "id": "FINISH",
+      "label": "Run complete",
+      "value": "Run complete",
+      "default": "Run complete",
+      "max_length": 25
+    },
+    {
+      "id": "TIME",
+      "label": "Time",
+      "value": "Time",
+      "default": "Time",
+      "max_length": 12
+    },
+    {
+      "id": "POINTS",
+      "label": "Points",
+      "value": "Points",
+      "default": "Points",
+      "max_length": 12
+    },
+    {
+      "id": "BEST",
+      "label": "Personal best",
+      "value": "Personal best",
+      "default": "Personal best",
+      "max_length": 25
+    },
+    {
+      "id": "REPLAY",
+      "label": "Ski again",
+      "value": "Ski again",
+      "default": "Ski again",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue run",
+      "value": "Blue run",
+      "default": "Blue run",
+      "max_length": 15
+    },
+    {
+      "id": "BLACK",
+      "label": "Black run",
+      "value": "Black run",
+      "default": "Black run",
+      "max_length": 15
+    },
+    {
+      "id": "CLEAN",
+      "label": "Perfect!",
+      "value": "Perfect!",
+      "default": "Perfect!",
+      "max_length": 15
+    },
+    {
+      "id": "MISSED",
+      "label": "Missed",
+      "value": "Missed",
+      "default": "Missed",
+      "max_length": 15
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "112333418863614193",
+    "version_id": "112333418863563862",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1,
+    "title": "Alpine Skiing"
+  }
+}

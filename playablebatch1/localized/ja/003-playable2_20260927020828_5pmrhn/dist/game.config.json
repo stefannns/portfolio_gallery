@@ -1,0 +1,122 @@
+{
+  "tweaks": [
+    {
+      "id": "HIT_RADIUS",
+      "kind": "number",
+      "label": "点の判定範囲",
+      "value": 0.12,
+      "default": 0.12,
+      "min": 0.05,
+      "max": 0.25,
+      "step": 0.01
+    },
+    {
+      "id": "STROKE_WIDTH",
+      "kind": "number",
+      "label": "線の太さ",
+      "value": 8,
+      "default": 8,
+      "min": 2,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "NODE_RADIUS",
+      "kind": "number",
+      "label": "点のサイズ",
+      "value": 14,
+      "default": 14,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "ひと筆パズル",
+      "default": "ひと筆パズル",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_LEVEL_PREFIX",
+      "label": "レベル表記",
+      "value": "レベル",
+      "default": "レベル",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_HINT",
+      "label": "ヒントボタン",
+      "value": "ヒント",
+      "default": "ヒント",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_RESET",
+      "label": "リセットボタン",
+      "value": "リセット",
+      "default": "リセット",
+      "max_length": 10
+    },
+    {
+      "id": "TEXT_CONNECT",
+      "label": "操作案内",
+      "value": "指を離さず点をつなごう",
+      "default": "指を離さず点をつなごう",
+      "max_length": 50
+    },
+    {
+      "id": "TEXT_NO_LIFT",
+      "label": "補足案内",
+      "value": "指を離さないで！",
+      "default": "指を離さないで！",
+      "max_length": 40
+    },
+    {
+      "id": "TEXT_DEAD_END",
+      "label": "行き止まりの通知",
+      "value": "行き止まり。描き直そう",
+      "default": "行き止まり！リセットしよう",
+      "max_length": 30
+    },
+    {
+      "id": "TEXT_ALL_CLEAR",
+      "label": "全クリアの見出し",
+      "value": "できた！",
+      "default": "できた！",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_ALL_CLEAR_SUB",
+      "label": "全クリアの説明",
+      "value": "4つのパズルをクリア！",
+      "default": "4つのパズルをクリア！",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_PLAY_AGAIN",
+      "label": "もう一度ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_POST_PLAY",
+      "label": "シェアボタン",
+      "value": "シェア",
+      "default": "シェア",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

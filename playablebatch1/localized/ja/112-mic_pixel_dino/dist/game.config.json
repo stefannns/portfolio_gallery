@@ -1,0 +1,23 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "mic_pixel_dino",
+    "title": "声でジャンプ",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "遊び方",
+      "value": "声を出してジャンプ",
+      "default": "声を出してジャンプ",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

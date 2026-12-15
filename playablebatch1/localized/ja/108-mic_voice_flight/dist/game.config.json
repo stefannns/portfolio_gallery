@@ -1,0 +1,48 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "mic_voice_flight",
+    "title": "声でフライト",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "遊び方",
+      "value": "声で上昇・静かにすると下降",
+      "default": "声で上昇・静かにすると下降",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "SKY_HILLS",
+      "label": "ピクセルの空と丘",
+      "path": "./assets/pixel-v2/sky-hills.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GRASS_GROUND",
+      "label": "ピクセルの草と地面",
+      "path": "./assets/pixel-v2/grass-ground.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BIRD_FLAP",
+      "label": "ピクセルの鳥の羽ばたき",
+      "path": "./assets/pixel-v2/bird-flap.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GARDEN_PIPE",
+      "label": "ピクセルの土管",
+      "path": "./assets/pixel-v2/garden-pipe.webp",
+      "replaceable": true
+    }
+  ]
+}

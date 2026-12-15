@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "system_safe",
+  "style_anchor": "A time-travel camera interface with front-facing photographic camera devices for different eras. Preserve the current year dial, era labels, circular camera button and technical typography.",
+  "assets": [
+    {
+      "path": "assets/devices/antique-camera-front-20261026.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A time-travel camera interface with front-facing photographic camera devices for different eras. Preserve the current year dial, era labels, circular camera button and technical typography. Asset requirement: Existing antique camera front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing antique camera front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "medium",
+      "recommended_size": "512x512",
+      "width": 512,
+      "height": 512,
+      "ok": true
+    },
+    {
+      "path": "assets/devices/camera-phone-front-20261026.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A time-travel camera interface with front-facing photographic camera devices for different eras. Preserve the current year dial, era labels, circular camera button and technical typography. Asset requirement: Existing camera phone front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing camera phone front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "medium",
+      "recommended_size": "512x512",
+      "width": 512,
+      "height": 512,
+      "ok": true
+    },
+    {
+      "path": "assets/devices/ccd-camera-front-20261026.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A time-travel camera interface with front-facing photographic camera devices for different eras. Preserve the current year dial, era labels, circular camera button and technical typography. Asset requirement: Existing ccd camera front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing ccd camera front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "medium",
+      "recommended_size": "512x512",
+      "width": 512,
+      "height": 512,
+      "ok": true
+    },
+    {
+      "path": "assets/devices/film-camera-front-20261026.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A time-travel camera interface with front-facing photographic camera devices for different eras. Preserve the current year dial, era labels, circular camera button and technical typography. Asset requirement: Existing film camera front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing film camera front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "medium",
+      "recommended_size": "512x512",
+      "width": 512,
+      "height": 512,
+      "ok": true
+    },
+    {
+      "path": "assets/devices/smartphone-front-20261026.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A time-travel camera interface with front-facing photographic camera devices for different eras. Preserve the current year dial, era labels, circular camera button and technical typography. Asset requirement: Existing smartphone front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing smartphone front 20261026 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1:1",
+      "size_tier": "medium",
+      "recommended_size": "512x512",
+      "width": 512,
+      "height": 512,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Audiowide Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/ui/DMSans.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled DMSans font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

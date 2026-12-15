@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "dynapuff-semibold",
+  "style_anchor": "Flat warm-yellow orbit game; local DynaPuff type, red spikes, black rail. Finish: large white circular score seal with black outline and black replay button.",
+  "assets": [
+    {
+      "path": "assets/fonts/DynaPuff-SemiBold.woff2",
+      "type": "font",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled DynaPuff SemiBold; SIL OFL notice in App.jsx source comments.",
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/japanese-ui.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Noto Sans JP, per-game Japanese glyph subset; SIL Open Font License 1.1 notice in App.jsx and font metadata.",
+      "aspect_ratio": "n/a",
+      "size_tier": "font",
+      "recommended_size": "original",
+      "width": 0,
+      "height": 0,
+      "ok": true,
+      "license": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+    }
+  ],
+  "localization": {
+    "locale": "ja",
+    "title": "オービットスイッチ",
+    "source_locale": "it"
+  },
+  "content_locale": "ja"
+}

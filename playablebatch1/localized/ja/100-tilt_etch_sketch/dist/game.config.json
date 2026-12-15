@@ -1,0 +1,23 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "tilt_etch_sketch",
+    "title": "傾けておえかき",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "傾けて描こう\n振って消そう",
+      "default": "傾けて描こう\n振って消そう",
+      "max_length": 60
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

@@ -1,0 +1,75 @@
+{
+  "tweaks": [
+    {
+      "id": "MIN_YEAR",
+      "kind": "number",
+      "label": "最も古い年",
+      "value": 1900,
+      "default": 1900,
+      "min": 1800,
+      "max": 1950,
+      "step": 1
+    },
+    {
+      "id": "MAX_YEAR",
+      "kind": "number",
+      "label": "最も新しい年",
+      "value": 2026,
+      "default": 2026,
+      "min": 2000,
+      "max": 2026,
+      "step": 1
+    },
+    {
+      "id": "DEFAULT_YEAR",
+      "kind": "number",
+      "label": "初期の年代",
+      "value": 1985,
+      "default": 1985,
+      "min": 1900,
+      "max": 2026,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE_MAIN",
+      "label": "タイトル",
+      "value": "時代カメラ",
+      "default": "時代カメラ",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RESET",
+      "label": "リセットボタンの文言",
+      "value": "今の時代に戻す",
+      "default": "今の時代に戻す",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_BUILD",
+      "label": "開始ボタンの文言",
+      "value": "カメラを開く",
+      "default": "カメラを開く",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_BACK",
+      "label": "戻るボタンの文言",
+      "value": "年代を変える",
+      "default": "年代を変える",
+      "max_length": 15
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "103313238082752342",
+    "version_id": "103313238082822325",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

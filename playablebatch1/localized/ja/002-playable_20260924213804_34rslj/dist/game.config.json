@@ -1,0 +1,144 @@
+{
+  "tweaks": [
+    {
+      "id": "BRUSH_SIZE",
+      "kind": "number",
+      "label": "ブラシサイズ",
+      "value": 4,
+      "default": 4,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "BTN_CLEAR",
+      "label": "消去ボタンの文言",
+      "value": "消す",
+      "default": "消す",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_NEXT",
+      "label": "次へボタンの文言",
+      "value": "次へ",
+      "default": "次へ",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_FINISH",
+      "label": "完成ボタンの文言",
+      "value": "完成",
+      "default": "完成",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_BLINK",
+      "label": "まばたきボタンの文言",
+      "value": "まばたき",
+      "default": "まばたき",
+      "max_length": 18
+    },
+    {
+      "id": "BTN_SNIFF",
+      "label": "くんくんボタンの文言",
+      "value": "くんくん",
+      "default": "くんくん",
+      "max_length": 14
+    },
+    {
+      "id": "BTN_TALK",
+      "label": "おしゃべりボタンの文言",
+      "value": "おしゃべり",
+      "default": "おしゃべり",
+      "max_length": 14
+    },
+    {
+      "id": "BTN_AGAIN",
+      "label": "描き直しボタンの文言",
+      "value": "描き直す",
+      "default": "描き直す",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_STEP",
+      "label": "ステップのラベル",
+      "value": "ステップ",
+      "default": "ステップ",
+      "max_length": 12
+    },
+    {
+      "id": "TXT_OF",
+      "label": "ステップの区切り",
+      "value": "/",
+      "default": "/",
+      "max_length": 12
+    },
+    {
+      "id": "PROMPT_1",
+      "label": "ステップ1の案内",
+      "value": "開いた目を描こう",
+      "default": "開いた目を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "PROMPT_2",
+      "label": "ステップ2の案内",
+      "value": "閉じた目を描こう",
+      "default": "閉じた目を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "PROMPT_3",
+      "label": "ステップ3の案内",
+      "value": "鼻を描こう",
+      "default": "鼻を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "PROMPT_4",
+      "label": "ステップ4の案内",
+      "value": "小さな鼻を描こう",
+      "default": "小さな鼻を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "PROMPT_5",
+      "label": "ステップ5の案内",
+      "value": "開いた口を描こう",
+      "default": "開いた口を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "PROMPT_6",
+      "label": "ステップ6の案内",
+      "value": "少し開いた口を描こう",
+      "default": "少し開いた口を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "PROMPT_7",
+      "label": "ステップ7の案内",
+      "value": "閉じた口を描こう",
+      "default": "閉じた口を描こう",
+      "max_length": 40
+    },
+    {
+      "id": "MSG_DONE",
+      "label": "完成メッセージ",
+      "value": "顔ができた！",
+      "default": "顔ができた！",
+      "max_length": 60
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

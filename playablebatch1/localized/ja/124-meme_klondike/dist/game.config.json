@@ -1,0 +1,42 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "meme_klondike",
+    "title": "ミーム・ソリティア",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "色を交互に並べ、Aからそろえよう",
+      "default": "色を交互に並べ、Aからそろえよう",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "不機嫌な猫の裏面",
+      "path": "./assets/meme-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "眠そうな猫の裏面",
+      "path": "./assets/meme-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "驚いた猫の裏面",
+      "path": "./assets/meme-3.webp",
+      "replaceable": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "system_safe",
+  "style_anchor": "A three-dimensional height comparison using simple rounded-head figures on a light ground. Preserve the current person colors, proportional height scaling, shared scenes and compact controls.",
+  "assets": [
+    {
+      "path": "assets/fonts/DMSans.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled DMSans font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

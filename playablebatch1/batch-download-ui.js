@@ -6,9 +6,9 @@
   let selectedArchive = null;
   function reflect() {
     const batch = window.PlayableReviewLibrary?.getFilter?.().batch || document.getElementById('batch-filter')?.value;
-    const requested = window.PlayableReviewLocale?.language || 'en';
+    const requested = window.PlayableReviewLocale?.language || 'it';
     const item = window.PlayableBatchDownloads?.[batch];
-    const available = item?.languages?.[requested] || item?.languages?.en;
+    const available = item?.languages?.[requested];
     // An older archive must never download a different pool after regrouping.
     const pool = window.PlayableReviewLibrary?.getPoolGames?.();
     const memberIds = new Set(available?.members?.map(member => member.taskId));
@@ -22,7 +22,7 @@
       button.setAttribute('aria-label', button.title);
       return;
     }
-    const language = archive.language === 'it' ? 'Italian' : 'English';
+    const language = {it:'Italian',en:'English',ja:'Japanese'}[archive.language] || 'English';
     button.title = archive.games + ' games · ' + language + ' · ' + (archive.bytes / 1000000).toFixed(1) + ' MB';
     button.setAttribute('aria-label', 'Download all ' + archive.games + ' games in ' + item.label + ' (' + language + ') as one ZIP');
   }

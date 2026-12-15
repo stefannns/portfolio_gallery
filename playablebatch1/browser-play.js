@@ -6,16 +6,20 @@
     : scriptUrl;
   const pageUrl = new URL('./browser-play.html', base);
   const runtimeVersion = scriptUrl.searchParams.get('v') || 'fyp-2';
+  const reviewLanguage = value => ['it', 'en', 'ja'].includes(value) ? value : 'it';
+  const runtimes = ['/playablebatch1/tiktok/index.html', '/playablebatch1/topic-fyp/index.html'];
 
   function urlFor(game, feedUrl, restrictToPool) {
     const url = new URL(pageUrl);
     const feed = new URL(feedUrl);
     url.searchParams.set('game', game.taskId);
-    url.searchParams.set('lang', feed.searchParams.get('lang') === 'it' ? 'it' : 'en');
+    const language = reviewLanguage(feed.searchParams.get('lang'));
+    url.searchParams.set('lang', language);
     const pool = feed.searchParams.get('reviewPool');
-    if (restrictToPool && pool) url.searchParams.set('reviewPool', pool);
+    if (pool) url.searchParams.set('reviewPool', pool);
+    if (runtimes.includes(feed.pathname)) url.searchParams.set('runtime', feed.pathname);
     const entry = new URL(game.src, pageUrl);
-    url.searchParams.set('v', entry.searchParams.get('v') || entry.searchParams.get('revision') || runtimeVersion);
+    url.searchParams.set('v', window.PlayableReviewLocale?.version(game, language)?.revision || entry.searchParams.get('v') || entry.searchParams.get('revision') || runtimeVersion);
     return url.href;
   }
   window.PlayableBrowser = {urlFor};
@@ -33,8 +37,11 @@
 
   const fit = document.getElementById('browser-fit');
   const frame = document.getElementById('browser-feed');
-  const feed = new URL(frame.dataset.feedRuntime, pageUrl);
-  const language = params.get('lang') === 'it' ? 'it' : 'en';
+  const requestedRuntime = params.get('runtime');
+  const registered = Object.hasOwn(window.PlayableLocalizedGames || {}, task);
+  const runtime = runtimes.includes(requestedRuntime) ? requestedRuntime : registered ? runtimes[0] : frame.dataset.feedRuntime;
+  const feed = new URL(runtime, pageUrl);
+  const language = reviewLanguage(params.get('lang'));
   const pool = params.get('reviewPool');
   feed.searchParams.set('review', 'batch');
   feed.searchParams.set('feed', 'playable-batch-' + task);

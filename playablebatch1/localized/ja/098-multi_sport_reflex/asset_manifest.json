@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "assets/balls-v2/baseball.webp",
+      "type": "image"
+    },
+    {
+      "path": "assets/balls-v2/soccer.webp",
+      "type": "image"
+    },
+    {
+      "path": "assets/balls-v2/tennis.webp",
+      "type": "image"
+    },
+    {
+      "path": "assets/balls-v2/basketball.webp",
+      "type": "image"
+    },
+    {
+      "path": "assets/balls-v2/volleyball.webp",
+      "type": "image"
+    },
+    {
+      "path": "assets/ui/Poppins-Regular.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "path": "assets/ui/Poppins-Bold.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "path": "assets/ui/DynaPuff-SemiBold.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled DynaPuff-SemiBold for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/japanese-ui.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Noto Sans JP, per-game Japanese glyph subset; SIL Open Font License 1.1 notice in App.jsx and font metadata.",
+      "aspect_ratio": "n/a",
+      "size_tier": "font",
+      "recommended_size": "original",
+      "width": 0,
+      "height": 0,
+      "ok": true,
+      "license": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+    }
+  ],
+  "content_locale": "ja",
+  "localization": {
+    "locale": "ja",
+    "title": "スポーツチャレンジ",
+    "source_locale": "it"
+  }
+}

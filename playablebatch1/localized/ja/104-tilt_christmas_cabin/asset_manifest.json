@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "style": {
+    "profile": "Source-reference recreation; portrait FYP 390x598 baseline",
+    "font": "Arial",
+    "reference_provenance": "User-authorized video reference; source recordings kept outside package"
+  },
+  "assets": [
+    {
+      "id": "christmas-panorama",
+      "path": "assets/christmas-panorama.webp",
+      "type": "image",
+      "width": 1774,
+      "height": 887,
+      "source": "generated",
+      "generator": "built-in ImageGen",
+      "description": "Equirectangular 360 Christmas log cabin interior"
+    },
+    {
+      "path": "assets/ui/Poppins-Regular.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "path": "assets/ui/Poppins-Bold.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "id": "christmas-music",
+      "path": "assets/audio/christmas-we-wish.mp3",
+      "type": "audio",
+      "source": "licensed_recording",
+      "description": "We Wish You a Merry Christmas — Kevin MacLeod; bundled instrumental recording",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100369",
+      "attribution": "We Wish You a Merry Christmas — Kevin MacLeod (incompetech.com)",
+      "changes": "Loudness normalization, short fade-in, mono MP3 compression"
+    },
+    {
+      "path": "assets/fonts/japanese-ui.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Noto Sans JP, per-game Japanese glyph subset; SIL Open Font License 1.1 notice in App.jsx and font metadata.",
+      "aspect_ratio": "n/a",
+      "size_tier": "font",
+      "recommended_size": "original",
+      "width": 0,
+      "height": 0,
+      "ok": true,
+      "license": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+    }
+  ],
+  "localization": {
+    "locale": "ja",
+    "title": "クリスマスの部屋",
+    "source_locale": "it"
+  },
+  "content_locale": "ja"
+}

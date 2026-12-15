@@ -1,0 +1,148 @@
+{
+  "tweaks": [
+    {
+      "id": "BATTERY_START",
+      "kind": "number",
+      "label": "初期バッテリー残量（%）",
+      "value": 25,
+      "default": 25,
+      "min": 5,
+      "max": 90,
+      "step": 1
+    },
+    {
+      "id": "DRAIN_BASE",
+      "kind": "number",
+      "label": "消費速度",
+      "value": 1.5,
+      "default": 1.5,
+      "min": 0.5,
+      "max": 5,
+      "step": 0.1
+    },
+    {
+      "id": "DRAIN_PENALTY",
+      "kind": "number",
+      "label": "失敗時の消費倍率",
+      "value": 3,
+      "default": 3,
+      "min": 1,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "CHARGE_AMOUNT",
+      "kind": "number",
+      "label": "成功時の充電量",
+      "value": 15,
+      "default": 15,
+      "min": 5,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "SWING_SPEED",
+      "kind": "number",
+      "label": "ケーブルの揺れる速さ",
+      "value": 0.003,
+      "default": 0.003,
+      "min": 0.001,
+      "max": 0.01,
+      "step": 0.001
+    },
+    {
+      "id": "MAX_ANGLE",
+      "kind": "number",
+      "label": "ケーブルの最大角度",
+      "value": 50,
+      "default": 50,
+      "min": 20,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "id": "TOLERANCE_ANGLE",
+      "kind": "number",
+      "label": "成功判定の許容角度",
+      "value": 6,
+      "default": 6,
+      "min": 2,
+      "max": 15,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "ゲームタイトル",
+      "value": "充電タイミングチャレンジ",
+      "default": "充電タイミングチャレンジ",
+      "max_length": 40
+    },
+    {
+      "id": "TXT_CHARGING",
+      "label": "充電中の文言",
+      "value": "充電中",
+      "default": "充電中",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_TIMEOUT",
+      "label": "時間切れの文言",
+      "value": "時間切れ",
+      "default": "時間切れ",
+      "max_length": 25
+    },
+    {
+      "id": "TXT_LOW",
+      "label": "残量低下の文言",
+      "value": "バッテリー残量低下",
+      "default": "バッテリー残量低下",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_RECHARGE",
+      "label": "充電案内の文言",
+      "value": "充電しよう",
+      "default": "充電しよう",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_FULL",
+      "label": "充電完了の文言",
+      "value": "充電完了",
+      "default": "充電完了",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_DIED",
+      "label": "バッテリー切れの文言",
+      "value": "バッテリー切れ",
+      "default": "バッテリー切れ",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_PLAY_AGAIN",
+      "label": "もう一度ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "CABLE_HEAD",
+      "label": "ケーブル先端の画像",
+      "path": "./assets/cable_connector.svg",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

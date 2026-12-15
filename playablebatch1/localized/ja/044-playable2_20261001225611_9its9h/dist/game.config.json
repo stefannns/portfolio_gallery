@@ -1,0 +1,102 @@
+{
+  "tweaks": [
+    {
+      "id": "GRAVITY",
+      "kind": "number",
+      "label": "Gravity",
+      "value": 0.0015,
+      "default": 0.0015,
+      "min": 0.0005,
+      "max": 0.003,
+      "step": 0.0001
+    },
+    {
+      "id": "SPAWN_INTERVAL",
+      "kind": "number",
+      "label": "Spawn Interval (ms)",
+      "value": 1000,
+      "default": 1000,
+      "min": 500,
+      "max": 2000,
+      "step": 100
+    },
+    {
+      "id": "TARGET_BASE_SPEED",
+      "kind": "number",
+      "label": "Target Speed",
+      "value": 0.1,
+      "default": 0.1,
+      "min": 0.05,
+      "max": 0.3,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game Title",
+      "value": "武器を描こう",
+      "default": "武器を描こう",
+      "max_length": 20
+    },
+    {
+      "id": "GAME_DESC",
+      "label": "Description",
+      "value": "武器を描いて装備しよう。ファイターをドラッグすると、回る刃で敵を攻撃できる。",
+      "default": "武器を描いて装備しよう。ファイターをドラッグすると、回る刃で敵を攻撃できる。",
+      "max_length": 150
+    },
+    {
+      "id": "TEXT_DRAW_PROMPT",
+      "label": "Draw Prompt",
+      "value": "武器を描こう",
+      "default": "武器を描こう",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_GAMEOVER",
+      "label": "Game Over Text",
+      "value": "ゲームオーバー",
+      "default": "ゲームオーバー",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Restart Button",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_POST",
+      "label": "Post Button",
+      "value": "プレイを投稿",
+      "default": "プレイを投稿",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_MAIN",
+      "label": "Lilac paper background",
+      "path": "./assets/bg-paper-lilac-v6.svg",
+      "replaceable": true
+    },
+    {
+      "id": "TARGET_IMG",
+      "label": "Obstacle Target",
+      "path": "./assets/obj-enemy-yellow-v5.svg",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "99278216799469012",
+    "version_id": "99278216799463098",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

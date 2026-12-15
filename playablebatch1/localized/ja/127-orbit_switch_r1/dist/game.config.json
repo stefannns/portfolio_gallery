@@ -1,0 +1,47 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1,
+    "title": "オービットスイッチ"
+  },
+  "texts": [
+    {
+      "id": "guide",
+      "label": "最初の操作ガイド",
+      "value": "タップで内外を切り替えよう",
+      "default": "タップで内外を切り替えよう",
+      "max_length": 60
+    },
+    {
+      "id": "lost",
+      "label": "失敗時のメッセージ",
+      "value": "ラン終了",
+      "default": "ラン終了",
+      "max_length": 40
+    },
+    {
+      "id": "replay",
+      "label": "リプレイの案内",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "speed",
+      "kind": "number",
+      "label": "回転速度（ラジアン毎秒）",
+      "value": 1.72,
+      "default": 1.72,
+      "min": 0.8,
+      "max": 3,
+      "step": 0.05
+    }
+  ],
+  "images": []
+}

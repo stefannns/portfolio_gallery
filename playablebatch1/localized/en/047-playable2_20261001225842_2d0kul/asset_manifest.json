@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "audiowide",
+  "style_anchor": "A thermal interaction with a full-screen background and a heat-colored overlay. Preserve the current thermal colors, photographic texture and input-aligned overlay behavior.",
+  "assets": [
+    {
+      "path": "assets/bg_main.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A thermal interaction with a full-screen background and a heat-colored overlay. Preserve the current thermal colors, photographic texture and input-aligned overlay behavior. Asset requirement: Existing Main Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing Main Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "1304:2829",
+      "size_tier": "full",
+      "recommended_size": "1304x2829",
+      "width": 1304,
+      "height": 2829,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Audiowide Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

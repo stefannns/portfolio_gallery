@@ -1,0 +1,55 @@
+{
+  "tweaks": [
+    {
+      "id": "TYPING_SPEED",
+      "kind": "number",
+      "label": "入力速度（ミリ秒）",
+      "value": 1200,
+      "default": 1200,
+      "min": 500,
+      "max": 3000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "ゲームタイトル",
+      "value": "元恋人にメッセージ",
+      "default": "元恋人にメッセージ",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_START",
+      "label": "スタートボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "リセットボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "START_BG",
+      "label": "開始画面の背景",
+      "path": "./assets/text_ex_backdrop.svg",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "99278216778713364",
+    "version_id": "99278216778593044",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "audiowide",
+  "style_anchor": "A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback.",
+  "assets": [
+    {
+      "path": "assets/bg_wheel.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback. Asset requirement: Existing Color Wheel artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing Color Wheel artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "497:506",
+      "size_tier": "full",
+      "recommended_size": "497x506",
+      "width": 497,
+      "height": 506,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Audiowide Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/icon_needle.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback. Asset requirement: Existing Needle Indicator artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing Needle Indicator artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "37:633",
+      "size_tier": "small",
+      "recommended_size": "37x633",
+      "width": 37,
+      "height": 633,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

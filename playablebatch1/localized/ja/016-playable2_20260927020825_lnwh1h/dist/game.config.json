@@ -1,0 +1,94 @@
+{
+  "tweaks": [
+    {
+      "id": "BALL_COUNT",
+      "kind": "number",
+      "label": "ボール数",
+      "value": 112,
+      "default": 112,
+      "min": 50,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "GRAVITY_Y",
+      "kind": "number",
+      "label": "重力",
+      "value": 1.2,
+      "default": 1.2,
+      "min": 0.5,
+      "max": 2.5,
+      "step": 0.1
+    },
+    {
+      "id": "DIG_RADIUS",
+      "kind": "number",
+      "label": "砂を掘るブラシサイズ",
+      "value": 26,
+      "default": 26,
+      "min": 20,
+      "max": 60,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "砂ほりパズル",
+      "default": "砂ほりパズル",
+      "max_length": 20
+    },
+    {
+      "id": "LEVEL_TEXT",
+      "label": "レベル表記",
+      "value": "レベル",
+      "default": "レベル",
+      "max_length": 10
+    },
+    {
+      "id": "WIN_TEXT",
+      "label": "クリアメッセージ",
+      "value": "レベルクリア！",
+      "default": "レベルクリア！",
+      "max_length": 25
+    },
+    {
+      "id": "BTN_RESET",
+      "label": "リセットボタン",
+      "value": "リセット",
+      "default": "リセット",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_PLAY_AGAIN",
+      "label": "もう一度ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_POST",
+      "label": "シェアボタン",
+      "value": "シェア",
+      "default": "シェア",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "SAND_DECO",
+      "label": "砂の装飾",
+      "path": "./assets/media2_20260927020936_pzpo8p00.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

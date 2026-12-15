@@ -1,0 +1,36 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "mic_wake_puppy",
+    "title": "子犬を起こそう",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "遊び方",
+      "value": "声を出して子犬を起こそう！",
+      "default": "声を出して子犬を起こそう！",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "PUPPY_AWAKE",
+      "label": "目を覚ました子犬",
+      "path": "./assets/puppy-awake.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PUPPY_SLEEP",
+      "label": "眠る子犬",
+      "path": "./assets/puppy-sleep.webp",
+      "replaceable": true
+    }
+  ]
+}

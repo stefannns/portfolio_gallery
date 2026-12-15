@@ -1,0 +1,116 @@
+{
+  "tweaks": [
+    {
+      "id": "TRIES_BASE",
+      "kind": "number",
+      "label": "初期の挑戦回数",
+      "value": 6,
+      "default": 6,
+      "min": 3,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "PEELER_SPEED",
+      "kind": "number",
+      "label": "ピーラーの速度",
+      "value": 0.08,
+      "default": 0.08,
+      "min": 0.02,
+      "max": 0.2,
+      "step": 0.01
+    },
+    {
+      "id": "DROP_SPEED",
+      "kind": "number",
+      "label": "落下速度",
+      "value": 0.3,
+      "default": 0.3,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "PEEL_WIDTH",
+      "kind": "number",
+      "label": "むく幅",
+      "value": 46.8,
+      "default": 46.8,
+      "min": 20,
+      "max": 80,
+      "step": 4
+    }
+  ],
+  "texts": [
+    {
+      "id": "TXT_PERFECT",
+      "label": "完璧にむけた時の文言",
+      "value": "きれいにむけた！",
+      "default": "きれいにむけた！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_FAIL_TITLE",
+      "label": "失敗時の見出し",
+      "value": "回数切れ！",
+      "default": "回数切れ！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_FAIL_DESC",
+      "label": "失敗時の説明",
+      "value": "5回で全部むけるかな？",
+      "default": "5回で全部むけるかな？",
+      "max_length": 60
+    },
+    {
+      "id": "TXT_CLEAR_TITLE",
+      "label": "クリア時の見出し",
+      "value": "チャレンジクリア！",
+      "default": "チャレンジクリア！",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_CLEAR_DESC",
+      "label": "クリア時の説明",
+      "value": "じゃがいもがきれいにむけたね！",
+      "default": "じゃがいもがきれいにむけたね！",
+      "max_length": 60
+    },
+    {
+      "id": "TXT_POST",
+      "label": "シェアボタンの文言",
+      "value": "シェア",
+      "default": "シェア",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "PEELER_IMG",
+      "label": "ピーラーの画像",
+      "path": "./assets/peeler.webp",
+      "replaceable": true
+    },
+    {
+      "id": "POTATO_UNPEELED",
+      "label": "皮付きじゃがいも",
+      "path": "./assets/potato_unpeeled_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "POTATO_PEELED",
+      "label": "皮をむいたじゃがいも",
+      "path": "./assets/potato_peeled_v2.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

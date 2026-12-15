@@ -1,0 +1,352 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ふたりの相性",
+      "value": "ふたりの相性",
+      "default": "ふたりの相性",
+      "max_length": 35
+    },
+    {
+      "id": "Q1_TEXT",
+      "label": "ふたりで過ごす理想の金曜の夜は？",
+      "value": "ふたりで過ごす理想の金曜の夜は？",
+      "default": "ふたりで過ごす理想の金曜の夜は？",
+      "max_length": 150
+    },
+    {
+      "id": "Q1_O0",
+      "label": "家で一緒に料理",
+      "value": "家で一緒に料理",
+      "default": "家で一緒に料理",
+      "max_length": 34
+    },
+    {
+      "id": "Q1_O1",
+      "label": "ダンスに出かける",
+      "value": "ダンスに出かける",
+      "default": "ダンスに出かける",
+      "max_length": 30
+    },
+    {
+      "id": "Q1_O2",
+      "label": "ゆっくり散歩",
+      "value": "ゆっくり散歩",
+      "default": "ゆっくり散歩",
+      "max_length": 31
+    },
+    {
+      "id": "Q1_O3",
+      "label": "サプライズがいい",
+      "value": "サプライズがいい",
+      "default": "サプライズがいい",
+      "max_length": 31
+    },
+    {
+      "id": "Q2_TEXT",
+      "label": "デートで一緒に食べるなら？",
+      "value": "デートで一緒に食べるなら？",
+      "default": "デートで一緒に食べるなら？",
+      "max_length": 150
+    },
+    {
+      "id": "Q2_O0",
+      "label": "ピザ",
+      "value": "ピザ",
+      "default": "ピザ",
+      "max_length": 30
+    },
+    {
+      "id": "Q2_O1",
+      "label": "アイス",
+      "value": "アイス",
+      "default": "アイス",
+      "max_length": 30
+    },
+    {
+      "id": "Q2_O2",
+      "label": "お寿司",
+      "value": "お寿司",
+      "default": "お寿司",
+      "max_length": 30
+    },
+    {
+      "id": "Q2_O3",
+      "label": "ポップコーン",
+      "value": "ポップコーン",
+      "default": "ポップコーン",
+      "max_length": 30
+    },
+    {
+      "id": "Q3_TEXT",
+      "label": "愛を感じる小さな行動は？",
+      "value": "愛を感じる小さな行動は？",
+      "default": "愛を感じる小さな行動は？",
+      "max_length": 150
+    },
+    {
+      "id": "Q3_O0",
+      "label": "困ったときの手助け",
+      "value": "困ったときの手助け",
+      "default": "困ったときの手助け",
+      "max_length": 34
+    },
+    {
+      "id": "Q3_O1",
+      "label": "手書きのメッセージ",
+      "value": "手書きのメッセージ",
+      "default": "手書きのメッセージ",
+      "max_length": 38
+    },
+    {
+      "id": "Q3_O2",
+      "label": "ぎゅっとハグ",
+      "value": "ぎゅっとハグ",
+      "default": "ぎゅっとハグ",
+      "max_length": 30
+    },
+    {
+      "id": "Q3_O3",
+      "label": "一緒に過ごす時間",
+      "value": "一緒に過ごす時間",
+      "default": "一緒に過ごす時間",
+      "max_length": 33
+    },
+    {
+      "id": "Q4_TEXT",
+      "label": "次にふたりで出かけるなら？",
+      "value": "次にふたりで出かけるなら？",
+      "default": "次にふたりで出かけるなら？",
+      "max_length": 150
+    },
+    {
+      "id": "Q4_O0",
+      "label": "ドライブ旅行",
+      "value": "ドライブ旅行",
+      "default": "ドライブ旅行",
+      "max_length": 31
+    },
+    {
+      "id": "Q4_O1",
+      "label": "海辺でのんびり",
+      "value": "海辺でのんびり",
+      "default": "海辺でのんびり",
+      "max_length": 37
+    },
+    {
+      "id": "Q4_O2",
+      "label": "美術館とカフェ",
+      "value": "美術館とカフェ",
+      "default": "美術館とカフェ",
+      "max_length": 36
+    },
+    {
+      "id": "Q4_O3",
+      "label": "山小屋で過ごす休日",
+      "value": "山小屋で過ごす休日",
+      "default": "山小屋で過ごす休日",
+      "max_length": 35
+    },
+    {
+      "id": "PROGRESS_LABEL",
+      "label": "質問",
+      "value": "質問",
+      "default": "質問",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_LABEL",
+      "label": "金曜の夜",
+      "value": "金曜の夜",
+      "default": "金曜の夜",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_LABEL",
+      "label": "一緒に食べたいもの",
+      "value": "一緒に食べたいもの",
+      "default": "一緒に食べたいもの",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_LABEL",
+      "label": "愛を感じる行動",
+      "value": "愛を感じる行動",
+      "default": "愛を感じる行動",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_LABEL",
+      "label": "ふたりの冒険",
+      "value": "ふたりの冒険",
+      "default": "ふたりの冒険",
+      "max_length": 80
+    },
+    {
+      "id": "RES_TITLE",
+      "label": "私の理想のデート",
+      "value": "私の理想のデート",
+      "default": "私の理想のデート",
+      "max_length": 80
+    },
+    {
+      "id": "RESTART_BTN",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE0_TITLE",
+      "label": "ロマンチックな心",
+      "value": "ロマンチックな心",
+      "default": "ロマンチックな心",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE0_DESC",
+      "label": "おいしい食事と、ふたりだけのゆったりした時間を大切に。",
+      "value": "おいしい食事と、ふたりだけのゆったりした時間を大切に。",
+      "default": "おいしい食事と、ふたりだけのゆったりした時間を大切に。",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE1_TITLE",
+      "label": "遊び心いっぱい",
+      "value": "遊び心いっぱい",
+      "default": "遊び心いっぱい",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE1_DESC",
+      "label": "ちょっとした楽しさが、いつものデートを特別にします。",
+      "value": "ちょっとした楽しさが、いつものデートを特別にします。",
+      "default": "ちょっとした楽しさが、いつものデートを特別にします。",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE2_TITLE",
+      "label": "好奇心あふれる人",
+      "value": "好奇心あふれる人",
+      "default": "好奇心あふれる人",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE2_DESC",
+      "label": "何気ないひとときに、幸せを見つけられる人です。",
+      "value": "何気ないひとときに、幸せを見つけられる人です。",
+      "default": "何気ないひとときに、幸せを見つけられる人です。",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE3_TITLE",
+      "label": "ひらめきの冒険家",
+      "value": "ひらめきの冒険家",
+      "default": "ひらめきの冒険家",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE3_DESC",
+      "label": "予定にない小さな冒険も楽しんでみて。",
+      "value": "予定にない小さな冒険も楽しんでみて。",
+      "default": "予定にない小さな冒険も楽しんでみて。",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_BTN",
+      "label": "結果をシェア",
+      "value": "結果をシェア",
+      "default": "結果をシェア",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_INVITE",
+      "label": "今度はあなたの番。何を選ぶ？",
+      "value": "今度はあなたの番。何を選ぶ？",
+      "default": "今度はあなたの番。何を選ぶ？",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_FALLBACK",
+      "label": "結果をコピーするか、カードを保存して送れます。",
+      "value": "結果をコピーするか、カードを保存して送れます。",
+      "default": "結果をコピーするか、カードを保存して送れます。",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_SUCCESS",
+      "label": "シェアしました。次はパートナーの番です。",
+      "value": "シェアしました。次はパートナーの番です。",
+      "default": "シェアしました。次はパートナーの番です。",
+      "max_length": 80
+    },
+    {
+      "id": "COPY_BTN",
+      "label": "結果をコピー",
+      "value": "結果をコピー",
+      "default": "結果をコピー",
+      "max_length": 80
+    },
+    {
+      "id": "COPY_SUCCESS",
+      "label": "コピーしました。パートナーに送ってみて。",
+      "value": "コピーしました。パートナーに送ってみて。",
+      "default": "コピーしました。パートナーに送ってみて。",
+      "max_length": 80
+    },
+    {
+      "id": "COPY_MANUAL",
+      "label": "下の結果を選んでコピーしてください。",
+      "value": "下の結果を選んでコピーしてください。",
+      "default": "下の結果を選んでコピーしてください。",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_BTN",
+      "label": "カードを保存",
+      "value": "カードを保存",
+      "default": "カードを保存",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_BUSY",
+      "label": "保存中…",
+      "value": "保存中…",
+      "default": "保存中…",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_SUCCESS",
+      "label": "カードを写真に保存しました。",
+      "value": "カードを写真に保存しました。",
+      "default": "カードを写真に保存しました。",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_FAILURE",
+      "label": "保存できませんでした。結果のコピーはできます。",
+      "value": "保存できませんでした。結果のコピーはできます。",
+      "default": "保存できませんでした。結果のコピーはできます。",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_DOWNLOAD",
+      "label": "カードのダウンロードを開始しました。",
+      "value": "カードのダウンロードを開始しました。",
+      "default": "カードのダウンロードを開始しました。",
+      "max_length": 80
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 3,
+    "title": "ふたりの相性",
+    "name": "Better Together"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "style": {
+    "profile": "Reference recreation; portrait FYP; static live first frame",
+    "font": "DynaPuff / Arial / Georgia according to game role",
+    "reference": "Private source videos are reference-only and are not shipped"
+  },
+  "assets": [
+    {
+      "id": "FRIEND_BEAN",
+      "path": "assets/friend-bean.webp",
+      "type": "image",
+      "width": 192,
+      "height": 192,
+      "source": "provided",
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+    },
+    {
+      "id": "FRIEND_CLOUDY",
+      "path": "assets/friend-cloudy.webp",
+      "type": "image",
+      "width": 192,
+      "height": 192,
+      "source": "provided",
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+    },
+    {
+      "id": "FRIEND_KITTY",
+      "path": "assets/friend-kitty.webp",
+      "type": "image",
+      "width": 192,
+      "height": 192,
+      "source": "provided",
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+    },
+    {
+      "id": "FRIEND_STARRY",
+      "path": "assets/friend-starry.webp",
+      "type": "image",
+      "width": 192,
+      "height": 192,
+      "source": "provided",
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+    },
+    {
+      "id": "PLAYFUL_FONT",
+      "path": "assets/playful.woff2",
+      "type": "font",
+      "source": "provided",
+      "description": "Existing collection DynaPuff SemiBold display font"
+    },
+    {
+      "path": "assets/ui/Poppins-Regular.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "path": "assets/ui/Poppins-Bold.woff2",
+      "produced_by": "provided_asset",
+      "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
+      "type": "font",
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/japanese-ui.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Noto Sans JP, per-game Japanese glyph subset; SIL Open Font License 1.1 notice in App.jsx and font metadata.",
+      "aspect_ratio": "n/a",
+      "size_tier": "font",
+      "recommended_size": "original",
+      "width": 0,
+      "height": 0,
+      "ok": true,
+      "license": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+    }
+  ],
+  "localization": {
+    "locale": "ja",
+    "title": "友だちビリヤード",
+    "source_locale": "it"
+  },
+  "content_locale": "ja"
+}

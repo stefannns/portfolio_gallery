@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "audiowide",
+  "style_anchor": "A synthwave tower game with a neon environment and technical display typography. Preserve the current luminous palette, tower composition, background art and sharp score hierarchy.",
+  "assets": [
+    {
+      "path": "assets/bg_main.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A synthwave tower game with a neon environment and technical display typography. Preserve the current luminous palette, tower composition, background art and sharp score hierarchy. Asset requirement: Existing Main Background Fallback artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing Main Background Fallback artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "50:89",
+      "size_tier": "full",
+      "recommended_size": "1600x2848",
+      "width": 1600,
+      "height": 2848,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Audiowide Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/exo2/Exo2-Latin.woff",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Exo2 Latin font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

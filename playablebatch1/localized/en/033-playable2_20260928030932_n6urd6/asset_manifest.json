@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "bangers",
+  "style_anchor": "A mesh tearing interaction with a full-screen material background, a compact guide capsule and a centered seconds counter during play. Preserve the current material detail and typography.",
+  "assets": [
+    {
+      "path": "assets/bg_main.webp",
+      "produced_by": "provided_asset",
+      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A mesh tearing interaction with a full-screen material background, a compact guide capsule and a centered seconds counter during play. Preserve the current material detail and typography. Asset requirement: Existing Background Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "description": "Existing Background Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "aspect_ratio": "24:43",
+      "size_tier": "full",
+      "recommended_size": "768x1376",
+      "width": 768,
+      "height": 1376,
+      "ok": true
+    },
+    {
+      "path": "assets/fonts/bangers/Bangers-Regular.woff2",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "description": "Bundled Bangers Regular font used by the existing interface. Retain its glyph coverage and current weight.",
+      "aspect_ratio": "",
+      "size_tier": "small",
+      "recommended_size": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    }
+  ],
+  "content_locale": "en"
+}

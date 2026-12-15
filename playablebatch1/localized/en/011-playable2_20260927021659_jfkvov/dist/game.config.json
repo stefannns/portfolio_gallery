@@ -1,0 +1,352 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Better Together",
+      "value": "Better Together",
+      "default": "Better Together",
+      "max_length": 35
+    },
+    {
+      "id": "Q1_TEXT",
+      "label": "Your ideal Friday night together?",
+      "value": "Your ideal Friday night together?",
+      "default": "Your ideal Friday night together?",
+      "max_length": 150
+    },
+    {
+      "id": "Q1_O0",
+      "label": "Cooking at home",
+      "value": "Cooking at home",
+      "default": "Cooking at home",
+      "max_length": 34
+    },
+    {
+      "id": "Q1_O1",
+      "label": "Going dancing",
+      "value": "Going dancing",
+      "default": "Going dancing",
+      "max_length": 30
+    },
+    {
+      "id": "Q1_O2",
+      "label": "A long walk",
+      "value": "A long walk",
+      "default": "A long walk",
+      "max_length": 31
+    },
+    {
+      "id": "Q1_O3",
+      "label": "Surprise me",
+      "value": "Surprise me",
+      "default": "Surprise me",
+      "max_length": 31
+    },
+    {
+      "id": "Q2_TEXT",
+      "label": "What would you share on a date?",
+      "value": "What would you share on a date?",
+      "default": "What would you share on a date?",
+      "max_length": 150
+    },
+    {
+      "id": "Q2_O0",
+      "label": "Pizza",
+      "value": "Pizza",
+      "default": "Pizza",
+      "max_length": 30
+    },
+    {
+      "id": "Q2_O1",
+      "label": "Ice cream",
+      "value": "Ice cream",
+      "default": "Ice cream",
+      "max_length": 30
+    },
+    {
+      "id": "Q2_O2",
+      "label": "Sushi",
+      "value": "Sushi",
+      "default": "Sushi",
+      "max_length": 30
+    },
+    {
+      "id": "Q2_O3",
+      "label": "Popcorn",
+      "value": "Popcorn",
+      "default": "Popcorn",
+      "max_length": 30
+    },
+    {
+      "id": "Q3_TEXT",
+      "label": "A little sign of love is…",
+      "value": "A little sign of love is…",
+      "default": "A little sign of love is…",
+      "max_length": 150
+    },
+    {
+      "id": "Q3_O0",
+      "label": "A helping hand",
+      "value": "A helping hand",
+      "default": "A helping hand",
+      "max_length": 34
+    },
+    {
+      "id": "Q3_O1",
+      "label": "A handwritten note",
+      "value": "A handwritten note",
+      "default": "A handwritten note",
+      "max_length": 38
+    },
+    {
+      "id": "Q3_O2",
+      "label": "A long hug",
+      "value": "A long hug",
+      "default": "A long hug",
+      "max_length": 30
+    },
+    {
+      "id": "Q3_O3",
+      "label": "Time together",
+      "value": "Time together",
+      "default": "Time together",
+      "max_length": 33
+    },
+    {
+      "id": "Q4_TEXT",
+      "label": "Choose your next little adventure.",
+      "value": "Choose your next little adventure.",
+      "default": "Choose your next little adventure.",
+      "max_length": 150
+    },
+    {
+      "id": "Q4_O0",
+      "label": "A road trip",
+      "value": "A road trip",
+      "default": "A road trip",
+      "max_length": 31
+    },
+    {
+      "id": "Q4_O1",
+      "label": "An afternoon at the beach",
+      "value": "An afternoon at the beach",
+      "default": "An afternoon at the beach",
+      "max_length": 37
+    },
+    {
+      "id": "Q4_O2",
+      "label": "Museums and cafés",
+      "value": "Museums and cafés",
+      "default": "Museums and cafés",
+      "max_length": 36
+    },
+    {
+      "id": "Q4_O3",
+      "label": "A cabin getaway",
+      "value": "A cabin getaway",
+      "default": "A cabin getaway",
+      "max_length": 35
+    },
+    {
+      "id": "PROGRESS_LABEL",
+      "label": "Question",
+      "value": "Question",
+      "default": "Question",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_LABEL",
+      "label": "Friday night",
+      "value": "Friday night",
+      "default": "Friday night",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_LABEL",
+      "label": "Date snack",
+      "value": "Date snack",
+      "default": "Date snack",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_LABEL",
+      "label": "Little gestures",
+      "value": "Little gestures",
+      "default": "Little gestures",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_LABEL",
+      "label": "Adventure",
+      "value": "Adventure",
+      "default": "Adventure",
+      "max_length": 80
+    },
+    {
+      "id": "RES_TITLE",
+      "label": "My ideal date",
+      "value": "My ideal date",
+      "default": "My ideal date",
+      "max_length": 80
+    },
+    {
+      "id": "RESTART_BTN",
+      "label": "Try again",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE0_TITLE",
+      "label": "Romantic at heart",
+      "value": "Romantic at heart",
+      "default": "Romantic at heart",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE0_DESC",
+      "label": "Good food, a slower pace, and time for two.",
+      "value": "Good food, a slower pace, and time for two.",
+      "default": "Good food, a slower pace, and time for two.",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE1_TITLE",
+      "label": "Playful spirit",
+      "value": "Playful spirit",
+      "default": "Playful spirit",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE1_DESC",
+      "label": "A little fun makes every date special.",
+      "value": "A little fun makes every date special.",
+      "default": "A little fun makes every date special.",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE2_TITLE",
+      "label": "Curious soul",
+      "value": "Curious soul",
+      "default": "Curious soul",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE2_DESC",
+      "label": "You find the magic in little moments.",
+      "value": "You find the magic in little moments.",
+      "default": "You find the magic in little moments.",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE3_TITLE",
+      "label": "Spontaneous spark",
+      "value": "Spontaneous spark",
+      "default": "Spontaneous spark",
+      "max_length": 80
+    },
+    {
+      "id": "PROFILE3_DESC",
+      "label": "Leave room for a little unexpected adventure.",
+      "value": "Leave room for a little unexpected adventure.",
+      "default": "Leave room for a little unexpected adventure.",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_BTN",
+      "label": "Share result",
+      "value": "Share result",
+      "default": "Share result",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_INVITE",
+      "label": "Your turn: what would you choose?",
+      "value": "Your turn: what would you choose?",
+      "default": "Your turn: what would you choose?",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_FALLBACK",
+      "label": "Copy your result or save a card to send.",
+      "value": "Copy your result or save a card to send.",
+      "default": "Copy your result or save a card to send.",
+      "max_length": 80
+    },
+    {
+      "id": "SHARE_SUCCESS",
+      "label": "Shared. Now it’s your partner’s turn.",
+      "value": "Shared. Now it’s your partner’s turn.",
+      "default": "Shared. Now it’s your partner’s turn.",
+      "max_length": 80
+    },
+    {
+      "id": "COPY_BTN",
+      "label": "Copy result",
+      "value": "Copy result",
+      "default": "Copy result",
+      "max_length": 80
+    },
+    {
+      "id": "COPY_SUCCESS",
+      "label": "Copied. Send it to your partner.",
+      "value": "Copied. Send it to your partner.",
+      "default": "Copied. Send it to your partner.",
+      "max_length": 80
+    },
+    {
+      "id": "COPY_MANUAL",
+      "label": "Select and copy your result below.",
+      "value": "Select and copy your result below.",
+      "default": "Select and copy your result below.",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_BTN",
+      "label": "Save card",
+      "value": "Save card",
+      "default": "Save card",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_BUSY",
+      "label": "Saving…",
+      "value": "Saving…",
+      "default": "Saving…",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_SUCCESS",
+      "label": "Card saved to your photos.",
+      "value": "Card saved to your photos.",
+      "default": "Card saved to your photos.",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_FAILURE",
+      "label": "Could not save. You can still copy your result.",
+      "value": "Could not save. You can still copy your result.",
+      "default": "Could not save. You can still copy your result.",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_DOWNLOAD",
+      "label": "Card download started.",
+      "value": "Card download started.",
+      "default": "Card download started.",
+      "max_length": 80
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 3,
+    "title": "Better Together",
+    "name": "Better Together"
+  }
+}

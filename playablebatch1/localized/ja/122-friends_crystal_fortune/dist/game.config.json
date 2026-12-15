@@ -1,0 +1,54 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "friends_crystal_fortune",
+    "title": "水晶玉の占い",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "こすって友だちを見つけよう",
+      "default": "こすって友だちを見つけよう",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "CRYSTAL",
+      "label": "ラベンダー色の水晶玉",
+      "path": "./assets/crystal.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FRIEND_BEAN",
+      "label": "ビーンのアバター",
+      "path": "./assets/friend-bean.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FRIEND_CLOUDY",
+      "label": "クラウディのアバター",
+      "path": "./assets/friend-cloudy.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FRIEND_KITTY",
+      "label": "キティのアバター",
+      "path": "./assets/friend-kitty.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FRIEND_STARRY",
+      "label": "スターリーのアバター",
+      "path": "./assets/friend-starry.webp",
+      "replaceable": false
+    }
+  ]
+}

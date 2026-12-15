@@ -1,0 +1,94 @@
+{
+  "tweaks": [
+    {
+      "id": "TARGET_SCORE",
+      "kind": "number",
+      "label": "目標スコア",
+      "value": 3,
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "MIN_DELAY",
+      "kind": "number",
+      "label": "最短の待ち時間（秒）",
+      "value": 2,
+      "default": 2,
+      "min": 1,
+      "max": 5,
+      "step": 0.5
+    },
+    {
+      "id": "MAX_DELAY",
+      "kind": "number",
+      "label": "最長の待ち時間（秒）",
+      "value": 5,
+      "default": 5,
+      "min": 3,
+      "max": 10,
+      "step": 0.5
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "タップ対決",
+      "default": "タップ対決",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_START",
+      "label": "スタートボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "リセットボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_WAIT",
+      "label": "待機中の文言",
+      "value": "待って…",
+      "default": "待って…",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FIRE",
+      "label": "タップ合図の文言",
+      "value": "今すぐタップ！",
+      "default": "今すぐタップ！",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_FAULT",
+      "label": "失敗時の文言",
+      "value": "早すぎ！",
+      "default": "早すぎ！",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_WIN",
+      "label": "勝利時の文言",
+      "value": "ナイス！",
+      "default": "ナイス！",
+      "max_length": 15
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

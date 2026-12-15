@@ -1,0 +1,59 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "tilt_cat_jump",
+    "title": "レーザーと猫",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "傾けてレーザーを動かそう",
+      "default": "傾けてレーザーを動かそう",
+      "max_length": 60
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "ROUND_SECONDS",
+      "kind": "number",
+      "label": "プレイ時間",
+      "value": 60,
+      "default": 60,
+      "min": 20,
+      "max": 120,
+      "step": 5
+    }
+  ],
+  "images": [
+    {
+      "id": "CAT",
+      "label": "ジャンプする猫",
+      "path": "./assets/leaping-tabby.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BACKDROP",
+      "label": "やさしい水彩の壁",
+      "path": "./assets/storybook-v2/cozy-wall.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PLATFORM",
+      "label": "正面から見た木の棚",
+      "path": "./assets/storybook-v3/honey-shelf-front.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CAT_IDLE",
+      "label": "立っている猫",
+      "path": "./assets/idle-tabby-v1.webp",
+      "replaceable": true
+    }
+  ]
+}

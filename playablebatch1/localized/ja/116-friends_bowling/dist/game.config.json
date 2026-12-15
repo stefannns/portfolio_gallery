@@ -1,0 +1,48 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "name": "friends_bowling",
+    "title": "友だちボウリング",
+    "content_locale": "ja",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 2,
+    "full_capability_level": 2
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "前にスワイプして転がそう",
+      "default": "前にスワイプして転がそう",
+      "max_length": 100
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "FRIEND_BEAN",
+      "label": "ビーンのアバター",
+      "path": "./assets/friend-bean.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FRIEND_CLOUDY",
+      "label": "クラウディのアバター",
+      "path": "./assets/friend-cloudy.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FRIEND_KITTY",
+      "label": "キティのアバター",
+      "path": "./assets/friend-kitty.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FRIEND_STARRY",
+      "label": "スターリーのアバター",
+      "path": "./assets/friend-starry.webp",
+      "replaceable": false
+    }
+  ]
+}

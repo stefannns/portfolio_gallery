@@ -1,0 +1,27 @@
+{
+  "config_version": "2.0",
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "HINT_TEXT",
+      "label": "回す操作の案内",
+      "value": "ビーズをスワイプして回そう",
+      "default": "ビーズをスワイプして回そう",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "CAT_TEXTURE",
+      "label": "猫ビーズの模様",
+      "path": "assets/textures/tabby-face.jpg"
+    }
+  ],
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -21,7 +21,7 @@
   const error=dialog.querySelector('.batch-view-error'), inlineError=viewport.querySelector('.fyp-error');
   const controlSets=[inlineControls,dialog.querySelector('.batch-player-controls')];
   const buttons=selector=>controlSets.flatMap(controls=>[...controls.querySelectorAll(selector)]);
-  const visibleGames=()=>api.getPoolGames?.()||api.games;
+  const visibleGames=()=>api.getFypPoolGames?.()||api.getPoolGames?.()||api.games;
   const poolKey=()=>visibleGames().map(game=>game.taskId).join(',');
   function refreshPicker(){
     const games=visibleGames();picker.replaceChildren();picker.disabled=!games.length;
@@ -110,7 +110,7 @@
     if(loadedPool!==poolKey()){selected=api.getCurrent();stop();paint();load();}
     else controls();
   });
-  window.addEventListener('playable-review-language-change',restart);
+  window.addEventListener('playable-review-language-change',()=>{refreshPicker();restart();});
   window.addEventListener('message',event=>{
     const frame=nativeFrame();
     if(!frame||event.source!==frame.contentWindow||event.origin!==origin||event.data?.type!=='playable-batch-selection')return;
