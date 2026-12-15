@@ -1,7 +1,7 @@
 {
-  "published": "2026-12-11",
-  "version": "playable-format-20261211",
-  "topics": 22,
+  "published": "2026-12-15",
+  "version": "bunny-salon-20261215",
+  "topics": 23,
   "otherGames": 13,
   "otherPets": 7,
   "otherEffects": 6,
@@ -10,7 +10,7 @@
     {
       "id": "pets",
       "label": "宠物话题",
-      "count": 9
+      "count": 10
     },
     {
       "id": "magic",
@@ -649,6 +649,24 @@
       "revision": "11b6cd5ebb6d",
       "bundleSha256": "11b6cd5ebb6db9b16f0fa9c9e3397c5e0cc1788b344bd90e891385791f03f10e",
       "sourceSha256": "48167519d74b15f5425a422a0aecf9cbffeb0a20dd255670d736dc3f5a5ec960"
+    },
+    {
+      "base": "bunny-salon-20261215",
+      "taskId": "bunny-salon-20261215",
+      "name": "Bunny Fluff Salon",
+      "topicSection": "pets",
+      "sourceLabel": "话题运营 · 宠物话题",
+      "src": "/playablebatch1/topic-runtime/bunny-salon-20261215/game.html?v=40dd3b9a3bae",
+      "zip": null,
+      "config": true,
+      "bundle": true,
+      "number": 168,
+      "packageRoot": "/playablebatch1/topic-packages/bunny-salon-20261215/",
+      "assetManifestSha256": "0ea369ff17c78c08d30bf53e4bbfa3f09e46e41db168292b534f43ee1f38de05",
+      "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1",
+      "revision": "40dd3b9a3bae",
+      "bundleSha256": "40dd3b9a3bae27693d080f537c502acf609c965be1a2700a233325a6773eb089",
+      "sourceSha256": "6bb24cae0ae5ffe303d8c8c761c5f5bf7d8ffcf5abbeccc68bcdd18ae713719a"
     }
   ]
 }

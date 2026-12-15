@@ -539,6 +539,21 @@ window.PlayableTopicBatch={
       "packageRoot": "/playablebatch1/topic-packages/bubble-ink-20261211/",
       "assetManifestSha256": "b88cae61c45ae2a19c6128c144e42fce1a7cce1e5d2e61e00281a04dc0a1c475",
       "checkSha256": "5a410cf84a590ae74958d6ad7febc4d3860e2678c46592e1536fead780bfb037"
+    },
+    {
+      "base": "bunny-salon-20261215",
+      "taskId": "bunny-salon-20261215",
+      "name": "Bunny Fluff Salon",
+      "topicSection": "pets",
+      "sourceLabel": "话题运营 · 宠物话题",
+      "src": "/playablebatch1/topic-runtime/bunny-salon-20261215/game.html?v=40dd3b9a3bae",
+      "zip": null,
+      "config": true,
+      "bundle": true,
+      "number": 168,
+      "packageRoot": "/playablebatch1/topic-packages/bunny-salon-20261215/",
+      "assetManifestSha256": "0ea369ff17c78c08d30bf53e4bbfa3f09e46e41db168292b534f43ee1f38de05",
+      "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1"
     }
   ]
 };

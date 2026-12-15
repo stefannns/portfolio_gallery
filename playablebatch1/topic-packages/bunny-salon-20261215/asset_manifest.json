@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "font_pack_id": "poppins",
+  "style_anchor": "Photographic cream-and-caramel lop-eared bunny grooming, matched dry and realistically soaked coats. Apricot rabbit-and-leaf wallpaper, sage grooming mat, cream and peach towels.",
+  "assets": [
+    {
+      "path": "assets/Poppins-Bold.woff2",
+      "description": "Poppins Bold bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "description": "Poppins Regular bundled font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
+    },
+    {
+      "path": "assets/pet-states.webp",
+      "description": "Matched cream-and-caramel lop-eared bunny grooming states: four poses selected from the generated six-cell atlas and registered to one paw baseline",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: transparent pet grooming transformation sprite sheet for a mobile pet salon game. Create exactly SIX full-body photographic portraits of the SAME adorable small cream-and-caramel HOLLAND LOP RABBIT in a strict 3-column by 2-row grid on a landscape 1536x1024 canvas. A real rabbit with long soft lop ears falling down beside its cheeks, glossy dark round eyes, tiny pink-brown nose, fine whiskers, cream chest and warm caramel patches around its crown and ears. Full natural rabbit anatomy, compact seated body, front paws and back feet visible. Same seated FRONT/slight three-quarter camera pose and same expression direction in every cell. Lock face, foot positions, camera scale and body alignment identically in all SIX cells for smooth crossfades. All parts entirely within each cell, with 12 percent empty transparent margin. Reading order: 1 slightly tousled messy dry fur with a few dusty ends; 2 tidy brushed dry fur; 3 fully WET head, cheeks, lop ears and body, darker compressed damp clumps and a gently surprised expression, no soap bubbles; 4 towel-dried slightly damp softly separated fur; 5 fully dry clean beautifully fluffy soft rabbit; 6 identical finished rabbit with a small contented blink. Charming but unmistakably a real photographed pet, never cartoon, never plush toy. Natural fur length, not a cat or long-haired dog. Soft frontal studio daylight with detailed individual fur fibers. NO collars, accessories, props, ground plane, cast shadows, labels, text, cell outlines or scene. Genuine alpha-zero transparent background outside each rabbit, not a checkerboard painted into the image.",
+      "produced_by": "image_gen",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1024:1024",
+      "recommended_size": "1024x1024",
+      "ok": true
+    },
+    {
+      "path": "assets/pet-wet.webp",
+      "description": "Realistically soaked cream-and-caramel lop-eared bunny with wet head and body, registered to the same dry-pose baseline",
+      "produced_prompt": "Use case: photorealistic-natural. Asset type: transparent pet grooming transformation sprite sheet for a mobile pet salon game. Create exactly SIX full-body photographic portraits of the SAME adorable small cream-and-caramel HOLLAND LOP RABBIT in a strict 3-column by 2-row grid on a landscape 1536x1024 canvas. A real rabbit with long soft lop ears falling down beside its cheeks, glossy dark round eyes, tiny pink-brown nose, fine whiskers, cream chest and warm caramel patches around its crown and ears. Full natural rabbit anatomy, compact seated body, front paws and back feet visible. Same seated FRONT/slight three-quarter camera pose and same expression direction in every cell. Lock face, foot positions, camera scale and body alignment identically in all SIX cells for smooth crossfades. All parts entirely within each cell, with 12 percent empty transparent margin. Reading order: 1 slightly tousled messy dry fur with a few dusty ends; 2 tidy brushed dry fur; 3 fully WET head, cheeks, lop ears and body, darker compressed damp clumps and a gently surprised expression, no soap bubbles; 4 towel-dried slightly damp softly separated fur; 5 fully dry clean beautifully fluffy soft rabbit; 6 identical finished rabbit with a small contented blink. Charming but unmistakably a real photographed pet, never cartoon, never plush toy. Natural fur length, not a cat or long-haired dog. Soft frontal studio daylight with detailed individual fur fibers. NO collars, accessories, props, ground plane, cast shadows, labels, text, cell outlines or scene. Genuine alpha-zero transparent background outside each rabbit, not a checkerboard painted into the image.",
+      "produced_by": "image_gen",
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "recommended_size": "512x512",
+      "ok": true
+    },
+    {
+      "path": "assets/salon-counter-v2.webp",
+      "description": "Apricot rabbit-and-leaf wallpaper, sage grooming mat, cream and peach towels; photographic counter preserving the original perspective and pet contact area",
+      "produced_prompt": "Use case: precise-object-edit. Edit the reference photographic pet-store grooming counter for a bunny washing game. Retain EXACTLY the same frontal camera, shallow room perspective, shelf placement, right pegboard position, empty central wall space, counter height, wide grooming mat footprint, and counter front edge. Change only the species theme and soft palette: pale apricot-cream wallpaper with small widely spaced cream rabbit-head silhouettes with two long ears and a few tiny leaf shapes; pale sage pegboard; cream and muted peach towels; small sage and cream unlabelled grooming bottles. Retain realistic warm light oak counter and make the large clear center grooming mat muted sage green. Friendly realistic pet salon, soft neutral daylight, photographic wood grain and fabric texture. The counter's back meets the wall at 54 percent image height, the mat center at 68 percent, the front edge at 80 percent, as in the reference. Keep these points and leave the mat completely clear for one pet to be composited later. Full portrait 2:3, no borders, no animal, no people, no text, no logos, no labels, no UI. Do not add depth, floor, furniture or foreground objects.",
+      "produced_by": "image_gen",
+      "width": 780,
+      "height": 1170,
+      "aspect_ratio": "780:1170",
+      "recommended_size": "780x1170",
+      "ok": true
+    }
+  ]
+}
