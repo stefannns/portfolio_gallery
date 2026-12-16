@@ -19,9 +19,9 @@ function sound(kind){
   if(document.hidden)return;
   const now=performance.now(),gap=kind==='hit'?105:170;
   if(now-(lastSounds.get(kind)||-1000)<gap)return;lastSounds.set(kind,now);
-  const paths={hit:'sfx_punch.mp3',jump:'sfx_swoosh.mp3',warning:'sfx_guard.mp3',end:'sfx_result.mp3'};
+  const paths={hit:'./assets/sfx_punch.mp3',jump:'./assets/sfx_swoosh.mp3',warning:'./assets/sfx_guard.mp3',end:'./assets/sfx_result.mp3'};
   try{
-    let audio=sounds.get(kind);if(!audio){audio=new Audio('./assets/'+paths[kind]);audio.volume=kind==='warning'?.22:.28;sounds.set(kind,audio);}
+    let audio=sounds.get(kind);if(!audio){audio=new Audio(paths[kind]);audio.volume=kind==='warning'?.22:.28;sounds.set(kind,audio);}
     audio.currentTime=0;audio.play()?.catch(()=>{});
   }catch(_){}
 }
@@ -41,7 +41,7 @@ function makeBurstTexture(){
 function createFight(host,cfg,input,onHud,onResult){
   const scene=new THREE.Scene();scene.background=new THREE.Color('#f8f4e9');
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;host.appendChild(renderer.domElement);
-  const camera=new THREE.OrthographicCamera(-3.2,3.2,4.6,-4.6,.1,60);camera.position.set(0,8.2,12.8);camera.lookAt(0,.65,0);
+  const camera=new THREE.OrthographicCamera(-3.2,3.2,4.6,-4.6,.1,60);camera.position.set(0,8.2,12.8);camera.lookAt(0,.72,0);
   scene.add(new THREE.HemisphereLight(0xffffff,0xc9d4cc,2));
   const floor=new THREE.Mesh(new THREE.CircleGeometry(3.12,96),new THREE.MeshBasicMaterial({color:'#e1eeea'}));floor.rotation.x=-Math.PI/2;scene.add(floor);
   function ring(inner,outer,color,opacity=1){const mesh=new THREE.Mesh(new THREE.RingGeometry(inner,outer,96),new THREE.MeshBasicMaterial({color,transparent:true,opacity,side:THREE.DoubleSide,depthWrite:false}));mesh.rotation.x=-Math.PI/2;mesh.position.y=.025;scene.add(mesh);return mesh;}
@@ -49,7 +49,7 @@ function createFight(host,cfg,input,onHud,onResult){
   const points=[];for(let i=-6;i<=6;i++){const x=i*.45,z=Math.sqrt(3.05**2-x*x);points.push(x,.012,-z,x,.012,z,-z,.012,x,z,.012,x);}
   const gridGeo=new THREE.BufferGeometry();gridGeo.setAttribute('position',new THREE.Float32BufferAttribute(points,3));scene.add(new THREE.LineSegments(gridGeo,new THREE.LineBasicMaterial({color:'#c6dcd4',transparent:true,opacity:.55})));
   const catGroup=new THREE.Group();scene.add(catGroup);
-  const idle=photo(catGroup,cfg.CAT_IDLE,LAYOUTS['cat-idle'],2.55);
+  const idle=photo(catGroup,cfg.CAT_IDLE,LAYOUTS['cat-idle'],2.8);
   const originalCatMap=idle.material.map;
   const catFrames=['idle','windup','swipe','recover','reach','slam'],seenCatFrames=new Set();
   let catFramesReady=false,catFrame=-1,fightDisposed=false;
@@ -57,7 +57,7 @@ function createFight(host,cfg,input,onHud,onResult){
   const catFrameMap=new THREE.TextureLoader().load(cfg.CAT_ATTACK,()=>{
     if(fightDisposed){catFrameMap.dispose();return;}
     catFramesReady=true;idle.material.map=catFrameMap;idle.material.needsUpdate=true;
-    idle.center.set(.57,.074);idle.scale.setScalar(2.55/.91);idle.scale.z=1;
+    idle.center.set(.57,.074);idle.scale.setScalar(2.8/.91);idle.scale.z=1;
     host.dataset.catAnimation='ready';
   },undefined,()=>{host.dataset.catAnimation='fallback';});
   catFrameMap.colorSpace=THREE.SRGBColorSpace;catFrameMap.repeat.set(1/3,1/2);catFrameMap.offset.set(0,.5);
@@ -68,7 +68,7 @@ function createFight(host,cfg,input,onHud,onResult){
     catFrame=index;catFrameMap.offset.set(index%3/3,(1-Math.floor(index/3))/2);
     seenCatFrames.add(catFrames[index]);host.dataset.catFrame=catFrames[index];host.dataset.catFramesSeen=[...seenCatFrames].join(',');
   }
-  const mouse=photo(scene,cfg.MOUSE,LAYOUTS.mouse,.72);
+  const mouse=photo(scene,cfg.MOUSE,LAYOUTS.mouse,.88);
   function shadow(radius){const mesh=new THREE.Mesh(new THREE.CircleGeometry(radius,40),new THREE.MeshBasicMaterial({color:'#728c83',transparent:true,opacity:.17,depthWrite:false}));mesh.rotation.x=-Math.PI/2;mesh.position.y=.021;scene.add(mesh);return mesh;}
   const catShadow=shadow(.62),mouseShadow=shadow(.32),selection=ring(.32,.345,'#75b5a5',.7);
   const burstTexture=makeBurstTexture(),bursts=[];
@@ -83,7 +83,7 @@ function createFight(host,cfg,input,onHud,onResult){
   function fan(radius,angle,spread){
     const vertices=[];for(let i=0;i<40;i++){const a=angle-spread/2+spread*i/40,b=angle-spread/2+spread*(i+1)/40;vertices.push(0,0,0,Math.cos(a)*radius,0,Math.sin(a)*radius,Math.cos(b)*radius,0,Math.sin(b)*radius);}
     const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));
-    const mesh=new THREE.Mesh(geometry,new THREE.MeshBasicMaterial({color:'#e98976',transparent:true,opacity:.25,side:THREE.DoubleSide,depthWrite:false}));mesh.position.set(boss.x,.04,boss.z);scene.add(mesh);return mesh;
+    const mesh=new THREE.Mesh(geometry,new THREE.MeshBasicMaterial({color:'#ce7666',transparent:true,opacity:.38,side:THREE.DoubleSide,depthWrite:false}));mesh.position.set(boss.x,.04,boss.z);scene.add(mesh);return mesh;
   }
   function beginPattern(){
     const type=['swipe','pounce','slam','swipe','slam','pounce'][boss.step++%6];
@@ -91,11 +91,11 @@ function createFight(host,cfg,input,onHud,onResult){
     const target=bound({x:player.x,z:player.z},2.2),angle=Math.atan2(player.z-boss.z,player.x-boss.x);
     const attack={type,age:0,lead,target,angle,from:{x:boss.x,z:boss.z},fired:false,mesh:null};
     if(type==='swipe'){attack.mesh=fan(2.35,angle,1.8);warning='Dodge the swipe';}
-    else {attack.mesh=ring(type==='pounce'?.78:.57,type==='pounce'?.86:.67,'#df806d',.55);attack.mesh.position.set(type==='pounce'?target.x:boss.x,.04,type==='pounce'?target.z:boss.z);warning=type==='pounce'?'Move out of the circle':'Jump the ring';}
+    else {attack.mesh=ring(type==='pounce'?.78:.57,type==='pounce'?.86:.67,type==='pounce'?'#cc6d62':'#c99443',.78);attack.mesh.position.set(type==='pounce'?target.x:boss.x,.04,type==='pounce'?target.z:boss.z);warning=type==='pounce'?'Move out of the circle':'Jump the ring';}
     boss.attack=attack;sound('warning');
   }
-  function addWave(x,z){const mesh=ring(.89,1,'#e6a363',.9);waves.push({x,z,radius:.12,age:0,mesh,hit:false});}
-  function resize(){const width=host.clientWidth,height=host.clientHeight;if(!width||!height)return;renderer.setSize(width,height,false);camera.left=-4.6*width/height;camera.right=4.6*width/height;camera.updateProjectionMatrix();}
+  function addWave(x,z){const mesh=ring(.86,1,'#cf9541',.95);waves.push({x,z,radius:.12,age:0,mesh,hit:false});}
+  function resize(){const width=host.clientWidth,height=host.clientHeight;if(!width||!height)return;renderer.setSize(width,height,false);const span=Math.max(4.35,3.3*height/width);camera.left=-span*width/height;camera.right=span*width/height;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();}
   resize();let observer;try{if(typeof ResizeObserver==='function'){observer=new ResizeObserver(resize);observer.observe(host);}}catch(_){}window.addEventListener('resize',resize);
   const ray=new THREE.Raycaster(),ground=new THREE.Plane(new THREE.Vector3(0,1,0),0),point=new THREE.Vector3();
   function groundAt(clientX,clientY){const box=host.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((clientX-box.left)/box.width*2-1,1-(clientY-box.top)/box.height*2),camera);return ray.ray.intersectPlane(ground,point)?bound({x:point.x,z:point.z}):null;}
@@ -122,7 +122,7 @@ function createFight(host,cfg,input,onHud,onResult){
           if(boss.cooldown<=0)beginPattern();
         }else{
           const attack=boss.attack;attack.age+=dt;
-          if(attack.mesh)attack.mesh.material.opacity=.18+.40*Math.min(1,attack.age/attack.lead);
+          if(attack.mesh)attack.mesh.material.opacity=.30+.44*Math.min(1,attack.age/attack.lead);
           if(attack.type==='swipe'){
             if(attack.age>=attack.lead&&!attack.fired){attack.fired=true;attack.mesh.material.color.set('#fff1c7');attack.mesh.material.opacity=.9;
               const bearing=Math.atan2(player.z-boss.z,player.x-boss.x),delta=Math.atan2(Math.sin(bearing-attack.angle),Math.cos(bearing-attack.angle));
@@ -216,7 +216,7 @@ const STYLE=`
 html,body,#root{width:100%;height:100%;margin:0;overflow:hidden;background:#f8f4e9}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}.boss-game{position:relative;width:100%;height:100%;overflow:hidden;background:#f8f4e9;color:#3e4845;touch-action:none;user-select:none;font-family:Arial,sans-serif}.arena{position:absolute;inset:0;touch-action:none}.arena canvas{display:block;width:100%;height:100%}
 .boss-hud{position:absolute;left:30px;right:30px;top:30px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.round-timer{font:400 28px/1 Bangers,sans-serif;letter-spacing:.8px;font-variant-numeric:tabular-nums}.mouse-health{display:flex;align-items:center;gap:7px}.mouse-health svg{width:22px;height:22px}
-.guide{position:absolute;left:30px;right:30px;top:54%;text-align:center;pointer-events:none;font:400 21px/1.2 Bangers,sans-serif;letter-spacing:.4px;animation:breathe 2.5s ease-in-out infinite;color:#586e64;text-shadow:0 1px #fff}.attack-warning{position:absolute;top:76px;left:25px;right:25px;text-align:center;pointer-events:none;font:600 14px/1.3 Arial,sans-serif;color:#ab5f4e}
+.guide{position:absolute;left:30px;right:30px;top:51.5%;text-align:center;pointer-events:none;font:400 21px/1.2 Bangers,sans-serif;letter-spacing:.4px;animation:breathe 2.5s ease-in-out infinite;color:#586e64;text-shadow:0 1px #fff}.attack-warning{position:absolute;top:76px;left:25px;right:25px;text-align:center;pointer-events:none;font:600 14px/1.3 Arial,sans-serif;color:#ab5f4e}
 .controls{position:absolute;bottom:45px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:end;gap:16px}.joystick{width:104px;height:104px;border:2px solid #a6bfb5;border-radius:50%;background:#e8f2edcc;display:grid;place-items:center;touch-action:none}.joystick i{width:44px;height:44px;border:2px solid #628b7c;border-radius:50%;background:#b0d1c3;box-shadow:0 3px #819f91;pointer-events:none}.action-buttons{display:flex;gap:10px;align-items:end}button{cursor:pointer;touch-action:none;color:#414f47;font-family:Bangers,sans-serif;letter-spacing:.3px}.action-buttons button{width:82px;height:82px;border:2px solid #526359;border-radius:23px;background:#f3e4b7;box-shadow:0 4px #8f9c8e;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:5px;gap:4px}.action-buttons button.jump{background:conic-gradient(#d0e6db var(--ready),#e4e7df 0)}.action-buttons svg{width:26px;height:26px;stroke:#526359;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.action-buttons span{font-size:16px;line-height:1}.action-buttons button:active{transform:translateY(3px);box-shadow:0 1px #8f9c8e}
 .result{position:absolute;inset:0;background:#f8f4e9c9;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}.result p{font:400 38px/1.1 Bangers,sans-serif;margin:0 0 22px;max-width:300px}.result button{font-size:21px;padding:12px 26px;border:2px solid #526359;border-radius:18px;background:#c5dfd0;box-shadow:0 3px #809287}.boss-game[data-preview=true] .boss-hud,.boss-game[data-preview=true] .controls{visibility:hidden}.boss-game[data-preview=true] .guide{top:54%}
 @keyframes breathe{50%{opacity:.65}}@media(prefers-reduced-motion:reduce){.guide{animation:none}}@media(max-width:350px){.controls{left:20px;right:20px;gap:10px}.joystick{width:88px;height:88px}.action-buttons{gap:8px}.action-buttons button{width:61px;height:72px}.boss-hud{left:25px;right:25px}}@media(max-height:520px){.controls{bottom:30px}.boss-hud{top:22px}.attack-warning{top:68px}.joystick{width:88px;height:88px}.action-buttons button{height:68px}}

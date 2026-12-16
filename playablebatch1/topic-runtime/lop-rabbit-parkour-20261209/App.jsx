@@ -165,6 +165,8 @@ function reachableCoursePath(pattern,cfg,intro=false){
   return {...pattern,pickups,landingX:route.landingX,route:{launchX:route.launchX,hold:route.hold}};
 }
 
+const PET_MOTION = {"stride": 7.1, "bob": 1.25, "lean": 0.055, "squash": 0.09};
+const PICKUP_FX = {"kind": "carrot", "pixel": false};
 const DEFAULTS = {
   SCENE_SPLIT:0.798, START_SPEED:220, MAX_SPEED:350, SPEED_RAMP:4.2, JUMP_POWER:610,
   GUIDE:'Tap to jump · Hold for height', REPLAY:'Run again',
@@ -217,7 +219,7 @@ const Sfx = {
 function freshRun(startSpeed=DEFAULTS.START_SPEED) {
   return {phase:'ready',x:80,y:0,vy:0,elapsed:0,score:0,speed:startSpeed,grounded:true,
     jumpHeld:false,holdTime:0,coyote:.09,buffer:0,jumps:0,cleared:0,platforms:0,
-    landing:0,objects:[],nextPattern:220,pattern:0,courseBag:[],lastPattern:'',seed:1+Math.floor(Math.random()*2147483645),fxSeed:9127,particles:[],impact:'',frame:0};
+    landing:0,objects:[],nextPattern:220,pattern:0,courseBag:[],lastPattern:'',seed:1+Math.floor(Math.random()*2147483645),fxSeed:9127,pickupBursts:[],eatPulse:0,particles:[],impact:'',frame:0};
 }
 function solidParts(kind,w,h){
   const part=(left,top,width,height,step=false)=>({left,top,width,height,step});
@@ -271,6 +273,42 @@ function createParkour(canvas,cfg,active,onUi) {
     for(let i=0;i<count;i++)state.particles.push({x,y,vx:(visualRandom()-.5)*100,vy:-30-visualRandom()*65,life:.25+visualRandom()*.25,color,size:1.2+visualRandom()*1.6});
     if(state.particles.length>70)state.particles.splice(0,state.particles.length-70);
   }
+  function emitPickup(x,y){
+    state.eatPulse=.22;
+    const colors=PICKUP_FX.kind==='carrot'?['#efa258','#f7ce81','#82a45a']:['#e6b65c','#fff2c6','#bc8850'];
+    const count=reduced?4:10;
+    const bits=Array.from({length:count},(_,i)=>{const a=i/count*Math.PI*2+visualRandom()*.35;return{vx:Math.cos(a)*(30+visualRandom()*34),vy:Math.sin(a)*(26+visualRandom()*26)-26,size:i%3===0?4:2.3,color:colors[i%3],angle:visualRandom()*Math.PI};});
+    state.pickupBursts.push({x,y,age:0,bits});
+    if(state.pickupBursts.length>6)state.pickupBursts.shift();
+  }
+  function drawPickupFeedback(camera){
+    for(const b of state.pickupBursts){
+      const age=b.age,fade=Math.max(0,1-age/.68),x=b.x-camera,y=b.y;
+      ctx.save();ctx.lineCap='round';
+      // A short intake motion connects the collectible with the pet's mouth.
+      if(age<.16&&treatArt&&!PICKUP_FX.pixel){
+        const u=1-Math.pow(1-age/.16,3),size=22*(1-u);
+        ctx.globalAlpha=1-u*.7;ctx.drawImage(treatArt,x+(state.x+29-camera-x)*u-size/2,y+(state.y-42-y)*u-size/2,size,size);
+      }
+      if(age<.28&&!reduced){
+        const u=age/.28;ctx.globalAlpha=(1-u)*.7;ctx.strokeStyle='#fff3cd';ctx.lineWidth=2.1*(1-u)+.4;ctx.beginPath();
+        if(PICKUP_FX.pixel){const r=Math.round((8+u*16)/2)*2;ctx.rect(Math.round(x/2)*2-r,Math.round(y/2)*2-r,r*2,r*2);}else ctx.arc(x,y,7+u*21,0,Math.PI*2);
+        ctx.stroke();
+      }
+      for(let i=0;i<b.bits.length;i++){
+        const p=b.bits[i],px=x+p.vx*age,py=y+p.vy*age+48*age*age,size=p.size*(.65+.35*fade);
+        ctx.globalAlpha=fade;ctx.fillStyle=p.color;
+        if(PICKUP_FX.pixel){ctx.fillRect(Math.round(px/2)*2,Math.round(py/2)*2,Math.max(2,Math.round(size/2)*2),Math.max(2,Math.round(size/2)*2));continue;}
+        ctx.save();ctx.translate(px,py);ctx.rotate(p.angle+age*2);
+        if(i%3===0){ctx.beginPath();for(let k=0;k<8;k++){const a=k*Math.PI/4,r=k%2?size*.26:size;const sx=Math.cos(a)*r,sy=Math.sin(a)*r;if(k)ctx.lineTo(sx,sy);else ctx.moveTo(sx,sy);}ctx.closePath();ctx.fill();}
+        else{ctx.beginPath();ctx.ellipse(0,0,size,size*.65,0,0,Math.PI*2);ctx.fill();}ctx.restore();
+      }
+      const rise=reduced?0:30*(1-Math.pow(1-Math.min(1,age/.68),2)),pop=reduced?1:1+.18*Math.sin(Math.min(1,age/.12)*Math.PI);
+      const labelX=Math.max(28,Math.min(width-30,x)),labelY=Math.max(92,y-22-rise);
+      ctx.translate(PICKUP_FX.pixel?Math.round(labelX/2)*2:labelX,PICKUP_FX.pixel?Math.round(labelY/2)*2:labelY);ctx.scale(pop,pop);ctx.globalAlpha=Math.min(1,fade*2.5);ctx.font='700 19px '+(PICKUP_FX.pixel?'Pixel':'Poppins')+', sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';ctx.strokeStyle='#fffaf0';ctx.lineWidth=3.5;ctx.strokeText('+1',0,0);ctx.fillStyle=PICKUP_FX.kind==='carrot'?'#8c512a':'#86602d';ctx.fillText('+1',0,0);ctx.restore();
+    }
+  }
+
   function addObstacle(kind,x,w,h,base=0,levels=1){state.objects.push({kind,x,w,h,base,levels,parts:solidParts(kind,w,h),passed:false});}
   function emitPotBreak(o){
     const x=o.x+o.w/2,y=floor()-(o.base||0)-o.h*.48;
@@ -333,7 +371,7 @@ function createParkour(canvas,cfg,active,onUi) {
     for(const o of state.objects){
       if(o.kind==='fish'){
         const y=floor()-o.elevation+Math.sin(state.elapsed*3+o.x*.03)*2;
-        if(!o.collected&&Math.abs(state.x-o.x)<27&&Math.abs(state.y-27-y)<31){o.collected=true;state.score++;emit(o.x,y,'#edbd5e',9);Sfx.play('fish');}
+        if(!o.collected&&Math.abs(state.x-o.x)<27&&Math.abs(state.y-27-y)<31){o.collected=true;state.score++;emitPickup(o.x,y);Sfx.play('fish');}
       }else if(!o.passed&&state.x-18>o.x+o.w){o.passed=true;state.cleared++;}
     }
     if(move.hit)finish(move.hit);
@@ -478,6 +516,9 @@ function createParkour(canvas,cfg,active,onUi) {
     const x=state.x-camera,y=state.y,air=Math.max(0,floor()-state.y);
     ctx.fillStyle='#6c60402c';ctx.beginPath();ctx.ellipse(x,floor()+3,Math.max(15,28-air*.07),4,0,0,Math.PI*2);ctx.fill();
     ctx.save();ctx.translate(x,y);
+    const gait=(state.phase==='ready'?now*.001:state.elapsed)*PET_MOTION.stride;
+    if(state.phase==='running'){const settle=Math.max(0,state.landing)/.13;const load=Math.sin(Math.min(1,settle)*Math.PI)*PET_MOTION.squash;if(state.grounded){ctx.translate(0,-Math.max(0,Math.sin(gait*Math.PI/2))*PET_MOTION.bob);ctx.scale(1+load*.7,1-load);}else ctx.rotate(Math.max(-1,Math.min(1,state.vy/500))*PET_MOTION.lean);}
+    if(state.eatPulse>0&&!reduced){const pop=Math.sin(state.eatPulse/.22*Math.PI)*.035;ctx.scale(1+pop,1-pop*.6);}
     if(state.phase==='over')ctx.rotate(-.14);
     // Preserve the natural fur and smooth subpixel jump motion.
     ctx.imageSmoothingEnabled=!PIXEL;
@@ -498,20 +539,23 @@ function createParkour(canvas,cfg,active,onUi) {
       const fade=Math.max(0,p.life/.5);ctx.fillStyle=p.color;ctx.globalAlpha=fade*.16;ctx.beginPath();ctx.arc(p.x-camera,p.y,p.size*1.8,0,Math.PI*2);ctx.fill();
       ctx.globalAlpha=fade*.40;ctx.beginPath();ctx.arc(p.x-camera,p.y,p.size*.65,0,Math.PI*2);ctx.fill();
     }ctx.globalAlpha=1;
-    const stride=state.phase==='ready'?3:9*state.speed/Number(cfg.START_SPEED);
+    const stride=state.phase==='ready'?3:PET_MOTION.stride*state.speed/Number(cfg.START_SPEED);
     state.frame=state.phase==='over'?5:state.grounded?(state.landing>0?5:Math.floor((state.phase==='ready'?now*.001:state.elapsed)*stride)%4):4;
     cat(state.frame,camera,now);
+    drawPickupFeedback(camera);
   }
   function frame(now){
     raf=requestAnimationFrame(frame);
     if(document.hidden){last=0;return;}
     const dt=Math.min(.05,Math.max(0,(now-(last||now-16))/1000));last=now;
     if(active.current){
+      state.eatPulse=Math.max(0,state.eatPulse-dt);
+      for(let i=state.pickupBursts.length-1;i>=0;i--){state.pickupBursts[i].age+=dt;if(state.pickupBursts[i].age>.68)state.pickupBursts.splice(i,1);}
       accumulator+=dt;while(accumulator>=1/120){step(1/120);accumulator-=1/120;}
       for(let i=state.particles.length-1;i>=0;i--){const p=state.particles[i];p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=(p.kind==='terracotta'?900:160)*dt;if(p.kind==='terracotta')p.angle+=p.spin*dt;if(p.life<=0)state.particles.splice(i,1);}
     }else accumulator=0;
     render(now);
-    if(now-lastUi>80){lastUi=now;canvas.dataset.phase=state.phase;canvas.dataset.distance=String(Math.floor((state.x-80)/10));canvas.dataset.score=String(state.score);canvas.dataset.jumps=String(state.jumps);canvas.dataset.cleared=String(state.cleared);canvas.dataset.platforms=String(state.platforms);canvas.dataset.course=COURSE_THEME;canvas.dataset.nextObstacle=state.objects.find(o=>o.kind!=='fish'&&o.x+(o.w||0)>state.x)?.kind||'';canvas.dataset.catFrame=String(state.frame);canvas.dataset.playerY=state.y.toFixed(2);canvas.dataset.grounded=String(state.grounded);canvas.dataset.impact=state.impact;syncUi();}
+    if(now-lastUi>80){lastUi=now;canvas.dataset.phase=state.phase;canvas.dataset.distance=String(Math.floor((state.x-80)/10));canvas.dataset.score=String(state.score);canvas.dataset.pickupBursts=String(state.pickupBursts.length);canvas.dataset.jumps=String(state.jumps);canvas.dataset.cleared=String(state.cleared);canvas.dataset.platforms=String(state.platforms);canvas.dataset.course=COURSE_THEME;canvas.dataset.nextObstacle=state.objects.find(o=>o.kind!=='fish'&&o.x+(o.w||0)>state.x)?.kind||'';canvas.dataset.catFrame=String(state.frame);canvas.dataset.playerY=state.y.toFixed(2);canvas.dataset.grounded=String(state.grounded);canvas.dataset.impact=state.impact;syncUi();}
   }
   raf=requestAnimationFrame(frame);
   return {press,release,reset,dispose(){alive=false;cancelAnimationFrame(raf);observer?.disconnect();window.removeEventListener('resize',resize);}};
@@ -554,7 +598,7 @@ html,body,#root{margin:0;width:100%;height:100%;overflow:hidden;background:#f8f5
 .parkour{position:relative;width:100%;height:100%;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;color:#514b3f;font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .parkour canvas{display:block;width:100%;height:100%;touch-action:none;image-rendering:auto}
 .hud{position:absolute;left:30px;right:30px;top:30px;display:flex;align-items:flex-start;justify-content:space-between;gap:20px;font-size:28px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.25;pointer-events:none;text-shadow:0 1px 5px #fffdf2c9}
-.hud small{font-size:16px;font-weight:400;margin-left:4px}
+.hud{color:#353a31;text-shadow:0 1px 2px #fffdf5,0 0 7px #fffaf0,1px 0 #fffdf5,-1px 0 #fffdf5}.hud small{font-size:16px;font-weight:400;margin-left:4px}
 .fish-count{display:flex;flex-direction:column;align-items:center;gap:4px}
 .fish-count img,.fish-count svg{width:26px;height:18px;object-fit:contain;flex:none}
 .guide{position:absolute;left:30px;right:30px;top:31%;margin:0;text-align:center;line-height:1.45;font-size:18px;font-weight:700;pointer-events:none;animation:breathe 2.4s ease-in-out infinite;text-shadow:0 1px 7px #fffaf1d9}

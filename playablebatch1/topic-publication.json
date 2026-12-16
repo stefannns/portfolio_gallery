@@ -1,6 +1,6 @@
 {
   "published": "2026-12-15",
-  "version": "bunny-salon-20261215",
+  "version": "pet-polish-20261215",
   "topics": 23,
   "otherGames": 13,
   "otherPets": 7,
@@ -40,14 +40,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/parkour_prototype_20261203/game.html?v=d16524c9bbe3",
+      "src": "/playablebatch1/topic-runtime/parkour_prototype_20261203/game.html?v=289e0fd7ccd7",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 128,
-      "revision": "d16524c9bbe3",
-      "bundleSha256": "d16524c9bbe3ba1de7db694dbd4ef24831bee9d4e214f979629ad61197bf06e2",
-      "sourceSha256": "b7c0379e1997f8b155893b121b2e3a9613311c0e5549de93f2c5ce4304ea4c60"
+      "revision": "289e0fd7ccd7",
+      "bundleSha256": "289e0fd7ccd7c030d9c15201064dc06e5e38cf12ecda92e9e22b279e54a1ab6e",
+      "sourceSha256": "447384d7af558eb21664dfdd220cb78e4df36e971f2cc1fff85a4d3729154988"
     },
     {
       "base": "ladder_prototype_20261203",
@@ -56,14 +56,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/ladder_prototype_20261203/game.html?v=933de42a300a",
+      "src": "/playablebatch1/topic-runtime/ladder_prototype_20261203/game.html?v=37395d2264b8",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 129,
-      "revision": "933de42a300a",
-      "bundleSha256": "933de42a300a248a387eaad7e535854f8a235017f1770e5bd5e479d85f1f647e",
-      "sourceSha256": "f8f1196fb2ced629b1f4c66d8660703fa1d2faa4d77f796729acf968bd676b0d"
+      "revision": "37395d2264b8",
+      "bundleSha256": "37395d2264b8882c8fe5b1cb42c121a62069409dc11db0277e9d5059456f55c1",
+      "sourceSha256": "7c042cb5acd23f85b247ab03802e86042bf82c3269422ce1e6963354278a1483"
     },
     {
       "base": "gap_prototype_20261203",
@@ -72,14 +72,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=cb0aae2d6a9f",
+      "src": "/playablebatch1/topic-runtime/gap_prototype_20261203/game.html?v=bf7a5522a2f9",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 131,
-      "revision": "cb0aae2d6a9f",
-      "bundleSha256": "cb0aae2d6a9f2239e41b5be74eabaf7585afc876aebae32e270af560812d8a4c",
-      "sourceSha256": "381ed39a4e9c25ed8cef898a0629cebc931daa73cd84dd39d3f66ef31e0fa4a7"
+      "revision": "bf7a5522a2f9",
+      "bundleSha256": "bf7a5522a2f93c7e133429b93f205c44a3797fcfede1de3c9274372993f7ea15",
+      "sourceSha256": "e420c83b1f63fad77bc874dfc34fe29a2e212c4ffccfd8089da06ea6c6e588a1"
     },
     {
       "base": "dog-park_prototype_20261206",
@@ -88,14 +88,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/dog-park_prototype_20261206/game.html?v=7452187c7803",
+      "src": "/playablebatch1/topic-runtime/dog-park_prototype_20261206/game.html?v=0590c1ec5528",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 132,
-      "revision": "7452187c7803",
-      "bundleSha256": "7452187c780381ab94045dc3fc3ea5d8a34a586c2cdb4ee297e65d00d7809c1d",
-      "sourceSha256": "38637fbe79cfccadefa66b7d0e950e3ecd60533a40e1efba73dc6a5f993be911"
+      "revision": "0590c1ec5528",
+      "bundleSha256": "0590c1ec55288ae15ee490956c6ca01b007fd69e784b68785a9bc22a2d8d1eb3",
+      "sourceSha256": "df8c23ceb84551b6c482e4dd9e451e39051ab95ec6a3915bb4c3177eaea5126e"
     },
     {
       "base": "cat-stack_prototype_20261206",
@@ -104,14 +104,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=668512b65e07",
+      "src": "/playablebatch1/topic-runtime/cat-stack_prototype_20261206/game.html?v=219d2d4f6bad",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 134,
-      "revision": "668512b65e07",
-      "bundleSha256": "668512b65e07c836791027fc809ae8cce246b50d2c4a52b01c72d90b280d0efd",
-      "sourceSha256": "d28ea437be82189371af8b318982eb4be6516f078cdc0f726aba4ba74b7da2dc"
+      "revision": "219d2d4f6bad",
+      "bundleSha256": "219d2d4f6badacae3ea5874b198d68925ae6e0d40dec4699f4923bf2284155b9",
+      "sourceSha256": "ff54124eb5d8311357e269b91a69a055ff0f341a8404d50840cf774a9f701034"
     },
     {
       "base": "personal-name-magic-20261202",
@@ -238,14 +238,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=5f54772050f6",
+      "src": "/playablebatch1/topic-runtime/puppy-snack_prototype_20261207/game.html?v=2d32103748f5",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 145,
-      "revision": "5f54772050f6",
-      "bundleSha256": "5f54772050f6e815944a97482666fb8c2065379427002632baaa06073ce43c19",
-      "sourceSha256": "38c28424ff96a3bcae9a4f47b5887dbc140519e5349c199726cdc46acfea51f0"
+      "revision": "2d32103748f5",
+      "bundleSha256": "2d32103748f5f175e347f32e6d5262cf80a59b7f27b5773e51f6b76d85cc7e54",
+      "sourceSha256": "ee9229e5f9cad175e119fd8e64a824f923891c64c9269af2d5d525da14ffc184"
     },
     {
       "base": "pet-salon_prototype_20261207",
@@ -253,7 +253,7 @@
       "name": "Pet Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=ec89682c1a13",
+      "src": "/playablebatch1/topic-runtime/pet-salon_prototype_20261207/game.html?v=a459b2ad3efb",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -261,9 +261,9 @@
       "packageRoot": "/playablebatch1/topic-packages/pet-salon_prototype_20261207/",
       "assetManifestSha256": "d6f2f52cec0e5605342eaa1ce26214cb8340bab646c22ed985fffdf7c80ca232",
       "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1",
-      "revision": "ec89682c1a13",
-      "bundleSha256": "ec89682c1a13d5cadb8f7e34653b06b45b94e50d60fe0803d749b6c606b3f882",
-      "sourceSha256": "60cf01c3c77a717f1641ae1f97a8f056479bcdb9ee4ed8b6ff0d59e059c7f826"
+      "revision": "a459b2ad3efb",
+      "bundleSha256": "a459b2ad3efbbe83d932b182cb91191dbcd2e96d4a31a3fc6c18e5e9e7696c79",
+      "sourceSha256": "eac08cb78338ca49ec74cc630754d6026f4783acc0520144d83f32e4bfc4ea70"
     },
     {
       "base": "green-bird_prototype_20261207",
@@ -288,14 +288,14 @@
       "topicSection": "pet-other",
       "sourceLabel": "其他宠物玩法",
       "batchCategory": "other",
-      "src": "/playablebatch1/topic-runtime/personal-cat-survival-20261202/game.html?v=297fbb6378f0",
+      "src": "/playablebatch1/topic-runtime/personal-cat-survival-20261202/game.html?v=26e8dce69c34",
       "zip": null,
       "config": true,
       "bundle": true,
       "number": 148,
-      "revision": "297fbb6378f0",
-      "bundleSha256": "297fbb6378f090cf6309f538cdd8a995a2f6167e4bf6f164bcb5e92828e5a0b0",
-      "sourceSha256": "dc06b6abda1f3e8aec6d06d28730c19bc65e68ee782f2b364c2646d92e78517a"
+      "revision": "26e8dce69c34",
+      "bundleSha256": "26e8dce69c3426967a6ec9c49d0d21d20690e8ee7ebe5a7a1980ba3c55af6b9f",
+      "sourceSha256": "880a9f722cdc2cc957f1fd82709f32c88df1c6928ba266ea0cadb69f244fde8b"
     },
     {
       "base": "personal-cat-parkour-20261202",
@@ -303,7 +303,7 @@
       "name": "My Cat Has No Brakes",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/personal-cat-parkour-20261202/game.html?v=c874d46d3795",
+      "src": "/playablebatch1/topic-runtime/personal-cat-parkour-20261202/game.html?v=024eb3bb6329",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -311,9 +311,9 @@
       "packageRoot": "/playablebatch1/topic-packages/personal-cat-parkour-20261202/",
       "assetManifestSha256": "82265f10081aadd0685a0c7b62a39be70bd60ce824246160fd57e0f01cea209a",
       "checkSha256": "068534117d7615a8464ef6ae1f6f0efff7ab0a66f0dd59dcf87c16d598ee0ff7",
-      "revision": "c874d46d3795",
-      "bundleSha256": "c874d46d379524fa8fada51adc3f151765b823b40f627c919c0c22e22986430f",
-      "sourceSha256": "dea7575d8a94af375cf1908e04a92f21d28d50d20bf55e711036161a21f182e1"
+      "revision": "024eb3bb6329",
+      "bundleSha256": "024eb3bb63299bc7fb5a4429ced914a52182a68e7eab13d3e6eb06949ccdb42d",
+      "sourceSha256": "fafa394245e1ca944cc870c0e4b69a65484987a51248a5f7e8cc589a9f25d494"
     },
     {
       "base": "pixel-chihuahua-parkour-20261209",
@@ -321,7 +321,7 @@
       "name": "Pocket Chihuahua",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/pixel-chihuahua-parkour-20261209/game.html?v=f9118dae99c3",
+      "src": "/playablebatch1/topic-runtime/pixel-chihuahua-parkour-20261209/game.html?v=e83f3f7a6df8",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -329,9 +329,9 @@
       "packageRoot": "/playablebatch1/topic-packages/pixel-chihuahua-parkour-20261209/",
       "assetManifestSha256": "349a4af02a82b31f839efbafcc7223a96c4272637908349552cb24ea5a7c9d95",
       "checkSha256": "d139d68d27663b9af809357a091d3a9fcd36b299cbb5eb20cb0ec202327a7b0a",
-      "revision": "f9118dae99c3",
-      "bundleSha256": "f9118dae99c3c718f3784dc4f9008a460090b01d1755b628e754f04a633b8bb1",
-      "sourceSha256": "c14b45f4539300d12adf3b7fcfae15a92a3eb96cae5a05ad224d15edbcda987f"
+      "revision": "e83f3f7a6df8",
+      "bundleSha256": "e83f3f7a6df8ce897da622629058c0a8afcac725ea52ecafaf9c2c77daafb757",
+      "sourceSha256": "1e0abccfa783c890dc2df0eddfad762ac3733f3af71aa8e3f5b913e563b99027"
     },
     {
       "base": "tuxedo-cat-parkour-20261209",
@@ -339,7 +339,7 @@
       "name": "Tuxedo Dash",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/tuxedo-cat-parkour-20261209/game.html?v=98e7ed7c2723",
+      "src": "/playablebatch1/topic-runtime/tuxedo-cat-parkour-20261209/game.html?v=ae954d656975",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -347,9 +347,9 @@
       "packageRoot": "/playablebatch1/topic-packages/tuxedo-cat-parkour-20261209/",
       "assetManifestSha256": "b2e38e075aa2e6e9d83153ed29461fb92eb1427eb3c81dda9fd5b659400455de",
       "checkSha256": "acd358446ad50077f8210159e54a3a0529762c1354b4e3f45ccc667195698d57",
-      "revision": "98e7ed7c2723",
-      "bundleSha256": "98e7ed7c2723b4b55a30222f3bd4f16ad6d84a385ded8199bf91510111220cb7",
-      "sourceSha256": "135d2bd28a3b25bc5398121512543d0a997dabd8d287ddffd844d953f60df4ef"
+      "revision": "ae954d656975",
+      "bundleSha256": "ae954d6569755db83688ec395b37da608e176b43050e9031f04c462fe7d53ee1",
+      "sourceSha256": "261b698bd01037d009ea7b64fc1c64589c0d883ac898710e259ee54acbebace9"
     },
     {
       "base": "corgi-parkour-20261209",
@@ -357,7 +357,7 @@
       "name": "Corgi Garden Run",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/corgi-parkour-20261209/game.html?v=d0af0b01fac3",
+      "src": "/playablebatch1/topic-runtime/corgi-parkour-20261209/game.html?v=4e0a62718b0a",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -365,9 +365,9 @@
       "packageRoot": "/playablebatch1/topic-packages/corgi-parkour-20261209/",
       "assetManifestSha256": "62daf8c47d2c06b29dd700386070b4336d0dd9e31ee5f8f800755af1b24eff82",
       "checkSha256": "d139d68d27663b9af809357a091d3a9fcd36b299cbb5eb20cb0ec202327a7b0a",
-      "revision": "d0af0b01fac3",
-      "bundleSha256": "d0af0b01fac392d1758406790c9faf0ca45e123b82318a449972c34398835c1f",
-      "sourceSha256": "cf3781a52fd55fae16d96afbd0454bd7467dd5da42091a2073208370de551e0e"
+      "revision": "4e0a62718b0a",
+      "bundleSha256": "4e0a62718b0a180ed097e26d167cc7d8a19676701d63f449fd052514958291a6",
+      "sourceSha256": "b1b010e78e59cb0bf4f9baca7d5a9a9fe2f6207df3b4c45e581150e780f9f292"
     },
     {
       "base": "lop-rabbit-parkour-20261209",
@@ -375,7 +375,7 @@
       "name": "Bunny Greenhouse Hop",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/lop-rabbit-parkour-20261209/game.html?v=44a59e17ef2e",
+      "src": "/playablebatch1/topic-runtime/lop-rabbit-parkour-20261209/game.html?v=c69dab0cb684",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -383,9 +383,9 @@
       "packageRoot": "/playablebatch1/topic-packages/lop-rabbit-parkour-20261209/",
       "assetManifestSha256": "5ba5c00e6383ecb7d199e4c74933dcd8982c8502cc5b3740b667ce0772aa7078",
       "checkSha256": "c7049e8ace2dededf2ae8cd59b6889db5fb3840cc5e5ecea0fdd356a4d354a8e",
-      "revision": "44a59e17ef2e",
-      "bundleSha256": "44a59e17ef2e83af61960e5c7d8929515d365799a3dd6c942ad5f7f865afa7b2",
-      "sourceSha256": "e16e3511dcc7f4398ed2cf0ea57218915f77bbcad708ec26678c26140d247135"
+      "revision": "c69dab0cb684",
+      "bundleSha256": "c69dab0cb6843a71e9e23a6aecb5d3b55cbebe42bebecf07be99f2bd99577304",
+      "sourceSha256": "bee0797cc29e5350e827dd1190eff842ba8c7a5eb00825124839c065d908ca5f"
     },
     {
       "base": "capybara-salon-20261209",
@@ -393,7 +393,7 @@
       "name": "Baby Capybara Spa",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/capybara-salon-20261209/game.html?v=eab6ca8f8658",
+      "src": "/playablebatch1/topic-runtime/capybara-salon-20261209/game.html?v=d8c4da904862",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -401,9 +401,9 @@
       "packageRoot": "/playablebatch1/topic-packages/capybara-salon-20261209/",
       "assetManifestSha256": "faff87855f1136f84fb9574040bdc71b360f77abb0d4213feda99f91753aeba4",
       "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1",
-      "revision": "eab6ca8f8658",
-      "bundleSha256": "eab6ca8f86580047766fa19e69d230897029dc43501303096ebb33536e8bb86c",
-      "sourceSha256": "54757673ba44dc3d88ad9c22cae7a5c20cfe52ccf2b4e860b89297a6b24c95a3"
+      "revision": "d8c4da904862",
+      "bundleSha256": "d8c4da904862895a1bdc24435f2fefc6686fb355b64882e0742b0d15f9db0793",
+      "sourceSha256": "944f2ac0457246589ae9e8a5d9a4a746824615b9dcd48a6905f06e309a933004"
     },
     {
       "base": "bichon-salon-20261209",
@@ -411,7 +411,7 @@
       "name": "Bichon Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/bichon-salon-20261209/game.html?v=67ae0892b454",
+      "src": "/playablebatch1/topic-runtime/bichon-salon-20261209/game.html?v=39ed829b4f53",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -419,9 +419,9 @@
       "packageRoot": "/playablebatch1/topic-packages/bichon-salon-20261209/",
       "assetManifestSha256": "fd446622cb63484a9f62669378e4a286cb948f1b6c591c5901ac68bc18eab2ed",
       "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1",
-      "revision": "67ae0892b454",
-      "bundleSha256": "67ae0892b4547afd403e17e088dd91b9a23213709dc3d42e8ec5891e4e47ba6e",
-      "sourceSha256": "5a0a1df0f41d973dedba69f175c934e5c0490a20bc714f76105ff6187feb8328"
+      "revision": "39ed829b4f53",
+      "bundleSha256": "39ed829b4f5324bde6ee8cfdd439f965e26633a1cc854a0bc19e1882d351f991",
+      "sourceSha256": "97206778a5bd22114961e0c0ffc83ee149e53416277bf0925f182d44a010123b"
     },
     {
       "base": "blue-cat-salon-20261209",
@@ -429,7 +429,7 @@
       "name": "Blue-Eyed Cat Spa",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/blue-cat-salon-20261209/game.html?v=2912c96398a7",
+      "src": "/playablebatch1/topic-runtime/blue-cat-salon-20261209/game.html?v=2ed2e88ee5ce",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -437,9 +437,9 @@
       "packageRoot": "/playablebatch1/topic-packages/blue-cat-salon-20261209/",
       "assetManifestSha256": "8e764d32d419606a0314b9e5c2680d6a32dbe770b57885242636cab9018090f6",
       "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1",
-      "revision": "2912c96398a7",
-      "bundleSha256": "2912c96398a79a0e2c7632514c8bdf957d2778049543acc2cc5e770538b12d42",
-      "sourceSha256": "203c7e2dce63ffb35732f3a9cb4dbab2a8395762e320e474492ea2bedd846de8"
+      "revision": "2ed2e88ee5ce",
+      "bundleSha256": "2ed2e88ee5ce18b1e83ebcd4902d037979a57ec60608c86f259eb090b87ec8df",
+      "sourceSha256": "a3dca9cea17f9e607f77bd25c72aae383e57c9995b65f268217b889655a2f15b"
     },
     {
       "base": "crystal-ember-20261210",
@@ -656,7 +656,7 @@
       "name": "Bunny Fluff Salon",
       "topicSection": "pets",
       "sourceLabel": "话题运营 · 宠物话题",
-      "src": "/playablebatch1/topic-runtime/bunny-salon-20261215/game.html?v=40dd3b9a3bae",
+      "src": "/playablebatch1/topic-runtime/bunny-salon-20261215/game.html?v=4627b3c418f1",
       "zip": null,
       "config": true,
       "bundle": true,
@@ -664,9 +664,9 @@
       "packageRoot": "/playablebatch1/topic-packages/bunny-salon-20261215/",
       "assetManifestSha256": "0ea369ff17c78c08d30bf53e4bbfa3f09e46e41db168292b534f43ee1f38de05",
       "checkSha256": "b49bbcea9c026e16d7f5e0dd192df4d78514d71339bb746f9eacf8802dc7b8a1",
-      "revision": "40dd3b9a3bae",
-      "bundleSha256": "40dd3b9a3bae27693d080f537c502acf609c965be1a2700a233325a6773eb089",
-      "sourceSha256": "6bb24cae0ae5ffe303d8c8c761c5f5bf7d8ffcf5abbeccc68bcdd18ae713719a"
+      "revision": "4627b3c418f1",
+      "bundleSha256": "4627b3c418f19cce03d264a41ea58c4c0db65333e7d334f0c5809d75143d984a",
+      "sourceSha256": "3c84b8904d7cc5462cd021fd02fcc75fb48f015c70036c8b1846a8134557211f"
     }
   ]
 }

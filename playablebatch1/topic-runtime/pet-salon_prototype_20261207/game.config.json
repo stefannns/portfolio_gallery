@@ -11,8 +11,8 @@
     {
       "id": "GUIDE",
       "label": "Instruction",
-      "value": "Brush, wash, then fluff",
-      "default": "Brush, wash, then fluff",
+      "value": "Brush, wash, dry, then fluff",
+      "default": "Brush, wash, dry, then fluff",
       "max_length": 70
     },
     {

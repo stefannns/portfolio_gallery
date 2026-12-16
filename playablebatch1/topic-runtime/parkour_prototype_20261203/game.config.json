@@ -11,8 +11,8 @@
     {
       "id": "GUIDE",
       "label": "Instruction",
-      "value": "Swipe to dodge · Up to jump · Down to slide",
-      "default": "Swipe to dodge · Up to jump · Down to slide",
+      "value": "Swipe to dodge",
+      "default": "Swipe to dodge",
       "max_length": 70
     },
     {
