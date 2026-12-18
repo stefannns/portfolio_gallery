@@ -29,8 +29,20 @@ export const waterField=`
          push+=dir*(crest-trough)*.16;
        }
      }else{
-       float off=d-age*1.04,env=r.w*exp(-abs(off)*6.4)*(1.-age/2.7);
-       push+=dir*env*.092*sin(off*30.);foam+=env*.16*(.5+.5*cos(off*42.));
+       // A bright leading crest and a much quieter return. The sun catches
+       // only part of the arc, keeping repeated splashes transparent.
+       float off=d-age*(1.32-.115*age)+dot(slope,dir)*.21;
+       if(off<.23&&off>-.44){
+         float w=.031+.017*age;
+         vec3 wave=(off+vec3(0.,.068,.154+.038*age))/w;
+         vec3 lobes=exp(-wave*wave);
+         float env=r.w*(1.-smoothstep(.14,2.35,age))*(1.-.3*age);
+         float peak=lobes.x+.36*lobes.z;
+         float sun=.46+.32*dot(dir,vec2(-.70,-.71))+.21*sin(p1+p2);
+         push+=dir*env*.102*(peak-lobes.y);
+         ringLight+=env*peak*(.07+.26*sun);
+         ringShade+=env*lobes.y*.64;
+       }
      }
    }
  }

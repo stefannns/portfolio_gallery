@@ -2,7 +2,7 @@
 // submerged render so a bubble crossing a koi bends its markings in real time.
 import * as T from 'three';
 export function liquidBubbles(opt,capacity){
- const g=new T.SphereGeometry(1,36,24);
+ const g=new T.SphereGeometry(1,28,18);
  const film=new T.InstancedBufferAttribute(new Float32Array(capacity*2),2).setUsage(T.DynamicDrawUsage);
  g.setAttribute('film',film);
  const m=new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{bed:{value:opt.texture},dims:{value:opt.size}},
@@ -33,17 +33,25 @@ export function liquidBubbles(opt,capacity){
    tr.r=texture2D(bed,clamp(uv+shift*(1.+.065*rim),halfPx,1.-halfPx)).r;
    tr.b=texture2D(bed,clamp(uv+shift*(1.-.075*rim),halfPx,1.-halfPx)).b;
    float phase=F.y+F.x*3.4;
-   float thickness=2.35*rim+.39*sin(n.y*6.+n.x*2.+phase)+.18*cos(n.x*7.-phase);
+   // Thin film drains toward the lower edge as the sphere rises.
+   vec2 currents=n.xy+vec2(.11*sin(4.*n.y+phase),.08*cos(n.x*5.-phase));
+   float thickness=1.86*rim-.58*currents.y+.25*sin(currents.y*7.+currents.x*1.6+phase)
+                  +.14*cos(currents.x*7.-phase);
    vec3 film=.56+.44*cos(6.28*(thickness*.64+vec3(.03,.32,.60)));
-   float fres=.023+.79*pow(rim,2.1);
+   float fres=.023+.78*pow(rim,1.7);
    // Long broken reflections of the sun and bright bank. Keep the middle clear.
    float cres=length((n.xy-vec2(-.095,.055))*vec2(.93,1.06))-.76;
    float soft=max(.035,fwidth(cres)*1.3);
    float card=exp(-cres*cres/(soft*soft))*smoothstep(.08,.77,n.y-n.x);
    float key=pow(max(0.,dot(n,normalize(vec3(-.39,.53,.76)))),110.);
-   vec3 sky=mix(vec3(.32,.69,.75),film*1.12,.54);
+   float lip=length(n.xy*vec2(1.,.97))-.903;
+   float band=max(.022,fwidth(lip));
+   float bounce=exp(-lip*lip/(band*band))*smoothstep(.29,.94,-n.y+.31*n.x);
+   float flash=pow(max(0.,dot(n,normalize(vec3(.31,-.74,.57)))),178.);
+   vec3 sky=mix(vec3(.32,.69,.75),film*1.12,.62);
    vec3 result=mix(tr,sky,fres)+film*pow(rim,.8)*.16+vec3(1.04,1.03,.91)*(card*.82+key+seam*.68);
-   float opacity=clamp(.60+.34*rim+card+seam,0.,1.)*smoothstep(-aa,aa,edge);
+   result+=vec3(.53,.89,1.)*(.48*bounce+.87*flash)+film*seam*.46;
+   float opacity=clamp(.48+.48*rim+card+seam+bounce+flash,0.,1.)*smoothstep(-aa,aa,edge);
    gl_FragColor=vec4(result,opacity);
    #include <tonemapping_fragment>
    #include <colorspace_fragment>

@@ -1,7 +1,7 @@
 import * as T from 'three';
 import {rng,TAU} from './swim.mjs';
 import {pondweed} from './botany.js';
-import {koiModel} from './fish.js?v=first-water-1';
+import {koiModel} from './fish.js?v=plume-1';
 import {createLaneSpacing} from './koi-spacing.mjs';
 import {varieties,swimLane} from './reading-koi.mjs';
 
@@ -121,6 +121,7 @@ export function downstream(scene,under,lily,day){
       }
       space(swimmers,home,dt);
       for(const v of swimmers){v.model.position.x=v.x;v.model.position.z=v.z;}
+      return swimmers;
     }
   };
 }

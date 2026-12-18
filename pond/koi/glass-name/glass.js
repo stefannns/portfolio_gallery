@@ -1,7 +1,7 @@
 import * as T from 'three';
 import {mergeVertices} from '../../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
 import {bevel,createNameFloat} from './float.mjs?v=glide-1';
-import {lightGLSL} from '../daylight.js?v=rays-1';
+import {lightGLSL} from '../daylight.js?v=shoal-1';
 export {createNameFloat};
 export {finishIndex,finishPicker} from './finishes.js?v=sunlit-home-1';
 

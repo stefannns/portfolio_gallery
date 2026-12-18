@@ -1,23 +1,24 @@
+import {durations} from './reactions.mjs';
 import {phoneLayout} from './phone-layout.mjs';
 import * as T from 'three';
 import {createSwim,clamp,TAU} from './swim.mjs?v=glass-1';
-import {daylight,skyProbe} from './daylight.js?v=rays-1';
+import {daylight,skyProbe} from './daylight.js?v=shoal-1';
 import {airlight} from './airlight.js?v=canopy-3';
-import {optics} from './optics.js?v=anchored-ink-1';
-import {garden,softShadow} from './garden.js?v=first-water-1';
+import {optics} from './optics.js?v=plume-1';
+import {garden,softShadow} from './garden.js?v=plume-1';
 import {materialsSettled,openingProgress} from './opening-materials.js';
-import {titleInk,titleSelector} from './title-ink.js?v=glass-1';
+import {titleInk,titleSelector} from './title-ink.js?v=plume-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
 import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
 import {readingLanes} from './reading-koi.mjs';
-import {koiModel} from './fish.js?v=first-water-1';
+import {koiModel} from './fish.js?v=plume-1';
 import {pondAudio} from './audio.js?v=pellets-3';
 import {menu,byId,makePicker,pelletVisibility} from './feed.mjs?v=pellet-fade-1';
-import {flameSprite} from './three-flames.js?v=ember-1';
-import {impacts,lightWater} from './interaction-fx.js?v=heat-2';
-import {mealVFX} from './meal-vfx.js?v=pellets-3';
+import {flameSprite} from './three-flames.js?v=plume-1';
+import {impacts,lightWater} from './interaction-fx.js?v=plume-1';
+import {mealVFX} from './meal-vfx.js?v=plume-1';
 import {pondFood} from './pond-food.js';
-import {trails} from './trails.js?v=body-wake-2';
+import {trails} from './trails.js?v=plume-1';
 
 const view=document.querySelector('.water-view'),status=document.querySelector('#status'),sound=document.querySelector('.sound');
 const drawer=document.querySelector('#feed-drawer'),toggle=document.querySelector('.drawer-toggle'),choices=drawer.querySelector('.choices'),pick=makePicker();
@@ -48,7 +49,7 @@ const glassContrast=matchMedia('(forced-colors:active), (prefers-contrast:more),
 let glassKit;
 openingProgress(.24);
 if((!nameMode||nameMode==='glass')&&!glassContrast.matches){
-  try{const api=await import('./glass-name/glass.js?v=sunlit-home-1');glassKit={api,field:await api.loadField()};}
+  try{const api=await import('./glass-name/glass.js?v=shoal-1');glassKit={api,field:await api.loadField()};}
   catch(err){console.warn('Using the original pond lettering.',err);}
 }
 function run(){
@@ -56,36 +57,32 @@ function run(){
   let renderer;try{renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});}catch{return false;}
   const maxDpr=Math.min(window.devicePixelRatio||1,phoneLayout.matches?1.25:1.65);renderer.setPixelRatio(maxDpr);renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;
   renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=.98;
-  renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFShadowMap;
   document.querySelector('#pond-surface').append(renderer.domElement);renderer.domElement.setAttribute('aria-hidden','true');
   const scene=new T.Scene(),cam=new T.OrthographicCamera(-8,8,5,-5,.1,80),ray=new T.Raycaster(),waterPlane=new T.Plane(new T.Vector3(0,1,0),0),tmp=new T.Vector3();
   const tilt=64*Math.PI/180;cam.position.set(0,21*Math.sin(tilt),21*Math.cos(tilt));cam.lookAt(0,0,0);
   const under=new T.Scene(),day=daylight(),setLight=lightWater(day),opt=optics(renderer),probe=skyProbe(renderer);under.environment=scene.environment=probe;
-  function lights(stage,shadows){
-    stage.environmentIntensity=shadows?.28:.38;
+  function lights(stage,underwater){
+    stage.environmentIntensity=underwater?.28:.38;
     stage.add(new T.HemisphereLight('#c6e6eb','#365c52',.52));
     const sun=new T.DirectionalLight('#ffe5b4',2.72);sun.position.set(-6.2,5.2,-5.9);stage.add(sun);
-    sun.castShadow=shadows;
-    if(shadows){sun.shadow.mapSize.setScalar(phoneLayout.matches?512:1024);sun.shadow.normalBias=.020;sun.shadow.bias=-.0005;sun.shadow.camera.near=.1;sun.shadow.camera.far=65;}
     const bounce=new T.DirectionalLight('#b6e6e5',.48);bounce.position.set(3.4,2.4,3);stage.add(bounce);
     return sun;
   }
   const surfaceSun=lights(scene,false),resizeAir=airlight(scene,cam,surfaceSun.position,day.sunTime);
-  const key=lights(under,true);under.add(key.target);
-  const homeCameraZ=cam.position.z;let homeSunZ=0,travel=0,maxTravel=0,metersPerPx=0,scrollDirty=true;
+  lights(under,true);
+  const homeCameraZ=cam.position.z;let travel=0,maxTravel=0,metersPerPx=0,scrollDirty=true;
   const main=document.querySelector('main'),surface=document.getElementById('pond-surface');
   function trackScroll(){
     const offset=window.scrollY;
     travel=clamp(offset*metersPerPx,0,maxTravel);
     fadePellets(pelletVisibility(offset,view.clientHeight));
     cam.position.z=homeCameraZ+travel;cam.updateMatrixWorld();
-    key.position.z=homeSunZ+travel;key.target.position.z=travel;key.target.updateMatrixWorld();
     env.viewAt(travel);scrollDirty=false;
   }
   addEventListener('scroll',()=>{scrollDirty=true;},{passive:true});
   let rx=7,rz=4,t=0;
   const floating=glassKit?.api.createNameFloat(),sim=createSwim(rx,rz,floating),env=garden(scene,under,day,opt);
-  const titles=titleInk(env.waterUniforms,{hero:!floating}),sm=softShadow(),trail=trails(scene,under,env),impact=impacts(scene,env);
+  const titles=titleInk(env.waterUniforms,{hero:!floating}),sm=softShadow(),trail=trails(scene),impact=impacts(scene,env,opt);
   const glass=floating?glassKit.api.glassLetters(renderer,scene,under,day,glassKit.field,floating,surfaceSun):null;
   if(glass){
     if(nameMode==='glass')glassKit.api.finishPicker(view.closest('.pond-hero'),glass);
@@ -117,12 +114,9 @@ function run(){
   function sprite(tex,group){const s=new T.Sprite(new T.SpriteMaterial({map:tex,transparent:true,depthWrite:false,toneMapped:false}));s.renderOrder=7;group.add(s);return s;}
   const actors=sim.fish.map(f=>{
     const koi=koiModel(f.id,day);under.add(koi.group);
-    const shadow=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:sm,transparent:true,opacity:.66,depthWrite:false}));
-    shadow.rotation.order='YXZ';shadow.rotation.x=-Math.PI/2;shadow.renderOrder=1;under.add(shadow);
     const fx=new T.Group();scene.add(fx);
-    const fire=flameSprite();fx.add(fire);const music=Array.from({length:3},()=>sprite(notes,fx));
-    for(const s of music)s.visible=false;
-    return {...koi,shadow,fx,fire,music,lastWake:-20};
+    const fire=flameSprite();fx.add(fire);const music=sprite(notes,fx);music.visible=false;
+    return {...koi,fx,fire,music,lastWake:-20};
   });
   const foods=new Map(),miniatures=pondFood(scene,sm);
   toggle.addEventListener('pointerenter',()=>miniatures.warm(),{once:true});
@@ -223,9 +217,7 @@ function run(){
     env.resize(rx,rz,maxTravel,measureLanes());resizeAir(rx,rz);wake.reset();
     view.parentNode.style.setProperty('--hint-gap',(nameWidth/spanW*w*.115+clamp(vh*.034,16,48))+'px');
     if(sizeChanged){renderer.setSize(w,h,false);opt.resize(w,h);}
-    const cover=Math.max(6,Math.hypot(rx,rz)+1),sc=key.shadow.camera;
-    key.position.set(-.62,.52,-.59).normalize().multiplyScalar(cover+7);homeSunZ=key.position.z;trackScroll();
-    sc.left=sc.bottom=-cover;sc.top=sc.right=cover;sc.far=cover*2+14;sc.updateProjectionMatrix();
+    trackScroll();
     aim=[0,0];cursor.position.set(0,.045,0);
   }
   const layoutObserver=new ResizeObserver(resize);layoutObserver.observe(surface);layoutObserver.observe(view);layoutObserver.observe(document.querySelector('#portfolio'));resize();let last=0,raf=0,slowSeconds=0;
@@ -249,7 +241,9 @@ function run(){
     const glassOn=!!glass&&!glassFailure&&!glassContrast.matches&&!waterContextLost;
     floating?.setEnabled(glassOn);
     for(let j=0;j<n;j++)for(const {fish:f,pellet:p} of sim.step(dt/n,reduced)){
-      const m=foods.get(p.id);if(m){miniatures.remove(m);foods.delete(p.id);}impact.spawn(p.x,p.z,sim.time,p.type==='rice'?.68:.85,reduced);audio.bite(p.type);
+      const m=foods.get(p.id);if(m){miniatures.remove(m);foods.delete(p.id);}
+      const bite=p.type==='rice'?.62:.77;
+      impact.spawn(p.x,p.z,sim.time,bite*(p.age<.72?.60:1),reduced);audio.bite(p.type);
       meals.start(f,p,sim.time,reduced);view.dataset.lastMeal=p.type;view.dataset.fish=String(f.id);
       status.textContent=byId[p.type].message;
     }
@@ -260,18 +254,40 @@ function run(){
       view.dataset.glassBumps=String(floating.bumps);view.dataset.glassLastMeal=hit.type;}
     env.tick(t,reduced,wake.sample(travel,rx,rz,t,dt,reduced,emitWake,scrollPointer),sim.fish);
     for(const p of sim.pellets){const q=foods.get(p.id);if(q)miniatures.tick(q,p,t,reduced);}
+    day.musicPulse.value=reduced?.35:audio.pulse(t);
     for(const f of sim.fish){
       const a=actors[f.id];a.group.position.set(f.x,f.depth+f.lift+(f.floatDepth||0),f.z);a.group.scale.setScalar(f.length);a.group.rotation.order='YXZ';a.group.rotation.set(.018*Math.sin(t+f.id)+f.pitch,f.h+f.yaw,f.bend*.095+f.roll,'YXZ');a.update(f,t,reduced);
       trail.release(f,t,reduced,a.group,opt.viewRay);
-      a.shadow.position.set(f.x+.67,-1.20,f.z+.58);a.shadow.rotation.y=f.h;a.shadow.scale.set(f.length*.46,f.length*1.22,1);
       if(f.riceWake&&t>=f.riceWake){if(!reduced&&!f.food)env.ripple(f.x+Math.sin(f.h)*f.length*.38,f.z+Math.cos(f.h)*f.length*.38,t,.23);f.riceWake=0;}
       if(f.food&&!reduced&&t-a.lastWake>.99&&f.depth>-.22){env.ripple(f.x,f.z,t,.34);a.lastWake=t;}
-      if(!f.food&&!reduced&&f.kick>1.15&&t-a.lastWake>.32){env.ripple(f.x-Math.sin(f.h)*f.length*.40,f.z-Math.cos(f.h)*f.length*.40,t,Math.min(.95,.27+f.kick*.16));a.lastWake=t;}
+      if(!f.food&&!reduced&&f.kick>1.15&&t-a.lastWake>.40&&
+         (a.wakeX===undefined||Math.hypot(f.x-a.wakeX,f.z-a.wakeZ)>.42)){
+        env.ripple(f.x-Math.sin(f.h)*f.length*.40,f.z-Math.cos(f.h)*f.length*.40,t,Math.min(.54,.19+f.kick*.11));
+        a.lastWake=t;a.wakeX=f.x;a.wakeZ=f.z;
+      }
       a.fx.position.set(f.x,.065,f.z);a.fx.rotation.y=f.h+f.yaw;
-      const spicy=f.effect==='spicy',disco=f.effect==='disco',fade=clamp((f.until-t)*2,0,1),rate=reduced?.42:1;
-      a.fire.visible=spicy;if(spicy){a.fire.material.uniforms.age.value=t*rate+f.id;a.fire.position.set(0,.12,-f.length*.29);a.fire.material.uniforms.span.value=f.length*(reduced?.72:1);a.fire.material.uniforms.gain.value=fade*Math.min(1,(t-f.ateAt)*5);}
-      setLight(f,t,reduced,audio.pulse(t));
-      a.music.forEach((s,i)=>{s.visible=disco&&i===0;if(!s.visible)return;const u=(t*rate*.87+i/3)%1;s.position.set(.15+Math.sin(i*3+u*5)*.35,.13+u*.5,-.18-u*.79);s.scale.setScalar((.26+.1*u)*fade);s.material.opacity=Math.sin(Math.PI*u);s.material.rotation=.22*Math.sin(u*4+i);});
+      const spicy=f.effect==='spicy',disco=f.effect==='disco',rate=reduced?.42:1;
+      const age=f.effect?durations[f.effect]-(f.until-t):0;
+      const fade=T.MathUtils.smoothstep(f.until-t,0,.65)*T.MathUtils.smoothstep(age,0,.21);
+      a.fire.visible=spicy;
+      if(spicy){
+        const u=a.fire.material.uniforms;
+        u.wag.value=f.wag;u.bend.value=f.bend;
+        u.age.value=age*rate+f.id;u.gain.value=fade*(reduced?.59:1);
+        u.span.value=f.length*(reduced?.68:.88+.13*clamp(f.speed/2,0,1));
+        // Match the projected back of the fish even as it dips below the surface.
+        a.fx.position.z+=(a.fx.position.y+.047*u.span.value-a.group.position.y-.085*f.length)*opt.viewRay.z/opt.viewRay.y;
+      }
+      setLight(f,t,reduced);
+      const note=a.music;
+      note.visible=disco;
+      if(disco){
+        const u=(age*rate/1.35)%1;
+        note.position.set(.15+Math.sin(u*5)*.35,.13+u*.5,-.18-u*.79);
+        note.scale.setScalar((.26+.1*u)*fade);
+        note.material.opacity=Math.sin(Math.PI*u);
+        note.material.rotation=.22*Math.sin(u*4);
+      }
     }
     if(testMode&&document.documentElement.hasAttribute('data-meal-study')){
       const e=sim.fish[Number(view.dataset.fish)||0];view.dataset.studyAge=(t-e.ateAt).toFixed(2);
@@ -279,7 +295,7 @@ function run(){
     }
     const glassVisible=glassOn&&!main.inert&&travel<rz+floating.em*1.9;
     glass?.pose(t,reduced,glassVisible);
-    meals.tick(sim.fish,t,reduced);impact.tick(t);trail.tick(t);opt.draw(under,scene,cam);
+    meals.tick(sim.fish,t,reduced);impact.tick(t);opt.draw(under,scene,cam);
     if(glassVisible){
       try{if(glass.draw(cam)&&!document.documentElement.hasAttribute('data-glass-name'))document.documentElement.dataset.glassName='floating';}
       catch(err){glassFailure=true;floating.setEnabled(false);delete document.documentElement.dataset.glassName;console.warn('Restoring the original lettering.',err);}
@@ -301,12 +317,15 @@ function run(){
   document.addEventListener('visibilitychange',visibility);
   const testMode=new URLSearchParams(location.search).get('pelletStudy');
   if(testMode&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)){
-    import('./meal-study.js').then(({installStudy})=>installStudy({initial:testMode,choose,menu,
+    import('./meal-study.js?v=plume-1').then(({installStudy})=>installStudy({initial:testMode,choose,menu,
       reset(){resize();},play(type){
         meals.clear();trail.clear();impact.clear();env.clearRipples();
         for(const q of foods.values())miniatures.remove(q);foods.clear();sim.clearPellets();
-        for(const q of sim.fish){q.effect=null;q.meal=null;q.until=-1;}
-        const f=sim.fish[0];f.x=-.10*rx;f.z=.24*rz;f.h=-2.72;f.speed=.38;f.goal=null;
+        for(const q of sim.fish){q.effect=null;q.meal=null;q.until=-1;q.ateAt=-100;q.riceWake=0;actors[q.id].wakeX=undefined;actors[q.id].lastWake=-20;}
+        const f=sim.fish[0];f.x=.04*rx;f.z=.68*rz;f.h=-1.65;f.speed=.38;f.goal=null;
+        // Replaying teleports one fish. Resolve contact before the physics
+        // guard remembers this as its last safe pose.
+        sim.resize(rx,rz);floating?.settle(sim.fish);
         const reach=f.length*.40+.1;
         choose(type);miniatures.warm();feed(f.x+Math.sin(f.h)*reach,f.z+Math.cos(f.h)*reach);
       }}));

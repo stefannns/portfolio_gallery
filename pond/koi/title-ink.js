@@ -1,7 +1,7 @@
 // Typeset in the DOM so the water lettering keeps the same line breaks,
 // keyboard navigation and accessible names as the plain HTML headings.
 import * as T from 'three';
-import {waterField} from './water-field.js';
+import {waterField} from './water-field.js?v=plume-1';
 export const titleSelector='.pond-hero h1,#portfolio .work-heading,#portfolio .work-copy h3,#portfolio .resume-head h2,#portfolio .resume-columns h3';
 export const titleSlots=12;
 

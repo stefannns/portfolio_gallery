@@ -1,9 +1,10 @@
 import * as T from 'three';
 import {openingMaterials} from './opening-materials.js';
-import {bedShader,surfaceShader} from './optics.js?v=anchored-ink-1';
+import {bedShader,surfaceShader} from './optics.js?v=plume-1';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
-import {downstream} from './downstream.js?v=first-water-1';
+import {downstream} from './downstream.js?v=plume-1';
+import {shoalWater} from './shoal-water.js';
 import {TAU,rng} from './swim.mjs';
 const noise=`
 float hash2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
@@ -38,6 +39,29 @@ function leafTexture(){
   }
   const tex=new T.CanvasTexture(c);tex.colorSpace=T.SRGBColorSpace;return tex;
 }
+// Where water curves up to a floating leaf, a narrow dark band and a broken
+// sky reflection follow its edge. Reuse the shadow draw for the contact band.
+function padWater(pads){
+  const points=[],colors=[],indices=[];
+  for(const g of pads){
+    const pos=g.attributes.position;
+    for(let j=0;j<pos.count;j+=8){
+      const x=pos.getX(j+3),z=pos.getZ(j+3);
+      const dx=x-pos.getX(j),dz=z-pos.getZ(j),len=Math.hypot(dx,dz);
+      const nx=dx/len,nz=dz/len,i=points.length/3;
+      const catchLight=Math.pow(Math.max(0.,-.71*nx-.70*nz),2)*(.62+.36*Math.sin(23*x+17*z));
+      for(const width of [-.082,-.012,.009,.053]){
+        points.push(x+nx*width,pos.getY(j+3)*.71,z+nz*width);
+      }
+      colors.push(.003,.010,.008,.21, .004,.012,.012,.34,
+        .012+.51*catchLight,.028+.56*catchLight,.026+.46*catchLight,.15, .005,.018,.021,0);
+      if(j>0)for(let k=i;k<i+3;k++)indices.push(k-4,k,k-3,k-3,k,k+1);
+    }
+  }
+  const g=new T.BufferGeometry();
+  g.setAttribute('position',new T.Float32BufferAttribute(points,3));
+  g.setAttribute('color',new T.Float32BufferAttribute(colors,4));g.setIndex(indices);return g;
+}
 let leafMap;
 function lily(group,shadowGroup,rand,amount,flower){
   const tones=['#608555','#7e9650','#527b61','#a4a361','#56815b','#73904e'];
@@ -45,7 +69,7 @@ function lily(group,shadowGroup,rand,amount,flower){
   const leafMaterial=new T.MeshStandardMaterial({map:leafMap,bumpMap:leafMap,bumpScale:.0032,vertexColors:true,side:T.DoubleSide,roughness:.53});
   for(let i=0;i<amount;i++){
     const a=start+i*2.399+(rand()-.5)*.36,r=.46*Math.sqrt(i),x=r*Math.cos(a)*1.12,z=r*Math.sin(a)*.83;
-    const R=i===0?.47:.15+.27*rand(),g=new T.Group();g.position.set(x,.037+.010*(i%4),z);g.rotation.y=rand()*TAU;group.add(g);pads.push(g);
+    const R=i===0?.47:.15+.27*rand(),g=new T.Object3D();g.position.set(x,.037+.010*(i%4),z);g.rotation.y=rand()*TAU;
     
     const p=[],idx=[],c=[],uv=[],clr=new T.Color(tones[i%tones.length]),n=54,rot=rand()*TAU,gap=.08+.21*rand(),oblong=.89+.16*rand();
     for(let j=0;j<=n;j++){const t=j/n,ang=rot+gap*.5+t*(TAU-gap),notch=Math.pow(Math.abs(t-.5)*2,12),dist=R*(1-.25*notch+.043*Math.sin(ang*3)+.026*Math.cos(ang*7)+.013*Math.sin(ang*13));
@@ -56,14 +80,23 @@ function lily(group,shadowGroup,rand,amount,flower){
       }
       if(j<n)for(let k=0;k<3;k++){const b=j*4+k;idx.push(b,b+4,b+1,b+4,b+5,b+1);}
     }
-    const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(p,3));geo.setAttribute('uv',new T.Float32BufferAttribute(uv,2));geo.setAttribute('color',new T.Float32BufferAttribute(c,3));geo.setIndex(idx);geo.computeVertexNormals();g.add(new T.Mesh(geo,leafMaterial));
-    const sg=geo.clone();g.updateMatrix();sg.applyMatrix4(g.matrix);sg.translate(.32,-1.13,.24);silhouettes.push(sg);
+    const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(p,3));geo.setAttribute('uv',new T.Float32BufferAttribute(uv,2));geo.setAttribute('color',new T.Float32BufferAttribute(c,3));geo.setIndex(idx);geo.computeVertexNormals();
+    // Each patch floats as one piece. Bake its local transforms once so that
+    // the pad veins, petal clusters and water shadows retain their alignment.
+    g.updateMatrix();geo.applyMatrix4(g.matrix);pads.push(geo);
+    const sg=geo.clone();sg.translate(.32,-1.13,.24);
+    const points=sg.attributes.position,shades=[];
+    for(let j=0;j<points.count;j++)shades.push(.006,.027,.027,[.35,.33,.22,0][j%4]);
+    sg.setAttribute('color',new T.Float32BufferAttribute(shades,4));
+    sg.deleteAttribute('normal');sg.deleteAttribute('uv');silhouettes.push(sg);
     if(i===0||i===3)dewdrops(group,x,z,R,rot-g.rotation.y,rand);
   }
-  const shadows=mergeGeometries(silhouettes);for(const g of silhouettes)g.dispose();
-  const sh=new T.Mesh(shadows,new T.MeshBasicMaterial({color:'#112e2e',transparent:true,opacity:.37,depthWrite:false,side:T.DoubleSide}));shadowGroup.add(sh);
+  silhouettes.push(padWater(pads));
+  const leaves=mergeGeometries(pads),shadows=mergeGeometries(silhouettes);
+  for(const g of [...pads,...silhouettes])g.dispose();
+  group.add(new T.Mesh(leaves,leafMaterial));
+  const sh=new T.Mesh(shadows,new T.MeshBasicMaterial({vertexColors:true,transparent:true,depthWrite:false,side:T.DoubleSide}));sh.material.forceSinglePass=true;shadowGroup.add(sh);
   if(flower)makeFlower(group,rand);
-  return pads;
 }
 export function garden(scene,under,day,opt){
   leafMap=leafTexture();const terrain=new T.Group(),surface=new T.Group();under.add(terrain);scene.add(surface);
@@ -73,7 +106,7 @@ export function garden(scene,under,day,opt){
     uniforms={...day,tm:day.clock,stone:{value:stone},submerged:{value:opt.texture},bedDepth:{value:opt.depth},viewRay:{value:opt.viewRay},pixels:{value:opt.size},ripples:{value:ripples},still:{value:0}};
   uniforms.wake={value:0};
   const terrainBed=sheet(-1.22,bedShader,uniforms);terrain.add(terrainBed);
-  const receptor=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShadowMaterial({opacity:.37,depthWrite:false}));receptor.receiveShadow=true;receptor.rotation.x=-Math.PI/2;receptor.position.y=-1.214;terrain.add(receptor);
+  const projectFish=shoalWater(under,day);
   surface.add(sheet(.005,surfaceShader,uniforms));let cursor=0;
   // Normalized anchors keep the patches crossing the frame naturally on resize.
   // Leave space above the bottom controls and around the name.
@@ -99,7 +132,9 @@ export function garden(scene,under,day,opt){
     ripple(x,z,t,size=1){ripples[cursor].set(x,z,t,size);cursor=(cursor+1)%ripples.length;},
     // Negative amplitude selects the wider scroll wave in the same ripple pool.
     scrollRipple(x,z,t,size){ripples[cursor].set(x,z,t,-size);cursor=(cursor+1)%ripples.length;},
-    tick(t,reduced,wake,home){uniforms.wake.value=wake;uniforms.tm.value=t;uniforms.sunTime.value=reduced?0:t;uniforms.still.value=reduced?1:0;lowerGarden.tick(t,reduced,home);
+    tick(t,reduced,wake,home){uniforms.wake.value=wake;uniforms.tm.value=t;uniforms.sunTime.value=reduced?0:t;uniforms.still.value=reduced?1:0;
+      const visitors=lowerGarden.tick(t,reduced,home);
+      projectFish(home,visitors,reduced);
       for(const p of patches){
         p.g.position.x=p.x*halfX+.042*unit*Math.sin(t*.14+p.phase);
         p.g.position.z=p.z*halfZ+.031*unit*Math.cos(t*.1+p.phase);
