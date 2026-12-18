@@ -2,6 +2,9 @@
 const reels='https://recrjycnqclmqvbcryya.supabase.co/storage/v1/object/public/reels';
 export const sections={
   recent:[
+    {id:'evoforge',title:'Evoforge',type:'Autobattler roguelite',cover:'evoforge.jpg',
+      intro:'Your beast fights on its own. Watch how it handles each battle, then choose an evolution that changes how it fights in the next one.',
+      alt:'Evoforge cover art by Stefan Sun. A red crab with a shell of stacked stone rests beside a waterfall in a pixel art forest.'},
     {id:'pixel-racer',title:'Pixel Racer',type:'AI video to real time 3D playable world',video:'/videos/pixel-racer-demo.mp4',
       intro:'I turned a Seedance video into a racetrack in one day. A neural network maps the road into 3D frame by frame, while a lighting pass matches the car to the scenery. The car renders locally, so steering responds immediately.'},
     {id:'birdwatcher',title:'Birdwatcher',type:'Exploration game · In progress',video:'/videos/birdwatcher-demo.mp4',

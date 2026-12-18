@@ -1,8 +1,8 @@
 import {assetURL} from './asset-url.mjs';
-import {sections,additionalProjects} from './work.mjs?v=seed-squad-video-1';
+import {sections,additionalProjects} from './work.mjs?v=evoforge-1';
 import {attachWaterline,touchWater} from './waterline.js?v=tide-1';
 import {revealHeight} from './detail-reveal.mjs?v=tide-1';
-import {projectDetails} from './project-details.js?v=tide-1';
+import {projectDetails} from './project-details.js?v=evoforge-1';
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
 let rim=0,projectIndex=0;
 const posters=new IntersectionObserver(entries=>{

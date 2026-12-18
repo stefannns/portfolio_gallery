@@ -1,5 +1,17 @@
 // Design notes and workbench media from the kitchen portfolio.
 export const projectNotes={
+  "evoforge": {
+    "notes": [
+      [
+        "The strategy behind a run",
+        "Do you build on what your beast already does well, or use its next evolution to address a weakness you spotted in the last fight? Each battle gives you a chance to rethink your strategy."
+      ],
+      [
+        "Creature design",
+        "The crab on the cover wears a stack of stone slabs as a shell. Its tiny red legs peek out underneath, giving a heavy, armored beast a playful silhouette."
+      ]
+    ]
+  },
   "dead-on-paper": {
     "notes": [
       [
