@@ -1,4 +1,4 @@
-import {detailReveal} from './detail-reveal.mjs?v=stable-expand-1';
+import {detailReveal} from './detail-reveal.mjs?v=tide-1';
 import {assetURL} from './asset-url.mjs';
 import {projectNotes} from './project-notes.mjs?v=dead-on-paper-1';
 

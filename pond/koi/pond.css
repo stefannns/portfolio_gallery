@@ -36,7 +36,7 @@ a,button{color:inherit;font:inherit;-webkit-tap-highlight-color:transparent;poin
 button{border:0;background:none;cursor:pointer;min-height:44px}.sound{width:44px;display:grid;place-items:center;margin-left:-10px}.sound svg,.chevron{width:21px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}.sound .slash,.sound[aria-pressed=true] .waves{display:none}.sound[aria-pressed=true] .slash{display:block}
 .drawer-toggle{display:inline-flex;align-items:center;gap:7px;padding:4px 14px 4px 9px;border:1px solid #efedcc68;border-radius:24px;background:#173a36b8;color:#fcf6df;font-size:14px}.drawer-toggle:hover,.drawer-toggle[aria-expanded=true]{background:#173a36e8}.current-icon{width:30px;height:30px;object-fit:contain}.chevron{width:13px;height:13px}.drawer-toggle[aria-expanded=true] .chevron{transform:rotate(180deg)}
 #feed-drawer{position:absolute;right:var(--edge);bottom:calc(max(12px,env(safe-area-inset-bottom),3vh) + 53px);width:min(270px,calc(100% - var(--edge)*2));max-height:calc(100dvh - max(12px,env(safe-area-inset-bottom),3vh) - 72px);overflow:auto;overscroll-behavior:contain;border-radius:15px;z-index:3;background:#f7f4e8d9;backdrop-filter:blur(4px);color:#283f38;padding:12px 9px 9px;box-shadow:0 7px 25px #12332f4a;scrollbar-width:thin}
-#feed-drawer:not([hidden]){animation:unfold .16s ease-out}@keyframes unfold{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
 .drawer-toggle,#feed-drawer{opacity:var(--pellet-opacity,1)}
 @media(prefers-reduced-motion:no-preference){
   .drawer-toggle,#feed-drawer{translate:0 calc((1 - var(--pellet-opacity,1))*6px)}
@@ -95,8 +95,9 @@ button{border:0;background:none;cursor:pointer;min-height:44px}.sound{width:44px
 }
 .work-piece figure{overflow:hidden;margin:0;background:#123334;border-radius:17px}
 .work-piece>figure{position:relative;grid-area:media}
-.cover-ripple{position:absolute;pointer-events:none;width:clamp(80px,11vw,152px);aspect-ratio:1.12;translate:-50% -50%;border-radius:50%;border:1.5px solid #ddfff1bd;box-shadow:inset 0 1px 2px #183f5080,0 1px 2px #16455266;opacity:0}
-.cover-ripple::after{content:"";position:absolute;inset:9%;border-radius:50%;border:1px solid #dcfff280}
+.cover-ripple{position:absolute;pointer-events:none;width:clamp(150px,18vw,270px);aspect-ratio:1.11;translate:-50% -50%;border-radius:50%;opacity:0;
+  background:radial-gradient(closest-side,transparent 68%,#92b8b95c 72%,transparent 75%,#1445557a 79%,#d5fff68f 82%,transparent 85%,#1949527a 90%,#e6ffefdc 94%,transparent 98%);
+  mask-image:linear-gradient(132deg,#000 15%,#0003 57%,#000 88%)}
 @media(prefers-reduced-motion:reduce){.cover-ripple{display:none}}
 .work-piece :is(video,img){display:block;width:100%;aspect-ratio:16/10;object-fit:contain}
 .work-piece[data-id="dead-on-paper"]>figure video{aspect-ratio:16/9}
@@ -178,3 +179,35 @@ html[data-glass-name] .glass-finishes{display:flex;position:absolute;z-index:2;t
 @keyframes pond-ring-out{0%{opacity:.12;transform:scale(.65,.55)}24%{opacity:.85}100%{opacity:.06;transform:scale(1.14,1.12)}}
 @media(prefers-reduced-motion:reduce){.pond-glass-fill{transition:none}.pond-glass-fill::after,.pond-water-ring{animation:none}}
 @media(forced-colors:active){#pond-loading{background:Canvas}#pond-loading::before,.pond-water-ring{display:none}#pond-loading p{color:CanvasText;text-shadow:none}.pond-glass-track{border-color:CanvasText}.pond-glass-fill{background:Highlight;forced-color-adjust:none}}
+
+/* A thin line of light skims the glass, even when the contents reflow. */
+:root{--water-ease:cubic-bezier(.23,.36,.29,1)}
+.resume:has(>.waterline){position:relative;isolation:isolate;border-color:transparent;background:transparent}
+#all-project-list[hidden]{display:none}
+#all-projects[open] #all-project-list{margin-top:0}
+#all-project-list>.work-piece:first-child{margin-top:clamp(24px,4vw,48px)}
+#all-project-list[data-animating]{overflow:clip;overflow-anchor:none}
+html:has(#all-project-list[data-animating]){overflow-anchor:none}
+#all-projects>summary[aria-expanded=false] .catalog-show{display:inline}
+#all-projects>summary[aria-expanded=false] .catalog-hide{display:none}
+#all-projects>summary[aria-expanded=false] svg{transform:rotate(0)}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
+  .resume:has(>.waterline){background:#123a37;border-color:#bed6c7}
+  .waterline{display:none}
+}
+@media(prefers-reduced-motion:no-preference){
+  .drawer-toggle,.pond-contact :is(button,a){transition:background-color .19s ease-out}
+  .chevron{transition:transform .195s var(--water-ease)}
+  .scroll-cue svg{transition:transform .26s var(--water-ease)}
+  #feed-drawer{
+    transform-origin:89% 100%;transform:translateY(9px) scale(.98);opacity:0;
+    transition:transform .14s ease-out,opacity .14s ease-out;
+    transition-property:transform,opacity,display;transition-behavior:allow-discrete;
+  }
+  #feed-drawer[hidden]{pointer-events:none}
+  #feed-drawer:not([hidden]){
+    animation:none;transform:none;opacity:var(--pellet-opacity,1);
+    transition-duration:.195s;transition-timing-function:var(--water-ease);
+  }
+  @starting-style{#feed-drawer:not([hidden]){transform:translateY(9px) scale(.98);opacity:0}}
+}

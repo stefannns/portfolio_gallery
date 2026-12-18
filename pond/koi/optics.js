@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {waterField} from './water-field.js?v=plume-1';
+import {waterField} from './water-field.js?v=tide-1';
 import {waterLight,mealDistortion} from './interaction-fx.js?v=plume-1';
 import {lightGLSL} from './daylight.js?v=shoal-1';
 export function optics(renderer){
@@ -45,14 +45,18 @@ uniform sampler2D bedDepth;uniform vec3 viewRay;uniform float wake;
 void main(){
  vec2 p=wp.xz,f=frameAt(p);float t=tm;
  ${waterField}
- // Low curved wave fronts catch the light at the banks as the visitor moves.
- // Keep the centre quiet so the lettering, fish and video remain readable.
- float swell=sin(4.2*p.y+2.6*abs(p.x)+.56*sin(p.x)-sign(wake)*2.1*t);
- float bank=smoothstep(.36,.91,abs(f.x))*abs(wake);
- foam+=bank*.13*smoothstep(.76,1.,swell);
+ // The banks catch a curved wake when the camera travels. Keep the
+ // wave phase continuous across reversals and the middle clear for reading.
+ float bank=smoothstep(.33,.98,abs(f.x))*abs(wake);
+ float across=abs(p.x)+.34*sin(p.y*1.31+t*.52);
+ float crest=3.28*p.y+1.75*across+.17*sin(4.6*p.x+p.y)+.57*sin(p.x*.86)-t*.93;
+ float swell=sin(crest),returnWave=sin(crest+1.11+.13*cos(across*4.));
+ float glimmer=smoothstep(.64,1.,.82*swell+.28*returnWave+.63*slope.y);
+ float fineCrest=smoothstep(.971,1.,returnWave)*(.44+.55*cos(p.x*2.4+p.y*1.68));
+ foam+=bank*(.29*glimmer+.15*max(0.,fineCrest));
  // Capillary waves break up the glints and foliage without stirring the bed.
  vec2 fine=texture2D(foldMap,p*.45+slope*.21+vec2(.016,-.023)*t).gb-.5;
- vec2 n=slope+push+bank*.047*swell*vec2(sign(p.x)*.52,1.);
+ vec2 n=slope+push+bank*.069*(swell-.58*returnWave)*vec2(sign(p.x)*.57,1.);
  ${mealDistortion}
  vec2 at=gl_FragCoord.xy/pixels;
  vec2 refractUV=(n+push*.65+heatBend)*vec2(-1.,1.)*.105/max(extent,vec2(.1))*(1.-.8*still);

@@ -1,9 +1,9 @@
 import * as T from 'three';
 import {openingMaterials} from './opening-materials.js';
-import {bedShader,surfaceShader} from './optics.js?v=plume-1';
+import {bedShader,surfaceShader} from './optics.js?v=tide-1';
 import {flower as makeFlower,dewdrops,pondweed} from './botany.js';
 import {mergeGeometries} from '../vendor/three/examples/jsm/utils/BufferGeometryUtils.js';
-import {downstream} from './downstream.js?v=plume-1';
+import {downstream} from './downstream.js?v=tide-1';
 import {shoalWater} from './shoal-water.js';
 import {TAU,rng} from './swim.mjs';
 const noise=`
@@ -121,8 +121,28 @@ export function garden(scene,under,day,opt){
     return {x,z,size,g,lower,rotation,phase:i*2.37};
   });
   const lowerGarden=downstream(scene,under,lily,day);
-  let unit=1,halfX=1,halfZ=1;
-  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){lowerGarden.view(z,halfZ);},resize(rx,rz,travel,reading){
+  let unit=1,halfX=1,halfZ=1,viewZ=0;
+  // Follow the same expanding crests as water-field.js. Sample each raft
+  // once at its center, with a broader response than a single water pixel.
+  function floatPads(p,x,z,yaw,t,reduced){
+    let lift=0,roll=0,pitch=0;
+    const scale=Math.min(1.5,Math.max(.7,.22*Math.min(halfX,halfZ)));
+    if(!reduced&&Math.abs(z-viewZ)<halfZ+2)for(const r of ripples){
+      const age=t-r.z;if(age<=0||age>=2.45)continue;
+      const dx=x-r.x,dz=z-r.y,d=Math.sqrt(dx*dx+dz*dz);
+      const off=r.w<0?d/scale-.06-age*(1.92-.22*age):d-age*(1.32-.115*age);
+      if(Math.abs(off)>.96)continue;
+      const fade=Math.min(1,age*8)*(1-age/2.45);
+      const weight=Math.abs(r.w)*fade*Math.exp(-off*off*7);
+      const slope=weight*off*4/Math.max(.1,d);
+      lift+=weight;roll-=slope*dx;pitch+=slope*dz;
+    }
+    const a=Math.min(1,lift),tilt=.035/Math.max(1,Math.abs(roll)+Math.abs(pitch));
+    p.g.position.set(x,.079*unit*a,z);
+    p.g.rotation.set(pitch*tilt,yaw,roll*tilt,'ZXY');
+    p.lower.position.set(x,0,z);p.lower.rotation.y=yaw;
+  }
+  return {waterUniforms:uniforms,clearRipples(){for(const r of ripples)r.set(0,0,-100,0);},viewAt(z){viewZ=z;lowerGarden.view(z,halfZ);},resize(rx,rz,travel,reading){
       halfX=rx;halfZ=rz;unit=Math.min(1.14,rx*.17,rz*.24);
       terrain.scale.set(rx+.9,1,rz+travel*.5+2);surface.scale.copy(terrain.scale);
       terrain.position.z=surface.position.z=travel*.5;day.extent.value.set(rx,rz);
@@ -133,12 +153,13 @@ export function garden(scene,under,day,opt){
     // Negative amplitude selects the wider scroll wave in the same ripple pool.
     scrollRipple(x,z,t,size){ripples[cursor].set(x,z,t,-size);cursor=(cursor+1)%ripples.length;},
     tick(t,reduced,wake,home){uniforms.wake.value=wake;uniforms.tm.value=t;uniforms.sunTime.value=reduced?0:t;uniforms.still.value=reduced?1:0;
-      const visitors=lowerGarden.tick(t,reduced,home);
+      const visitors=lowerGarden.tick(t,reduced,home,floatPads);
       projectFish(home,visitors,reduced);
       for(const p of patches){
-        p.g.position.x=p.x*halfX+.042*unit*Math.sin(t*.14+p.phase);
-        p.g.position.z=p.z*halfZ+.031*unit*Math.cos(t*.1+p.phase);
-        p.g.rotation.y=p.rotation+.024*Math.sin(t*.12+p.phase);p.lower.position.copy(p.g.position);p.lower.rotation.y=p.g.rotation.y;
+        const drift=reduced?0:unit;
+        floatPads(p,p.x*halfX+.042*drift*Math.sin(t*.14+p.phase),
+          p.z*halfZ+.031*drift*Math.cos(t*.1+p.phase),
+          p.rotation+(reduced?0:.024*Math.sin(t*.12+p.phase)),t,reduced);
       }
     }};
 }

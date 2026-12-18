@@ -27,12 +27,12 @@ export function installStages(win,doc){
     return ordered.find(el=>{const gap=(position(el)-pos)*sign;return gap>3&&gap<=reach;});
   }
   const approach=()=>clamp(h()*.18,55,140);
-  let frame=0,flight=null,landed=-Infinity,arrivalSign=0,lastWheel=-Infinity,wheelDir=0,sum=0;
+  let frame=0,flight=null,lastStep=-1,landed=-Infinity,arrivalSign=0,lastWheel=-Infinity,wheelDir=0,sum=0;
   let touch=null,coastDir=0,coastY=0,coastUntil=0,swipedUntil=0;
   function stop(){if(frame)win.cancelAnimationFrame(frame);frame=0;flight=null;coastDir=0;}
   function go(el,{focus=false,link=false}={}){
     stop();const delta=position(el)-y(),began=clock();
-    const duration=clamp(500*Math.sqrt(Math.abs(delta)/Math.max(1,h())),185,570);
+    const duration=clamp(530*Math.sqrt(Math.abs(delta)/Math.max(1,h())),185,570);
     const shouldFocus=focus||(el!==pond&&pond.contains(doc.activeElement));
     arrivalSign=Math.sign(delta);
     function finish(){
@@ -41,8 +41,9 @@ export function installStages(win,doc){
       flight=null;frame=0;landed=clock();
     }
     if(reduced.matches||Math.abs(delta)<2){finish();return;}
-    flight=el;let prev=0;
+    flight=tick;let prev=0;
     function tick(now){
+      lastStep=now;
       const t=clamp((now-began)/duration,0,1);
       if(t>=1||reduced.matches){finish();return;}
       const k=easeStage(t),pos=y();scroll(pos+(position(el)-pos)*(k-prev)/(1-prev));prev=k;
@@ -117,5 +118,11 @@ export function installStages(win,doc){
   });
   doc.addEventListener('pondlayoutchange',()=>{stop();touch=null;sum=0;});win.addEventListener('popstate',stop);
   doc.documentElement.classList.add('pond-stages');
+  // Let the renderer advance the scroll before drawing the water. Keep the
+  // independent callback for slow startup, WebGL fallback and plain documents.
+  return now=>{
+    if(!flight||now===lastStep)return;
+    win.cancelAnimationFrame(frame);flight(now);
+  };
 }
-if(typeof window!=='undefined')installStages(window,document);
+export const advanceStage=typeof window==='undefined'?null:installStages(window,document);

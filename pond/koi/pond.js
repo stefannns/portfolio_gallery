@@ -1,15 +1,17 @@
+import {touchWater} from './waterline.js?v=tide-1';
+import {advanceStage} from './stages.mjs?v=tide-1';
 import {durations} from './reactions.mjs';
 import {phoneLayout} from './phone-layout.mjs';
 import * as T from 'three';
 import {createSwim,clamp,TAU} from './swim.mjs?v=glass-1';
 import {daylight,skyProbe} from './daylight.js?v=shoal-1';
 import {airlight} from './airlight.js?v=canopy-3';
-import {optics} from './optics.js?v=plume-1';
-import {garden,softShadow} from './garden.js?v=plume-1';
+import {optics} from './optics.js?v=tide-1';
+import {garden,softShadow} from './garden.js?v=tide-1';
 import {materialsSettled,openingProgress} from './opening-materials.js';
-import {titleInk,titleSelector} from './title-ink.js?v=plume-1';
+import {titleInk,titleSelector} from './title-ink.js?v=tide-1';
 import {scrollWake} from './scroll-wake.mjs?v=pointer-1';
-import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs';
+import {trackScrollPointer,rippleOnCover} from './scroll-pointer.mjs?v=tide-1';
 import {readingLanes} from './reading-koi.mjs';
 import {koiModel} from './fish.js?v=plume-1';
 import {pondAudio} from './audio.js?v=pellets-3';
@@ -30,7 +32,7 @@ function choose(type){if(!byId[type])return;chosen=type;buttons.forEach(b=>b.set
   toggle.querySelector('.current-icon').dataset.feedArt=type;toggle.setAttribute('aria-label','Choose pellets, '+byId[type].label+' selected');}
 function openDrawer(open,restore=false){drawer.hidden=!open;toggle.setAttribute('aria-expanded',String(open));
   if(open)buttons.find(b=>b.dataset.feed===chosen)?.focus({preventScroll:true});else if(restore)toggle.focus({preventScroll:true});}
-toggle.addEventListener('click',()=>{audio.unlock();openDrawer(drawer.hidden);});
+toggle.addEventListener('click',()=>{audio.unlock();touchWater(toggle);openDrawer(drawer.hidden);});
 drawer.querySelector('.dismiss').addEventListener('click',()=>openDrawer(false,true));
 buttons.forEach(b=>b.addEventListener('click',()=>{audio.unlock();choose(b.dataset.feed);openDrawer(false);view.focus({preventScroll:true});}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!drawer.hidden){e.preventDefault();openDrawer(false,true);}});
@@ -49,7 +51,7 @@ const glassContrast=matchMedia('(forced-colors:active), (prefers-contrast:more),
 let glassKit;
 openingProgress(.24);
 if((!nameMode||nameMode==='glass')&&!glassContrast.matches){
-  try{const api=await import('./glass-name/glass.js?v=shoal-1');glassKit={api,field:await api.loadField()};}
+  try{const api=await import('./glass-name/glass.js?v=tide-1');glassKit={api,field:await api.loadField()};}
   catch(err){console.warn('Using the original pond lettering.',err);}
 }
 function run(){
@@ -70,10 +72,10 @@ function run(){
   }
   const surfaceSun=lights(scene,false),resizeAir=airlight(scene,cam,surfaceSun.position,day.sunTime);
   lights(under,true);
-  const homeCameraZ=cam.position.z;let travel=0,maxTravel=0,metersPerPx=0,scrollDirty=true;
+  const homeCameraZ=cam.position.z;let travel=0,maxTravel=0,metersPerPx=0,scrollDirty=true,cameraOffset=0;
   const main=document.querySelector('main'),surface=document.getElementById('pond-surface');
   function trackScroll(){
-    const offset=window.scrollY;
+    const offset=cameraOffset=window.scrollY;
     travel=clamp(offset*metersPerPx,0,maxTravel);
     fadePellets(pelletVisibility(offset,view.clientHeight));
     cam.position.z=homeCameraZ+travel;cam.updateMatrixWorld();
@@ -111,6 +113,14 @@ function run(){
     env.scrollRipple(x,z,time,size);
     if(scrollPointer)rippleOnCover(document,scrollPointer);
   }
+  let activeWaterUntil=0,paneAlpha=1;
+  document.addEventListener('pond:touch',({detail:{x,y,strength}})=>{
+    if(motion.matches||!canvasBounds)return;
+    const b=canvasBounds;
+    const p=rx*(2*(x-b.left)/b.width-1),z=rz*(2*(y-b.top+window.scrollY)/b.height-1);
+    env.scrollRipple(p,z,sim.time,strength);
+    activeWaterUntil=performance.now()+540;
+  });
   function sprite(tex,group){const s=new T.Sprite(new T.SpriteMaterial({map:tex,transparent:true,depthWrite:false,toneMapped:false}));s.renderOrder=7;group.add(s);return s;}
   const actors=sim.fish.map(f=>{
     const koi=koiModel(f.id,day);under.add(koi.group);
@@ -187,6 +197,16 @@ function run(){
   document.fonts.ready.then(sizeHero);
   const measureLanes=()=>readingLanes(document,canvasBounds,window.scrollY,rx,rz);
   let lastLayout='';
+  // Carry the real glass and its contact geometry with the reading area.
+  // Retarget from the current pose when a hover reverses halfway through.
+  let glide=null;
+  function moveGlass(now){
+    if(!glide)return;
+    const g=glide,u=motion.matches?1:clamp((now-g.start)/g.duration,0,1),a=u*u*(3-2*u);
+    floating.layout(rx,rz,g.x+(g.center-g.x)*a,g.w+(g.width-g.w)*a);
+    floating.settle(sim.fish);
+    if(u===1)glide=null;
+  }
   function resize(){
     const w=surface.clientWidth,h=surface.clientHeight;if(!w||!h)return;
     const vw=view.clientWidth,vh=view.clientHeight,layout=[w,h,vw,vh].join('/');
@@ -210,8 +230,12 @@ function run(){
     heroWidth=nameWidth/spanW*w*(1428/1536);sizeHero();
     if(floating){
       const v=view.getBoundingClientRect(),center=rx*(2*(v.left+v.width*.5-canvasBounds.left)/w-1);
-      floating.layout(rx,rz,center,Math.min(spanW*.85*vw/w,spanW*655/w,8.4,spanW*vh*1.45/w));
-      floating.settle(sim.fish);
+      const width=Math.min(spanW*.85*vw/w,spanW*655/w,8.4,spanW*vh*1.45/w);
+      if(!sizeChanged&&!motion.matches&&travel<rz+floating.em*1.9){
+        glide={x:floating.center,w:floating.width,center,width,start:performance.now(),duration:center>0?230:170};
+      }else{
+        glide=null;floating.layout(rx,rz,center,width);floating.settle(sim.fish);
+      }
     }
     maxTravel=scrollRange*metersPerPx;
     env.resize(rx,rz,maxTravel,measureLanes());resizeAir(rx,rz);wake.reset();
@@ -233,13 +257,16 @@ function run(){
   let inPond=true,awaitingOpening=true;
   function update(now){
     raf=0;if(document.hidden)return;
+    advanceStage?.(now);
+    if(cameraOffset!==window.scrollY)scrollDirty=true;
     // One canvas for the entire page. A slower background pass leaves room for project video.
-    if(!inPond&&!scrollDirty&&last&&now-last<1000/(motion.matches?10:24)){raf=requestAnimationFrame(update);return;}
+    if(!inPond&&!scrollDirty&&last&&now>activeWaterUntil&&now-last<1000/(motion.matches?10:24)){raf=requestAnimationFrame(update);return;}
     if(scrollDirty)trackScroll();
     const frameTime=last?(now-last)/1000:.016;const dt=Math.min(.095,frameTime);last=now;if(inPond)adapt(frameTime);
     const reduced=motion.matches;const n=Math.ceil(dt/(1/50));
     const glassOn=!!glass&&!glassFailure&&!glassContrast.matches&&!waterContextLost;
     floating?.setEnabled(glassOn);
+    moveGlass(now);
     for(let j=0;j<n;j++)for(const {fish:f,pellet:p} of sim.step(dt/n,reduced)){
       const m=foods.get(p.id);if(m){miniatures.remove(m);foods.delete(p.id);}
       const bite=p.type==='rice'?.62:.77;
@@ -293,8 +320,11 @@ function run(){
       const e=sim.fish[Number(view.dataset.fish)||0];view.dataset.studyAge=(t-e.ateAt).toFixed(2);
       view.dataset.studyX=(.5+.5*e.x/rx).toFixed(3);view.dataset.studyY=(.5+.5*e.z/rz).toFixed(3);
     }
-    const glassVisible=glassOn&&!main.inert&&travel<rz+floating.em*1.9;
-    glass?.pose(t,reduced,glassVisible);
+    // The glass sits in WebGL, outside the main element. Follow the phone
+    // panel's actual fade, including reversals, only while it is in flight.
+    if(glassOn&&paneAlpha!==(main.inert?0:1))paneAlpha=Number(getComputedStyle(main).opacity);
+    const glassVisible=glassOn&&paneAlpha>0&&travel<rz+floating.em*1.9;
+    glass?.pose(t,reduced,glassVisible,paneAlpha);
     meals.tick(sim.fish,t,reduced);impact.tick(t);opt.draw(under,scene,cam);
     if(glassVisible){
       try{if(glass.draw(cam)&&!document.documentElement.hasAttribute('data-glass-name'))document.documentElement.dataset.glassName='floating';}
@@ -304,6 +334,9 @@ function run(){
     if(awaitingOpening&&materialsSettled&&!waterContextLost){
       awaitingOpening=false;
       document.dispatchEvent(new Event('pond:ready'));
+      // Prepare the lettering during the opening crossfade, before the first swipe.
+      if(window.requestIdleCallback)requestIdleCallback(titles.warm,{timeout:280});
+      else requestAnimationFrame(titles.warm);
     }
     raf=requestAnimationFrame(update);
   }

@@ -28,10 +28,13 @@ export function rippleOnCover(doc,pointer){
   const target=doc.elementFromPoint(pointer.clientX,pointer.clientY);
   const frame=target?.closest('.work-piece > figure');
   if(!frame)return;
+  const video=frame.querySelector('video');
+  if(video&&!video.paused)return;
   const rect=frame.getBoundingClientRect(),ring=doc.createElement('span');
   ring.className='cover-ripple';ring.setAttribute('aria-hidden','true');
   ring.style.left=(pointer.clientX-rect.left)+'px';ring.style.top=(pointer.clientY-rect.top)+'px';
   frame.append(ring);
-  ring.animate([{opacity:0,transform:'scale(.06)'},{offset:.13,opacity:.7},{opacity:0,transform:'scale(1)'}],
-    {duration:850,easing:'cubic-bezier(.2,.55,.45,1)'}).finished.then(()=>ring.remove(),()=>ring.remove());
+  ring.animate([{opacity:0,transform:'scale(.035)'},{offset:.14,opacity:.68,transform:'scale(.19)'},
+    {offset:.52,opacity:.28,transform:'scale(.59)'},{opacity:0,transform:'scale(1)'}],
+    {duration:930,easing:'linear'}).finished.then(()=>ring.remove(),()=>ring.remove());
 }

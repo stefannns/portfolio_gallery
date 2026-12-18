@@ -14,19 +14,21 @@ export const waterField=`
        if(still>.5)continue;
        float scale=clamp(min(extent.x,extent.y)*.22,.70,1.50);
        float front=.06+age*(1.92-.22*age);
-       float off=d/scale-front;
-       if(off<.17&&off>-.53){
-         // Two crests with a shaded trough: the light bends on the curved
-         // surface, then the shorter trailing waves disperse and fade.
-         float width=.036+.014*age;
-         vec3 u=(off+vec3(0.,.17+.032*age,.34+.05*age))/width;
+       // Let the local wind and the incidence of light shape each crest.
+       // These same offsets bend the heading ink and the submerged scene.
+       float rough=dot(slope,dir);
+       float off=d/scale-front+rough*.34;
+       if(off<.21&&off>-.60){
+         float width=.026+.017*age;
+         vec3 u=(off+vec3(0.,.112+.042*age,.265+.07*age))/width;
          vec3 rings=exp(-u*u);
-         float gain=-r.w*smoothstep(.0,.12,age)*(1.-smoothstep(.30,2.55,age));
-         float crest=dot(rings,vec3(1.,.59,.24))*gain;
-         float v=(off+.08)/width,trough=exp(-v*v)*gain;
-         ringLight+=crest*(.68+.32*dot(dir,vec2(-.72,-.69)));
-         ringShade+=trough;
-         push+=dir*(crest-trough)*.16;
+         float gain=-r.w*smoothstep(.0,.13,age)*(1.-smoothstep(.19,2.45,age));
+         float crest=dot(rings,vec3(1.,.57,.185))*gain;
+         float v=(off+.062+.028*age)/width,trough=exp(-v*v)*gain;
+         float sky=.50+.32*dot(dir,vec2(-.72,-.69))+.17*sin(p1+p2)+rough;
+         ringLight+=crest*(.16+.82*sky);
+         ringShade+=trough*1.13;
+         push+=dir*(crest-trough)*.21;
        }
      }else{
        // A bright leading crest and a much quieter return. The sun catches

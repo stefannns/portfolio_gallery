@@ -1,14 +1,15 @@
 import {assetURL} from './asset-url.mjs';
 import {sections,additionalProjects} from './work.mjs?v=seed-squad-video-1';
-import {attachWaterline} from './waterline.js?v=meniscus-2';
-import {projectDetails} from './project-details.js?v=stable-expand-1';
+import {attachWaterline,touchWater} from './waterline.js?v=tide-1';
+import {revealHeight} from './detail-reveal.mjs?v=tide-1';
+import {projectDetails} from './project-details.js?v=tide-1';
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
 let rim=0,projectIndex=0;
 const posters=new IntersectionObserver(entries=>{
   for(const {target,isIntersecting} of entries)if(isIntersecting){
     target.poster=target.dataset.poster;delete target.dataset.poster;posters.unobserve(target);
   }
-},{rootMargin:'100px 0px'});
+},{rootMargin:'230px 0px'});
 function render(list,entries,{framed=true}={}){
   for(const p of entries){
     const a=el('article','work-piece'),frame=el('figure'),cover=assetURL('./assets/covers/'+(p.cover||p.id+'.webp'));a.dataset.id=p.id;
@@ -33,9 +34,21 @@ function render(list,entries,{framed=true}={}){
 render(document.querySelector('#work-list'),sections.recent);
 render(document.querySelector('#ai-list'),sections.ai);
 const catalog=document.querySelector('#all-projects'),archive=document.querySelector('#all-project-list');
-function toggleCatalog(){
-  if(catalog.open&&!archive.childElementCount)render(archive,additionalProjects,{framed:false});
-  if(!catalog.open)archive.querySelectorAll('video').forEach(v=>v.pause());
+attachWaterline(document.querySelector('#resume'),-2);
+const summary=catalog.querySelector('summary'),revealArchive=revealHeight(archive);
+let expanded=catalog.open;
+function renderArchive(){
+  if(!archive.childElementCount)render(archive,additionalProjects,{framed:false});
 }
-catalog.querySelector('summary').addEventListener('click',()=>document.dispatchEvent(new Event('pondlayoutchange')));
-catalog.addEventListener('toggle',toggleCatalog);toggleCatalog();
+if(expanded)renderArchive();
+archive.hidden=!expanded;
+summary.addEventListener('click',event=>{
+  event.preventDefault();
+  document.dispatchEvent(new Event('pondlayoutchange'));
+  touchWater(summary);
+  expanded=!expanded;
+  if(expanded){renderArchive();catalog.open=true;}
+  else archive.querySelectorAll('video').forEach(v=>v.pause());
+  summary.setAttribute('aria-expanded',String(expanded));
+  revealArchive(expanded,()=>{if(!expanded)catalog.open=false;});
+});

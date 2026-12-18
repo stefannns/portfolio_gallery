@@ -30,12 +30,12 @@ html[data-dock-reflow]{overflow-anchor:none}
   z-index:2;position:fixed;inset:var(--panel-top) auto auto var(--panel-left);margin:0;
   width:var(--panel-width);
   max-width:none;max-height:calc(100dvh - var(--panel-top) - max(12px,env(safe-area-inset-bottom)));
-  padding:7px;overflow:hidden;isolation:isolate;color:#f4f5e3;
+  padding:7px;overflow:hidden;isolation:isolate;color:#f4f5e3;flex-direction:column;
   border:0;border-radius:32px;
   background:linear-gradient(115deg,#092b3061,#0c383747);
   text-shadow:0 1px 3px #06272b,0 0 7px #06272b80;
 }
-#experience-panel[open]{display:flex;flex-direction:column;animation:unfold .18s ease-out}
+#experience-panel[open]{display:flex}
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   #experience-panel{background:linear-gradient(115deg,#092b3030,#0c38371c);-webkit-backdrop-filter:blur(3px) brightness(.88);backdrop-filter:blur(3px) brightness(.88)}
 }
@@ -88,3 +88,17 @@ html[data-dock-reflow]{overflow-anchor:none}
 .about-role-copy{padding:11px 12px 15px;border-left:1px solid #b4d6c655;margin:4px 0 6px 2px;color:var(--pale);font-size:15px;line-height:1.55}
 .about-role-copy h4{font-weight:600;font-size:14px;line-height:1.4;margin:0 0 4px}
 .about-role-copy p+h4{margin-top:12px}
+
+@media(prefers-reduced-motion:no-preference){
+  #experience-panel{
+    opacity:0;transform:translate(-14px,5px);
+    transition:opacity .17s ease,transform .17s ease;
+    transition-property:opacity,transform,display;transition-behavior:allow-discrete;
+  }
+  #experience-panel:not([open]){pointer-events:none}
+  #experience-panel[open]{
+    opacity:1;transform:none;animation:none;
+    transition-duration:.23s;transition-timing-function:var(--water-ease);
+  }
+  @starting-style{#experience-panel[open]{opacity:0;transform:translate(-14px,5px)}}
+}

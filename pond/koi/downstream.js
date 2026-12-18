@@ -94,7 +94,10 @@ export function downstream(scene,under,lily,day){
     view(z,rz){placeInView(z,rz);for(const [i,b] of bands.entries()){
       b.top.visible=b.bed.visible=b.enabled&&Math.abs(z-(i+1)*2*rz)<2*rz+4;
     }},
-    tick(t,reduced,home){
+    tick(t,reduced,home,floatPads){
+      for(const b of bands)if(b.top.visible)for(const p of b.patches){
+        floatPads(p,p.g.position.x,p.g.position.z,p.rot,t,reduced);
+      }
       const rate=reduced?.42:1,pace=t*rate,dt=Math.min(.1,Math.max(0,t-lastTime));lastTime=t;
       swimmers.length=0;
       let animated=0;

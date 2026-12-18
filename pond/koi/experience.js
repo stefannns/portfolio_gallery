@@ -1,6 +1,6 @@
 import {phoneLayout} from './phone-layout.mjs';
-import {attachWaterline} from './waterline.js?v=meniscus-2';
-import {installRoleDetails} from './role-details.js?v=stable-expand-1';
+import {attachWaterline,touchWater} from './waterline.js?v=tide-1';
+import {installRoleDetails} from './role-details.js?v=tide-1';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');
@@ -37,10 +37,51 @@ function readingPoint(){
   }
   return best;
 }
+// Measure just once on either side of a dock change. Animating the column's
+// width itself reflows every heading and rebuilds the glyph atlas each frame.
+const quiet=matchMedia('(prefers-reduced-motion: reduce)');
+const moving=new Set();
+const carried='#pond-hint,.pond-hero h1,.sound,.scroll-cue,.drawer-toggle,.work-intro,.work-piece>figure,.work-copy,.work-piece>.waterline,.project-details-body,#all-projects>summary,.resume,.work-end';
+function captureReading(){
+  const old=new Map();
+  if(!quiet.matches&&!phoneLayout.matches){
+    for(const el of main.querySelectorAll(carried)){
+      const rect=el.getBoundingClientRect();
+      if(rect.width&&rect.bottom>0&&rect.top<innerHeight)old.set(el,rect);
+    }
+  }
+  // Sample the interpolated position before aborting an interrupted slide.
+  for(const animation of moving)animation.cancel();
+  moving.clear();
+  return old;
+}
+function carryReading(old,side){
+  if(!old.size)return;
+  const duration=side?230:170;
+  const targets=[...old].map(([el,before])=>[el,before,el.getBoundingClientRect()]);
+  for(const [el,before,after] of targets){
+    if(!after.width||!after.height)continue;
+    const isSurface=el.matches('figure,.waterline');
+    const center=el.matches('#pond-hint,.pond-hero h1,.scroll-cue,.work-end')||isSurface;
+    const dx=before.left-after.left+(center?(before.width-after.width)/2:0);
+    const dy=before.top-after.top+(isSurface?(before.height-after.height)/2:0);
+    // A mobile-style layout switch may move media to a different row.
+    // Never sweep it across the copy in that case.
+    if(Math.abs(dy)>90)continue;
+    const scale=isSurface?before.width/after.width:1;
+    const from={translate:dx+'px '+dy+'px'};
+    if(isSurface)from.scale=scale+' '+before.height/after.height;
+    const animation=el.animate([from,{translate:'0px 0px',...(isSurface?{scale:'1 1'}:{})}],
+      {duration,easing:'cubic-bezier(.333333,0,.666667,1)'});
+    moving.add(animation);
+    animation.onfinish=animation.oncancel=()=>moving.delete(animation);
+  }
+}
+quiet.addEventListener('change',()=>{if(quiet.matches)captureReading();});
 function syncReadingView(){
   const side=panel.open&&!phoneLayout.matches;main.inert=panel.open&&phoneLayout.matches;
   if(side===main.hasAttribute('data-side-dock'))return;
-  const original=window.scrollY,anchor=readingPoint();
+  const original=window.scrollY,anchor=readingPoint(),before=captureReading();
   document.documentElement.setAttribute('data-dock-reflow','');cancelAnimationFrame(unlockFrame);
   main.toggleAttribute('data-side-dock',side);
   let target=original;
@@ -49,8 +90,15 @@ function syncReadingView(){
     const r=anchor.el.getBoundingClientRect();target=window.scrollY+r.top+(anchor.fraction||0)*r.height-anchor.top;
   }
   window.scrollTo({top:target,behavior:'instant'});
+  carryReading(before,side);
   roundTrip=side?{original,docked:window.scrollY}:null;
-  unlockFrame=requestAnimationFrame(()=>document.documentElement.removeAttribute('data-dock-reflow'));
+  // The browser may anchor to the translated top edge of a resized video.
+  // Keep our reading anchor in charge through the last frame of the slide.
+  function release(){
+    if(moving.size)unlockFrame=requestAnimationFrame(release);
+    else document.documentElement.removeAttribute('data-dock-reflow');
+  }
+  unlockFrame=requestAnimationFrame(release);
 }
 phoneLayout.addEventListener('change',syncReadingView);
 
@@ -59,12 +107,14 @@ function toggle(open,fromHover=false){
   if(!open)openedFromTrigger=false;
   if(!fromHover)edgeEnabled=open;
   if(open===panel.open)return;
-  dismissRoleDetails();
+  // Keep the notes in place while the panel fades out.
+  if(open)dismissRoleDetails();
   const focusInPanel=panel.contains(document.activeElement);
   document.dispatchEvent(new Event('pondlayoutchange'));
   if(!open)readingPosition=body.scrollTop;
   // A non-modal dialog can open on hover without taking keyboard focus.
   panel.open=open;syncReadingView();
+  touchWater(trigger,.44);
   if(open)body.scrollTop=fromHover?readingPosition:0;
   trigger.setAttribute('aria-expanded',String(open));
   if(!fromHover||(!open&&focusInPanel))(open?closer:trigger).focus({preventScroll:true});

@@ -37,9 +37,15 @@
   .resume-columns{grid-template-columns:minmax(0,1fr);gap:0}.resume-columns h3{margin:0 0 8px}
   .about-jobs button{min-height:52px}.about-jobs li+li{margin-top:2px}
   .about-education{margin-top:18px}
-  #experience-panel[open]{inset:calc(var(--phone-top) + 54px) var(--phone-right) var(--phone-bottom) var(--phone-x);width:auto;height:auto;max-height:none;max-width:none;padding:4px;border-radius:24px}
+  #experience-panel{inset:calc(var(--phone-top) + 54px) var(--phone-right) var(--phone-bottom) var(--phone-x);width:auto;height:auto;max-height:none;max-width:none;padding:4px;border-radius:24px}
   html:has(#experience-panel[open]){overflow:hidden}
-  #experience-panel[open]~main{visibility:hidden}
+  #experience-panel[open]~main{visibility:hidden;opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    #experience-panel~main{transition:opacity .17s ease-out,visibility .17s}
+    #experience-panel[open]~main{transition-duration:.14s}
+    #experience-panel:not([open]){transform:translateY(10px)}
+    @starting-style{#experience-panel[open]{transform:translateY(10px)}}
+  }
   .experience-head{padding:13px 14px 10px}.experience-head p{display:none}.experience-head h2{font-size:25px}.experience-body{padding:0 16px 12px}
   .experience-body>.job,.experience-detail{padding-block:13px}.job .job-role{margin-bottom:2px}.experience-body h3{font-size:21px}
   .experience-detail dl{grid-template-columns:1fr;gap:2px}.experience-detail dd+dt{margin-top:6px}

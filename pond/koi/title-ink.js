@@ -1,7 +1,7 @@
 // Typeset in the DOM so the water lettering keeps the same line breaks,
 // keyboard navigation and accessible names as the plain HTML headings.
 import * as T from 'three';
-import {waterField} from './water-field.js?v=plume-1';
+import {waterField} from './water-field.js?v=tide-1';
 export const titleSelector='.pond-hero h1,#portfolio .work-heading,#portfolio .work-copy h3,#portfolio .resume-head h2,#portfolio .resume-columns h3';
 export const titleSlots=12;
 
@@ -152,5 +152,24 @@ export function titleInk(water,{hero=true}={}){
     for(const el of painted)if(!now.has(el))el.classList.remove('pond-ink');
     painted.clear();for(const el of now)painted.add(el);
   }
-  return {place,restore,plain};
+  function warm(){
+    if(plain.matches||failed||renderer||document.hidden||!init())return;
+    // Use the real first heading at its normal pixel density. This also pays
+    // the initial shader and canvas-copy costs before the camera starts moving.
+    if(dirty)rebuild();
+    const line=headings.get(document.getElementById('work-heading'))?.[0];
+    if(!line)return;
+    stageW=Math.ceil(line.w/64)*64;stageH=Math.ceil(line.h/64)*64;
+    renderer.setSize(stageW,stageH,false);
+    geometry.instanceCount=1;
+    uniforms.viewport.value.set(innerWidth,innerHeight);
+    boxes[0].set(0,1,line.w/line.scale/innerWidth,line.h/line.scale/innerHeight);
+    targets[0].set(0,0,line.w/stageW,line.h/stageH);
+    uvs[0].set(line.ax/canvas.width,line.ay/canvas.height,line.w/canvas.width,line.h/canvas.height);
+    renderer.render(scene,camera);
+    if(!line.tile&&mount(document.getElementById('work-heading'),line)){
+      line.ctx.drawImage(renderer.domElement,0,0);
+    }
+  }
+  return {place,restore,plain,warm};
 }

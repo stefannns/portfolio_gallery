@@ -28,7 +28,7 @@ void main(){
   gl_Position=projectionMatrix*viewMatrix*w;
 }`;
 const fragment=fieldGLSL+lightGLSL+`
-uniform sampler2D waterColour; uniform int finish;
+uniform sampler2D waterColour; uniform int finish;uniform float paneAlpha;
 uniform vec3 sunPosition,sunColour;uniform float sunIntensity;
 uniform vec2 tile,origin,captureSize;uniform float pxPerEm,time,quiet;
 varying vec3 wNormal,wPos,wX,wUp;varying vec2 letter;
@@ -133,6 +133,7 @@ void main(){
 
   }
   gl_FragColor=vec4(pow(clamp(light,0.,1.),vec3(1./2.2)),1.);
+  if(paneAlpha<1.)gl_FragColor.rgb=mix(water(uv),gl_FragColor.rgb,paneAlpha);
 }`;
 function geometry(g){
   const vectors=r=>r.map(([x,y])=>new T.Vector2(x,y));
@@ -141,14 +142,14 @@ function geometry(g){
   cut.deleteAttribute('uv');cut.deleteAttribute('normal');cut.clearGroups();
   const smooth=mergeVertices(cut,1e-5);cut.dispose();smooth.computeVertexNormals();return smooth;
 }
-function waterMarks(stage,letters,field,bed){
+function waterMarks(stage,letters,field,bed,paneAlpha){
   const g=new T.PlaneGeometry(1,1),tiles=[];
   for(const l of letters)tiles.push(...l.g.tile);
   g.setAttribute('glyphTile',new T.InstancedBufferAttribute(new Float32Array(tiles),2));
-  const m=new T.ShaderMaterial({uniforms:{field:{value:field},time:{value:0}},transparent:true,depthWrite:false,
+  const m=new T.ShaderMaterial({uniforms:{field:{value:field},time:{value:0},paneAlpha},transparent:true,depthWrite:false,
     vertexShader:`attribute vec2 glyphTile;varying vec2 xy,atlas;void main(){atlas=glyphTile;xy=position.xy;
       gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position,1.);}`,
-    fragmentShader:fieldGLSL+`uniform float time;varying vec2 xy,atlas;void main(){
+    fragmentShader:fieldGLSL+`uniform float time,paneAlpha;varying vec2 xy,atlas;void main(){
       `+(bed?`float d=fieldAt(xy,atlas);
       vec2 offset=vec2(.031+.024*sin(xy.y*13.+time*.78),.022+.019*sin(xy.x*17.-time*.46));
       float focus=exp(-pow((fieldAt(xy+offset,atlas)-.005)/.035,2.));
@@ -160,6 +161,7 @@ function waterMarks(stage,letters,field,bed){
       float shadow=.39*smoothstep(-.069,-.004,fieldAt(xy+vec2(-.021,.023),atlas));
       float glow=outer*(.10+.10*sin(xy.x*12.+xy.y*9.+time*.58));
       gl_FragColor=vec4(mix(vec3(.012,.045,.046),vec3(.75,.89,.82),glow/max(.001,shadow+glow)),min(.52,glow+shadow));`)+`
+      gl_FragColor.a*=paneAlpha;
       #include <colorspace_fragment>
     }`});
   const mesh=new T.InstancedMesh(g,m,letters.length);mesh.frustumCulled=false;mesh.renderOrder=2;stage.add(mesh);return mesh;
@@ -167,7 +169,7 @@ function waterMarks(stage,letters,field,bed){
 export function glassLetters(renderer,scene,under,day,field,body,sun){
   const extra=new T.Scene(),cache=new Map(),meshes=[];
   const size=new T.Vector2(),origin=new T.Vector2(),center=new T.Vector3(),buffer=new T.Vector2();
-  const u={...day,waterColour:{value:null},field:{value:field},origin:{value:origin},captureSize:{value:size},
+  const u={...day,paneAlpha:{value:1},waterColour:{value:null},field:{value:field},origin:{value:origin},captureSize:{value:size},
     sunPosition:{value:sun.position},sunColour:{value:sun.color},sunIntensity:{value:sun.intensity},
     finish:{value:0},pxPerEm:{value:100},time:{value:0},quiet:{value:0}};
   for(const l of body.letters){
@@ -175,10 +177,11 @@ export function glassLetters(renderer,scene,under,day,field,body,sun){
     const mat=new T.ShaderMaterial({uniforms:{...u,tile:{value:new T.Vector2(...l.g.tile)}},vertexShader:vertex,fragmentShader:fragment,toneMapped:false});
     const mesh=new T.Mesh(cache.get(l.char),mat);extra.add(mesh);meshes.push(mesh);
   }
-  const contact=waterMarks(scene,body.letters,field,false),caustic=waterMarks(under,body.letters,field,true);
+  const contact=waterMarks(scene,body.letters,field,false,u.paneAlpha),caustic=waterMarks(under,body.letters,field,true,u.paneAlpha);
   const matrix=new T.Object3D();matrix.rotation.order='YXZ';
   let capture=null;
-  function pose(t,quiet,visible){
+  function pose(t,quiet,visible,alpha=1){
+    u.paneAlpha.value=alpha;
     contact.visible=caustic.visible=visible;if(!visible)return;
     u.time.value=t;u.quiet.value=Number(quiet);
     contact.material.uniforms.time.value=caustic.material.uniforms.time.value=quiet?0:t;
@@ -197,8 +200,10 @@ export function glassLetters(renderer,scene,under,day,field,body,sun){
   }
   function draw(camera){
     renderer.getDrawingBufferSize(buffer);const pp=buffer.x/(camera.right-camera.left),em=body.em;
-    const w=Math.min(buffer.x,Math.ceil((body.width+em*1.5)*pp/16)*16);
-    const h=Math.min(buffer.y,Math.ceil(em*3.35*pp/16)*16);
+    // Retain the larger crop during a dock transition. Reallocating a
+    // framebuffer per frame on narrow screens stalls the animation.
+    const w=Math.min(buffer.x,Math.max(size.x,Math.ceil((body.width+em*1.5)*pp/16)*16));
+    const h=Math.min(buffer.y,Math.max(size.y,Math.ceil(em*3.35*pp/16)*16));
     if(w<1||h<1)return false;
     center.set(body.center,.03,0).project(camera);const cx=(center.x*.5+.5)*buffer.x,cy=(center.y*.5+.5)*buffer.y;
     if(cy+h*.5<0||cy-h*.5>buffer.y)return false;

@@ -1,24 +1,44 @@
-// A single, reversible disclosure motion for role notes and project case studies.
-// Finish at natural height so loaded videos, galleries and type can keep reflowing.
+import {touchWater} from './waterline.js?v=tide-1';
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+
+// Interpolate the part that changes size, keeping the title and control fixed.
+// The live value is the starting point if the reader changes direction.
+export function revealHeight(box){
+  let active;
+  return function reveal(open,finish,instant=false){
+    const start=box.getBoundingClientRect().height;
+    const alpha=start?Number(getComputedStyle(box).opacity):0;
+    active?.cancel();active=null;
+    box.hidden=false;box.inert=!open;
+    const complete=()=>{
+      box.removeAttribute('data-animating');
+      box.hidden=!open;active=null;finish?.();
+    };
+    if(instant||reduced.matches||!box.animate){complete();return;}
+    const end=open?box.getBoundingClientRect().height:0;
+    const distance=Math.abs(end-start);
+    if(distance<1){complete();return;}
+    box.setAttribute('data-animating','');
+    const duration=Math.min(280,Math.max(180,145+distance*.16));
+    const animation=box.animate([{height:start+'px',opacity:alpha},{height:end+'px',opacity:open?1:0}],
+      {duration,easing:'cubic-bezier(.23,.36,.29,1)',fill:'both'});
+    active=animation;
+    animation.onfinish=()=>{if(active!==animation)return;complete();animation.cancel();};
+  };
+}
 export function detailReveal(button,box){
-  let active=null,open=false;
+  const reveal=revealHeight(box);
+  let open=false;
   box.hidden=true;box.inert=true;
   button.setAttribute('aria-controls',box.id);button.setAttribute('aria-expanded','false');
   return function set(next,instant=false){
-    if(open===next&&!(instant&&active))return;
-    if(!instant)document.dispatchEvent(new Event('pondlayoutchange'));
-    const from=box.hidden?0:box.getBoundingClientRect().height;
-    const opacity=box.hidden?0:Number(getComputedStyle(box).opacity);
-    active?.cancel();active=null;open=next;button.setAttribute('aria-expanded',String(open));
+    if(open===next&&!(instant&&box.hasAttribute('data-animating')))return;
+    if(!instant){
+      document.dispatchEvent(new Event('pondlayoutchange'));
+      if(next)touchWater(button,.58);
+    }
+    open=next;button.setAttribute('aria-expanded',String(open));
     if(!open&&box.contains(document.activeElement))button.focus({preventScroll:true});
-    box.inert=!open;box.hidden=false;
-    const finish=()=>{box.hidden=!open;box.removeAttribute('data-animating');active=null;};
-    if(instant||matchMedia('(prefers-reduced-motion: reduce)').matches||!box.animate){finish();return;}
-    box.setAttribute('data-animating','');
-    const to=open?box.getBoundingClientRect().height:0;
-    const motion=box.animate([{height:from+'px',opacity},{height:to+'px',opacity:open?1:0}],
-      {duration:180,easing:'cubic-bezier(.22,.7,.25,1)',fill:'both'});
-    active=motion;
-    motion.onfinish=()=>{if(active!==motion)return;finish();motion.cancel();};
+    reveal(open,null,instant);
   };
 }

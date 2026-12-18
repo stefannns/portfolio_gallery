@@ -1,4 +1,4 @@
-import {detailReveal} from './detail-reveal.mjs?v=stable-expand-1';
+import {detailReveal} from './detail-reveal.mjs?v=tide-1';
 
 // Give each role its own notes. Opening a later role never removes content above it.
 export function installRoleDetails(panel){
