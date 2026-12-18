@@ -2,7 +2,7 @@
 const reels='https://recrjycnqclmqvbcryya.supabase.co/storage/v1/object/public/reels';
 export const sections={
   recent:[
-    {id:'evoforge',title:'Evoforge',type:'Autobattler roguelite',cover:'evoforge.jpg',
+    {id:'evoforge',title:'Evoforge',type:'Autobattler roguelite',video:true,videoLabel:'Evoforge trailer',cover:'evoforge.jpg',
       intro:'Your beast fights on its own. Watch how it handles each battle, then choose an evolution that changes how it fights in the next one.',
       alt:'Evoforge cover art by Stefan Sun. A red crab with a shell of stacked stone rests beside a waterfall in a pixel art forest.'},
     {id:'pixel-racer',title:'Pixel Racer',type:'AI video to real time 3D playable world',video:'/videos/pixel-racer-demo.mp4',

@@ -1,5 +1,5 @@
 import {assetURL} from './asset-url.mjs';
-import {sections,additionalProjects} from './work.mjs?v=evoforge-1';
+import {sections,additionalProjects} from './work.mjs?v=evoforge-2';
 import {attachWaterline,touchWater} from './waterline.js?v=tide-1';
 import {revealHeight} from './detail-reveal.mjs?v=tide-1';
 import {projectDetails} from './project-details.js?v=evoforge-1';
@@ -16,7 +16,7 @@ function render(list,entries,{framed=true}={}){
     a.id=p.id;
     a.dataset.mediaSide=projectIndex++%2===0?'left':'right';
     if(p.legacyId)frame.id=p.legacyId;
-    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.dataset.poster=cover;v.src=assetURL(p.video===true?'./assets/videos/'+p.id+'.mp4':p.video);v.setAttribute('aria-label',p.title+' demo');posters.observe(v);
+    if(p.video){const v=el('video');v.controls=v.playsInline=true;v.preload='none';v.dataset.poster=cover;v.src=assetURL(p.video===true?'./assets/videos/'+p.id+'.mp4':p.video);v.setAttribute('aria-label',p.videoLabel||p.title+' demo');posters.observe(v);
       if(p.id==='seed-squad'){
         v.addEventListener('playing',()=>v.classList.toggle('playing-portrait',v.videoHeight>v.videoWidth));
         v.addEventListener('emptied',()=>v.classList.remove('playing-portrait'));

@@ -100,7 +100,7 @@ button{border:0;background:none;cursor:pointer;min-height:44px}.sound{width:44px
   mask-image:linear-gradient(132deg,#000 15%,#0003 57%,#000 88%)}
 @media(prefers-reduced-motion:reduce){.cover-ripple{display:none}}
 .work-piece :is(video,img){display:block;width:100%;aspect-ratio:16/10;object-fit:contain}
-.work-piece[data-id="dead-on-paper"]>figure video,.work-piece[data-id="evoforge"]>figure img{aspect-ratio:16/9}
+.work-piece[data-id="dead-on-paper"]>figure video,.work-piece[data-id="evoforge"]>figure video{aspect-ratio:16/9}
 .work-piece img{object-fit:cover}.work-piece[data-id=smarttester]>figure>img{aspect-ratio:3/2;object-fit:contain}
 .work-copy{grid-area:intro;min-width:0;padding:12px clamp(4px,1vw,14px) 12px 0;text-shadow:0 1px 3px #05272a,0 0 7px #05272a85}
 .work-copy,.resume-columns>div{position:relative;isolation:isolate}
