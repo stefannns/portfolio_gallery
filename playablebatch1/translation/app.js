@@ -100,7 +100,17 @@ function select(r){
   current=r;mode='copy';setLink();
   $('#title').textContent=r.fields[0][2];
   $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+sections[r.section])+' · '+r.fields[0][3];
-  $('#downloads').hidden=group!=='ink';
+  const downloads=$('#downloads');
+  downloads.replaceChildren();
+  languages.forEach((lang,i)=>{
+    const link=make('a');
+    link.href=group==='ink'?'ink/Magical-Ink-'+lang+'.zip':'packs/Playable-'+r.number+'-'+lang+'.zip';
+    link.download=link.href.split('/').pop();
+    link.title=r.fields[0][i+2]+' · '+labels[i]+' ZIP';
+    link.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
+    link.append(i?'下载日语版 ZIP':'下载英文版 ZIP');
+    downloads.append(link);
+  });
   renderViews();renderFields();
 }
 function resize(){
@@ -112,6 +122,42 @@ function resize(){
     el.firstChild.style.transform='scale('+w/360+')';
   });
 }
+// The packaged games start in silent feed preview mode inside a frame.
+// The scene may mount after load (config, fonts or assets). Activate it once
+// its interactive surface exists, and restore activity on tab return.
+function sendActivity(game) {
+  if(game.isConnected)game.contentWindow?.postMessage({type:'playable-active',active:!document.hidden},location.origin);
+}
+function connectGame(game){
+  game.addEventListener('load',()=>{
+    const doc=game.contentDocument;
+    if(!doc||doc.URL==='about:blank')return;
+    const child=game.contentWindow;
+    const ready=()=>{
+      if(!doc.querySelector('#root canvas,#root button,#root svg,#root input,#root video,#root [role="button"]'))return;
+      observer.disconnect();
+      child.requestAnimationFrame(()=>child.requestAnimationFrame(()=>sendActivity(game)));
+    };
+    const observer=new MutationObserver(ready);
+    observer.observe(doc.body,{childList:true,subtree:true});
+    ready();
+    sendActivity(game);
+    // Async scene replacements can install a new listener after the first paint.
+    // Deliver the state synchronously before the very first real gesture.
+    function enter(){
+      child.removeEventListener('pointerdown',enter,true);
+      child.removeEventListener('keydown',enter,true);
+      if(game.isConnected&&!document.hidden)child.dispatchEvent(new child.MessageEvent('message',{
+        source:window,origin:location.origin,data:{type:'playable-active',active:true}
+      }));
+    }
+    child.addEventListener('pointerdown',enter,true);
+    child.addEventListener('keydown',enter,true);
+    child.addEventListener('pagehide',()=>observer.disconnect(),{once:true});
+  });
+}
+document.addEventListener('visibilitychange',()=>$$('#views iframe').forEach(sendActivity));
+window.addEventListener('pageshow',()=>$$('#views iframe').forEach(sendActivity));
 function renderViews(){
   const views=$('#views');views.replaceChildren();
   if(!current)return;
@@ -123,6 +169,7 @@ function renderViews(){
     link.innerHTML='<svg viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L9 15m1-10H4v15h15v-6"/></svg>';
     bar.append(link);
     const frame=make('div',null,'frame'),game=make('iframe');
+    connectGame(game);
     game.title=labels[i]+' · '+current.fields[0][i+2];game.src=src;
     frame.append(game);div.append(bar,frame);views.append(div);
   });
