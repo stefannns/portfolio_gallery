@@ -1,0 +1,128 @@
+{
+  "config_version": "2.0",
+  "images": [
+    {
+      "id": "BACKGROUND",
+      "label": "Background - Simple and Gameplay-Safe",
+      "path": "./assets/ui/background_v41.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SUBJECT_1_DEFAULT",
+      "label": "Person 1 - Normal",
+      "path": "./assets/subjects/image1_subject_1_default_v41.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SUBJECT_1_HIT",
+      "label": "Person 1 - Crying",
+      "path": "./assets/subjects/image1_subject_1_hit_v41.webp",
+      "replaceable": false
+    },
+    {
+      "id": "SUBJECT_2_DEFAULT",
+      "label": "Person 2 - Normal",
+      "path": "./assets/subjects/image1_subject_2_default_v41.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SUBJECT_2_HIT",
+      "label": "Person 2 - Crying",
+      "path": "./assets/subjects/image1_subject_2_hit_v41.webp",
+      "replaceable": false
+    },
+    {
+      "id": "SUBJECT_3_DEFAULT",
+      "label": "Person 3 - Normal",
+      "path": "./assets/subjects/image1_subject_3_default_v41.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SUBJECT_3_HIT",
+      "label": "Person 3 - Crying",
+      "path": "./assets/subjects/image1_subject_3_hit_v41.webp",
+      "replaceable": false
+    },
+    {
+      "id": "SUBJECT_4_DEFAULT",
+      "label": "Person 4 - Normal",
+      "path": "./assets/subjects/image1_subject_4_default_v41.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SUBJECT_4_HIT",
+      "label": "Person 4 - Crying",
+      "path": "./assets/subjects/image1_subject_4_hit_v41.webp",
+      "replaceable": false
+    }
+  ],
+  "background_pipeline": {
+    "source_slot": "BACKGROUND",
+    "output_slot": "BACKGROUND",
+    "execution_stage": "remix_generation",
+    "accepted_source": "user_background_request_or_replacement_image",
+    "runtime_behavior": "Use the resulting image only as the full-screen cover background while preserving all gameplay element positions, sizes, hit areas, and foreground contrast.",
+    "output_contract": "One clean portrait game background with a calm sky-and-ground structure, restrained detail, broad low-contrast color areas, and generous uncluttered space behind the timer, score, instruction, holes, heads, hammer, +1 feedback, and combo feedback.",
+    "transform_prompt": "Create or adapt the requested background as a simple, calm, gameplay-safe scene. Keep the composition visually quiet and easy to scan, using broad soft color fields, restrained texture, low-to-medium contrast, and minimal decorative detail. Preserve clear empty space behind the timer and score at the top, the full central whack-a-mole play area, and the lower combo and mascot area. Do not add text, letters, numbers, logos, watermarks, people, faces, animals, characters, hands, tools, hammers, holes, targets, buttons, score panels, UI frames, fake interface elements, strong focal objects, dense foliage, busy patterns, sharp high-contrast edges, or small repeated details that compete with gameplay. Prefer a soft illustrated or watercolor-like outdoor environment with a simple horizon and subtle depth. The result must remain a background only and must never alter or imply changes to the foreground game layout or interaction regions."
+  },
+  "subjects": [
+    {
+      "id": "image1_subject_1",
+      "default_slot": "SUBJECT_1_DEFAULT",
+      "hit_slot": "SUBJECT_1_HIT",
+      "default": "./assets/subjects/image1_subject_1_default_v41.webp",
+      "hit": "./assets/subjects/image1_subject_1_hit_v41.webp"
+    },
+    {
+      "id": "image1_subject_2",
+      "default_slot": "SUBJECT_2_DEFAULT",
+      "hit_slot": "SUBJECT_2_HIT",
+      "default": "./assets/subjects/image1_subject_2_default_v41.webp",
+      "hit": "./assets/subjects/image1_subject_2_hit_v41.webp"
+    },
+    {
+      "id": "image1_subject_3",
+      "default_slot": "SUBJECT_3_DEFAULT",
+      "hit_slot": "SUBJECT_3_HIT",
+      "default": "./assets/subjects/image1_subject_3_default_v41.webp",
+      "hit": "./assets/subjects/image1_subject_3_hit_v41.webp"
+    },
+    {
+      "id": "image1_subject_4",
+      "default_slot": "SUBJECT_4_DEFAULT",
+      "hit_slot": "SUBJECT_4_HIT",
+      "default": "./assets/subjects/image1_subject_4_default_v41.webp",
+      "hit": "./assets/subjects/image1_subject_4_hit_v41.webp"
+    }
+  ],
+  "playable": {
+    "content_locale": "en",
+    "full_capability_level": 1,
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 1,
+    "runtime_target": "h5"
+  },
+  "texts": [],
+  "tweaks": [
+    {
+      "default": 30,
+      "id": "GAME_TIME",
+      "kind": "number",
+      "label": "Game Duration (Sec)",
+      "max": 60,
+      "min": 10,
+      "step": 1,
+      "value": 30
+    },
+    {
+      "default": 1500,
+      "id": "MOLE_STAY_TIME",
+      "kind": "number",
+      "label": "Mole Stay Time (Ms)",
+      "max": 2000,
+      "min": 500,
+      "step": 100,
+      "value": 1500
+    }
+  ]
+}

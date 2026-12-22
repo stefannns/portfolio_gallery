@@ -1,0 +1,45 @@
+{
+  "config_version": "2.0",
+  "images": [
+    {
+      "id": "IMG_ORIGINAL",
+      "label": "Original image",
+      "path": "./assets/bg_original.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ANIME",
+      "label": "Anime illustration",
+      "path": "./assets/bg_anime.webp",
+      "replaceable": true
+    }
+  ],
+  "playable": {
+    "content_locale": "en",
+    "full_capability_level": 1,
+    "h5_playstyle_type": "image_expression",
+    "min_capability_level": 1,
+    "runtime_target": "h5"
+  },
+  "texts": [
+    {
+      "default": "Scratch to reveal the picture",
+      "id": "GUIDE_TEXT",
+      "label": "Instructions",
+      "max_length": 50,
+      "value": "Scratch to reveal the picture"
+    }
+  ],
+  "tweaks": [
+    {
+      "default": 40,
+      "id": "BRUSH_SIZE",
+      "kind": "number",
+      "label": "Brush size",
+      "max": 100,
+      "min": 20,
+      "step": 5,
+      "value": 40
+    }
+  ]
+}

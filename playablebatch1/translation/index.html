@@ -7,7 +7,7 @@
 <base href="/playablebatch1/translation/">
 <title>翻译工作台 · Playable lab</title>
 <link rel="stylesheet" href="./style.css?v=interactive-2">
-<script defer src="./app.js?v=interactive-3"></script>
+<script defer src="./app.js?v=capsules-1"></script>
 </head>
 <body>
 <header>
@@ -16,7 +16,7 @@
     <button data-group="topics">话题作品 <small>23</small></button>
     <button data-group="published">已上线作品 <small>99</small></button>
     <button data-group="ink">Ink 模板</button>
-    <button data-group="capsules">胶囊与模板 <small>待素材</small></button>
+    <button data-group="capsules">胶囊与模板 <small>30</small></button>
   </nav>
   <button id="export" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>导出 CSV</button>
 </header>
@@ -24,7 +24,7 @@
 <main hidden>
   <aside>
     <div class="tools">
-      <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="编号、英文或日文" aria-label="搜索作品"></label>
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="搜索编号或中英日名称" aria-label="搜索作品"></label>
       <select id="section" aria-label="筛选分类"></select>
     </div>
     <div id="games" aria-label="作品目录"></div>
@@ -42,12 +42,12 @@
     </div>
     <div class="language" role="group" aria-label="试玩语言"><button data-lang="en">English</button><button data-lang="ja">日本語</button></div>
     <div id="views"></div>
-    <div id="downloads" aria-label="下载可编辑游戏包"></div>
+    <div id="downloads" aria-label="下载游戏包"></div>
     <div class="caption">试玩和 ZIP 使用原包文案，校对稿请导出 CSV</div>
   </section>
   <section class="editor">
     <div class="edithead"><h2>英日对照</h2><button id="reset" disabled>还原本作</button></div>
-    <div id="tabs"><button data-mode="copy">作品文案</button><button data-mode="labels">配置标签</button><button data-mode="source">源码文案</button></div>
+    <div id="tabs"><button data-mode="copy">作品文案</button><button data-mode="labels">配置标签</button><button data-mode="source">其他文案</button></div>
     <div id="fields"></div>
     <div id="state" role="status"></div>
   </section>

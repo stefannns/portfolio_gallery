@@ -9,7 +9,7 @@ const make = (tag, text, klass) => {
 };
 const languages=['en','ja'], labels=['English','日本語'];
 const groups={topics:'话题作品',published:'已上线作品',ink:'Ink 模板',capsules:'胶囊与模板'};
-const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板'};
+const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板',template:'模板',capsule:'胶囊'};
 const compact=matchMedia('(max-width:740px)');
 let data=[],filtered=[],current=null,group,mode='copy',language='en';
 const storageKey='playable.translation.drafts.20261222';
@@ -38,6 +38,7 @@ function route(){
 function setLink(){
   const url=new URL(location.href);
   url.searchParams.set('group',group);
+  if($('#section').value)url.searchParams.set('section',$('#section').value);else url.searchParams.delete('section');
   if(current)url.searchParams.set('id',current.id);else url.searchParams.delete('id');
   url.searchParams.set('lang',language);
   history.replaceState(null,'',url);
@@ -56,28 +57,30 @@ function showGroup(name,id){
     current=null;filtered=[];setLink();
     $('#views').replaceChildren();
     $('main').hidden=true;$('#notice').hidden=false;
-    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>胶囊与模板</h2><p>等待原始链接或文件，收到素材后再加入英日对照。</p>';
+    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>胶囊与模板</h2><p>暂时无法获取清单，请刷新重试。</p>';
     return;
   }
   $('#notice').hidden=true;$('main').hidden=false;
+  const requested=new URLSearchParams(location.search).get('section');
+  if(rows.some(r=>r.section===requested&&(!id||r.id===id)))picker.value=requested;
   filter(id||rows[0].id);
 }
 function filter(preferred){
   const word=$('#search').value.toLowerCase().trim().replace(/^#/,'');
   const section=$('#section').value;
   filtered=data.filter(r=>r.group===group&&(!section||section===r.section)&&
-    [r.number,r.id,...r.fields[0].slice(2)].join(' ').toLowerCase().includes(word));
+    [r.number,r.id,r.zh,...r.fields[0].slice(2)].join(' ').toLowerCase().includes(word));
   const games=$('#games'),mobile=$('#mobile');
   games.replaceChildren();mobile.replaceChildren();
   for(const r of filtered){
     const btn=make('button',null,'item');
     const img=make('img');img.alt='';img.loading='lazy';img.src='thumb/'+r.number+'.jpg';
     const wrap=make('span');
-    wrap.append(make('b',r.fields[0][2]),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
+    wrap.append(make('b',r.zh||r.fields[0][2]),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
     const dot=make('i');dot.hidden=!changed(r);dot.title='已修改';
     btn.append(img,wrap,dot);
     btn.onclick=()=>select(r); games.append(btn);
-    mobile.add(new Option((r.group==='ink'?'':'#'+r.number+' ')+r.fields[0][2],r.id));
+    mobile.add(new Option((r.group==='ink'?'':'#'+r.number+' ')+(r.zh||r.fields[0][2]),r.id));
   }
   mobile.disabled=!filtered.length;
   $('#empty').hidden=!!filtered.length;
@@ -96,10 +99,11 @@ function select(r){
   const btn=$$('.item')[idx],list=$('#games');
   if(btn.offsetTop-list.offsetTop<list.scrollTop||btn.offsetTop-list.offsetTop+btn.offsetHeight>list.scrollTop+list.clientHeight)btn.scrollIntoView({block:'nearest'});
   $('#prev').disabled=idx===0; $('#next').disabled=idx===filtered.length-1;
-  if(current===r)return;
+  if(current===r){setLink();return;}
   current=r;mode='copy';setLink();
   $('#title').textContent=r.fields[0][2];
-  $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+sections[r.section])+' · '+r.fields[0][3];
+  $('.caption').textContent=r.group==='capsules'?'ZIP 为可运行包，保留原包结构 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV';
+  $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+sections[r.section]+(r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
   const downloads=$('#downloads');
   downloads.replaceChildren();
   languages.forEach((lang,i)=>{
@@ -236,13 +240,13 @@ function download(){
   setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 }
 async function start(){
-  const res=await fetch('./catalog.json');
+  const res=await fetch('./catalog.json?v=capsules-1');
   if(!res.ok)throw Error('Catalog '+res.status);
   data=await res.json();
   $$('[data-group]').forEach(b=>b.onclick=()=>showGroup(b.dataset.group));
   $$('[data-lang]').forEach(b=>b.onclick=()=>{if(language===b.dataset.lang)return;language=b.dataset.lang;setLink();renderViews()});
   $$('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;renderFields()});
-  $('#clear').onclick=()=>showGroup(group);
+  $('#clear').onclick=()=>{$('#search').value='';$('#section').value='';filter()};
   $('#search').oninput=$('#section').onchange=()=>filter(current?.id);
   $('#mobile').onchange=e=>select(filtered.find(r=>r.id===e.target.value));
   $('#prev').onclick=()=>select(filtered[filtered.indexOf(current)-1]);

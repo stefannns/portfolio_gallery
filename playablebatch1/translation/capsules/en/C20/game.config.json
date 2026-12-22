@@ -1,0 +1,135 @@
+{
+  "config_version": "2.0",
+  "images": [
+    {
+      "id": "IMG_BASE",
+      "label": "Original rabbit",
+      "path": "./assets/image_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_1",
+      "label": "Variant 1 • Tie a large bright red fabric bow around the rabbit’s neck, centered under its chin.",
+      "path": "./assets/var_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_2",
+      "label": "Variant 2 • Set a bright orange carrot with green leaves on the grass directly in front of the front paws. Make it easy to spot.",
+      "path": "./assets/var_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_3",
+      "label": "Variant 3 • Turn only the patch of white fur on the rabbit’s chest bright cyan.",
+      "path": "./assets/var_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_4",
+      "label": "Variant 4 • Turn only the insides of both long ears bright pink, leaving the outer fur unchanged.",
+      "path": "./assets/var_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_5",
+      "label": "Variant 5 • Give the rabbit round black sunglasses.",
+      "path": "./assets/var_5.webp",
+      "replaceable": true
+    }
+  ],
+  "playable": {
+    "content_locale": "en",
+    "h5_playstyle_type": "general_game",
+    "runtime_target": "h5"
+  },
+  "texts": [
+    {
+      "default": "Level",
+      "id": "TEXT_LEVEL",
+      "label": "Level label",
+      "max_length": 10,
+      "value": "Level"
+    },
+    {
+      "default": "Time",
+      "id": "TEXT_TIME",
+      "label": "Time label",
+      "max_length": 10,
+      "value": "Time"
+    },
+    {
+      "default": "Misses",
+      "id": "TEXT_MISTAKES",
+      "label": "Mistakes label",
+      "max_length": 10,
+      "value": "Misses"
+    },
+    {
+      "default": "Level clear!",
+      "id": "TEXT_COMPLETE",
+      "label": "Level clear message",
+      "max_length": 20,
+      "value": "Level clear!"
+    },
+    {
+      "default": "Play again",
+      "id": "TEXT_PLAY_AGAIN",
+      "label": "Replay button",
+      "max_length": 15,
+      "value": "Play again"
+    }
+  ],
+  "tweaks": [
+    {
+      "default": 5,
+      "id": "PENALTY_PER_MISTAKE",
+      "kind": "number",
+      "label": "Time penalty per mistake (s)",
+      "max": 20,
+      "min": 0,
+      "step": 1,
+      "value": 5
+    },
+    {
+      "default": 15,
+      "id": "RANK_S_THRESHOLD",
+      "kind": "number",
+      "label": "Rank S threshold (lower is better)",
+      "max": 50,
+      "min": 5,
+      "step": 1,
+      "value": 15
+    },
+    {
+      "default": 25,
+      "id": "RANK_A_THRESHOLD",
+      "kind": "number",
+      "label": "Rank A threshold",
+      "max": 80,
+      "min": 10,
+      "step": 1,
+      "value": 25
+    },
+    {
+      "default": 40,
+      "id": "RANK_B_THRESHOLD",
+      "kind": "number",
+      "label": "Rank B threshold",
+      "max": 100,
+      "min": 20,
+      "step": 1,
+      "value": 40
+    },
+    {
+      "default": 60,
+      "id": "RANK_C_THRESHOLD",
+      "kind": "number",
+      "label": "Rank C threshold",
+      "max": 150,
+      "min": 30,
+      "step": 1,
+      "value": 60
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_TURNS",
+      "kind": "number",
+      "label": "会話の最大ターン数",
+      "value": 3,
+      "default": 3,
+      "min": 2,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "SUMMARY_TITLE",
+      "label": "終了画面のタイトル",
+      "value": "トーク終了",
+      "default": "トーク終了",
+      "max_length": 12
+    },
+    {
+      "id": "SUMMARY_DESC",
+      "label": "終了画面のメッセージ",
+      "value": "楽しかったね！別の話をする？",
+      "default": "楽しかったね！別の話をする？",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "再スタートボタン",
+      "value": "最初から",
+      "default": "最初から",
+      "max_length": 10
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja"
+  }
+}

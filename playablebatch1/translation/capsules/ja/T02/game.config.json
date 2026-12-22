@@ -1,0 +1,59 @@
+{
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "APP_TITLE",
+      "label": "[文案] ゲームタイトル",
+      "value": "3Dスクイーズ",
+      "default": "3Dスクイーズ",
+      "max_length": 20
+    },
+    {
+      "id": "PLAY_HINT",
+      "label": "[文案] 操作ガイド",
+      "value": "長押しで割ってむにゅっ · 何もない所をドラッグして回転",
+      "default": "長押しで割ってむにゅっ · 何もない所をドラッグして回転",
+      "max_length": 52
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "DEFAULT_SHAPE",
+      "kind": "number",
+      "label": "[ゲーム] 初期の形（0：ボール、1：アイスバー、2：くま、3：ハート）",
+      "value": 0,
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "id": "DEFAULT_SHELL",
+      "kind": "number",
+      "label": "[見た目] 初期のシェル（0：バニラ、1：ローズ、2：ミント、3：チョコレート）",
+      "value": 3,
+      "default": 3,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "id": "DEFAULT_FEEL",
+      "kind": "number",
+      "label": "[ゲーム] 初期の感触（0：パリパリ、1：ぷるぷる、2：紙の感触、3：低反発）",
+      "value": 0,
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    }
+  ],
+  "images": [],
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 2
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "tweaks": [
+    {
+      "id": "SNAKE_SPEED",
+      "kind": "number",
+      "label": "移動間隔（ミリ秒）",
+      "value": 150,
+      "default": 150,
+      "min": 50,
+      "max": 300,
+      "step": 10
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "ともだちスネーク",
+      "default": "ともだちスネーク",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_START",
+      "label": "スタートボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 10
+    },
+    {
+      "id": "TEXT_CTA",
+      "label": "スワイプのヒント",
+      "value": "スワイプで曲がって仲間を集めよう",
+      "default": "スワイプで曲がって仲間を集めよう",
+      "max_length": 48
+    },
+    {
+      "id": "TEXT_RESTART",
+      "label": "リプレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 15
+    },
+    {
+      "id": "TEXT_GAMEOVER",
+      "label": "終了メッセージ",
+      "value": "おっと！",
+      "default": "おっと！",
+      "max_length": 20
+    },
+    {
+      "id": "TEXT_SCORE",
+      "label": "スコアの接頭辞",
+      "value": "長さ",
+      "default": "長さ",
+      "max_length": 10
+    },
+    {
+      "id": "TEXT_COLLECTED",
+      "label": "集めた仲間の表示",
+      "value": "集めた仲間",
+      "default": "集めた仲間",
+      "max_length": 48
+    }
+  ],
+  "images": [
+    {
+      "id": "PLAYER_AVATAR",
+      "label": "プレイヤーのアバター（ヘビの頭）",
+      "path": "./assets/player_head.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja"
+  }
+}
