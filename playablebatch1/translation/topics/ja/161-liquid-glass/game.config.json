@@ -1,0 +1,32 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "ガラスを押して動かそう",
+      "default": "ガラスを押して動かそう",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "PRISM",
+      "label": "プリズム色の強さ",
+      "kind": "number",
+      "value": 0.6,
+      "default": 0.6,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "images": []
+}

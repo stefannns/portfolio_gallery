@@ -1,0 +1,104 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "START_SPEED",
+      "kind": "number",
+      "label": "走り始めの速さ",
+      "value": 215,
+      "default": 215,
+      "min": 150,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "MAX_SPEED",
+      "kind": "number",
+      "label": "走る速さの上限",
+      "value": 355,
+      "default": 355,
+      "min": 300,
+      "max": 450,
+      "step": 5
+    },
+    {
+      "id": "SPEED_RAMP",
+      "kind": "number",
+      "label": "1秒ごとの加速量",
+      "value": 4.2,
+      "default": 4.2,
+      "min": 0.5,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "JUMP_POWER",
+      "kind": "number",
+      "label": "ジャンプの強さ",
+      "value": 590,
+      "default": 590,
+      "min": 420,
+      "max": 700,
+      "step": 5
+    },
+    {
+      "id": "SCENE_SPLIT",
+      "kind": "number",
+      "label": "壁と床の境目",
+      "value": 0.785,
+      "default": 0.785,
+      "min": 0.6,
+      "max": 0.9,
+      "step": 0.001
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "タップでジャンプ・長押しで高く",
+      "default": "タップでジャンプ・長押しで高く",
+      "max_length": 64
+    },
+    {
+      "id": "REPLAY",
+      "label": "やり直し",
+      "value": "もう一度走る",
+      "default": "もう一度走る",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "CAT_RUN",
+      "label": "ペットの走り・ジャンプ画像（3×2）",
+      "path": "./assets/pet-run-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CAT_STILL",
+      "label": "ペットの予備ポーズ",
+      "path": "./assets/pet-still.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "横視点のテーマ背景",
+      "path": "./assets/scene.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FISH_TREAT",
+      "label": "収集アイテム",
+      "path": "./assets/pickup.webp",
+      "replaceable": true
+    }
+  ]
+}

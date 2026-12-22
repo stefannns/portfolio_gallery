@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<base href="/playablebatch1/translation/">
+<title>翻译工作台 · Playable lab</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="/playablebatch1/" title="返回 Playable lab"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>Playable lab</a><span>/</span><h1>翻译工作台</h1></div>
+  <nav aria-label="翻译项目">
+    <button data-group="topics">话题作品 <small>23</small></button>
+    <button data-group="published">已上线作品 <small>99</small></button>
+    <button data-group="ink">Ink 模板</button>
+    <button data-group="capsules">胶囊与模板 <small>待素材</small></button>
+  </nav>
+  <button id="export" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>导出 CSV</button>
+</header>
+<div id="notice" role="status">正在加载翻译清单…</div>
+<main hidden>
+  <aside>
+    <div class="tools">
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="编号、英文或日文" aria-label="搜索作品"></label>
+      <select id="section" aria-label="筛选分类"></select>
+    </div>
+    <div id="games" aria-label="作品目录"></div>
+    <select id="mobile" aria-label="选择作品"></select>
+  </aside>
+  <div hidden id="empty">没有匹配的作品<button id="clear">清除筛选</button></div>
+  <section class="stage" aria-label="英日试玩">
+    <div class="titlebar">
+      <div><h2 id="title"></h2><div id="subtitle" lang="ja"></div></div>
+      <div class="actions">
+        <button id="prev" title="上一款"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button id="restart" title="重新试玩"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+        <button id="next" title="下一款"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="language" role="group" aria-label="试玩语言"><button data-lang="en">English</button><button data-lang="ja">日本語</button></div>
+    <div id="views"></div>
+    <div id="downloads" hidden><a download href="ink/Magical-Ink-en.zip">下载英文版 ZIP</a><a download href="ink/Magical-Ink-ja.zip">下载日语版 ZIP</a></div>
+    <div class="caption">可直接试玩 · 预览使用原包文案</div>
+  </section>
+  <section class="editor">
+    <div class="edithead"><h2>英日对照</h2><button id="reset" disabled>还原本作</button></div>
+    <div id="tabs"><button data-mode="copy">作品文案</button><button data-mode="labels">配置标签</button><button data-mode="source">源码文案</button></div>
+    <div id="fields"></div>
+    <div id="state" role="status"></div>
+  </section>
+</main>
+<dialog id="options">
+ <form method="dialog">
+  <h2>导出翻译表</h2>
+  <p>CSV 包含英日原文、校对稿和字段标识。草稿仅保存在当前浏览器。</p>
+  <select id="scope" aria-label="导出范围"></select>
+  <div class="actions"><button value="cancel">取消</button><button class="primary" value="download">下载 CSV</button></div>
+ </form>
+</dialog>
+</body>
+</html>

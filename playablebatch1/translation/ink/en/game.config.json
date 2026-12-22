@@ -1,0 +1,45 @@
+{
+  "tweaks": [
+    {
+      "id": "FLUID_DISSIPATION",
+      "kind": "number",
+      "label": "Trail fade",
+      "value": 1.2,
+      "default": 1.2,
+      "min": 0.5,
+      "max": 2.5,
+      "step": 0.1
+    },
+    {
+      "id": "FLUID_RADIUS",
+      "kind": "number",
+      "label": "Brush size",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.1,
+      "max": 1.0,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE_TEXT",
+      "label": "Instruction",
+      "value": "Drag to swirl the ink",
+      "default": "Drag to swirl the ink",
+      "max_length": 80
+    }
+  ],
+  "images": [],
+  "motions": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "image_expression",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1,
+    "name": "magical-ink",
+    "title": "Magical Ink"
+  }
+}

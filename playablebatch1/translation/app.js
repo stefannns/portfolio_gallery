@@ -1,0 +1,213 @@
+'use strict';
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const make = (tag, text, klass) => {
+  const n=document.createElement(tag);
+  if(text!=null)n.textContent=text;
+  if(klass)n.className=klass;
+  return n;
+};
+const languages=['en','ja'], labels=['English','日本語'];
+const groups={topics:'话题作品',published:'已上线作品',ink:'Ink 模板',capsules:'胶囊与模板'};
+const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板'};
+const compact=matchMedia('(max-width:740px)');
+let data=[],filtered=[],current=null,group,mode='copy',language='en';
+const storageKey='playable.translation.drafts.20261222';
+let drafts=new Map(),saved=true;
+try{drafts=new Map(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{saved=false}
+const key=(r,f,i)=>[r.id,f[0],languages[i]].join('/');
+const value=(r,f,i)=>drafts.get(key(r,f,i))??f[2+i];
+const changed=r=>r.fields.some(f=>languages.some((_,i)=>drafts.has(key(r,f,i))));
+function status(){
+  $('#reset').disabled=!changed(current);
+  $('#state').textContent=!saved?'无法保存到浏览器，请在关闭前导出 CSV。':drafts.size?
+    '已在此浏览器保存 '+drafts.size+' 处修改 · 导出 CSV 可分享校对稿':'修改仅保存在此浏览器，可导出 CSV。';
+  const item=$('.item[aria-current=true]');
+  if(item)item.querySelector('i').hidden=!changed(current);
+}
+function save(){
+  try{localStorage.setItem(storageKey,JSON.stringify([...drafts]));saved=true}catch{saved=false}
+  status();
+}
+function route(){
+  const p=new URLSearchParams(location.search);
+  const id=p.get('id'),match=data.find(x=>x.id===id);
+  language=p.get('lang')==='ja'?'ja':'en';
+  showGroup(match?.group||(Object.hasOwn(groups,p.get('group'))?p.get('group'):'topics'),id);
+}
+function setLink(){
+  const url=new URL(location.href);
+  url.searchParams.set('group',group);
+  if(current)url.searchParams.set('id',current.id);else url.searchParams.delete('id');
+  url.searchParams.set('lang',language);
+  history.replaceState(null,'',url);
+}
+function showGroup(name,id){
+  group=name;
+  $$('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===group));
+  $('#search').value='';
+  const rows=data.filter(r=>r.group===group);
+  const picker=$('#section');
+  picker.replaceChildren(new Option('全部分类 · '+rows.length,''));
+  for(const section of new Set(rows.map(x=>x.section))){
+    picker.add(new Option(sections[section]+' · '+rows.filter(r=>r.section===section).length,section));
+  }
+  if(!rows.length){
+    current=null;filtered=[];setLink();
+    $('#views').replaceChildren();
+    $('main').hidden=true;$('#notice').hidden=false;
+    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>胶囊与模板</h2><p>等待原始链接或文件，收到素材后再加入英日对照。</p>';
+    return;
+  }
+  $('#notice').hidden=true;$('main').hidden=false;
+  filter(id||rows[0].id);
+}
+function filter(preferred){
+  const word=$('#search').value.toLowerCase().trim().replace(/^#/,'');
+  const section=$('#section').value;
+  filtered=data.filter(r=>r.group===group&&(!section||section===r.section)&&
+    [r.number,r.id,...r.fields[0].slice(2)].join(' ').toLowerCase().includes(word));
+  const games=$('#games'),mobile=$('#mobile');
+  games.replaceChildren();mobile.replaceChildren();
+  for(const r of filtered){
+    const btn=make('button',null,'item');
+    const img=make('img');img.alt='';img.loading='lazy';img.src='thumb/'+r.number+'.jpg';
+    const wrap=make('span');
+    wrap.append(make('b',r.fields[0][2]),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
+    const dot=make('i');dot.hidden=!changed(r);dot.title='已修改';
+    btn.append(img,wrap,dot);
+    btn.onclick=()=>select(r); games.append(btn);
+    mobile.add(new Option((r.group==='ink'?'':'#'+r.number+' ')+r.fields[0][2],r.id));
+  }
+  mobile.disabled=!filtered.length;
+  $('#empty').hidden=!!filtered.length;
+  if(!filtered.length){
+    mobile.add(new Option('没有匹配的作品',''));
+    current=null;$('#views').replaceChildren();$('.stage').hidden=true;$('.editor').hidden=true;
+    return;
+  }
+  $('.stage').hidden=false;$('.editor').hidden=false;
+  select(filtered.find(r=>r.id===preferred)||filtered[0]);
+}
+function select(r){
+  const idx=filtered.indexOf(r);
+  $('#mobile').value=r.id;
+  $$('.item').forEach((b,i)=>b.setAttribute('aria-current',idx===i));
+  const btn=$$('.item')[idx],list=$('#games');
+  if(btn.offsetTop-list.offsetTop<list.scrollTop||btn.offsetTop-list.offsetTop+btn.offsetHeight>list.scrollTop+list.clientHeight)btn.scrollIntoView({block:'nearest'});
+  $('#prev').disabled=idx===0; $('#next').disabled=idx===filtered.length-1;
+  if(current===r)return;
+  current=r;mode='copy';setLink();
+  $('#title').textContent=r.fields[0][2];
+  $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+sections[r.section])+' · '+r.fields[0][3];
+  $('#downloads').hidden=group!=='ink';
+  renderViews();renderFields();
+}
+function resize(){
+  const box=$('#views'),n=box.children.length;
+  if(!n||!box.clientWidth)return;
+  const w=Math.max(1,Math.floor(Math.min(420,(box.clientWidth-(n-1)*parseFloat(getComputedStyle(box).gap))/n,(box.clientHeight-39)*.6)));
+  $$('.frame').forEach(el=>{
+    el.style.width=w+'px';el.style.height=(w*600/360)+'px';
+    el.firstChild.style.transform='scale('+w/360+')';
+  });
+}
+function renderViews(){
+  const views=$('#views');views.replaceChildren();
+  if(!current)return;
+  $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',language===b.dataset.lang));
+  current.entries.forEach((src,i)=>{
+    if(compact.matches&&language!==languages[i])return;
+    const div=make('div',null,'view'),bar=make('div',labels[i],'bar'),link=make('a');
+    link.target='_blank';link.rel='noopener';link.href=src;link.title='新窗口试玩 · '+labels[i];
+    link.innerHTML='<svg viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L9 15m1-10H4v15h15v-6"/></svg>';
+    bar.append(link);
+    const frame=make('div',null,'frame'),game=make('iframe');
+    game.title=labels[i]+' · '+current.fields[0][i+2];game.src=src;
+    frame.append(game);div.append(bar,frame);views.append(div);
+  });
+  resize();
+}
+const category=f=>f[0].endsWith('.label')?'labels':f[0].startsWith('source.')?'source':'copy';
+function fit(t){
+  t.style.height='auto';t.style.height=(t.scrollHeight+2)+'px';
+}
+function renderFields(){
+  const fields=$('#fields');fields.replaceChildren();fields.scrollTop=0;
+  $$('[data-mode]').forEach(b=>{
+    const count=current.fields.filter(f=>category(f)===b.dataset.mode).length;
+    b.hidden=!count;b.setAttribute('aria-pressed',b.dataset.mode===mode);
+  });
+  for(const f of current.fields.filter(f=>category(f)===mode)){
+    const field=make('div',null,'field'),heading=make('h3',f[1]);
+    heading.title=f[0];field.append(heading);
+    languages.forEach((lang,i)=>{
+      const label=make('label'),area=make('textarea');
+      area.rows=1;area.lang=lang;area.spellcheck=false;area.value=value(current,f,i);
+      area.setAttribute('aria-label',f[1]+' · '+labels[i]);
+      const k=key(current,f,i);
+      area.classList.toggle('changed',drafts.has(k));
+      area.oninput=()=>{
+        if(area.value===f[2+i])drafts.delete(k);else drafts.set(k,area.value);
+        area.classList.toggle('changed',drafts.has(k));fit(area);save();
+      };
+      label.append(make('span',lang.toUpperCase()),area);field.append(label);
+    });
+    fields.append(field);
+  }
+  $$('#fields textarea').forEach(fit);status();
+}
+function exportDialog(){
+  const scope=$('#scope');scope.replaceChildren();
+  if(current)scope.add(new Option('当前作品 · '+current.fields[0][2],'current'));
+  if(filtered.length>1)scope.add(new Option('当前列表 · '+filtered.length+' 款','filtered'));
+  scope.add(new Option('全部作品与模板 · '+data.length+' 项','all'));
+  if(drafts.size)scope.add(new Option('仅修改过的字段','changed'));
+  $('#options').showModal();
+}
+function download(){
+  const scope=$('#scope').value;
+  const rows=scope==='current'?[current]:scope==='filtered'?filtered:data;
+  const csv=[['Group','Section','Number','ID','Field','Label','English','日本語','English draft','日本語 校正','Edited']];
+  for(const r of rows)for(const f of r.fields){
+    const dirty=languages.some((_,i)=>drafts.has(key(r,f,i)));
+    if(scope==='changed'&&!dirty)continue;
+    csv.push([groups[r.group],sections[r.section],r.number,r.id,...f,value(r,f,0),value(r,f,1),dirty?'yes':'no']);
+  }
+  function quote(v){
+    const s=String(v);
+    return '"'+(/^[\s]*[=+@-]/.test(s)?"'":'')+s.replaceAll('"','""')+'"';
+  }
+  const blob=new Blob(['\uFEFF',csv.map(row=>row.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
+  const a=make('a');a.href=URL.createObjectURL(blob);
+  a.download='Playable-EN-JA-'+(scope==='current'?current.number:scope)+'.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+async function start(){
+  const res=await fetch('./catalog.json');
+  if(!res.ok)throw Error('Catalog '+res.status);
+  data=await res.json();
+  $$('[data-group]').forEach(b=>b.onclick=()=>showGroup(b.dataset.group));
+  $$('[data-lang]').forEach(b=>b.onclick=()=>{if(language===b.dataset.lang)return;language=b.dataset.lang;setLink();renderViews()});
+  $$('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;renderFields()});
+  $('#clear').onclick=()=>showGroup(group);
+  $('#search').oninput=$('#section').onchange=()=>filter(current?.id);
+  $('#mobile').onchange=e=>select(filtered.find(r=>r.id===e.target.value));
+  $('#prev').onclick=()=>select(filtered[filtered.indexOf(current)-1]);
+  $('#next').onclick=()=>select(filtered[filtered.indexOf(current)+1]);
+  $('#restart').onclick=renderViews;
+  $('#reset').onclick=()=>{
+    if(!confirm('清除这款作品的全部本地修改，恢复英日原文？'))return;
+    for(const f of current.fields)languages.forEach((_,i)=>drafts.delete(key(current,f,i)));
+    save();renderFields();
+  };
+  $('#export').disabled=false;$('#export').onclick=exportDialog;
+  $('#options').onclose=e=>{if(e.target.returnValue==='download')download();e.target.returnValue=''};
+  compact.addEventListener('change',renderViews);
+  new ResizeObserver(resize).observe($('#views'));
+  window.addEventListener('resize',()=>$$('textarea').forEach(fit));
+  route();
+}
+start().catch(error=>{
+  console.error(error);$('#notice').hidden=false;$('#notice').textContent='翻译清单加载失败，请刷新重试。';
+});

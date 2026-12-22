@@ -1,0 +1,46 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "結晶をドラッグ・離すとバースト",
+      "default": "結晶をドラッグ・離すとバースト",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "やり直し",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "完了メッセージ",
+      "value": "",
+      "default": "",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "POWER",
+      "label": "強さ",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "min": 0.7,
+      "max": 1.4,
+      "step": 0.1
+    }
+  ],
+  "images": []
+}

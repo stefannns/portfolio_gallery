@@ -1,0 +1,65 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "操作ガイド",
+      "value": "ブラシ→シャワー→タオル→ドライヤー",
+      "default": "ブラシ→シャワー→タオル→ドライヤー",
+      "max_length": 70
+    },
+    {
+      "id": "REPLAY",
+      "label": "やり直し",
+      "value": "もう一度お手入れ",
+      "default": "もう一度お手入れ",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "完了メッセージ",
+      "value": "きれいでふわふわ！",
+      "default": "きれいでふわふわ！",
+      "max_length": 70
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "GROOM_SPEED",
+      "label": "お手入れの速さ",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "min": 0.6,
+      "max": 1.5,
+      "step": 0.1
+    }
+  ],
+  "images": [
+    {
+      "id": "CAT",
+      "label": "全身のお手入れ状態の写真画像（2×2）",
+      "path": "./assets/pet-states.webp",
+      "replaceable": true
+    },
+    {
+      "id": "WET_CAT",
+      "label": "頭と全身が濡れた状態の写真画像",
+      "path": "./assets/pet-wet.webp",
+      "replaceable": true
+    },
+    {
+      "id": "ROOM",
+      "label": "クリーム色の葉と水滴のスパ、セージ色のマット、琥珀色のボトル、テラコッタ色のタオル",
+      "path": "./assets/salon-counter-v2.webp",
+      "replaceable": true
+    }
+  ]
+}
