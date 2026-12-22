@@ -151,6 +151,11 @@ function connectGame(game){
         source:window,origin:location.origin,data:{type:'playable-active',active:true}
       }));
     }
+    // A game may preventDefault on the press to capture a drag. Give that
+    // frame keyboard focus without taking it from the editor at page load.
+    child.addEventListener('pointerdown',()=>{
+      if(document.activeElement!==game)game.focus({preventScroll:true});
+    },true);
     child.addEventListener('pointerdown',enter,true);
     child.addEventListener('keydown',enter,true);
     child.addEventListener('pagehide',()=>observer.disconnect(),{once:true});
