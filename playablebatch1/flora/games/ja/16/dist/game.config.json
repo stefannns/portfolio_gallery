@@ -1,0 +1,105 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "スライム発射！",
+      "default": "スライム発射！",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "右端のブロックを引っ張り、離して発射。同じ数字は合体します。",
+      "value": "右端のブロックを引っ張り、離して発射。同じ数字は合体します。",
+      "default": "右端のブロックを引っ張り、離して発射。同じ数字は合体します。",
+      "max_length": 42
+    },
+    {
+      "id": "LABEL_2",
+      "label": "右端のブロックを引っぱろう。矢印キーで調整、スペースで発射、Escでキャンセル。",
+      "value": "右端のブロックを引っぱろう。矢印キーで調整、スペースで発射、Escでキャンセル。",
+      "default": "右端のブロックを引っぱろう。矢印キーで調整、スペースで発射、Escでキャンセル。",
+      "max_length": 52
+    },
+    {
+      "id": "LABEL_3",
+      "label": "いっぱい！",
+      "value": "いっぱい！",
+      "default": "いっぱい！",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "引っぱって発射！",
+      "value": "引っぱって発射！",
+      "default": "引っぱって発射！",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "ゲーム終了",
+      "value": "ゲーム終了",
+      "default": "ゲーム終了",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "最初から遊ぶ",
+      "value": "最初から遊ぶ",
+      "default": "最初から遊ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "シェア",
+      "value": "シェア",
+      "default": "シェア",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "スコア",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "プレイ",
+      "value": "プレイ",
+      "default": "プレイ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "保存",
+      "value": "保存",
+      "default": "保存",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "引っぱる",
+      "value": "引っぱる",
+      "default": "引っぱる",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

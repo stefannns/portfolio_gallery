@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "game_id": "31",
+  "locale": "en",
+  "style_anchor": "Photographic golden fortune cookies and aged parchment on a pale blue gingham cloth, a white circular porcelain plate, warm handwritten lettering and stitched paper buttons.",
+  "font_profile": {
+    "bundled_files": [
+      "FortuneHand.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/FortuneHand.woff2",
+      "kind": "font",
+      "description": "Gochi Hand, locally named FortuneHand; SIL Open Font License preserved in licenses.font.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6d8bd85ae51e9af553bc70e28aab1d6e09cf4a0087bf8bad76bb9445a3058e13",
+        "original_label": "licensed_font"
+      },
+      "bytes": 20228,
+      "sha256": "88bf3f771e34339302a7a3c1e9a7f129e5ca0618dada4433d4719dadc96efa82"
+    },
+    {
+      "path": "assets/audio/cookie-crack-pcm.bin",
+      "kind": "resource",
+      "description": "Byte-identical 44100 Hz mono signed 16-bit little endian original cookie crack samples; moved out of App.jsx per V3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6d8bd85ae51e9af553bc70e28aab1d6e09cf4a0087bf8bad76bb9445a3058e13",
+        "original_label": "preserved_embedded_pcm"
+      },
+      "bytes": 28224,
+      "sha256": "4fe90c634468355db83b9fb961e1ac12cb1be0c710e69151028b04c5f4894695"
+    },
+    {
+      "path": "assets/cookie.webp",
+      "kind": "image",
+      "description": "Original golden folded fortune cookie, transparent cutout.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6d8bd85ae51e9af553bc70e28aab1d6e09cf4a0087bf8bad76bb9445a3058e13",
+        "original_label": "preserved_asset"
+      },
+      "bytes": 778770,
+      "sha256": "8e69dc97045b46ab3659da72e3a3ce55b4b835285c5fb29de8d675968a1801ac",
+      "width": 896,
+      "height": 896,
+      "aspect_ratio": "896:896"
+    },
+    {
+      "path": "assets/paper-uncrumple-atlas.webp",
+      "kind": "image",
+      "description": "Eight chronological paper-unfolding poses, four columns and two rows, transparent atlas.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6d8bd85ae51e9af553bc70e28aab1d6e09cf4a0087bf8bad76bb9445a3058e13",
+        "original_label": "preserved_asset"
+      },
+      "bytes": 615260,
+      "sha256": "aa734b1032ef1434d14934767dd49ffc73f1bf190c5981854acc0259d43ee7c4",
+      "width": 1536,
+      "height": 512,
+      "aspect_ratio": "1536:512"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "6d8bd85ae51e9af553bc70e28aab1d6e09cf4a0087bf8bad76bb9445a3058e13",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

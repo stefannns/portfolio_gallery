@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "game_id": "10b",
+  "locale": "en",
+  "style_anchor": "Bold colored number tiles and a continuous connected path on a grid.",
+  "font_profile": {
+    "bundled_files": [
+      "Fraunces.ttf",
+      "SpecialElite-Regular.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/Fraunces-OFL.txt",
+      "kind": "license",
+      "description": "Provided license used by Connect the Numbers: Fraunces OFL.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f9237b6981648c64a6ca060da06d1c6edfb33e91aef927126bc96572a24e7415"
+      },
+      "bytes": 4391,
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+    },
+    {
+      "path": "assets/Fraunces.ttf",
+      "kind": "font",
+      "description": "Provided font used by Connect the Numbers: Fraunces.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f9237b6981648c64a6ca060da06d1c6edfb33e91aef927126bc96572a24e7415"
+      },
+      "bytes": 360440,
+      "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb"
+    },
+    {
+      "path": "assets/SpecialElite-LICENSE.txt",
+      "kind": "license",
+      "description": "Provided license used by Connect the Numbers: SpecialElite LICENSE.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f9237b6981648c64a6ca060da06d1c6edfb33e91aef927126bc96572a24e7415"
+      },
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/SpecialElite-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by Connect the Numbers: SpecialElite Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f9237b6981648c64a6ca060da06d1c6edfb33e91aef927126bc96572a24e7415"
+      },
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4"
+    },
+    {
+      "path": "assets/print-grain.webp",
+      "kind": "image",
+      "description": "Provided image used by Connect the Numbers: print grain.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f9237b6981648c64a6ca060da06d1c6edfb33e91aef927126bc96572a24e7415"
+      },
+      "bytes": 2072600,
+      "sha256": "a08c28f922b1409f72bf7de2729f9751352e2752453eaf4b16157d2d4d19d90f",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "f9237b6981648c64a6ca060da06d1c6edfb33e91aef927126bc96572a24e7415",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

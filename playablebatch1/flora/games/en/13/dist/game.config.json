@@ -1,0 +1,49 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Dessert Shuffle",
+      "default": "Dessert Shuffle",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Please enable JavaScript to play.",
+      "value": "Please enable JavaScript to play.",
+      "default": "Please enable JavaScript to play.",
+      "max_length": 45
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Dessert positions",
+      "value": "Dessert positions",
+      "default": "Dessert positions",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Level progress",
+      "value": "Level progress",
+      "default": "Level progress",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Turn sound on",
+      "value": "Turn sound on",
+      "default": "Turn sound on",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

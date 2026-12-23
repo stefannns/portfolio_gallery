@@ -9,5 +9,169 @@
     "full_capability_level": 1
   },
   "tweaks": [],
-  "config_version": "2.0"
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Hair Salon",
+      "value": "Hair Salon",
+      "default": "Hair Salon",
+      "max_length": 40
+    },
+    {
+      "id": "BLOW",
+      "label": "Blow",
+      "value": "Blow",
+      "default": "Blow",
+      "max_length": 40
+    },
+    {
+      "id": "BRUSH",
+      "label": "Brush: ",
+      "value": "Brush: ",
+      "default": "Brush: ",
+      "max_length": 40
+    },
+    {
+      "id": "BRUSH_START",
+      "label": "Brush: S",
+      "value": "Brush: S",
+      "default": "Brush: S",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Choose a tool to style",
+      "value": "Choose a tool to style",
+      "default": "Choose a tool to style",
+      "max_length": 40
+    },
+    {
+      "id": "PICKER",
+      "label": "Color Picker",
+      "value": "Color Picker",
+      "default": "Color Picker",
+      "max_length": 40
+    },
+    {
+      "id": "COLORS",
+      "label": "Colors",
+      "value": "Colors",
+      "default": "Colors",
+      "max_length": 40
+    },
+    {
+      "id": "DARK",
+      "label": "Dark",
+      "value": "Dark",
+      "default": "Dark",
+      "max_length": 40
+    },
+    {
+      "id": "DONE",
+      "label": "Done",
+      "value": "Done",
+      "default": "Done",
+      "max_length": 40
+    },
+    {
+      "id": "DROP",
+      "label": "Drop",
+      "value": "Drop",
+      "default": "Drop",
+      "max_length": 40
+    },
+    {
+      "id": "AREA",
+      "label": "Hair styling area",
+      "value": "Hair styling area",
+      "default": "Hair styling area",
+      "max_length": 40
+    },
+    {
+      "id": "HAND",
+      "label": "Hand",
+      "value": "Hand",
+      "default": "Hand",
+      "max_length": 40
+    },
+    {
+      "id": "HOLD",
+      "label": "Hold",
+      "value": "Hold",
+      "default": "Hold",
+      "max_length": 40
+    },
+    {
+      "id": "LIGHT",
+      "label": "Light",
+      "value": "Light",
+      "default": "Light",
+      "max_length": 40
+    },
+    {
+      "id": "PAUSE",
+      "label": "Pause",
+      "value": "Pause",
+      "default": "Pause",
+      "max_length": 40
+    },
+    {
+      "id": "REGROW",
+      "label": "Regrow",
+      "value": "Regrow",
+      "default": "Regrow",
+      "max_length": 40
+    },
+    {
+      "id": "RESET",
+      "label": "Reset",
+      "value": "Reset",
+      "default": "Reset",
+      "max_length": 40
+    },
+    {
+      "id": "RESUME",
+      "label": "Resume",
+      "value": "Resume",
+      "default": "Resume",
+      "max_length": 40
+    },
+    {
+      "id": "SCISSORS",
+      "label": "Scissors",
+      "value": "Scissors",
+      "default": "Scissors",
+      "max_length": 40
+    },
+    {
+      "id": "SWIPE_HINT",
+      "label": "Swipe / drag tools",
+      "value": "Swipe / drag tools",
+      "default": "Swipe / drag tools",
+      "max_length": 40
+    },
+    {
+      "id": "SWIPE_BROWSE",
+      "label": "Swipe or drag to browse tools",
+      "value": "Swipe or drag to browse tools",
+      "default": "Swipe or drag to browse tools",
+      "max_length": 40
+    },
+    {
+      "id": "SWIPE_TOOLS",
+      "label": "Swipe or drag tools left or right",
+      "value": "Swipe or drag tools left or right",
+      "default": "Swipe or drag tools left or right",
+      "max_length": 41
+    },
+    {
+      "id": "WASH",
+      "label": "Wash",
+      "value": "Wash",
+      "default": "Wash",
+      "max_length": 40
+    }
+  ],
+  "images": []
 }

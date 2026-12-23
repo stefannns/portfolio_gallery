@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
@@ -25,7 +26,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/sand-rocks-shells-v2.png",
@@ -37,7 +39,8 @@
       "recommended_size": "1024x1536",
       "width": 1024,
       "height": 1536,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/ui_defeat_panel.png",
@@ -49,7 +52,13 @@
       "recommended_size": "988x926",
       "width": 988,
       "height": 926,
-      "ok": true
+      "ok": true,
+      "type": "image"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2",
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2"
   ]
 }

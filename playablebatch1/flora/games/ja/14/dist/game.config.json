@@ -1,0 +1,658 @@
+{
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "TIME_LIMIT",
+      "kind": "number",
+      "label": "制限時間（秒）",
+      "value": 45,
+      "default": 45,
+      "min": 20,
+      "max": 90,
+      "step": 1
+    },
+    {
+      "id": "FOOD_MAX",
+      "kind": "number",
+      "label": "食べる目標量",
+      "value": 20,
+      "default": 20,
+      "min": 5,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "id": "DRINK_MAX",
+      "kind": "number",
+      "label": "飲む目標量",
+      "value": 10,
+      "default": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "EAT_SPEED_MS",
+      "kind": "number",
+      "label": "食べる間隔（ミリ秒）",
+      "value": 200,
+      "default": 200,
+      "min": 50,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "DRINK_SPEED_MS",
+      "kind": "number",
+      "label": "飲む間隔（ミリ秒）",
+      "value": 300,
+      "default": 300,
+      "min": 50,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "WARNING_MS",
+      "kind": "number",
+      "label": "警告時間（ミリ秒）",
+      "value": 600,
+      "default": 600,
+      "min": 200,
+      "max": 1500,
+      "step": 100
+    },
+    {
+      "id": "TEACHER_MIN_WAIT",
+      "kind": "number",
+      "label": "最短の安全時間（ミリ秒）",
+      "value": 2000,
+      "default": 2000,
+      "min": 1000,
+      "max": 5000,
+      "step": 500
+    },
+    {
+      "id": "TEACHER_MAX_WAIT",
+      "kind": "number",
+      "label": "最長の安全時間（ミリ秒）",
+      "value": 4000,
+      "default": 4000,
+      "min": 2000,
+      "max": 8000,
+      "step": 500
+    },
+    {
+      "id": "TEACHER_MIN_LOOK",
+      "kind": "number",
+      "label": "最短の監視時間（ミリ秒）",
+      "value": 1000,
+      "default": 1000,
+      "min": 500,
+      "max": 3000,
+      "step": 100
+    },
+    {
+      "id": "TEACHER_MAX_LOOK",
+      "kind": "number",
+      "label": "最長の監視時間（ミリ秒）",
+      "value": 2000,
+      "default": 2000,
+      "min": 1000,
+      "max": 5000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲーム名",
+      "value": "こっそり大作戦",
+      "default": "こっそり大作戦",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "再挑戦",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_REPLAY_ALL",
+      "label": "最初から遊ぶ",
+      "value": "最初から遊ぶ",
+      "default": "最初から遊ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "MSG_WIN",
+      "label": "全ステージクリア",
+      "value": "3回とも\nバレなかった！",
+      "default": "3回とも\nバレなかった！",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT_OFFICE",
+      "label": "職場へ",
+      "value": "次は職場へ →",
+      "default": "次は職場へ →",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT_GULL",
+      "label": "海辺へ",
+      "value": "次は海辺へ →",
+      "default": "次は海辺へ →",
+      "max_length": 40
+    },
+    {
+      "id": "PAUSED_TITLE",
+      "label": "一時停止",
+      "value": "一時停止中",
+      "default": "一時停止中",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_RESUME",
+      "label": "再開",
+      "value": "再開",
+      "default": "再開",
+      "max_length": 40
+    },
+    {
+      "id": "HOST_RESUME",
+      "label": "プレビューから再開",
+      "value": "プレビューから再開してね",
+      "default": "プレビューから再開してね",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_NAME",
+      "label": "教室の名前",
+      "value": "授業中のおやつ",
+      "default": "授業中のおやつ",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_ACTIONS_1",
+      "label": "教室の操作1",
+      "value": "食べる",
+      "default": "食べる",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_ACTIONS_2",
+      "label": "教室の操作2",
+      "value": "飲む",
+      "default": "飲む",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_LABELS_1",
+      "label": "教室の項目1",
+      "value": "おやつ",
+      "default": "おやつ",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_LABELS_2",
+      "label": "教室の項目2",
+      "value": "ジュース",
+      "default": "ジュース",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_SAFE",
+      "label": "教室・安全",
+      "value": "先生は忙しそう。今だ！",
+      "default": "先生は忙しそう。今だ！",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_WARNING",
+      "label": "教室・警告",
+      "value": "振り向くよ！指を離して！",
+      "default": "振り向くよ！指を離して！",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_LOOKING",
+      "label": "教室・監視中",
+      "value": "見られてる！動かないで！",
+      "default": "見られてる！動かないで！",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_WIN",
+      "label": "教室・成功",
+      "value": "ごちそうさま！",
+      "default": "ごちそうさま！",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_CAUGHT",
+      "label": "教室・発覚",
+      "value": "つまみ食いがバレた！",
+      "default": "つまみ食いがバレた！",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_TIMEOUT",
+      "label": "教室・時間切れ",
+      "value": "チャイムが鳴った！",
+      "default": "チャイムが鳴った！",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_ROLES",
+      "label": "教室の登場人物",
+      "value": "生徒と先生",
+      "default": "生徒と先生",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_NAME",
+      "label": "職場の名前",
+      "value": "仕事のフリ",
+      "default": "仕事のフリ",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_ACTIONS_1",
+      "label": "職場の操作1",
+      "value": "スクロール",
+      "default": "スクロール",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_ACTIONS_2",
+      "label": "職場の操作2",
+      "value": "遊ぶ",
+      "default": "遊ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_LABELS_1",
+      "label": "職場の項目1",
+      "value": "スマホ",
+      "default": "スマホ",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_LABELS_2",
+      "label": "職場の項目2",
+      "value": "ゲーム機",
+      "default": "ゲーム機",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_SAFE",
+      "label": "職場・安全",
+      "value": "上司は忙しそう。今だ！",
+      "default": "上司は忙しそう。今だ！",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_WARNING",
+      "label": "職場・警告",
+      "value": "上司が振り向く！指を離して！",
+      "default": "上司が振り向く！指を離して！",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_LOOKING",
+      "label": "職場・監視中",
+      "value": "見られてる！動かないで！",
+      "default": "見られてる！動かないで！",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_WIN",
+      "label": "職場・成功",
+      "value": "今日も仕事がはかどった！",
+      "default": "今日も仕事がはかどった！",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_CAUGHT",
+      "label": "職場・発覚",
+      "value": "サボりがバレた！",
+      "default": "サボりがバレた！",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_TIMEOUT",
+      "label": "職場・時間切れ",
+      "value": "休憩終了！",
+      "default": "休憩終了！",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_ROLES",
+      "label": "職場の登場人物",
+      "value": "社員と上司",
+      "default": "社員と上司",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_NAME",
+      "label": "海辺の名前",
+      "value": "ポテト大作戦",
+      "default": "ポテト大作戦",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_ACTIONS_1",
+      "label": "海辺の操作1",
+      "value": "奪う",
+      "default": "奪う",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_ACTIONS_2",
+      "label": "海辺の操作2",
+      "value": "飲む",
+      "default": "飲む",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_LABELS_1",
+      "label": "海辺の項目1",
+      "value": "ポテト",
+      "default": "ポテト",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_LABELS_2",
+      "label": "海辺の項目2",
+      "value": "ジュース",
+      "default": "ジュース",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_SAFE",
+      "label": "海辺・安全",
+      "value": "よそ見してる。今だ！",
+      "default": "よそ見してる。今だ！",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_WARNING",
+      "label": "海辺・警告",
+      "value": "振り向くよ！指を離して！",
+      "default": "振り向くよ！指を離して！",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_LOOKING",
+      "label": "海辺・監視中",
+      "value": "気づかれた！",
+      "default": "気づかれた！",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_CAUGHT",
+      "label": "海辺・発覚",
+      "value": "くちばしに証拠が！",
+      "default": "くちばしに証拠が！",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_TIMEOUT",
+      "label": "海辺・時間切れ",
+      "value": "お昼を逃した！",
+      "default": "お昼を逃した！",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_ROLES",
+      "label": "海辺の登場人物",
+      "value": "カモメと海辺の人",
+      "default": "カモメと海辺の人",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "CLASSROOM_IDLE_0",
+      "label": "教室・待機0",
+      "path": "./assets/classroom-idle-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_IDLE_1",
+      "label": "教室・待機1",
+      "path": "./assets/classroom-idle-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_IDLE_2",
+      "label": "教室・待機2",
+      "path": "./assets/classroom-idle-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_IDLE_3",
+      "label": "教室・待機3",
+      "path": "./assets/classroom-idle-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_0",
+      "label": "教室・動作10",
+      "path": "./assets/classroom-eat-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_1",
+      "label": "教室・動作11",
+      "path": "./assets/classroom-eat-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_2",
+      "label": "教室・動作12",
+      "path": "./assets/classroom-eat-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_3",
+      "label": "教室・動作13",
+      "path": "./assets/classroom-eat-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_0",
+      "label": "教室・動作20",
+      "path": "./assets/classroom-drink-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_1",
+      "label": "教室・動作21",
+      "path": "./assets/classroom-drink-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_2",
+      "label": "教室・動作22",
+      "path": "./assets/classroom-drink-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_3",
+      "label": "教室・動作23",
+      "path": "./assets/classroom-drink-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_OBSERVER_ATLAS",
+      "label": "教室・見張り役の画像一覧",
+      "path": "./assets/classroom-observer-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_0",
+      "label": "職場・待機0",
+      "path": "./assets/office-idle-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_1",
+      "label": "職場・待機1",
+      "path": "./assets/office-idle-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_2",
+      "label": "職場・待機2",
+      "path": "./assets/office-idle-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_3",
+      "label": "職場・待機3",
+      "path": "./assets/office-idle-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_0",
+      "label": "職場・動作10",
+      "path": "./assets/office-eat-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_1",
+      "label": "職場・動作11",
+      "path": "./assets/office-eat-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_2",
+      "label": "職場・動作12",
+      "path": "./assets/office-eat-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_3",
+      "label": "職場・動作13",
+      "path": "./assets/office-eat-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_0",
+      "label": "職場・動作20",
+      "path": "./assets/office-drink-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_1",
+      "label": "職場・動作21",
+      "path": "./assets/office-drink-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_2",
+      "label": "職場・動作22",
+      "path": "./assets/office-drink-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_3",
+      "label": "職場・動作23",
+      "path": "./assets/office-drink-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_OBSERVER_ATLAS",
+      "label": "職場・見張り役の画像一覧",
+      "path": "./assets/office-observer-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_0",
+      "label": "海辺・待機0",
+      "path": "./assets/gull-idle-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_1",
+      "label": "海辺・待機1",
+      "path": "./assets/gull-idle-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_2",
+      "label": "海辺・待機2",
+      "path": "./assets/gull-idle-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_3",
+      "label": "海辺・待機3",
+      "path": "./assets/gull-idle-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_0",
+      "label": "海辺・動作10",
+      "path": "./assets/gull-eat-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_1",
+      "label": "海辺・動作11",
+      "path": "./assets/gull-eat-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_2",
+      "label": "海辺・動作12",
+      "path": "./assets/gull-eat-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_3",
+      "label": "海辺・動作13",
+      "path": "./assets/gull-eat-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_0",
+      "label": "海辺・動作20",
+      "path": "./assets/gull-drink-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_1",
+      "label": "海辺・動作21",
+      "path": "./assets/gull-drink-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_2",
+      "label": "海辺・動作22",
+      "path": "./assets/gull-drink-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_3",
+      "label": "海辺・動作23",
+      "path": "./assets/gull-drink-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_OBSERVER_ATLAS",
+      "label": "海辺・見張り役の画像一覧",
+      "path": "./assets/gull-observer-atlas.webp",
+      "replaceable": true
+    }
+  ]
+}

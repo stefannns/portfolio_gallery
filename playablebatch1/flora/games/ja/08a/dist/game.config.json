@@ -1,0 +1,84 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "心の色診断",
+      "default": "心の色診断",
+      "max_length": 20
+    },
+    {
+      "id": "INTRO_DESC",
+      "label": "診断の説明",
+      "value": "直感で、自分に一番近い答えを選んでみて。正解も不正解もありません。あなたの心は何色でしょう？",
+      "default": "直感で、自分に一番近い答えを選んでみて。正解も不正解もありません。あなたの心は何色でしょう？",
+      "max_length": 200
+    },
+    {
+      "id": "BTN_START",
+      "label": "スタートボタン",
+      "value": "診断スタート",
+      "default": "診断スタート",
+      "max_length": 15
+    },
+    {
+      "id": "LOADING_1",
+      "label": "読み込み中の文言1",
+      "value": "あなたの答えを読み取り中…",
+      "default": "あなたの答えを読み取り中…",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_2",
+      "label": "読み込み中の文言2",
+      "value": "あなたらしさを探しています…",
+      "default": "あなたらしさを探しています…",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_3",
+      "label": "読み込み中の文言3",
+      "value": "心の色が見えてきました…",
+      "default": "心の色が見えてきました…",
+      "max_length": 40
+    },
+    {
+      "id": "RES_SUBTITLE",
+      "label": "結果の小見出し",
+      "value": "あなたの心の色は",
+      "default": "あなたの心の色は",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RETAKE",
+      "label": "再診断ボタン",
+      "value": "もう一度診断する",
+      "default": "もう一度診断する",
+      "max_length": 20
+    },
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "心の色診断",
+      "default": "心の色診断",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_SILHOUETTE",
+      "label": "人物のシルエット",
+      "path": "./assets/img_silhouette_flow-v3.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

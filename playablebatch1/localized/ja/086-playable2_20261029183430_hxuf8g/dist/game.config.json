@@ -3,7 +3,7 @@
     {
       "id": "BOARD_INSET",
       "kind": "number",
-      "label": "Court inset",
+      "label": "コートの内側の余白",
       "value": 30,
       "default": 30,
       "min": 10,
@@ -13,7 +13,7 @@
     {
       "id": "PADDLE_WIDTH",
       "kind": "number",
-      "label": "Paddle width",
+      "label": "パドルの幅",
       "value": 148,
       "default": 148,
       "min": 96,
@@ -23,7 +23,7 @@
     {
       "id": "PADDLE_HEIGHT",
       "kind": "number",
-      "label": "Paddle height",
+      "label": "パドルの高さ",
       "value": 16,
       "default": 16,
       "min": 12,
@@ -33,7 +33,7 @@
     {
       "id": "PADDLE_BOTTOM",
       "kind": "number",
-      "label": "Paddle bottom",
+      "label": "パドルの下端位置",
       "value": 76,
       "default": 76,
       "min": 54,
@@ -43,7 +43,7 @@
     {
       "id": "BALL_RADIUS",
       "kind": "number",
-      "label": "Ball radius",
+      "label": "ボールの半径",
       "value": 8,
       "default": 8,
       "min": 6,
@@ -53,7 +53,7 @@
     {
       "id": "START_SPEED",
       "kind": "number",
-      "label": "Starting speed",
+      "label": "初期速度",
       "value": 340,
       "default": 340,
       "min": 180,
@@ -63,7 +63,7 @@
     {
       "id": "MAX_SPEED",
       "kind": "number",
-      "label": "Maximum speed",
+      "label": "速度の上限",
       "value": 720,
       "default": 720,
       "min": 360,
@@ -73,7 +73,7 @@
     {
       "id": "SPEED_STEP",
       "kind": "number",
-      "label": "Rally speed step",
+      "label": "ラリーごとの加速量",
       "value": 44,
       "default": 44,
       "min": 4,
@@ -84,28 +84,28 @@
   "texts": [
     {
       "id": "GUIDE",
-      "label": "Guide",
+      "label": "操作案内",
       "value": "ドラッグして跳ね返そう",
       "default": "ドラッグして跳ね返そう",
       "max_length": 30
     },
     {
       "id": "RESULT_TITLE",
-      "label": "Result title",
+      "label": "結果のタイトル",
       "value": "ラリー終了",
       "default": "ラリー終了",
       "max_length": 20
     },
     {
       "id": "FINAL_SCORE",
-      "label": "Final score label",
+      "label": "最終スコアのラベル",
       "value": "最終スコア",
       "default": "最終スコア",
       "max_length": 20
     },
     {
       "id": "BEST_SCORE",
-      "label": "Best score label",
+      "label": "最高スコアのラベル",
       "value": "ベスト",
       "default": "ベスト",
       "max_length": 12

@@ -12,77 +12,110 @@
       "path": "assets/playful.woff2",
       "type": "font",
       "source": "provided",
-      "description": "Existing collection DynaPuff SemiBold display font"
+      "description": "Existing collection DynaPuff SemiBold display font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "id": "SKY_HILLS",
       "path": "assets/pixel-v2/sky-hills.webp",
       "type": "image",
-      "produced_by": "imagegen",
+      "produced_by": "provided_asset",
       "description": "ImageGen pixel game artwork exported with integer8× nearest-neighbor downsampling and an indexed palette.",
       "width": 128,
       "height": 192,
       "replaceable": true,
-      "ok": true
+      "ok": true,
+      "original_producer": "imagegen",
+      "produced_prompt": ""
     },
     {
       "id": "GRASS_GROUND",
       "path": "assets/pixel-v2/grass-ground.webp",
       "type": "image",
-      "produced_by": "imagegen",
+      "produced_by": "provided_asset",
       "description": "ImageGen pixel game artwork exported with integer8× nearest-neighbor downsampling and an indexed palette.",
       "width": 220,
       "height": 80,
       "replaceable": true,
-      "ok": true
+      "ok": true,
+      "original_producer": "imagegen",
+      "produced_prompt": ""
     },
     {
       "id": "BIRD_FLAP",
       "path": "assets/pixel-v2/bird-flap.webp",
       "type": "image",
-      "produced_by": "imagegen",
+      "produced_by": "provided_asset",
       "description": "ImageGen pixel game artwork exported with integer8× nearest-neighbor downsampling and an indexed palette.",
       "width": 220,
       "height": 110,
       "replaceable": true,
-      "ok": true
+      "ok": true,
+      "original_producer": "imagegen",
+      "produced_prompt": ""
     },
     {
       "id": "GARDEN_PIPE",
       "path": "assets/pixel-v2/garden-pipe.webp",
       "type": "image",
-      "produced_by": "imagegen",
+      "produced_by": "provided_asset",
       "description": "ImageGen pixel game artwork exported with integer8× nearest-neighbor downsampling and an indexed palette.",
       "width": 52,
       "height": 158,
       "replaceable": true,
-      "ok": true
+      "ok": true,
+      "original_producer": "imagegen",
+      "produced_prompt": ""
     },
     {
       "id": "FLIGHT_PIXEL_FONT",
       "path": "assets/ui/Silkscreen-Regular.ttf",
       "type": "font",
       "source": "provided",
-      "description": "Existing collection Silkscreen Regular pixel font, bundled locally."
+      "description": "Existing collection Silkscreen Regular pixel font, bundled locally.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     }
   ],
   "localization": {
     "locale": "en",
     "title": "Voice Flight",
     "source_locale": "it"
-  }
+  },
+  "content_locale": "en",
+  "style_anchor": "Reference recreation; portrait FYP; static live first frame — Voice Flight",
+  "font_pack_id": "silkscreen",
+  "font_files": [
+    "assets/playful.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2",
+    "assets/ui/Silkscreen-Regular.ttf"
+  ]
 }

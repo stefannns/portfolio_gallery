@@ -13,7 +13,10 @@
       "width": 640,
       "height": 640,
       "source": "generated",
-      "description": "Generated production artwork; independent of private source recording"
+      "description": "Generated production artwork; independent of private source recording",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "KARATE_READY",
@@ -22,28 +25,42 @@
       "width": 640,
       "height": 640,
       "source": "generated",
-      "description": "Generated production artwork; independent of private source recording"
+      "description": "Generated production artwork; independent of private source recording",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "PLAYFUL_FONT",
       "path": "assets/playful.woff2",
       "type": "font",
       "source": "provided",
-      "description": "Existing collection DynaPuff SemiBold display font"
+      "description": "Existing collection DynaPuff SemiBold display font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "id": "DOJO_INTERIOR_V1",
@@ -52,12 +69,23 @@
       "width": 1024,
       "height": 1536,
       "source": "generated",
-      "description": "ImageGen anime/cartoon dojo interior matching the existing karate character; no characters or UI in the backdrop."
+      "description": "ImageGen anime/cartoon dojo interior matching the existing karate character; no characters or UI in the backdrop.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     }
   ],
   "localization": {
     "locale": "en",
     "title": "Karate Shout",
     "source_locale": "it"
-  }
+  },
+  "content_locale": "en",
+  "style_anchor": "Reference recreation; portrait FYP; static live first frame — Karate Shout",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/playful.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

@@ -6,14 +6,16 @@
     {
       "path": "assets/bg_main.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A mesh tearing interaction with a full-screen material background, a compact guide capsule and a centered seconds counter during play. Preserve the current material detail and typography. Asset requirement: Existing Background Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Background Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "24:43",
       "size_tier": "full",
       "recommended_size": "768x1376",
       "width": 768,
       "height": 1376,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A mesh tearing interaction with a full-screen material background, a compact guide capsule and a centered seconds counter during play. Preserve the current material detail and typography. Asset requirement: Existing Background Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/bangers/Bangers-Regular.woff2",
@@ -25,8 +27,12 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2"
+  ]
 }

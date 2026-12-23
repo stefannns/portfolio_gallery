@@ -3,7 +3,7 @@
     {
       "id": "SCORE_SURVIVAL_WEIGHT",
       "kind": "number",
-      "label": "Score per survival second",
+      "label": "生存1秒ごとの得点",
       "value": 10,
       "default": 10,
       "min": 1,
@@ -13,7 +13,7 @@
     {
       "id": "SCORE_NEAR_MISS",
       "kind": "number",
-      "label": "Near miss score",
+      "label": "ニアミスの得点",
       "value": 35,
       "default": 35,
       "min": 5,
@@ -23,7 +23,7 @@
     {
       "id": "SPAWN_START_MS",
       "kind": "number",
-      "label": "Starting spawn interval",
+      "label": "初期の出現間隔",
       "value": 740,
       "default": 740,
       "min": 500,
@@ -33,7 +33,7 @@
     {
       "id": "SPAWN_MIN_MS",
       "kind": "number",
-      "label": "Minimum spawn interval",
+      "label": "出現間隔の最小値",
       "value": 340,
       "default": 340,
       "min": 220,
@@ -43,7 +43,7 @@
     {
       "id": "SPEED_START",
       "kind": "number",
-      "label": "Starting obstacle speed",
+      "label": "障害物の初期速度",
       "value": 150,
       "default": 150,
       "min": 40,
@@ -53,7 +53,7 @@
     {
       "id": "SPEED_GROWTH",
       "kind": "number",
-      "label": "Speed increase per second",
+      "label": "毎秒の速度増加量",
       "value": 10.5,
       "default": 10.5,
       "min": 0,
@@ -63,7 +63,7 @@
     {
       "id": "MAX_OBSTACLES",
       "kind": "number",
-      "label": "Obstacle limit",
+      "label": "障害物の上限数",
       "value": 18,
       "default": 18,
       "min": 5,
@@ -73,7 +73,7 @@
     {
       "id": "NEAR_DISTANCE",
       "kind": "number",
-      "label": "Near miss distance",
+      "label": "ニアミスの距離",
       "value": 18,
       "default": 18,
       "min": 10,
@@ -83,7 +83,7 @@
     {
       "id": "SPEED_MAX",
       "kind": "number",
-      "label": "Maximum falling speed",
+      "label": "落下速度の上限",
       "value": 450,
       "default": 450,
       "min": 180,
@@ -93,7 +93,7 @@
     {
       "id": "TOP_SPAWN_CHANCE",
       "kind": "number",
-      "label": "Top entry fraction",
+      "label": "上部の進入位置の比率",
       "value": 0.9,
       "default": 0.9,
       "min": 0.75,
@@ -103,7 +103,7 @@
     {
       "id": "WAVE_GAP",
       "kind": "number",
-      "label": "Gap in falling rows",
+      "label": "落下する列の隙間",
       "value": 124,
       "default": 124,
       "min": 100,
@@ -113,7 +113,7 @@
     {
       "id": "LASER_FIRST_MS",
       "kind": "number",
-      "label": "First laser delay (ms)",
+      "label": "最初のレーザーまでの時間（ミリ秒）",
       "value": 6500,
       "default": 6500,
       "min": 3500,
@@ -123,7 +123,7 @@
     {
       "id": "LASER_INTERVAL_MS",
       "kind": "number",
-      "label": "Laser interval (ms)",
+      "label": "レーザーの間隔（ミリ秒）",
       "value": 7600,
       "default": 7600,
       "min": 5000,
@@ -133,7 +133,7 @@
     {
       "id": "LASER_WARNING_MS",
       "kind": "number",
-      "label": "Laser warning (ms)",
+      "label": "レーザーの警告時間（ミリ秒）",
       "value": 1000,
       "default": 1000,
       "min": 700,
@@ -143,7 +143,7 @@
     {
       "id": "LASER_ACTIVE_MS",
       "kind": "number",
-      "label": "Laser active time (ms)",
+      "label": "レーザーの作動時間（ミリ秒）",
       "value": 420,
       "default": 420,
       "min": 250,
@@ -153,7 +153,7 @@
     {
       "id": "LASER_WIDTH",
       "kind": "number",
-      "label": "Laser width",
+      "label": "レーザーの幅",
       "value": 14,
       "default": 14,
       "min": 8,
@@ -164,14 +164,14 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "Game title",
+      "label": "ゲームタイトル",
       "value": "ネオンドッジ",
       "default": "ネオンドッジ",
       "max_length": 20
     },
     {
       "id": "GUIDE_TEXT",
-      "label": "Play guide",
+      "label": "遊び方の案内",
       "value": "ドラッグでよけよう",
       "default": "ドラッグでよけよう",
       "max_length": 24

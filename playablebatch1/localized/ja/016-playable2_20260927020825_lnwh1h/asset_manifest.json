@@ -13,19 +13,22 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/media2_20260927020936_pzpo8p00.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A sand digging puzzle with colored balls, slim obstacles and a fixed collection tray. Preserve the current sand texture, level geometry, playful lettering and unified result colors. Asset requirement: Sand decoration texture behind the digging puzzle. Preserve its scale and the clarity of the balls and obstacles.",
+      "produced_prompt": "",
       "description": "Sand decoration texture behind the digging puzzle. Preserve its scale and the clarity of the balls and obstacles.",
       "aspect_ratio": "1207:955",
       "size_tier": "large",
       "recommended_size": "1207x955",
       "width": 1207,
       "height": 955,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A sand digging puzzle with colored balls, slim obstacles and a fixed collection tray. Preserve the current sand texture, level geometry, playful lettering and unified result colors. Asset requirement: Sand decoration texture behind the digging puzzle. Preserve its scale and the clarity of the balls and obstacles.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -39,8 +42,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

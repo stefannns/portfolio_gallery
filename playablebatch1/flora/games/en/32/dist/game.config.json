@@ -1,0 +1,258 @@
+{
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 3
+  },
+  "tweaks": [
+    {
+      "id": "sticker_scale",
+      "label": "Sticker size",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "min": 0.7,
+      "max": 1.3,
+      "step": 0.05
+    },
+    {
+      "id": "rotation_step",
+      "label": "Rotation step in degrees",
+      "kind": "number",
+      "value": 15,
+      "default": 15,
+      "min": 1,
+      "max": 90,
+      "step": 1
+    },
+    {
+      "id": "sound_enabled",
+      "label": "Sound enabled",
+      "kind": "boolean",
+      "value": true,
+      "default": true
+    },
+    {
+      "id": "brush_width",
+      "label": "Green brush width",
+      "kind": "number",
+      "value": 48,
+      "default": 48,
+      "min": 12,
+      "max": 64,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "title",
+      "label": "title",
+      "value": "Draw Your Tree",
+      "default": "Draw Your Tree",
+      "max_length": 14
+    },
+    {
+      "id": "decorateHint",
+      "label": "decorateHint",
+      "value": "Drag a sticker",
+      "default": "Drag a sticker",
+      "max_length": 14
+    },
+    {
+      "id": "tapHint",
+      "label": "tapHint",
+      "value": "Tap the paper to place it",
+      "default": "Tap the paper to place it",
+      "max_length": 25
+    },
+    {
+      "id": "finish",
+      "label": "finish",
+      "value": "Make a Card",
+      "default": "Make a Card",
+      "max_length": 11
+    },
+    {
+      "id": "edit",
+      "label": "edit",
+      "value": "Keep Creating",
+      "default": "Keep Creating",
+      "max_length": 13
+    },
+    {
+      "id": "save",
+      "label": "save",
+      "value": "Save Card",
+      "default": "Save Card",
+      "max_length": 9
+    },
+    {
+      "id": "newCard",
+      "label": "newCard",
+      "value": "New Card",
+      "default": "New Card",
+      "max_length": 8
+    },
+    {
+      "id": "undo",
+      "label": "undo",
+      "value": "Undo",
+      "default": "Undo",
+      "max_length": 4
+    },
+    {
+      "id": "remove",
+      "label": "remove",
+      "value": "Remove Sticker",
+      "default": "Remove Sticker",
+      "max_length": 14
+    },
+    {
+      "id": "postcardTitle",
+      "label": "postcardTitle",
+      "value": "Christmas Card",
+      "default": "Christmas Card",
+      "max_length": 14
+    },
+    {
+      "id": "messageHint",
+      "label": "messageHint",
+      "value": "Tap to write",
+      "default": "Tap to write",
+      "max_length": 12
+    },
+    {
+      "id": "saveFailed",
+      "label": "saveFailed",
+      "value": "Please try saving again.",
+      "default": "Please try saving again.",
+      "max_length": 24
+    },
+    {
+      "id": "loading",
+      "label": "loading",
+      "value": "…",
+      "default": "…",
+      "max_length": 1
+    },
+    {
+      "id": "emptyHint",
+      "label": "emptyHint",
+      "value": "Draw a little tree first.",
+      "default": "Draw a little tree first.",
+      "max_length": 25
+    },
+    {
+      "id": "draw",
+      "label": "draw",
+      "value": "Tree",
+      "default": "Tree",
+      "max_length": 4
+    },
+    {
+      "id": "stickers",
+      "label": "stickers",
+      "value": "Stickers",
+      "default": "Stickers",
+      "max_length": 8
+    },
+    {
+      "id": "erase",
+      "label": "erase",
+      "value": "Eraser",
+      "default": "Eraser",
+      "max_length": 6
+    },
+    {
+      "id": "paint",
+      "label": "paint",
+      "value": "Spray Brush",
+      "default": "Spray Brush",
+      "max_length": 11
+    },
+    {
+      "id": "clear",
+      "label": "clear",
+      "value": "Clear Drawing",
+      "default": "Clear Drawing",
+      "max_length": 13
+    }
+  ],
+  "images": [
+    {
+      "id": "paper",
+      "label": "paper",
+      "path": "./assets/paper.svg",
+      "replaceable": true
+    },
+    {
+      "id": "new-candy-cane",
+      "label": "Candy Cane",
+      "path": "./assets/charm-new-candy-cane.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-glitter-tree",
+      "label": "Glitter Tree",
+      "path": "./assets/charm-new-glitter-tree.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-red-apple",
+      "label": "Red Apple",
+      "path": "./assets/charm-new-red-apple.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-cream-puppy",
+      "label": "Cream Puppy",
+      "path": "./assets/charm-new-cream-puppy.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-blue-bird",
+      "label": "Blue Bird",
+      "path": "./assets/charm-new-blue-bird.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-round-bee",
+      "label": "Bee",
+      "path": "./assets/charm-new-round-bee.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-sunflower",
+      "label": "Sunflower",
+      "path": "./assets/charm-new-sunflower.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-pink-sun",
+      "label": "Pink Sun",
+      "path": "./assets/charm-new-pink-sun.webp",
+      "replaceable": true
+    },
+    {
+      "id": "new-pineapple",
+      "label": "Pineapple",
+      "path": "./assets/charm-new-pineapple.webp",
+      "replaceable": true
+    },
+    {
+      "id": "santa-hat",
+      "label": "Santa hat",
+      "path": "./assets/charm-santa-hat.webp",
+      "replaceable": true
+    },
+    {
+      "id": "shades-snowman",
+      "label": "Snowman in sunglasses",
+      "path": "./assets/charm-shades-snowman.webp",
+      "replaceable": true
+    }
+  ]
+}

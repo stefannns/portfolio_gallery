@@ -1,0 +1,959 @@
+{
+  "tweaks": [
+    {
+      "id": "HINT_DURATION",
+      "kind": "number",
+      "label": "Hint duration",
+      "value": 1600,
+      "default": 1600,
+      "min": 800,
+      "max": 3000,
+      "step": 100
+    },
+    {
+      "id": "REVEAL_DELAY",
+      "kind": "number",
+      "label": "Reveal pause",
+      "value": 1500,
+      "default": 1500,
+      "min": 400,
+      "max": 1800,
+      "step": 100
+    },
+    {
+      "id": "SOUND_ENABLED",
+      "kind": "boolean",
+      "label": "Sound enabled",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "2027 KEY WORDS",
+      "default": "2027 KEY WORDS",
+      "max_length": 180
+    },
+    {
+      "id": "COVER_KEYWORDS",
+      "label": "Cover keywords (2–3 words, 2–7 letters each)",
+      "value": "COURAGE LOVE PEACE",
+      "default": "COURAGE LOVE PEACE",
+      "max_length": 23
+    },
+    {
+      "id": "INTRO",
+      "label": "Intro",
+      "value": "Find the hidden words to reveal your message for 2027.",
+      "default": "Find the hidden words to reveal your message for 2027.",
+      "max_length": 180
+    },
+    {
+      "id": "START",
+      "label": "Cover interaction accessibility label",
+      "value": "Open the word puzzle",
+      "default": "Open the word puzzle",
+      "max_length": 180
+    },
+    {
+      "id": "INSTRUCTION",
+      "label": "Instruction",
+      "value": "Slide across or down. Any word, any order.",
+      "default": "Slide across or down. Any word, any order.",
+      "max_length": 180
+    },
+    {
+      "id": "FOUND_LABEL",
+      "label": "Found Label",
+      "value": "found",
+      "default": "found",
+      "max_length": 180
+    },
+    {
+      "id": "HINT",
+      "label": "Hint",
+      "value": "Hint",
+      "default": "Hint",
+      "max_length": 180
+    },
+    {
+      "id": "CANCEL",
+      "label": "Cancel",
+      "value": "Cancel selection",
+      "default": "Cancel selection",
+      "max_length": 180
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 180
+    },
+    {
+      "id": "READING_FALLBACK",
+      "label": "Fallback reflection for a custom phrase",
+      "value": "A new page waits on the table. Read these words as a question for the year ahead. Where do they meet your life, and what do they invite you to notice?",
+      "default": "A new page waits on the table. Read these words as a question for the year ahead. Where do they meet your life, and what do they invite you to notice?",
+      "max_length": 320
+    },
+    {
+      "id": "PHRASE_1",
+      "label": "Insight 1",
+      "value": "FOLLOW THE THREAD.",
+      "default": "FOLLOW THE THREAD.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_1",
+      "label": "Insight 1: full reading",
+      "value": "A loose thread catches on your sleeve. In 2027, follow the question that keeps returning, even before you know where it leads. Which small curiosity has outlasted all your plans?",
+      "default": "A loose thread catches on your sleeve. In 2027, follow the question that keeps returning, even before you know where it leads. Which small curiosity has outlasted all your plans?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_1",
+      "label": "Insight 1: compact reading",
+      "value": "A loose thread catches on your sleeve. Follow the question that keeps returning. Which curiosity has outlasted your plans?",
+      "default": "A loose thread catches on your sleeve. Follow the question that keeps returning. Which curiosity has outlasted your plans?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_2",
+      "label": "Insight 2",
+      "value": "CHOOSE WHAT STAYS.",
+      "default": "CHOOSE WHAT STAYS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_2",
+      "label": "Insight 2: full reading",
+      "value": "You reach a doorway with more bags than you can carry. This year asks you to choose what crosses with you. Is it still precious, or simply familiar in your hands?",
+      "default": "You reach a doorway with more bags than you can carry. This year asks you to choose what crosses with you. Is it still precious, or simply familiar in your hands?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_2",
+      "label": "Insight 2: compact reading",
+      "value": "At a new doorway, your hands are full. What deserves to cross with you, and what is only familiar?",
+      "default": "At a new doorway, your hands are full. What deserves to cross with you, and what is only familiar?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_3",
+      "label": "Insight 3",
+      "value": "READ THE SIGNS.",
+      "default": "READ THE SIGNS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_3",
+      "label": "Insight 3: full reading",
+      "value": "A familiar road looks different after rain. Let 2027 sharpen your attention to what is already there. Before searching for another answer, notice which details you have learned to walk past.",
+      "default": "A familiar road looks different after rain. Let 2027 sharpen your attention to what is already there. Before searching for another answer, notice which details you have learned to walk past.",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_3",
+      "label": "Insight 3: compact reading",
+      "value": "Rain reveals marks on a familiar road. Before searching for another answer, notice what you have learned to walk past.",
+      "default": "Rain reveals marks on a familiar road. Before searching for another answer, notice what you have learned to walk past.",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_4",
+      "label": "Insight 4",
+      "value": "WAIT FOR THE TIDE.",
+      "default": "WAIT FOR THE TIDE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_4",
+      "label": "Insight 4: full reading",
+      "value": "A boat rests on wet sand. More effort will not move it yet. In 2027, learn the difference between a closed passage and one that is waiting for the water to return.",
+      "default": "A boat rests on wet sand. More effort will not move it yet. In 2027, learn the difference between a closed passage and one that is waiting for the water to return.",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_4",
+      "label": "Insight 4: compact reading",
+      "value": "A boat rests on wet sand. Is the passage closed, or are you trying to leave before the water returns?",
+      "default": "A boat rests on wet sand. Is the passage closed, or are you trying to leave before the water returns?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_5",
+      "label": "Insight 5",
+      "value": "NAME WHAT YOU WANT.",
+      "default": "NAME WHAT YOU WANT.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_5",
+      "label": "Insight 5: full reading",
+      "value": "An unopened letter sits beside a blank envelope. This year invites a more exact wish. If nobody needed to approve it, what would you finally be willing to write down?",
+      "default": "An unopened letter sits beside a blank envelope. This year invites a more exact wish. If nobody needed to approve it, what would you finally be willing to write down?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_5",
+      "label": "Insight 5: compact reading",
+      "value": "An unopened letter waits beside a blank envelope. If nobody needed to approve your wish, what would you write?",
+      "default": "An unopened letter waits beside a blank envelope. If nobody needed to approve your wish, what would you write?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_6",
+      "label": "Insight 6",
+      "value": "CHOOSE YOUR PATH.",
+      "default": "CHOOSE YOUR PATH.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_6",
+      "label": "Insight 6: full reading",
+      "value": "Two paths leave the same gate. Neither offers a view of the whole journey. In 2027, ask which uncertainty you are willing to live with, then take one honest step.",
+      "default": "Two paths leave the same gate. Neither offers a view of the whole journey. In 2027, ask which uncertainty you are willing to live with, then take one honest step.",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_6",
+      "label": "Insight 6: compact reading",
+      "value": "Two paths leave the same gate. Neither reveals the whole journey. Which uncertainty are you willing to walk with?",
+      "default": "Two paths leave the same gate. Neither reveals the whole journey. Which uncertainty are you willing to walk with?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_7",
+      "label": "Insight 7",
+      "value": "LET THINGS UNFOLD.",
+      "default": "LET THINGS UNFOLD.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_7",
+      "label": "Insight 7: full reading",
+      "value": "A folded map hides most of the landscape. This year, leave room for information you do not have yet. Which decision can wait until you have seen another part of the page?",
+      "default": "A folded map hides most of the landscape. This year, leave room for information you do not have yet. Which decision can wait until you have seen another part of the page?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_7",
+      "label": "Insight 7: compact reading",
+      "value": "A folded map hides most of the landscape. Which decision can wait until you have seen more of the page?",
+      "default": "A folded map hides most of the landscape. Which decision can wait until you have seen more of the page?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_8",
+      "label": "Insight 8",
+      "value": "MAKE SPACE FOR DOUBT.",
+      "default": "MAKE SPACE FOR DOUBT.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_8",
+      "label": "Insight 8: full reading",
+      "value": "A compass needle trembles before it settles. In 2027, a question may be more useful than a quick conclusion. Where have you mistaken the relief of certainty for the presence of truth?",
+      "default": "A compass needle trembles before it settles. In 2027, a question may be more useful than a quick conclusion. Where have you mistaken the relief of certainty for the presence of truth?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_8",
+      "label": "Insight 8: compact reading",
+      "value": "A compass needle trembles before settling. Where have you mistaken the relief of certainty for the presence of truth?",
+      "default": "A compass needle trembles before settling. Where have you mistaken the relief of certainty for the presence of truth?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_9",
+      "label": "Insight 9",
+      "value": "LET GO OF PLANS.",
+      "default": "LET GO OF PLANS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_9",
+      "label": "Insight 9: full reading",
+      "value": "The river bends beyond the edge of your map. Keep your destination in mind, but loosen your grip on the route. What might become possible if one carefully drawn line changed?",
+      "default": "The river bends beyond the edge of your map. Keep your destination in mind, but loosen your grip on the route. What might become possible if one carefully drawn line changed?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_9",
+      "label": "Insight 9: compact reading",
+      "value": "The river bends beyond your map. Keep the destination, loosen the route. What could become possible if one line changed?",
+      "default": "The river bends beyond your map. Keep the destination, loosen the route. What could become possible if one line changed?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_10",
+      "label": "Insight 10",
+      "value": "ASK WHAT IS TRUE.",
+      "default": "ASK WHAT IS TRUE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_10",
+      "label": "Insight 10: full reading",
+      "value": "A mirror gathers fingerprints from everyone who passes. This year, clear a small space to look for yourself. Which belief feels like your own, and which voice did you inherit it from?",
+      "default": "A mirror gathers fingerprints from everyone who passes. This year, clear a small space to look for yourself. Which belief feels like your own, and which voice did you inherit it from?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_10",
+      "label": "Insight 10: compact reading",
+      "value": "A mirror holds many fingerprints. Clear a space to look for yourself. Which belief is yours, and whose voice remains?",
+      "default": "A mirror holds many fingerprints. Clear a space to look for yourself. Which belief is yours, and whose voice remains?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_11",
+      "label": "Insight 11",
+      "value": "SEEK THE QUIET.",
+      "default": "SEEK THE QUIET.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_11",
+      "label": "Insight 11: full reading",
+      "value": "A bell stops ringing, but its echo takes longer to fade. Give 2027 a few unfilled moments. What can you hear when you stop supplying the answer before the question is finished?",
+      "default": "A bell stops ringing, but its echo takes longer to fade. Give 2027 a few unfilled moments. What can you hear when you stop supplying the answer before the question is finished?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_11",
+      "label": "Insight 11: compact reading",
+      "value": "A bell falls silent before its echo fades. What can you hear when you stop filling every pause?",
+      "default": "A bell falls silent before its echo fades. What can you hear when you stop filling every pause?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_12",
+      "label": "Insight 12",
+      "value": "LEAVE ROOM FOR CHANGE.",
+      "default": "LEAVE ROOM FOR CHANGE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_12",
+      "label": "Insight 12: full reading",
+      "value": "An empty chair interrupts a perfectly set table. This year, let something remain unassigned. A life planned to the edges leaves little room for the guest you did not know to invite.",
+      "default": "An empty chair interrupts a perfectly set table. This year, let something remain unassigned. A life planned to the edges leaves little room for the guest you did not know to invite.",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_12",
+      "label": "Insight 12: compact reading",
+      "value": "An empty chair waits at a perfectly set table. What are you keeping open for the guest you cannot yet name?",
+      "default": "An empty chair waits at a perfectly set table. What are you keeping open for the guest you cannot yet name?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_13",
+      "label": "Insight 13",
+      "value": "TURN THE PAGE.",
+      "default": "TURN THE PAGE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_13",
+      "label": "Insight 13: full reading",
+      "value": "A bookmark has stayed in one place for a long time. In 2027, consider what this chapter has already given you. What would finishing it mean, even without the ending you expected?",
+      "default": "A bookmark has stayed in one place for a long time. In 2027, consider what this chapter has already given you. What would finishing it mean, even without the ending you expected?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_13",
+      "label": "Insight 13: compact reading",
+      "value": "A bookmark has stayed too long. What would finishing this chapter mean, even without the ending you expected?",
+      "default": "A bookmark has stayed too long. What would finishing this chapter mean, even without the ending you expected?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_14",
+      "label": "Insight 14",
+      "value": "LISTEN TO YOUR BODY.",
+      "default": "LISTEN TO YOUR BODY.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_14",
+      "label": "Insight 14: full reading",
+      "value": "A small lamp flickers while the room keeps talking. This year, pay attention to the signals beneath your explanations. Which ordinary need keeps getting postponed until everything else is done?",
+      "default": "A small lamp flickers while the room keeps talking. This year, pay attention to the signals beneath your explanations. Which ordinary need keeps getting postponed until everything else is done?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_14",
+      "label": "Insight 14: compact reading",
+      "value": "A small lamp flickers beneath the noise. Which ordinary need keeps getting postponed until everything else is done?",
+      "default": "A small lamp flickers beneath the noise. Which ordinary need keeps getting postponed until everything else is done?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_15",
+      "label": "Insight 15",
+      "value": "MEET YOUR SHADOW.",
+      "default": "MEET YOUR SHADOW.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_15",
+      "label": "Insight 15: full reading",
+      "value": "At sunset, your shadow reaches the door before you do. In 2027, get curious about the parts you edit out. What might an uncomfortable feeling reveal before you try to make it disappear?",
+      "default": "At sunset, your shadow reaches the door before you do. In 2027, get curious about the parts you edit out. What might an uncomfortable feeling reveal before you try to make it disappear?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_15",
+      "label": "Insight 15: compact reading",
+      "value": "Your shadow reaches the door first. What might an uncomfortable feeling reveal before you try to make it disappear?",
+      "default": "Your shadow reaches the door first. What might an uncomfortable feeling reveal before you try to make it disappear?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_16",
+      "label": "Insight 16",
+      "value": "HONOR YOUR LIMITS.",
+      "default": "HONOR YOUR LIMITS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_16",
+      "label": "Insight 16: full reading",
+      "value": "A garden wall gives the climbing vine something to grow against. This year asks where a clear edge could help. Which yes would feel more sincere if you allowed yourself a no?",
+      "default": "A garden wall gives the climbing vine something to grow against. This year asks where a clear edge could help. Which yes would feel more sincere if you allowed yourself a no?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_16",
+      "label": "Insight 16: compact reading",
+      "value": "A garden wall supports the vine. Which yes would feel more sincere if you allowed yourself a no?",
+      "default": "A garden wall supports the vine. Which yes would feel more sincere if you allowed yourself a no?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_17",
+      "label": "Insight 17",
+      "value": "TRUST THE PAUSE.",
+      "default": "TRUST THE PAUSE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_17",
+      "label": "Insight 17: full reading",
+      "value": "A seed lies still beneath the soil. Its silence tells you very little about what is happening. In 2027, which process deserves time before you decide that nothing is changing?",
+      "default": "A seed lies still beneath the soil. Its silence tells you very little about what is happening. In 2027, which process deserves time before you decide that nothing is changing?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_17",
+      "label": "Insight 17: compact reading",
+      "value": "A seed lies still beneath the soil. Which process deserves time before you decide that nothing is changing?",
+      "default": "A seed lies still beneath the soil. Which process deserves time before you decide that nothing is changing?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_18",
+      "label": "Insight 18",
+      "value": "NOTICE THE LOOP.",
+      "default": "NOTICE THE LOOP.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_18",
+      "label": "Insight 18: full reading",
+      "value": "The same window appears on each turn around the square. This year, watch the pattern before blaming the scenery. What choice keeps returning you to a place you say you want to leave?",
+      "default": "The same window appears on each turn around the square. This year, watch the pattern before blaming the scenery. What choice keeps returning you to a place you say you want to leave?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_18",
+      "label": "Insight 18: compact reading",
+      "value": "The same window appears on every turn. What choice keeps returning you to a place you want to leave?",
+      "default": "The same window appears on every turn. What choice keeps returning you to a place you want to leave?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_19",
+      "label": "Insight 19",
+      "value": "WALK AT YOUR PACE.",
+      "default": "WALK AT YOUR PACE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_19",
+      "label": "Insight 19: full reading",
+      "value": "Footprints cross yours, then disappear over a hill. In 2027, measure your journey by what it asks of you. Which deadline belongs to your life, and which one came from watching someone else?",
+      "default": "Footprints cross yours, then disappear over a hill. In 2027, measure your journey by what it asks of you. Which deadline belongs to your life, and which one came from watching someone else?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_19",
+      "label": "Insight 19: compact reading",
+      "value": "Footprints cross yours and disappear. Which deadline belongs to your life, and which came from watching someone else?",
+      "default": "Footprints cross yours and disappear. Which deadline belongs to your life, and which came from watching someone else?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_20",
+      "label": "Insight 20",
+      "value": "OPEN THE WINDOW.",
+      "default": "OPEN THE WINDOW.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_20",
+      "label": "Insight 20: full reading",
+      "value": "A room holds the scent of a season that has passed. This year invites fresh air before new furniture. What small opening could change the atmosphere without requiring you to rebuild everything?",
+      "default": "A room holds the scent of a season that has passed. This year invites fresh air before new furniture. What small opening could change the atmosphere without requiring you to rebuild everything?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_20",
+      "label": "Insight 20: compact reading",
+      "value": "A room holds the last season. What small opening could change the atmosphere without asking you to rebuild everything?",
+      "default": "A room holds the last season. What small opening could change the atmosphere without asking you to rebuild everything?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_21",
+      "label": "Insight 21",
+      "value": "KEEP SOME SPACE.",
+      "default": "KEEP SOME SPACE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_21",
+      "label": "Insight 21: full reading",
+      "value": "A margin makes a crowded page easier to read. In 2027, protect a little time that has no assigned purpose. What becomes visible when every hour is no longer spoken for?",
+      "default": "A margin makes a crowded page easier to read. In 2027, protect a little time that has no assigned purpose. What becomes visible when every hour is no longer spoken for?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_21",
+      "label": "Insight 21: compact reading",
+      "value": "A margin makes a crowded page readable. What becomes visible when every hour is no longer spoken for?",
+      "default": "A margin makes a crowded page readable. What becomes visible when every hour is no longer spoken for?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_22",
+      "label": "Insight 22",
+      "value": "TAKE THE LONG WAY.",
+      "default": "TAKE THE LONG WAY.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_22",
+      "label": "Insight 22: full reading",
+      "value": "The side road passes a place the main road never sees. This year, consider the value of an unhurried route. What are you repeatedly missing in your effort to arrive sooner?",
+      "default": "The side road passes a place the main road never sees. This year, consider the value of an unhurried route. What are you repeatedly missing in your effort to arrive sooner?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_22",
+      "label": "Insight 22: compact reading",
+      "value": "The side road passes what the main road misses. What are you overlooking in your effort to arrive sooner?",
+      "default": "The side road passes what the main road misses. What are you overlooking in your effort to arrive sooner?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_23",
+      "label": "Insight 23",
+      "value": "LOOK PAST THE GLOW.",
+      "default": "LOOK PAST THE GLOW.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_23",
+      "label": "Insight 23: full reading",
+      "value": "A lantern casts light and leaves a shadow behind it. In 2027, look at both before you choose. What practical detail disappears whenever an idea becomes especially beautiful to you?",
+      "default": "A lantern casts light and leaves a shadow behind it. In 2027, look at both before you choose. What practical detail disappears whenever an idea becomes especially beautiful to you?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_23",
+      "label": "Insight 23: compact reading",
+      "value": "A lantern leaves a shadow behind it. What practical detail disappears whenever an idea becomes especially beautiful to you?",
+      "default": "A lantern leaves a shadow behind it. What practical detail disappears whenever an idea becomes especially beautiful to you?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_24",
+      "label": "Insight 24",
+      "value": "TEND YOUR ROOTS.",
+      "default": "TEND YOUR ROOTS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_24",
+      "label": "Insight 24: full reading",
+      "value": "A tree draws from ground that no one photographs. This year turns your attention to what quietly sustains you. Which small routine would you miss most if it disappeared tomorrow?",
+      "default": "A tree draws from ground that no one photographs. This year turns your attention to what quietly sustains you. Which small routine would you miss most if it disappeared tomorrow?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_24",
+      "label": "Insight 24: compact reading",
+      "value": "A tree draws from unseen ground. Which small routine quietly sustains you, and how could you care for it?",
+      "default": "A tree draws from unseen ground. Which small routine quietly sustains you, and how could you care for it?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_25",
+      "label": "Insight 25",
+      "value": "FOLLOW YOUR WONDER.",
+      "default": "FOLLOW YOUR WONDER.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_25",
+      "label": "Insight 25: full reading",
+      "value": "An unfamiliar sound comes from beyond the hedge. In 2027, leave room for an interest that earns nothing yet. What would you explore if it never had to become useful?",
+      "default": "An unfamiliar sound comes from beyond the hedge. In 2027, leave room for an interest that earns nothing yet. What would you explore if it never had to become useful?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_25",
+      "label": "Insight 25: compact reading",
+      "value": "An unfamiliar sound comes from beyond the hedge. What would you explore if it never had to become useful?",
+      "default": "An unfamiliar sound comes from beyond the hedge. What would you explore if it never had to become useful?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_26",
+      "label": "Insight 26",
+      "value": "KEEP THE DOOR OPEN.",
+      "default": "KEEP THE DOOR OPEN.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_26",
+      "label": "Insight 26: full reading",
+      "value": "A door can be unlatched without being pushed wide. This year invites a possibility held lightly. Where could you stay curious without making a promise you are not ready to keep?",
+      "default": "A door can be unlatched without being pushed wide. This year invites a possibility held lightly. Where could you stay curious without making a promise you are not ready to keep?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_26",
+      "label": "Insight 26: compact reading",
+      "value": "A door can be unlatched without opening wide. Where could you stay curious without making a promise yet?",
+      "default": "A door can be unlatched without opening wide. Where could you stay curious without making a promise yet?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_27",
+      "label": "Insight 27",
+      "value": "CHOOSE YOUR YES.",
+      "default": "CHOOSE YOUR YES.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_27",
+      "label": "Insight 27: full reading",
+      "value": "A key ring grows heavy with doors you rarely open. In 2027, consider what each commitment asks you to carry. Which yes still opens a room you want to enter?",
+      "default": "A key ring grows heavy with doors you rarely open. In 2027, consider what each commitment asks you to carry. Which yes still opens a room you want to enter?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_27",
+      "label": "Insight 27: compact reading",
+      "value": "A key ring grows heavy with unused keys. Which yes still opens a room you want to enter?",
+      "default": "A key ring grows heavy with unused keys. Which yes still opens a room you want to enter?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_28",
+      "label": "Insight 28",
+      "value": "LET THE DUST SETTLE.",
+      "default": "LET THE DUST SETTLE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_28",
+      "label": "Insight 28: full reading",
+      "value": "A shaken glass of water looks cloudy for a while. This year, try leaving one question untouched overnight. Which part of the urgency belongs to the situation, and which belongs to your discomfort?",
+      "default": "A shaken glass of water looks cloudy for a while. This year, try leaving one question untouched overnight. Which part of the urgency belongs to the situation, and which belongs to your discomfort?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_28",
+      "label": "Insight 28: compact reading",
+      "value": "A shaken glass needs time to clear. Which part of the urgency belongs to the situation, and which to your discomfort?",
+      "default": "A shaken glass needs time to clear. Which part of the urgency belongs to the situation, and which to your discomfort?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_29",
+      "label": "Insight 29",
+      "value": "NAME THE TRADE.",
+      "default": "NAME THE TRADE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_29",
+      "label": "Insight 29: full reading",
+      "value": "Two stones sit on opposite sides of a scale. Every choice moves them. In 2027, name what you are exchanging, as well as what you hope to gain. Does the trade still fit?",
+      "default": "Two stones sit on opposite sides of a scale. Every choice moves them. In 2027, name what you are exchanging, as well as what you hope to gain. Does the trade still fit?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_29",
+      "label": "Insight 29: compact reading",
+      "value": "Two stones balance on a scale. Name what you are exchanging, as well as what you hope to gain.",
+      "default": "Two stones balance on a scale. Name what you are exchanging, as well as what you hope to gain.",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_30",
+      "label": "Insight 30",
+      "value": "BEGIN WITH LESS.",
+      "default": "BEGIN WITH LESS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_30",
+      "label": "Insight 30: full reading",
+      "value": "A sculptor turns a small piece of stone in their hands. This year, begin at a size you can actually touch. What could you learn from a first attempt before gathering more tools?",
+      "default": "A sculptor turns a small piece of stone in their hands. This year, begin at a size you can actually touch. What could you learn from a first attempt before gathering more tools?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_30",
+      "label": "Insight 30: compact reading",
+      "value": "A sculptor starts with one small stone. What could a first attempt teach you before you gather more tools?",
+      "default": "A sculptor starts with one small stone. What could a first attempt teach you before you gather more tools?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_31",
+      "label": "Insight 31",
+      "value": "BREAK THE SPELL.",
+      "default": "BREAK THE SPELL.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_31",
+      "label": "Insight 31: full reading",
+      "value": "A familiar phrase holds a door shut like a charm. In 2027, examine the story you repeat automatically. What evidence would you notice if you stopped saying that this is simply how you are?",
+      "default": "A familiar phrase holds a door shut like a charm. In 2027, examine the story you repeat automatically. What evidence would you notice if you stopped saying that this is simply how you are?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_31",
+      "label": "Insight 31: compact reading",
+      "value": "A familiar phrase keeps a door shut. What might you notice if you stopped calling this simply how you are?",
+      "default": "A familiar phrase keeps a door shut. What might you notice if you stopped calling this simply how you are?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_32",
+      "label": "Insight 32",
+      "value": "CROSS THE BRIDGE.",
+      "default": "CROSS THE BRIDGE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_32",
+      "label": "Insight 32: full reading",
+      "value": "You can study the bridge from shore, but not learn how it feels beneath your feet. This year, consider one small crossing. What information can only arrive after you begin?",
+      "default": "You can study the bridge from shore, but not learn how it feels beneath your feet. This year, consider one small crossing. What information can only arrive after you begin?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_32",
+      "label": "Insight 32: compact reading",
+      "value": "A bridge feels different beneath your feet. What information can only arrive after you take one small step?",
+      "default": "A bridge feels different beneath your feet. What information can only arrive after you take one small step?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_33",
+      "label": "Insight 33",
+      "value": "HOLD YOUR CENTER.",
+      "default": "HOLD YOUR CENTER.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_33",
+      "label": "Insight 33: full reading",
+      "value": "The weather vane turns while its post stays still. In 2027, distinguish changing conditions from changing convictions. What remains worth your care even when the room around you changes its mind?",
+      "default": "The weather vane turns while its post stays still. In 2027, distinguish changing conditions from changing convictions. What remains worth your care even when the room around you changes its mind?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_33",
+      "label": "Insight 33: compact reading",
+      "value": "The weather vane turns; its post stays still. What remains worth your care when the room changes its mind?",
+      "default": "The weather vane turns; its post stays still. What remains worth your care when the room changes its mind?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_34",
+      "label": "Insight 34",
+      "value": "FIND THE SOURCE.",
+      "default": "FIND THE SOURCE.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_34",
+      "label": "Insight 34: full reading",
+      "value": "A stream arrives muddy, far from the place where it began. This year invites you upstream. What recurring frustration might make more sense if you followed it back to its first unanswered need?",
+      "default": "A stream arrives muddy, far from the place where it began. This year invites you upstream. What recurring frustration might make more sense if you followed it back to its first unanswered need?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_34",
+      "label": "Insight 34: compact reading",
+      "value": "A stream arrives muddy. What recurring frustration might make more sense if you traced it to its first unanswered need?",
+      "default": "A stream arrives muddy. What recurring frustration might make more sense if you traced it to its first unanswered need?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_35",
+      "label": "Insight 35",
+      "value": "ALLOW THE UNSEEN.",
+      "default": "ALLOW THE UNSEEN.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_35",
+      "label": "Insight 35: full reading",
+      "value": "A covered window lets in light without revealing the view. In 2027, practice leaving one question open. Which uncertainty could you live beside without turning it into a problem to solve?",
+      "default": "A covered window lets in light without revealing the view. In 2027, practice leaving one question open. Which uncertainty could you live beside without turning it into a problem to solve?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_35",
+      "label": "Insight 35: compact reading",
+      "value": "A covered window still lets in light. Which uncertainty could you live beside without turning it into a problem?",
+      "default": "A covered window still lets in light. Which uncertainty could you live beside without turning it into a problem?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_36",
+      "label": "Insight 36",
+      "value": "REVISE THE RULES.",
+      "default": "REVISE THE RULES.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_36",
+      "label": "Insight 36: full reading",
+      "value": "A fence remains after the garden around it has changed. This year asks which boundaries still serve their purpose. What old rule are you following because nobody has thought to question it?",
+      "default": "A fence remains after the garden around it has changed. This year asks which boundaries still serve their purpose. What old rule are you following because nobody has thought to question it?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_36",
+      "label": "Insight 36: compact reading",
+      "value": "A fence remains around a changed garden. Which old rule are you following because nobody has questioned it?",
+      "default": "A fence remains around a changed garden. Which old rule are you following because nobody has questioned it?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_37",
+      "label": "Insight 37",
+      "value": "GIVE GRIEF ROOM.",
+      "default": "GIVE GRIEF ROOM.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_37",
+      "label": "Insight 37: full reading",
+      "value": "An empty frame still marks a place on the wall. In 2027, leave space for what mattered without asking it to return. What would remembering look like without trying to repair the past?",
+      "default": "An empty frame still marks a place on the wall. In 2027, leave space for what mattered without asking it to return. What would remembering look like without trying to repair the past?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_37",
+      "label": "Insight 37: compact reading",
+      "value": "An empty frame marks what mattered. What would remembering look like without asking the past to return?",
+      "default": "An empty frame marks what mattered. What would remembering look like without asking the past to return?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_38",
+      "label": "Insight 38",
+      "value": "TAKE YOUR TURN.",
+      "default": "TAKE YOUR TURN.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_38",
+      "label": "Insight 38: full reading",
+      "value": "A conversation pauses, and the space remains open. This year invites you to notice when you step aside automatically. What would you say if you trusted that the pause could belong to you?",
+      "default": "A conversation pauses, and the space remains open. This year invites you to notice when you step aside automatically. What would you say if you trusted that the pause could belong to you?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_38",
+      "label": "Insight 38: compact reading",
+      "value": "A conversation pauses. What would you say if you trusted that this open space could belong to you?",
+      "default": "A conversation pauses. What would you say if you trusted that this open space could belong to you?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_39",
+      "label": "Insight 39",
+      "value": "KEEP WHAT WORKS.",
+      "default": "KEEP WHAT WORKS.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_39",
+      "label": "Insight 39: full reading",
+      "value": "An old bowl fits your hands better than its replacement. In 2027, let usefulness count alongside novelty. Which part of your life needs care and attention, rather than another fresh start?",
+      "default": "An old bowl fits your hands better than its replacement. In 2027, let usefulness count alongside novelty. Which part of your life needs care and attention, rather than another fresh start?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_39",
+      "label": "Insight 39: compact reading",
+      "value": "An old bowl still fits your hands. Which part of your life needs care, rather than another fresh start?",
+      "default": "An old bowl still fits your hands. Which part of your life needs care, rather than another fresh start?",
+      "max_length": 180
+    },
+    {
+      "id": "PHRASE_40",
+      "label": "Insight 40",
+      "value": "RETURN TO THE WELL.",
+      "default": "RETURN TO THE WELL.",
+      "max_length": 64
+    },
+    {
+      "id": "READING_40",
+      "label": "Insight 40: full reading",
+      "value": "A path to the well disappears beneath new grass. This year, revisit a source you once knew by heart. What used to nourish your attention before you decided you had outgrown it?",
+      "default": "A path to the well disappears beneath new grass. This year, revisit a source you once knew by heart. What used to nourish your attention before you decided you had outgrown it?",
+      "max_length": 320
+    },
+    {
+      "id": "READING_SHORT_40",
+      "label": "Insight 40: compact reading",
+      "value": "Grass covers the path to the well. What once nourished your attention before you decided you had outgrown it?",
+      "default": "Grass covers the path to the well. What once nourished your attention before you decided you had outgrown it?",
+      "max_length": 180
+    }
+  ],
+  "images": [
+    {
+      "id": "PAPER_TEXTURE",
+      "label": "Paper texture",
+      "path": "./assets/paper_fine.webp",
+      "replaceable": true
+    }
+  ],
+  "playable": {
+    "content_locale": "en",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": 1
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "game_id": "16",
+  "locale": "ja",
+  "style_anchor": "A colorful slime launching challenge with a physical trajectory and soft character art.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "SpecialElite-Regular.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「スライム発射！」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/audio/round10-original.mp3",
+      "kind": "audio",
+      "description": "「スライム発射！」で使用する素材（round10 original）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed"
+      },
+      "bytes": 193140,
+      "sha256": "390d905f667971a87bfedcab31768e635d154184a70b12d97e59d962f8e95063"
+    },
+    {
+      "path": "assets/audio/water-12s.wav",
+      "kind": "audio",
+      "description": "「スライム発射！」で使用する素材（water 12s）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed"
+      },
+      "bytes": 255404,
+      "sha256": "92c0630fecc2736df5e358923ac53501da542b7d65370725475842d5aeb5a689"
+    },
+    {
+      "path": "assets/cobalt-paper.webp",
+      "kind": "image",
+      "description": "「スライム発射！」で使用する素材（cobalt paper）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed"
+      },
+      "bytes": 2114534,
+      "sha256": "ccb9769eade637d6e5adb92cab41fefdcf6ad25f83c91b597300271bebb0f422",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「スライム発射！」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 55068,
+      "sha256": "d9d843646a03f2ec4673419e0f4d07246be5b7a8521324251c3dba63947f7093"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-Regular.ttf",
+      "kind": "font",
+      "description": "「スライム発射！」で使用する素材（SpecialElite Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed"
+      },
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4"
+    },
+    {
+      "path": "assets/paper-fiber.svg",
+      "kind": "image",
+      "description": "「スライム発射！」で使用する素材（paper fiber）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed"
+      },
+      "bytes": 27164,
+      "sha256": "c3446e2a048deb2538caf64cf749680c91c1e21919a96f51f8d8a34f3c024a64",
+      "width": 128.0,
+      "height": 128.0,
+      "aspect_ratio": "128:128"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "04fb134aadf3bd5c1b0b0e96aa0d9dec6803a033110794198a0f20e653503bed",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

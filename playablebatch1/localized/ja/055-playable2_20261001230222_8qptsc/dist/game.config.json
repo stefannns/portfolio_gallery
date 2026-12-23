@@ -3,7 +3,7 @@
     {
       "id": "VOLUME",
       "kind": "number",
-      "label": "Master Volume (dB)",
+      "label": "全体の音量（デシベル）",
       "value": -20,
       "default": -20,
       "min": -36,
@@ -13,7 +13,7 @@
     {
       "id": "MIN_FREQUENCY",
       "kind": "number",
-      "label": "Shortest String Frequency",
+      "label": "最も短い弦の周波数",
       "value": 110,
       "default": 110,
       "min": 60,
@@ -23,7 +23,7 @@
     {
       "id": "MAX_FREQUENCY",
       "kind": "number",
-      "label": "Longest String Frequency",
+      "label": "最も長い弦の周波数",
       "value": 760,
       "default": 760,
       "min": 420,
@@ -33,7 +33,7 @@
     {
       "id": "WAVE_HEIGHT",
       "kind": "number",
-      "label": "Wave Height",
+      "label": "波の高さ",
       "value": 22,
       "default": 22,
       "min": 8,
@@ -43,7 +43,7 @@
     {
       "id": "MAX_STRINGS",
       "kind": "number",
-      "label": "Maximum Strings",
+      "label": "弦の最大数",
       "value": 8,
       "default": 8,
       "min": 3,
@@ -54,7 +54,7 @@
   "texts": [
     {
       "id": "TEXT_PROMPT",
-      "label": "Interaction Prompt",
+      "label": "操作の案内",
       "value": "2点の間をドラッグ",
       "default": "2点の間をドラッグ",
       "max_length": 36

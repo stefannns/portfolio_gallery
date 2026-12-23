@@ -1,0 +1,105 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Charm My Clogs",
+      "default": "Charm My Clogs",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Player",
+      "value": "Player",
+      "default": "Player",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Charms — tap to add, drag up to place, swipe sideways for more",
+      "value": "Charms — tap to add, drag up to place, swipe sideways for more",
+      "default": "Charms — tap to add, drag up to place, swipe sideways for more",
+      "max_length": 74
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Pink",
+      "value": "Pink",
+      "default": "Pink",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Yellow",
+      "value": "Yellow",
+      "default": "Yellow",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "White",
+      "value": "White",
+      "default": "White",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Black",
+      "value": "Black",
+      "default": "Black",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Shoe Color",
+      "value": "Shoe Color",
+      "default": "Shoe Color",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Save",
+      "value": "Save",
+      "default": "Save",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Random",
+      "value": "Random",
+      "default": "Random",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Remove all charms",
+      "value": "Remove all charms",
+      "default": "Remove all charms",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Profile avatar",
+      "value": "Profile avatar",
+      "default": "Profile avatar",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Design Tools",
+      "value": "Design Tools",
+      "default": "Design Tools",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

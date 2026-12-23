@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "game_id": "32",
+  "locale": "ja",
+  "style_anchor": "Pure white stock, evergreen sprayed ink, warm petal pink, scattered vermilion and yellow pigment, individually set black lettering.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "FirSans.ttf",
+      "TreeJournalInk-Regular.ttf",
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「ツリーを描こう」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/charm-new-blue-bird.webp",
+      "kind": "image",
+      "description": "Blue Bird from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 12886,
+      "sha256": "b0d6243d303113904738e3fae821b3bae22ba511d4a2ce4b49af4aaf8cf46857",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-candy-cane.webp",
+      "kind": "image",
+      "description": "Candy Cane from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8150,
+      "sha256": "e7041c14bb448df4c44d7c4c7388b424cfba1f3dc1cd21dd225f23d738bb0011",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-cream-puppy.webp",
+      "kind": "image",
+      "description": "Cream Puppy from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8712,
+      "sha256": "a8920adb30c3a0ce71461854fe9abea08d244b8733e3dfcf3d55540c93b72508",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-glitter-tree.webp",
+      "kind": "image",
+      "description": "Glitter Tree from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 15304,
+      "sha256": "bd70f07a457a1c566f1c641e496d9c1b726615b29778724db5c8e68871778322",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-pineapple.webp",
+      "kind": "image",
+      "description": "Pineapple from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 11506,
+      "sha256": "77b6368062b71f66faccfaad15f6ab69bf3ecd13b2b8882cc6af4e33d04b4a18",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-pink-sun.webp",
+      "kind": "image",
+      "description": "Pink Sun from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 13898,
+      "sha256": "6db5483a8cf6aa5e8224554d931860fe9f0b7cfb8967b94b3eb60f6f8e880076",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-red-apple.webp",
+      "kind": "image",
+      "description": "Red Apple from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 11256,
+      "sha256": "0a6a3c215b2d5dd5f0b6359842e837887336bc730192623bb5ab6b8789f31811",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-round-bee.webp",
+      "kind": "image",
+      "description": "Bee from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 12656,
+      "sha256": "ddc50e0ad3b6566d66fd61e1edb3fd922580a761dec2be811612608495f86652",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-new-sunflower.webp",
+      "kind": "image",
+      "description": "Sunflower from 06B clogs charm atlas",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8150,
+      "sha256": "55e5d68e62d9d60ab3254f7fb46c39f9b238ae4edff69560c36b71cfb35826fe",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-santa-hat.webp",
+      "kind": "image",
+      "description": "Original rounded molded shoe charm with soft directional highlights.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "code"
+      },
+      "bytes": 12026,
+      "sha256": "03b613f06c06db5d1ab0c8e4af378016f2a7489927384cf848dde3a1d9c5a5a9",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/charm-shades-snowman.webp",
+      "kind": "image",
+      "description": "Original rounded molded shoe charm with soft directional highlights.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "code"
+      },
+      "bytes": 9990,
+      "sha256": "cb1b8434a83e51f6777a1c2ea5fd5b8ca79c4f2dd1b6b648d3fa2258595c9694",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「ツリーを描こう」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 85972,
+      "sha256": "8a7d28d87bd645414aa422db020cdab2f7de93985fe59f104dbd9cc02da02dfa"
+    },
+    {
+      "path": "assets/fonts/FirSans.ttf",
+      "kind": "font",
+      "description": "TikTok Sans variable typeface used in both cover lettering and workshop UI.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "library"
+      },
+      "bytes": 761964,
+      "sha256": "0e7f0a3e924c9a86478fc6fc2946de2e4ab8fc704ed72ee40434ade94bb9b0c6"
+    },
+    {
+      "path": "assets/fonts/TreeJournalInk-Regular.ttf",
+      "kind": "font",
+      "description": "「ツリーを描こう」で使用する素材（TreeJournalInk Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82"
+      },
+      "bytes": 7812,
+      "sha256": "992840997f27981d82f1f633391b2bbbfe16147e5fc11b6258285ad1c5ca4273"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "「ツリーを描こう」で使用する素材（Poppins Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「ツリーを描こう」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/paper.svg",
+      "kind": "image",
+      "description": "Very light fresh paper fibers; no grain dots or vintage speckling.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "code",
+        "original_creation_prompt": "Not AI generated. Original editable SVG with seven subtle white fresh-paper fibers, transparent background, no discoloration or patina."
+      },
+      "bytes": 252,
+      "sha256": "21646615478f222bb041a64f569ed324c2eb55de0277d3589170c6c728a1d09a",
+      "width": 192.0,
+      "height": 192.0,
+      "aspect_ratio": "192:192"
+    },
+    {
+      "path": "assets/sfx_brush_swish_a.wav",
+      "kind": "audio",
+      "description": "Continuous soft paintbrush on paper, take a",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Not AI generated. Actual soft paintbrush gently sweeping paper, selected from the public HQ preview of the CC0 recording by Vrymaa. Low handling rumble removed, top end softened, 160 ms equal-power seam for continuous gesture-controlled playback. No added noise, paper-tear texture, reverb or musical tone."
+      },
+      "bytes": 92204,
+      "sha256": "6bdbc93213f00958eb1bc4e3bf1f80783c7e51dbd9b7b318ab8f8ea090277f08"
+    },
+    {
+      "path": "assets/sfx_brush_swish_b.wav",
+      "kind": "audio",
+      "description": "Continuous soft paintbrush on paper, take b",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Not AI generated. Actual soft paintbrush gently sweeping paper, selected from the public HQ preview of the CC0 recording by Vrymaa. Low handling rumble removed, top end softened, 160 ms equal-power seam for continuous gesture-controlled playback. No added noise, paper-tear texture, reverb or musical tone."
+      },
+      "bytes": 186764,
+      "sha256": "3186046e6564a3b11b85f3fc3357b22cca150b288c1e3b67dfe04ec3c515a75b"
+    },
+    {
+      "path": "assets/sfx_brush_swish_c.wav",
+      "kind": "audio",
+      "description": "Continuous soft paintbrush on paper, take c",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Not AI generated. Actual soft paintbrush gently sweeping paper, selected from the public HQ preview of the CC0 recording by Vrymaa. Low handling rumble removed, top end softened, 160 ms equal-power seam for continuous gesture-controlled playback. No added noise, paper-tear texture, reverb or musical tone."
+      },
+      "bytes": 65324,
+      "sha256": "13cbc25d123c433e6a06aeed40b60ffefa0dc1a8b50dc1f824b711d0f3edf4e0"
+    },
+    {
+      "path": "assets/sfx_finish_chime.wav",
+      "kind": "audio",
+      "description": "finish chime",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "code",
+        "original_creation_prompt": "Original offline synthesis of dry harmonic sine partials with short envelopes; ascending major triad, no metallic inharmonics or reverb."
+      },
+      "bytes": 22604,
+      "sha256": "b1f648f114961894cdd510926e6dc91c118287263460fe8c1d03cc4e3bbccc27"
+    },
+    {
+      "path": "assets/sfx_paper_pull.wav",
+      "kind": "audio",
+      "description": "Natural continuous paper tear with reduced noise and quieter playback.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Not AI generated. Restores the natural continuous R17 paper take; stationary noise reduction, gentle low cut and high shelf, downward-only expansion and short fades. No granular rearrangement, upward compression or added noise."
+      },
+      "bytes": 16844,
+      "sha256": "4ed69cfb8bc1191921cc0925e344e7881e085adbbd7d3dd6522f18250027df28"
+    },
+    {
+      "path": "assets/sfx_reveal_chime.wav",
+      "kind": "audio",
+      "description": "reveal chime",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "code",
+        "original_creation_prompt": "Original offline synthesis of dry harmonic sine partials with short envelopes; ascending major triad, no metallic inharmonics or reverb."
+      },
+      "bytes": 9164,
+      "sha256": "f14c52e53ba7435d9b40fc429d4ca8e0ae787dd768c2b97c60686932d6dfddbd"
+    },
+    {
+      "path": "assets/sfx_sticker_peel_a.wav",
+      "kind": "audio",
+      "description": "sticker peel a",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Offline re-edit of the approved denoised CC0 paper texture: short band-limited fibre samples, controlled transients, smooth zero-ended envelopes. No added ambience, hum, reverb or musical tone."
+      },
+      "bytes": 9884,
+      "sha256": "29531cb9a9d679ed229cc5309753952fb87d2db9bf013b1bab7c3dff25b176f6"
+    },
+    {
+      "path": "assets/sfx_sticker_peel_b.wav",
+      "kind": "audio",
+      "description": "sticker peel b",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Offline re-edit of the approved denoised CC0 paper texture: short band-limited fibre samples, controlled transients, smooth zero-ended envelopes. No added ambience, hum, reverb or musical tone."
+      },
+      "bytes": 8924,
+      "sha256": "b8e855207154219e9d82b0783311092ed746bfe54cad6cb966fb754ead59b6d1"
+    },
+    {
+      "path": "assets/sfx_sticker_press.wav",
+      "kind": "audio",
+      "description": "sticker press",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Not AI generated. CC0 paper recording cut into tiny overlapping fibers, band limited, gently compressed and enveloped."
+      },
+      "bytes": 4124,
+      "sha256": "b035bb2c293a9edd1444d3b08caba8901219235edfe83f679b06c854008a9422"
+    },
+    {
+      "path": "assets/sfx_sticker_settle_a.wav",
+      "kind": "audio",
+      "description": "sticker settle a",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Offline re-edit of the approved denoised CC0 paper texture: short band-limited fibre samples, controlled transients, smooth zero-ended envelopes. No added ambience, hum, reverb or musical tone."
+      },
+      "bytes": 7004,
+      "sha256": "e32f93e00de215e7d60206f15ea8d903c7aed4bf75c022fc0850764c7ab23b15"
+    },
+    {
+      "path": "assets/sfx_sticker_settle_b.wav",
+      "kind": "audio",
+      "description": "sticker settle b",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Offline re-edit of the approved denoised CC0 paper texture: short band-limited fibre samples, controlled transients, smooth zero-ended envelopes. No added ambience, hum, reverb or musical tone."
+      },
+      "bytes": 6284,
+      "sha256": "93834b4e38296b4b42ec5b10bc7d58023851c1140118cfea1b53dd033fac4abf"
+    },
+    {
+      "path": "assets/workshop-ink.webp",
+      "kind": "image",
+      "description": "Broad cropped evergreen spray washes on cream paper, with warm yellow and vermilion light.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+        "original_label": "code",
+        "original_creation_prompt": "Two abstract sweeps of forest-green spray pigment run off opposite page edges. Keep the central drawing field clean."
+      },
+      "bytes": 123810,
+      "sha256": "fe247366d6dfca1a7fcf69672b807c68e2466f7b8eb62da77bfb3e17e23ac305",
+      "width": 780,
+      "height": 1280,
+      "aspect_ratio": "780:1280"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "cb58b3ef525b6a9bae7e9876341576b01a39294f5db60fcdbd1ffe9168ebec82",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

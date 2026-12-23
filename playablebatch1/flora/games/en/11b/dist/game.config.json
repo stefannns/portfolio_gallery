@@ -1,0 +1,425 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "SNAP_ASSIST",
+      "kind": "number",
+      "label": "Drop forgiveness around a frame (px)",
+      "value": 16,
+      "default": 16,
+      "min": 6,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "LEVEL2_HARDNESS",
+      "kind": "number",
+      "label": "Level 2: how hard the last part gets (0 gentle – 100 brutal)",
+      "value": 85,
+      "default": 85,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "id": "LEVEL2_KINDS",
+      "kind": "number",
+      "label": "Level 2: how many new pups come in (on top of the six of level 1; 30 = all of them)",
+      "value": 30,
+      "default": 30,
+      "min": 6,
+      "max": 30,
+      "step": 6
+    },
+    {
+      "id": "LEVEL2_PUPS",
+      "kind": "number",
+      "label": "Level 2: pups in the pile (102 + the 6 of level 1 = 108 to frame)",
+      "value": 102,
+      "default": 102,
+      "min": 36,
+      "max": 144,
+      "step": 6
+    },
+    {
+      "id": "LEVEL2_EASY_ROWS",
+      "kind": "number",
+      "label": "Level 2: opening rows whose pups can simply be picked",
+      "value": 2,
+      "default": 2,
+      "min": 0,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "LEVEL2_THINK_ROWS",
+      "kind": "number",
+      "label": "Level 2: rows after that which need one pup moved first (cannot block yet)",
+      "value": 3,
+      "default": 3,
+      "min": 0,
+      "max": 12,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TAGLINE",
+      "label": "Guide shown above the pups until the first match",
+      "value": "Drag each pup onto the frame that matches its outfit",
+      "default": "Drag each pup onto the frame that matches its outfit",
+      "max_length": 52
+    },
+    {
+      "id": "PUPS",
+      "label": "Label of the album count (level 2), e.g. Pups 7/36",
+      "value": "Pups",
+      "default": "Pups",
+      "max_length": 4
+    },
+    {
+      "id": "BEST",
+      "label": "Label of the best album count",
+      "value": "Best",
+      "default": "Best",
+      "max_length": 4
+    },
+    {
+      "id": "NEW_PUP",
+      "label": "Lettered over a frame when its pup is new to the album",
+      "value": "New pup!",
+      "default": "New pup!",
+      "max_length": 8
+    },
+    {
+      "id": "ALBUM_CLOSE",
+      "label": "Hint under the open album",
+      "value": "Tap anywhere to go back",
+      "default": "Tap anywhere to go back",
+      "max_length": 23
+    },
+    {
+      "id": "HIDDEN_TOAST",
+      "label": "Hidden pup message",
+      "value": "One more pup was hiding!",
+      "default": "One more pup was hiding!",
+      "max_length": 24
+    },
+    {
+      "id": "BLOCKED_TOAST",
+      "label": "Covered pup message",
+      "value": "Move the pup in front first",
+      "default": "Move the pup in front first",
+      "max_length": 27
+    },
+    {
+      "id": "WRONG_TOAST",
+      "label": "Wrong frame message",
+      "value": "Different outfit",
+      "default": "Different outfit",
+      "max_length": 16
+    },
+    {
+      "id": "LOCKED_TOAST",
+      "label": "Locked row message",
+      "value": "That row opens later",
+      "default": "That row opens later",
+      "max_length": 20
+    },
+    {
+      "id": "BENCH_FULL_TOAST",
+      "label": "Waiting spots full message",
+      "value": "All waiting spots are taken",
+      "default": "All waiting spots are taken",
+      "max_length": 27
+    },
+    {
+      "id": "LEVEL_DONE",
+      "label": "Lettered over the six framed pups when the first round is done",
+      "value": "All Framed!",
+      "default": "All Framed!",
+      "max_length": 11
+    },
+    {
+      "id": "LEVEL2_RULE_ROW",
+      "label": "Second round guide, line 1 (shown until the first move)",
+      "value": "Fill the bright row first",
+      "default": "Fill the bright row first",
+      "max_length": 25
+    },
+    {
+      "id": "LEVEL2_RULE_BENCH",
+      "label": "Second round guide, line 2 (shown until the first move)",
+      "value": "No frame for a pup yet? Park it on a dotted spot",
+      "default": "No frame for a pup yet? Park it on a dotted spot",
+      "max_length": 48
+    },
+    {
+      "id": "NEXT",
+      "label": "Lettered next, just before the second round starts by itself",
+      "value": "Keep Going",
+      "default": "Keep Going",
+      "max_length": 10
+    },
+    {
+      "id": "FAILED_TITLE",
+      "label": "Level failed title",
+      "value": "No Moves Left",
+      "default": "No Moves Left",
+      "max_length": 13
+    },
+    {
+      "id": "FAILED_COPY",
+      "label": "Level failed explanation",
+      "value": "The waiting spots are full and nobody fits the open row.",
+      "default": "The waiting spots are full and nobody fits the open row.",
+      "max_length": 56
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 9
+    },
+    {
+      "id": "SUMMARY_TITLE",
+      "label": "Final summary title",
+      "value": "Every Pup Framed",
+      "default": "Every Pup Framed",
+      "max_length": 16
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Play again button",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 10
+    }
+  ],
+  "images": [
+    {
+      "id": "DOG_STRIPES_1",
+      "label": "Stripes pup 1 (level 1 and 2)",
+      "path": "./assets/dog_stripes_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_2",
+      "label": "Stripes pup 2 (level 2)",
+      "path": "./assets/dog_stripes_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_3",
+      "label": "Stripes pup 3 (level 2)",
+      "path": "./assets/dog_stripes_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_4",
+      "label": "Stripes pup 4 (level 2)",
+      "path": "./assets/dog_stripes_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_5",
+      "label": "Stripes pup 5 (level 2)",
+      "path": "./assets/dog_stripes_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_6",
+      "label": "Stripes pup 6 (level 2)",
+      "path": "./assets/dog_stripes_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_1",
+      "label": "Dots pup 1 (level 1 and 2)",
+      "path": "./assets/dog_dots_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_2",
+      "label": "Dots pup 2 (level 2)",
+      "path": "./assets/dog_dots_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_3",
+      "label": "Dots pup 3 (level 2)",
+      "path": "./assets/dog_dots_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_4",
+      "label": "Dots pup 4 (level 2)",
+      "path": "./assets/dog_dots_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_5",
+      "label": "Dots pup 5 (level 2)",
+      "path": "./assets/dog_dots_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_6",
+      "label": "Dots pup 6 (level 2)",
+      "path": "./assets/dog_dots_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_1",
+      "label": "Checker pup 1 (level 1 and 2)",
+      "path": "./assets/dog_checker_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_2",
+      "label": "Checker pup 2 (level 2)",
+      "path": "./assets/dog_checker_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_3",
+      "label": "Checker pup 3 (level 2)",
+      "path": "./assets/dog_checker_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_4",
+      "label": "Checker pup 4 (level 2)",
+      "path": "./assets/dog_checker_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_5",
+      "label": "Checker pup 5 (level 2)",
+      "path": "./assets/dog_checker_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_6",
+      "label": "Checker pup 6 (level 2)",
+      "path": "./assets/dog_checker_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_1",
+      "label": "Flowers pup 1 (level 1 and 2)",
+      "path": "./assets/dog_flowers_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_2",
+      "label": "Flowers pup 2 (level 2)",
+      "path": "./assets/dog_flowers_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_3",
+      "label": "Flowers pup 3 (level 2)",
+      "path": "./assets/dog_flowers_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_4",
+      "label": "Flowers pup 4 (level 2)",
+      "path": "./assets/dog_flowers_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_5",
+      "label": "Flowers pup 5 (level 2)",
+      "path": "./assets/dog_flowers_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_6",
+      "label": "Flowers pup 6 (level 2)",
+      "path": "./assets/dog_flowers_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_1",
+      "label": "Stars pup 1 (level 1 and 2)",
+      "path": "./assets/dog_stars_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_2",
+      "label": "Stars pup 2 (level 2)",
+      "path": "./assets/dog_stars_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_3",
+      "label": "Stars pup 3 (level 2)",
+      "path": "./assets/dog_stars_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_4",
+      "label": "Stars pup 4 (level 2)",
+      "path": "./assets/dog_stars_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_5",
+      "label": "Stars pup 5 (level 2)",
+      "path": "./assets/dog_stars_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_6",
+      "label": "Stars pup 6 (level 2)",
+      "path": "./assets/dog_stars_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_1",
+      "label": "Diamonds pup 1 (level 1 and 2)",
+      "path": "./assets/dog_diamonds_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_2",
+      "label": "Diamonds pup 2 (level 2)",
+      "path": "./assets/dog_diamonds_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_3",
+      "label": "Diamonds pup 3 (level 2)",
+      "path": "./assets/dog_diamonds_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_4",
+      "label": "Diamonds pup 4 (level 2)",
+      "path": "./assets/dog_diamonds_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_5",
+      "label": "Diamonds pup 5 (level 2)",
+      "path": "./assets/dog_diamonds_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_6",
+      "label": "Diamonds pup 6 (level 2)",
+      "path": "./assets/dog_diamonds_6.webp",
+      "replaceable": true
+    }
+  ]
+}

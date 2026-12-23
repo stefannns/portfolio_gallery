@@ -1,0 +1,133 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "トロッコ大冒険",
+      "default": "トロッコ大冒険",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "読み込み中…",
+      "value": "読み込み中…",
+      "default": "読み込み中…",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "トロッコ大冒険を読み込み中",
+      "value": "トロッコ大冒険を読み込み中",
+      "default": "トロッコ大冒険を読み込み中",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "2人を乗せて渓谷を進みます。タップかスペースで低い障害物を飛び越え、ドラッグか矢印キーで高い障害物をよけましょう。",
+      "value": "2人を乗せて渓谷を進みます。タップかスペースで低い障害物を飛び越え、ドラッグか矢印キーで高い障害物をよけましょう。",
+      "default": "2人を乗せて渓谷を進みます。タップかスペースで低い障害物を飛び越え、ドラッグか矢印キーで高い障害物をよけましょう。",
+      "max_length": 69
+    },
+    {
+      "id": "LABEL_4",
+      "label": "走行記録",
+      "value": "走行記録",
+      "default": "走行記録",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "残りライフ3",
+      "value": "残りライフ3",
+      "default": "残りライフ3",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "ゲームを始める",
+      "value": "ゲームを始める",
+      "default": "ゲームを始める",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "スタート",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "一時停止中",
+      "value": "一時停止中",
+      "default": "一時停止中",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "音を出す",
+      "value": "音を出す",
+      "default": "音を出す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "再試行",
+      "value": "再試行",
+      "default": "再試行",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "タップでジャンプ",
+      "value": "タップでジャンプ",
+      "default": "タップでジャンプ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "左右にドラッグ",
+      "value": "左右にドラッグ",
+      "default": "左右にドラッグ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "続ける",
+      "value": "続ける",
+      "default": "続ける",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "最初から",
+      "value": "最初から",
+      "default": "最初から",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "ゲームオーバー",
+      "value": "ゲームオーバー",
+      "default": "ゲームオーバー",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

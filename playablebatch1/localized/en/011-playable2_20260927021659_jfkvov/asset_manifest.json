@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -25,7 +26,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/special-elite/SpecialElite-Regular.ttf",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/paper-grain.svg",
@@ -47,29 +50,43 @@
       "aspect_ratio": "",
       "size_tier": "small",
       "recommended_size": "",
-      "width": 0,
-      "height": 0,
-      "ok": true
+      "width": 220,
+      "height": 220,
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     }
   ],
-  "content_locale": "it",
+  "content_locale": "en",
   "localization": {
     "locale": "en",
     "title": "Better Together",
     "source_locale": "it"
-  }
+  },
+  "font_files": [
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2",
+    "assets/fonts/special-elite/SpecialElite-Regular.ttf",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

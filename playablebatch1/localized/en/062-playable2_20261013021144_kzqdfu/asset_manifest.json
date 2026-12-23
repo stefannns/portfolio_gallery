@@ -6,194 +6,226 @@
     {
       "path": "assets/cartoon-chili-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Chili artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Chili artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "99:100",
       "size_tier": "small",
       "recommended_size": "198x200",
       "width": 198,
       "height": 200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Chili artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-disco-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Disco artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Disco artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "200:181",
       "size_tier": "small",
       "recommended_size": "200x181",
       "width": 200,
       "height": 181,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Disco artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-donut-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Donut artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Donut artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "197:200",
       "size_tier": "small",
       "recommended_size": "197x200",
       "width": 197,
       "height": 200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Donut artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-ghost-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Ghost artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Ghost artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "200:159",
       "size_tier": "small",
       "recommended_size": "200x159",
       "width": 200,
       "height": 159,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Ghost artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-ice-effect-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Ice Block FX artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Ice Block FX artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "41:21",
       "size_tier": "small",
       "recommended_size": "328x168",
       "width": 328,
       "height": 168,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Ice Block FX artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-ice-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Ice artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Ice artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "100:77",
       "size_tier": "small",
       "recommended_size": "200x154",
       "width": 200,
       "height": 154,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Ice artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-koi-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Koi Sprite artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Koi Sprite artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "328:159",
       "size_tier": "small",
       "recommended_size": "328x159",
       "width": 328,
       "height": 159,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Koi Sprite artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-lily-pad-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Lily Pad artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Lily Pad artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "100:97",
       "size_tier": "small",
       "recommended_size": "200x194",
       "width": 200,
       "height": 194,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Lily Pad artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-magnet-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Magnet artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Magnet artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "100:83",
       "size_tier": "small",
       "recommended_size": "200x166",
       "width": 200,
       "height": 166,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Magnet artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-mix-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Mix artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Mix artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "100:97",
       "size_tier": "small",
       "recommended_size": "200x194",
       "width": 200,
       "height": 194,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Mix artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-pellets-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Pellets artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Pellets artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1:1",
       "size_tier": "small",
       "recommended_size": "200x200",
       "width": 200,
       "height": 200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Pellets artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-pond-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Water Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Water Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "2:3",
       "size_tier": "full",
       "recommended_size": "800x1200",
       "width": 800,
       "height": 1200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Water Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-soap-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Soap artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Soap artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "100:73",
       "size_tier": "small",
       "recommended_size": "200x146",
       "width": 200,
       "height": 146,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Soap artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-soda-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Soda artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Soda artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "83:100",
       "size_tier": "small",
       "recommended_size": "166x200",
       "width": 166,
       "height": 200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Soda artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-star-halo-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Star Halo FX artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Star Halo FX artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1:1",
       "size_tier": "small",
       "recommended_size": "200x200",
       "width": 200,
       "height": 200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Star Halo FX artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/cartoon-star-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Star artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Icon Star artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "200:179",
       "size_tier": "small",
       "recommended_size": "200x179",
       "width": 200,
       "height": 179,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A cartoon koi pond with illustrated fish and a two-row prop selector. Preserve the current water palette, large fish reactions, motion trails and compact prop layout. Asset requirement: Existing Icon Star artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -205,7 +237,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -217,8 +250,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2"
+  ]
 }

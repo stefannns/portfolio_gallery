@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "game_id": "34",
+  "locale": "en",
+  "style_anchor": "Italian hand-printed food poster: cobalt/periwinkle ink and ivory paper texture, responsive scalloped paper, rough ochre border and bow. Generated flat gouache pasta with bold pressure-varying charcoal contours, opaque paper flecks and distinguishable food colors. Amatic SC Bold handwriting, reusing the verified Food Wheel font. In-scene serving with the approved greige dry-brush plate; no separate success modal.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/cover-pasta-plate.webp",
+      "kind": "image",
+      "description": "Static cover hero: a complete plated pasta dish and cobalt fork in the established flat handprinted style. Transparent original alpha preserved, resized to 640 pixels.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent hero illustration for the static cover of an adult Italian pasta matching game. This is NOT a UI mockup.\nReference roles: Image 1 is the approved serving plate: preserve its ivory disc, irregular greige ring with short ivory breaks, loose inner ring and charcoal edge. Image 2 is the exact pasta art style reference: confident pressure-varying dark charcoal contours, flat warm ochre and sage colors, subtle ivory ink flecks. Match that flat handmade screenprint quality; do not reproduce the sprite grid.\nSubject / composition: one beautiful generous plate of cooked pasta seen directly from overhead. The plate is whole and centered, occupying 86 percent of the square canvas. A neatly composed mound in its inner well combines golden farfalle bow ties and ribbed rigatoni, with just a few sage-green shell shapes, all immediately recognizable. About 14–18 substantial pasta pieces interlock naturally into one coherent appetizing dish, not a loose scatter and not a repetitive circular pattern. A restrained terracotta-red tomato sauce appears in small flat patches between pasta, accented by only 3 basil leaves and a few ivory parmesan shavings. Leave a broad clean ivory plate rim. A single slim cobalt-blue fork rests diagonally on the lower-left rim, its handle extending slightly beyond the plate and its four tines pointing toward the food, all inside the canvas with clear padding. All shapes belong to one cohesive editorial illustration.\nStyle / materials: mature Italian trattoria poster, hand-pulled screenprint and opaque gouache. Warm ivory paper-like flat plate, dry-brushed imperfect greige border, fine broken ink edges, sparse paper flecks in opaque colored shapes, expressive uneven charcoal lines. Simple bold shapes readable at 280 pixels wide. Clean limited ink palette: buttery ochre pasta, small terracotta accents, muted olive-sage basil, charcoal outline and one cobalt fork. Flat diffuse illustration with no modeled light.\nConstraints: transparent background outside the plate and fork, real alpha, no painted checkerboard. No words, title, lettering, logos, watermark, labels, extra plates, tablecloth, frame, loose floating ingredients, people, faces or eyes. No childish doodles, glossy 3D food, photorealism, ceramic shading, drop shadows, gradients, bevels, slick vector circles or spaghetti tangles. The whole silhouette fits with 5 percent safe margins."
+      },
+      "bytes": 136326,
+      "sha256": "dc4efd019be7d91100962b17e9f0fe0d0320395beaf5bd7ec7593aad31ef9100",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/fonts/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Amatic SC by the Amatic SC Project Authors, SIL Open Font License 1.1; preserved Food Wheel font; source: https://github.com/googlefonts/AmaticSC.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "existing_local_asset",
+        "original_creation_prompt": "Not generated in this step; existing approved local asset retained byte for byte."
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/food_basil.png",
+      "kind": "image",
+      "description": "Transparent basil sprite, cropped from a unified four-food handprinted atlas with its original alpha preserved.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a transparent 2 by 2 sprite atlas for the SAME Italian food matching game.\nReference roles: Image 1 is the established pasta sprite sheet. Match its precise flat screenprint, charcoal hand-brushed outlines, simple chunky shapes, warm muted colors, sparse ivory paper flecks and confident adult food-poster style. Image 2 is the approved handprinted serving plate, a material/style reference only. Do NOT draw either reference again.\nComposition: square canvas divided into four invisible equal square cells. Exactly one separate food in each cell, centered, entire silhouette inside its own cell, occupying about 75 percent of its cell. Large transparent gutters. No cell borders.\nTOP LEFT: one ripe tomato, plump irregular round terracotta-red body, small sage-green star calyx and a short stalk. A few simple dark handbrushed marks define the form. Clearly red, not orange pasta.\nTOP RIGHT: one button mushroom, warm chestnut-brown umbrella cap and thick pale cream stem. A gently irregular cap, sparse charcoal gill marks below the cap. Broad clean mushroom silhouette.\nBOTTOM LEFT: one fresh basil leaf, rich dark sage-green, broad pointed oval, curved short stem, one main midrib and 3 or 4 loose branching veins. Opaque flat leaf, no cluster.\nBOTTOM RIGHT: the hidden prize: ONE WHOLE round margherita PIZZA, overhead, generously filled, a naturally uneven golden-ochre crust surrounding a terracotta tomato field with a few large flat ivory mozzarella patches and 5 small green basil leaves. Six subtle hand-drawn radial cuts may indicate slices but the pizza remains a complete, unbroken circle. No slice removed. Make it beautiful and immediately recognizable as a full pizza, matching the exact printed style of the pasta. Simple appetizing shapes, restrained detail.\nMedium: flat gouache / hand-pulled screenprint. Dry ink edges, charcoal pressure-varying lines, opaque flat fills with small IVORY grain flecks. No fine technical crosshatching. No modeled lighting. All four objects have consistent line weight and texture.\nConstraints: exactly these four foods, no additional props, no plate, no text, no labels, no frame, no cell separators, no utensils, no characters or faces, no photorealism, no 3D, no glossy melted cheese, no shading gradients, no cast shadow, no white sticker outline. Genuine transparent alpha outside the objects; never draw a checkerboard."
+      },
+      "bytes": 24255,
+      "sha256": "374f6568d71af8acb1c272d8e55b3994f5e0c21256fe8be1fddbc16c932b7565",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/food_mushroom.png",
+      "kind": "image",
+      "description": "Transparent mushroom sprite, cropped from a unified four-food handprinted atlas with its original alpha preserved.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a transparent 2 by 2 sprite atlas for the SAME Italian food matching game.\nReference roles: Image 1 is the established pasta sprite sheet. Match its precise flat screenprint, charcoal hand-brushed outlines, simple chunky shapes, warm muted colors, sparse ivory paper flecks and confident adult food-poster style. Image 2 is the approved handprinted serving plate, a material/style reference only. Do NOT draw either reference again.\nComposition: square canvas divided into four invisible equal square cells. Exactly one separate food in each cell, centered, entire silhouette inside its own cell, occupying about 75 percent of its cell. Large transparent gutters. No cell borders.\nTOP LEFT: one ripe tomato, plump irregular round terracotta-red body, small sage-green star calyx and a short stalk. A few simple dark handbrushed marks define the form. Clearly red, not orange pasta.\nTOP RIGHT: one button mushroom, warm chestnut-brown umbrella cap and thick pale cream stem. A gently irregular cap, sparse charcoal gill marks below the cap. Broad clean mushroom silhouette.\nBOTTOM LEFT: one fresh basil leaf, rich dark sage-green, broad pointed oval, curved short stem, one main midrib and 3 or 4 loose branching veins. Opaque flat leaf, no cluster.\nBOTTOM RIGHT: the hidden prize: ONE WHOLE round margherita PIZZA, overhead, generously filled, a naturally uneven golden-ochre crust surrounding a terracotta tomato field with a few large flat ivory mozzarella patches and 5 small green basil leaves. Six subtle hand-drawn radial cuts may indicate slices but the pizza remains a complete, unbroken circle. No slice removed. Make it beautiful and immediately recognizable as a full pizza, matching the exact printed style of the pasta. Simple appetizing shapes, restrained detail.\nMedium: flat gouache / hand-pulled screenprint. Dry ink edges, charcoal pressure-varying lines, opaque flat fills with small IVORY grain flecks. No fine technical crosshatching. No modeled lighting. All four objects have consistent line weight and texture.\nConstraints: exactly these four foods, no additional props, no plate, no text, no labels, no frame, no cell separators, no utensils, no characters or faces, no photorealism, no 3D, no glossy melted cheese, no shading gradients, no cast shadow, no white sticker outline. Genuine transparent alpha outside the objects; never draw a checkerboard."
+      },
+      "bytes": 29821,
+      "sha256": "30e372d3ab37d4fa9348e23eb39f76ae6e446258dd787ba27ec2ebf2dac594c9",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/food_secret_pizza.png",
+      "kind": "image",
+      "description": "Original full-resolution transparent generated pizza, six slices with one basil leaf per slice. Original 1254px pixels retained without downscaling or palette reduction.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: precise-object-edit.\nImage 1 is the edit target: the existing transparent pizza sprite. Make ONE localized correction only: add one small olive-sage basil leaf to the empty LOWER-LEFT slice, the slice between the 6 o'clock and 8 o'clock cut lines. Place its center at approximately x=36%, y=69% of the image, on the pale mozzarella patch. Match the five existing leaves exactly in scale, flat green ink, uneven charcoal outline, central vein, dry screenprinted edges and sparse ivory flecks. The result must have exactly SIX leaves total, one wholly inside EACH of the six slices. Keep the five existing leaves unchanged.\nPreserve every other feature: same whole pizza, same six cut lines, same crust silhouette, tomato and cheese shapes, colors, paper texture, view, scale, canvas framing and original transparent margins. Preserve real alpha transparency around the pizza. No plate, no text, no extra toppings, no additional leaves, no checkerboard, no new lighting or shadows. Do not redraw or restyle the rest of the pizza."
+      },
+      "bytes": 1532348,
+      "sha256": "ea02c0e6f6c6a5621eebaf03f02f3aed3907c63426008a580356e48f33e31fd0",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/food_tomato.png",
+      "kind": "image",
+      "description": "Transparent tomato sprite, cropped from a unified four-food handprinted atlas with its original alpha preserved.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a transparent 2 by 2 sprite atlas for the SAME Italian food matching game.\nReference roles: Image 1 is the established pasta sprite sheet. Match its precise flat screenprint, charcoal hand-brushed outlines, simple chunky shapes, warm muted colors, sparse ivory paper flecks and confident adult food-poster style. Image 2 is the approved handprinted serving plate, a material/style reference only. Do NOT draw either reference again.\nComposition: square canvas divided into four invisible equal square cells. Exactly one separate food in each cell, centered, entire silhouette inside its own cell, occupying about 75 percent of its cell. Large transparent gutters. No cell borders.\nTOP LEFT: one ripe tomato, plump irregular round terracotta-red body, small sage-green star calyx and a short stalk. A few simple dark handbrushed marks define the form. Clearly red, not orange pasta.\nTOP RIGHT: one button mushroom, warm chestnut-brown umbrella cap and thick pale cream stem. A gently irregular cap, sparse charcoal gill marks below the cap. Broad clean mushroom silhouette.\nBOTTOM LEFT: one fresh basil leaf, rich dark sage-green, broad pointed oval, curved short stem, one main midrib and 3 or 4 loose branching veins. Opaque flat leaf, no cluster.\nBOTTOM RIGHT: the hidden prize: ONE WHOLE round margherita PIZZA, overhead, generously filled, a naturally uneven golden-ochre crust surrounding a terracotta tomato field with a few large flat ivory mozzarella patches and 5 small green basil leaves. Six subtle hand-drawn radial cuts may indicate slices but the pizza remains a complete, unbroken circle. No slice removed. Make it beautiful and immediately recognizable as a full pizza, matching the exact printed style of the pasta. Simple appetizing shapes, restrained detail.\nMedium: flat gouache / hand-pulled screenprint. Dry ink edges, charcoal pressure-varying lines, opaque flat fills with small IVORY grain flecks. No fine technical crosshatching. No modeled lighting. All four objects have consistent line weight and texture.\nConstraints: exactly these four foods, no additional props, no plate, no text, no labels, no frame, no cell separators, no utensils, no characters or faces, no photorealism, no 3D, no glossy melted cheese, no shading gradients, no cast shadow, no white sticker outline. Genuine transparent alpha outside the objects; never draw a checkerboard."
+      },
+      "bytes": 33157,
+      "sha256": "26b7f17bce6069b1420e01e1d9f523baf2934bc8acd42b78b48846e9d4aacd0d",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/legal/THIRD_PARTY_NOTICES.txt",
+      "kind": "license",
+      "description": "Provided license used by Pasta Trio: THIRD PARTY NOTICES.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd"
+      },
+      "bytes": 5804,
+      "sha256": "cc7322a361633adb38d56538d14a55fd8fa7e1a9f6a88b61520b3f068eda315c"
+    },
+    {
+      "path": "assets/pasta_farfalle.png",
+      "kind": "image",
+      "description": "Isolated farfalle sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 25863,
+      "sha256": "35ddded7c95a7fc13c38fce9e3b6ea851a7b51fbdbf22270e1652b23fa33dd6c",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/pasta_fusilli.png",
+      "kind": "image",
+      "description": "Isolated fusilli sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 19474,
+      "sha256": "1cca3e1158b5b7b4cc62025ee1bf51cf35d7a33e0108dd6977229aa841bc9298",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/pasta_macaroni.png",
+      "kind": "image",
+      "description": "Isolated macaroni sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 30129,
+      "sha256": "7911f4b9e1e56def80f6e13cc4bb6ab0c2ae234cb4a5ed83495abfbe249bfcc9",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/pasta_ravioli.png",
+      "kind": "image",
+      "description": "Isolated ravioli sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 38485,
+      "sha256": "698ac5770397dc47cb4ddf5a3979587d4268c411fee4e6bd8b7930d04d27a0aa",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/pasta_rigatoni.png",
+      "kind": "image",
+      "description": "Isolated rigatoni sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 23165,
+      "sha256": "03be80704dcf6c87eef8b1ac78d9ac4f5bd42e6f5b1d21632339d4cb1b4a620c",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/pasta_shell.png",
+      "kind": "image",
+      "description": "Isolated shell sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 23771,
+      "sha256": "9852ffcbdb0665802d4d439d350269427ced9f20d61e848cd390d295bb4130af",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/pasta_wheel.png",
+      "kind": "image",
+      "description": "Isolated wheel sprite cropped from a seven-item generated atlas, with original alpha preserved and uniformly fit into a square; no programmatic redrawing.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: a single transparent sprite atlas of SEVEN original Italian pasta illustrations for a mobile matching game.\nReference roles: Image 1 is the APPROVED material/style anchor: flat ivory paper flecks, natural ink edges, confident dry-brush screenprint with no modeled depth. Image 2 is the pasta silhouette / dark ink line reference. Do not reproduce the plate, the poster or any lettering.\nLayout: landscape 2:1 canvas, an invisible regular 4-column by 2-row grid. Exactly ONE isolated pasta piece centered in each of the first seven cells. Bottom-right cell is completely empty and transparent. No drawn grid lines. Each pasta fills about 70% of its cell, with a wide transparent gap between neighboring pieces. Every object entirely inside its own cell, no overlap. All cells have identical scale and visual weight, clean cutout alpha.\nCell assignment, left to right:\nTOP ROW cell 1: a golden butter-yellow FARFALLE bow tie, pinched small center, two broad scalloped triangular wings, 3 confident fold lines per wing, horizontal.\nTOP ROW cell 2: one warm honey/ochre RIGATONI tube, nearly vertical with a slightly angled oval open top, hollow dark opening, 4 or 5 loose long groove lines, flat golden brown color.\nTOP ROW cell 3: one sage-green CONCHIGLIE seashell pasta, rounded shell pointed at both ends, clearly open mouth, a few sweeping rib lines. Its silhouette is broad and leaf-shaped, horizontal diagonal.\nTOP ROW cell 4: one tomato-terracotta RAVIOLI square pillow, uneven scalloped edges, one smaller loose square outline inside. Flat brick coral color with pale cream filling center.\nBOTTOM ROW cell 1: one mustard-yellow ROTELLE wagon wheel pasta with six spokes and six open transparent holes, an irregular outer circle, a small center hub. Clearly a wheel, flat overhead.\nBOTTOM ROW cell 2: one deep olive-green FUSILLI spiral, a short broad corkscrew made from four connected wavy twists. Thick compact silhouette, diagonal.\nBOTTOM ROW cell 3: one pale apricot-orange MACARONI elbow, a large curved C tube, hollow openings at the two ends, 3 loose parallel curved grooves. The open C center is transparent.\nBOTTOM ROW cell 4: empty transparent.\nStyle: mature Italian food-poster gouache and hand-pulled screenprint, matching the plate's physical dry brush. Strong simple shapes. Outer contours are charcoal grey, hand brushed with noticeable natural pressure variation and small breaks. Inner lines are sparse, bold and irregular, never detailed technical engraving. Each color is opaque with sparse small IVORY paper flecks, not transparent holes inside solid dough. Color registration can be subtly imperfect but silhouettes stay crisp. A few flat darker ink accents only, no gradients. Mature, delicious, simple, tactile.\nConstraints: exactly seven different pieces in the specified cells, NO plate, NO utensils, NO food outside these seven pasta shapes, NO text, NO labels, NO grid lines, NO background color, NO checkerboard painted in, NO shadows, NO ceramic / photographic / 3D rendering, NO airbrushing, NO fine cross-hatching, NO childish faces, NO gloss, NO sticker borders. Preserve real transparency in the exterior and wheel/elbow holes."
+      },
+      "bytes": 32364,
+      "sha256": "93310242e9089cd1c11cbc69b6c7c42f8fc00dd3e0c2c0a90bece941d8a8e00d",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": "256:256"
+    },
+    {
+      "path": "assets/printed-material.webp",
+      "kind": "image",
+      "description": "Generated blank printed label, used as local material source for blue stripes and ivory paper. No reference lettering, fruit or signature included.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Create a production background asset for a portrait mobile pasta game, using the attached image as a STRICT material, palette, printmaking, border and edge-character reference. The reference is a style source, not content to copy: do not include its lemon, leaves, flower, lettering, signature, numbers or watermark. Produce ONLY a blank ivory scalloped paper label, framed by cobalt-blue and faded periwinkle vertical hand-cut stripes, with one thin golden-ochre hand-painted inset border and a small golden ribbon bow at bottom center. Flat front view, no perspective, no cast shadow. Portrait 700:1160 composition. Keep the central paper empty for live game graphics. Match the tactile lithograph/screen-print feel closely: dry opaque cobalt pigment with dense fine pale pinholes and natural ink mottling, narrow carved dark scratch marks inside the periwinkle stripes, subtle ivory paper fibers, imperfect scallops, slightly broken varying-width golden paint. It must look like a scanned illustrated food label printed on uncoated paper, with believable fine texture at phone size, not smooth digital vector, not generic noise, not watercolor stains, not children's illustration. Same cobalt/periwinkle/ivory/ochre relationships as reference. The usable label occupies most of the image: scalloped paper edges roughly 6% from left/right and 3% from top/bottom. Golden line roughly 9% from left/right and 5% from top/bottom, bow sitting on its lower horizontal line. Center remains clean light ivory, no yellow/brown aging stains. All texture is flat ink and paper, no lighting gradient, no 3D bevel, no photographic tabletop. No text whatsoever, no game items, no icons, no controls."
+      },
+      "bytes": 211064,
+      "sha256": "2905880d515278e683e1fcc0841e422fccc6cd93411b722ffa5f92c695a0dd94",
+      "width": 780,
+      "height": 1290,
+      "aspect_ratio": "780:1290"
+    },
+    {
+      "path": "assets/serving-plate.webp",
+      "kind": "image",
+      "description": "Transparent flat screenprinted ivory plate: irregular greige dry-brush rings, broken ivory rim marks and charcoal contour. Empty center filled at runtime with actual course pasta sprites. No modeled ceramic shading or baked-in food.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept.\nAsset type: one transparent cutout empty dinner plate for a flat hand-printed pasta game.\nReference roles: Image 1 is the PRIMARY plate shape, ivory/greige palette and dry-brush screenprint reference. Image 2 supplies only the confident irregular dark ink outline and mature Italian food-poster graphic quality. Do not reproduce either poster, text, food, tablecloth or utensils.\nComposition: one empty plate, overhead orthographic view, centered in a square image, fully visible, fills 94 percent of canvas width and height. Genuine transparent background everywhere outside its contour.\nSubject and color: a clean warm ivory flat disc, with a hand-painted warm grey/greige outer rim. The outer band is narrow, about 4 percent of the plate diameter. A ring of short irregular ivory breaks in this greige band recalls Image 1's simple hand-brushed plate border. A single loose, slightly off-center greige inner circle encloses the EMPTY well, with its diameter about 72 percent of the entire plate. Keep all of the well and broad space inside the rim a uniform warm ivory, lightly printed on paper. A spare charcoal-grey contour reinforces the outside silhouette, varying naturally in brush pressure like Image 2, not a uniform thick cartoon border.\nMedium and texture: the plate is a TWO-DIMENSIONAL gouache / hand-pulled screenprint illustration. Its circles are visibly hand drawn, gently asymmetric and relaxed. Broken ink coverage, sparse small paper flecks and dry brush edges, visible at small game size. Confident adult editorial illustration, simple and graphic, clean and appetizing. Flat ink colors, no tonal modeling whatsoever.\nConstraints: the plate center is completely EMPTY so existing game pasta sprites can be placed on top. NO food, no sauce, no herbs, no flowers, no utensils, no writing, no watermark, no background, no tabletop. NO rendered ceramic, no glossy finish, no rim bevel, no shadows, no shading, no highlights, no gradients, no photoreal texture, no 3D volume, no ornate ornament, no perfect vector circles, no cute or childish features. Preserve real transparency around the plate, never paint a checkerboard."
+      },
+      "bytes": 52856,
+      "sha256": "964b0cc9e43443faf310e4732bd13388a743f0b62eeb77ff2562285fded3c509",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/sfx_click.mp3",
+      "kind": "audio",
+      "description": "研发包 app/tools/_sfx_assets/buzzer_tap_high.mp3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "existing_local_asset",
+        "original_creation_prompt": "Not generated in this step; existing approved local asset retained byte for byte."
+      },
+      "bytes": 3010,
+      "sha256": "3f95c7dec8cb0ee0be8cdea78be7d73f44acf56a6c806f635f0807be608cdf93"
+    },
+    {
+      "path": "assets/sfx_collect.mp3",
+      "kind": "audio",
+      "description": "研发包 app/tools/_sfx_assets/dull_pop.mp3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "existing_local_asset",
+        "original_creation_prompt": "Not generated in this step; existing approved local asset retained byte for byte."
+      },
+      "bytes": 17179,
+      "sha256": "33d3cf195c362cc2dc8504a06856effd5578f2d8737c5b132c16dacc37fb8996"
+    },
+    {
+      "path": "assets/sfx_fail.mp3",
+      "kind": "audio",
+      "description": "研发包 app/tools/_sfx_assets/buzzer_fail.mp3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "existing_local_asset",
+        "original_creation_prompt": "Not generated in this step; existing approved local asset retained byte for byte."
+      },
+      "bytes": 3487,
+      "sha256": "7edf5f1f917b2662f5fb302356b8dc85c6f0ea7c69e7c69bc62f6a2b3c5ab886"
+    },
+    {
+      "path": "assets/sfx_match.mp3",
+      "kind": "audio",
+      "description": "研发包 app/tools/_sfx_assets/buzzer_tap_mid.mp3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "existing_local_asset",
+        "original_creation_prompt": "Not generated in this step; existing approved local asset retained byte for byte."
+      },
+      "bytes": 4418,
+      "sha256": "0c0dadc9e313fed537e9c9a4760039845de18fc62cfc370628a685501e1a318d"
+    },
+    {
+      "path": "assets/sfx_win.mp3",
+      "kind": "audio",
+      "description": "研发包 app/tools/_sfx_assets/buzzer_success.mp3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+        "original_label": "existing_local_asset",
+        "original_creation_prompt": "Not generated in this step; existing approved local asset retained byte for byte."
+      },
+      "bytes": 3482,
+      "sha256": "7f42dab5a8c6e27c5260518360579fd7d492941fac39fab8f6e8116c8802ee69"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "82350c4a8c166cbadecd610608d5c7c8511eac9ce3421fe3f1897bf4eefa92dd",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "AUTO_ADVANCE_MS",
+      "kind": "number",
+      "label": "Correct answer feedback duration",
+      "value": 1450,
+      "default": 1450,
+      "min": 500,
+      "max": 10000,
+      "step": 50
+    },
+    {
+      "id": "REPLAY_FONT_SIZE",
+      "kind": "number",
+      "label": "Replay button font size",
+      "value": 20,
+      "default": 20,
+      "min": 17,
+      "max": 24,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Who’s in the Portrait?",
+      "default": "Who’s in the Portrait?",
+      "max_length": 32
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Success replay button",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 24
+    },
+    {
+      "id": "TRY_AGAIN",
+      "label": "Failure replay button",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "PORTRAITS",
+      "label": "Portraits",
+      "path": "./assets/portraits.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PORTRAITS_A",
+      "label": "Extra portraits A",
+      "path": "./assets/portraits-extra-a.jpg",
+      "replaceable": true
+    },
+    {
+      "id": "PORTRAITS_B",
+      "label": "Extra portraits B",
+      "path": "./assets/portraits-extra-b.jpg",
+      "replaceable": true
+    },
+    {
+      "id": "TEAPOT_PORTRAIT",
+      "label": "Teapot and fan portrait",
+      "path": "./assets/teapot-fan-distinct.jpg",
+      "replaceable": true
+    },
+    {
+      "id": "CLUE_DIVIDER",
+      "label": "Clue divider",
+      "path": "./assets/clue-divider.svg",
+      "replaceable": true
+    }
+  ]
+}

@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/special-elite/SpecialElite-Regular.ttf",
@@ -25,7 +26,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/music_town.mp3",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_conflict.mp3",
@@ -49,7 +52,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_event.mp3",
@@ -61,7 +65,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_friendly.mp3",
@@ -73,7 +78,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_shutter.mp3",
@@ -85,7 +91,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/worn-newsprint-gray-v4.webp",
@@ -97,7 +104,8 @@
       "recommended_size": "768x1152",
       "width": 768,
       "height": 1152,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -111,8 +119,14 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/encode_sans_sc/EncodeSansSemiCondensed-Regular.woff2",
+    "assets/fonts/japanese-ui.woff",
+    "assets/fonts/special-elite/SpecialElite-Regular.ttf"
+  ]
 }

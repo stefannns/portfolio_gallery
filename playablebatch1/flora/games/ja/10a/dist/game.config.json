@@ -1,0 +1,147 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "描き足しミーム",
+      "default": "描き足しミーム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "好きな場所に描けます。Pでペン、Eで消しゴム、⌘またはCtrl＋Zで元に戻します。矢印キーとスペースでも描けます。",
+      "value": "好きな場所に描けます。Pでペン、Eで消しゴム、⌘またはCtrl＋Zで元に戻します。矢印キーとスペースでも描けます。",
+      "default": "好きな場所に描けます。Pでペン、Eで消しゴム、⌘またはCtrl＋Zで元に戻します。矢印キーとスペースでも描けます。",
+      "max_length": 69
+    },
+    {
+      "id": "LABEL_2",
+      "label": "お絵描きにはJavaScriptを有効にしてください。",
+      "value": "お絵描きにはJavaScriptを有効にしてください。",
+      "default": "お絵描きにはJavaScriptを有効にしてください。",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "描き足しミームのお絵描き画面",
+      "value": "描き足しミームのお絵描き画面",
+      "default": "描き足しミームのお絵描き画面",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "一覧を閉じる",
+      "value": "一覧を閉じる",
+      "default": "一覧を閉じる",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "インクを準備中…",
+      "value": "インクを準備中…",
+      "default": "インクを準備中…",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "作品一覧",
+      "value": "作品一覧",
+      "default": "作品一覧",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "お絵描きツール",
+      "value": "お絵描きツール",
+      "default": "お絵描きツール",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "すべて消す",
+      "value": "すべて消す",
+      "default": "すべて消す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "タップでスタート",
+      "value": "タップでスタート",
+      "default": "タップでスタート",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "元の絵を選ぼう",
+      "value": "元の絵を選ぼう",
+      "default": "元の絵を選ぼう",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "続ける",
+      "value": "続ける",
+      "default": "続ける",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "消しゴム",
+      "value": "消しゴム",
+      "default": "消しゴム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "保存",
+      "value": "保存",
+      "default": "保存",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "完成",
+      "value": "完成",
+      "default": "完成",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "元に戻す",
+      "value": "元に戻す",
+      "default": "元に戻す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "やり直す",
+      "value": "やり直す",
+      "default": "やり直す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "新規",
+      "value": "新規",
+      "default": "新規",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_18",
+      "label": "ペン",
+      "value": "ペン",
+      "default": "ペン",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

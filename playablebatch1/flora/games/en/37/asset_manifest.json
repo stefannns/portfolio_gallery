@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "game_id": "37",
+  "locale": "en",
+  "style_anchor": "A paper collage word-search board with torn edges, hand-typed letters and a personal reading.",
+  "font_profile": {
+    "bundled_files": [
+      "SpecialElite-Regular.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/special_elite/LICENSE.txt",
+      "kind": "license",
+      "description": "Provided license used by 2027 Word Search: LICENSE.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "429a4fe42bcc5262656211ada0d92b0dd9b7ae76c63c9cb1e74d0729a403e42e"
+      },
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/fonts/special_elite/SpecialElite-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by 2027 Word Search: SpecialElite Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "429a4fe42bcc5262656211ada0d92b0dd9b7ae76c63c9cb1e74d0729a403e42e"
+      },
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4"
+    },
+    {
+      "path": "assets/paper_fine.webp",
+      "kind": "image",
+      "description": "Provided image used by 2027 Word Search: paper fine.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "429a4fe42bcc5262656211ada0d92b0dd9b7ae76c63c9cb1e74d0729a403e42e"
+      },
+      "bytes": 334214,
+      "sha256": "f9ab7d9ed412000982974801e5edaede740b07a6e50ab1bfc2bbb4a1d709be8d",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "429a4fe42bcc5262656211ada0d92b0dd9b7ae76c63c9cb1e74d0729a403e42e",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

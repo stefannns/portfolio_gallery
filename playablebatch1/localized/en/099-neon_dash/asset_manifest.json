@@ -6,27 +6,43 @@
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Audiowide-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Audiowide-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     }
   ],
-  "content_locale": "it",
+  "content_locale": "en",
   "localization": {
     "locale": "en",
     "title": "Neon Dash",
     "source_locale": "it"
-  }
+  },
+  "style_anchor": "A dark arcade playfield with neon obstacles, a running cube and a compact progress display.",
+  "font_pack_id": "audiowide",
+  "font_files": [
+    "assets/ui/Audiowide-Regular.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

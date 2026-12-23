@@ -67,16 +67,35 @@ function mountPlayableMarkup(target, markup) {
 document.documentElement.lang = 'en';
 import * as THREE from 'three';
 
+
+async function loadPlayableConfig() {
+  let timer;
+  try {
+    const timeout = new Promise(resolve => {timer = setTimeout(() => resolve(null), 2400);});
+    const read = fetch('./game.config.json').then(response => response.ok ? response.json() : null);
+    const config = await Promise.race([read, timeout]);
+    return Array.isArray(config?.texts) ? config.texts : [];
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+loadPlayableConfig().then(entries => {
+  const copy = Object.fromEntries(entries.filter(entry => typeof entry?.value === 'string').map(entry => [entry.id,entry.value]));
+  const text = (id, fallback) => copy[id] ?? fallback;
+  const escapeCopy = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+  document.title = text("TITLE", "Sports Reflex");
 const root = document.getElementById('root');
 const style = document.createElement('style');
 style.textContent = `*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden;font-family:system-ui,sans-serif;background:#9dd0e6}.game{width:100%;height:100%;position:relative;overflow:hidden;touch-action:manipulation}canvas{width:100%;height:100%;display:block}.hud{position:absolute;top:4%;left:6%;right:6%;display:flex;justify-content:space-between;font-weight:900;font-size:22px;color:#fff;text-shadow:0 2px 4px #173f50}.guide{position:absolute;top:11%;width:100%;text-align:center;color:#fff;font-weight:900;text-shadow:0 2px 5px #234;font-size:18px;pointer-events:none}.feedback{position:absolute;top:28%;width:100%;text-align:center;font-size:35px;font-weight:1000;color:white;text-shadow:0 3px 0 #1d4648;pointer-events:none}.buttons{position:absolute;bottom:4%;left:3%;right:3%;display:flex;gap:5px;justify-content:center}.buttons button{flex:1;max-width:60px;aspect-ratio:1;border-radius:50%;background:#ffffffeb;border:0;padding:3px;box-shadow:0 3px 6px #143e5030;touch-action:manipulation}.buttons img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}.timing-ring{position:absolute;z-index:2;border:3px solid #6dff8e;border-radius:50%;box-shadow:0 0 0 1px #124d2d88,0 0 12px #4dff7966;transform:translate(-50%,-50%);pointer-events:none;display:none}.result{position:absolute;inset:0;background:#122b39aa;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff;font-weight:900;font-size:28px}.result button{border:0;border-radius:25px;padding:12px 28px;background:white;color:#174d5c;font-weight:900;font-size:18px}.hidden{display:none}`;
 document.head.append(style);
 style.textContent += `.buttons button[data-kind="0"] img,.buttons button[data-kind="2"] img{width:76%;height:76%;margin:auto}`;
-mountPlayableMarkup(root, `<div class="game"><canvas aria-label="3D sports court"></canvas><div class="timing-ring" aria-hidden="true"></div><div class="hud"><span class="lives"></span><span class="score"></span></div><div class="guide">Tap the matching ball</div><div class="feedback"></div><div class="buttons"></div><div class="result hidden"><div>Game over</div><p></p><button>Play again</button></div></div>`);
+mountPlayableMarkup(root, `<div class="game"><canvas aria-label="${escapeCopy(text("COURT", "3D sports court"))}"></canvas><div class="timing-ring" aria-hidden="true"></div><div class="hud"><span class="lives"></span><span class="score"></span></div><div class="guide">${escapeCopy(text("GUIDE", "Tap the matching ball"))}</div><div class="feedback"></div><div class="buttons"></div><div class="result hidden"><div>${escapeCopy(text("END", "Game over"))}</div><p></p><button>${escapeCopy(text("REPLAY", "Play again"))}</button></div></div>`);
 const game=root.querySelector('.game'),timingRing=root.querySelector('.timing-ring');
 const canvas=root.querySelector('canvas'),buttons=root.querySelector('.buttons'),livesEl=root.querySelector('.lives'),scoreEl=root.querySelector('.score'),guide=root.querySelector('.guide'),feedback=root.querySelector('.feedback'),result=root.querySelector('.result');
 // Flat button art is projected from the same texture used by each 3D ball.
-const kinds=[{name:'Baseball',text:"HOME RUN!"},{name:"Soccer",text:"GOAL!"},{name:'Tennis',text:"WINNER!"},{name:"Basketball",text:"BASKET!"},{name:"Volleyball",text:"POINT!"}];
+const kinds=[{name:text("BASEBALL", "Baseball"),text:text("HOME_RUN", "HOME RUN!")},{name:text("SOCCER", "Soccer"),text:text("GOAL", "GOAL!")},{name:text("TENNIS", "Tennis"),text:text("WINNER", "WINNER!")},{name:text("BASKETBALL", "Basketball"),text:text("BASKET", "BASKET!")},{name:text("VOLLEYBALL", "Volleyball"),text:text("POINT", "POINT!")}];
 const ballTextures = kinds.map((_,i)=>ballTexture(i));
 function flatBallIcon(texture){
   const source=texture.image,sourceContext=source.getContext('2d'),pixels=sourceContext.getImageData(0,0,source.width,source.height).data;
@@ -92,7 +111,7 @@ function flatBallIcon(texture){
   }
   context.putImageData(output,0,0);return icon.toDataURL('image/png');
 }
-mountPlayableMarkup(buttons, kinds.map((k,i)=>`<button aria-label="${k.name}" data-kind="${i}"><img src="${flatBallIcon(ballTextures[i])}" alt="" draggable="false"></button>`).join(''));
+mountPlayableMarkup(buttons, kinds.map((k,i)=>`<button aria-label="${escapeCopy(k.name)}" data-kind="${i}"><img src="${flatBallIcon(ballTextures[i])}" alt="" draggable="false"></button>`).join(''));
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
 renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
 const scene=new THREE.Scene();scene.background=new THREE.Color('#9bd5ee');scene.fog=new THREE.Fog('#bde0ed',22,48);
@@ -633,7 +652,7 @@ buttons.addEventListener('click', e => {
   unlockSportAudio();guide.classList.add('hidden'); started = true;
   if (!ball || ball.phase !== 'incoming' || ball.progress < hitWindowStart(ball.kind)) return;
   if (+b.dataset.kind === ball.kind) beginHit();
-  else { if(lives>1)sportSfx('miss',ball.kind);removeBall(ball); ball = null; spawnDelay = .25; lives--; hud(); feedback.textContent = "MISS"; feedbackTime = .6; if (lives <= 0) finish(); }
+  else { if(lives>1)sportSfx('miss',ball.kind);removeBall(ball); ball = null; spawnDelay = .25; lives--; hud(); feedback.textContent = text("MISS", "MISS"); feedbackTime = .6; if (lives <= 0) finish(); }
 });
 result.querySelector('button').onclick = ()=>{unlockSportAudio();reset();};
 window.addEventListener('message', e => {
@@ -649,3 +668,5 @@ window.addEventListener('resize', render); reset(); requestAnimationFrame(tick);
   uiStyle.textContent="\n@font-face{font-family:UIBody;src:url('./assets/ui/Poppins-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}\n@font-face{font-family:UIBody;src:url('./assets/ui/Poppins-Bold.woff2') format('woff2');font-weight:600 900;font-style:normal;font-display:swap}\nhtml,body,#root{font-family:UIBody,system-ui,sans-serif;-webkit-text-size-adjust:100%}\nbutton{font-family:UIBody,system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.3;min-height:44px}\nbutton:focus-visible{outline:3px solid currentColor;outline-offset:4px}\nbutton:disabled{opacity:.55}\n[hidden]{display:none!important}\n.guide{font-size:18px;line-height:1.4;text-wrap:balance}\n.hud{top:30px;left:30px;right:30px;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}\n.hud.center{justify-content:center}\n.bottom{bottom:50px;left:30px;right:30px;gap:10px}\n.bottom .capability{min-height:44px;padding:10px 14px;font-size:14px;line-height:1.25;white-space:normal}\n.status{font-size:13px;line-height:1.4;bottom:108px;text-wrap:balance}\n.pill{font-size:16px;line-height:1.3;min-height:44px;padding:11px 22px}\n.modal{padding:30px 30px 50px}\n.result{max-height:100%;overflow-y:auto;padding:28px 22px}\n.result h2{font-family:Playful,UIBody,sans-serif;font-size:24px;line-height:1.25;text-wrap:balance;overflow-wrap:anywhere}\n.result p{font-size:15px;line-height:1.6;overflow-wrap:anywhere}\n.result .value{line-height:1.2;overflow-wrap:anywhere}\n.smallcaps{font-size:12px;letter-spacing:1.4px;line-height:1.4}\n\n@font-face{font-family:UIPlay;src:url('./assets/ui/DynaPuff-SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}\n.hud{top:30px;left:30px;right:30px;font-family:UIPlay,UIBody,sans-serif;font-size:28px;font-weight:600}\n.guide{top:12.5%;left:30px;right:30px;width:auto;font-family:UIPlay,UIBody,sans-serif;font-size:18px;font-weight:600}\n.feedback{top:28%;left:30px;right:30px;width:auto;font-family:UIPlay,UIBody,sans-serif;font-size:28px;font-weight:600}\n.buttons{left:30px;right:30px;bottom:50px;gap:7px}\n.buttons button{min-width:44px;min-height:44px;max-width:60px;border:2px solid #fff;padding:4px;box-shadow:0 3px 0 #346b7e55}\n.buttons button:active{transform:translateY(2px);box-shadow:0 1px 0 #346b7e55}\n.result{padding:30px 30px 50px;font-family:UIPlay,UIBody,sans-serif;font-size:24px;text-align:center}\n.result p{font:600 44px/1.2 UIPlay,UIBody,sans-serif;margin:18px 0 26px}\n.result button{font:700 16px/1.3 UIBody,system-ui,sans-serif;min-height:48px}\n";
   document.head.append(uiStyle);
 })();
+
+});

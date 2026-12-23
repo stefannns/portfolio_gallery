@@ -1,0 +1,77 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "The Sorting Hat",
+      "default": "The Sorting Hat",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Previous question",
+      "value": "Previous question",
+      "default": "Previous question",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Try Again",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Save Card",
+      "value": "Save Card",
+      "default": "Save Card",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Your character · share of choices",
+      "value": "Your character · share of choices",
+      "default": "Your character · share of choices",
+      "max_length": 45
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Start Sorting",
+      "value": "Start Sorting",
+      "default": "Start Sorting",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "An illustrated sorting hat",
+      "value": "An illustrated sorting hat",
+      "default": "An illustrated sorting hat",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Hogwarts",
+      "value": "Hogwarts",
+      "default": "Hogwarts",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Reload artwork",
+      "value": "Reload artwork",
+      "default": "Reload artwork",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

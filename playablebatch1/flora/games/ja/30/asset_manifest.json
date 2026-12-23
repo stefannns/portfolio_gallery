@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "game_id": "30",
+  "locale": "ja",
+  "style_anchor": "A white hand-ink activity wheel with illustrated weekend cards.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「週末ルーレット」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/center-pointer.svg",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 1222,
+      "sha256": "10106422cab8feadbce506aa3165b4070d6b350d09c51cab4f849b1337030195",
+      "width": 2028.0,
+      "height": 3102.0,
+      "aspect_ratio": "2028:3102"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「週末ルーレット」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 82844,
+      "sha256": "f55fff8d697f708fd3c735f58075db0ecc1dbb0705114b79c4aa03810b007918"
+    },
+    {
+      "path": "assets/fonts/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/r33-market.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 650520,
+      "sha256": "da9ab0087fe8bd38131dd330aa84dbe888e52b153ba9172cbc638b949d9f7672",
+      "width": 1448,
+      "height": 1086,
+      "aspect_ratio": "1448:1086"
+    },
+    {
+      "path": "assets/r33-museum.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 516020,
+      "sha256": "735a37021f31b4d7d53f3861239ddb90bb5865e01e395eed2146d6f831f2d024",
+      "width": 1538,
+      "height": 1023,
+      "aspect_ratio": "1538:1023"
+    },
+    {
+      "path": "assets/r33-picnic.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 329544,
+      "sha256": "906eb7e4502b6602607b59f57a1bd2f00ed6df5961c76d19192f86382c2faaf1",
+      "width": 1448,
+      "height": 1086,
+      "aspect_ratio": "1448:1086"
+    },
+    {
+      "path": "assets/r35-shopping.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 470080,
+      "sha256": "94d1d949fa6d76ed8fda73d84e0946b8edb5025619ef6ae1ddb4d59ab64835f0",
+      "width": 1312,
+      "height": 1199,
+      "aspect_ratio": "1312:1199"
+    },
+    {
+      "path": "assets/result-art.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 176973,
+      "sha256": "e50799a69e847909d364c134e08cf1cc69216dbc5c95e1045e3ffb15a5ca6e8f",
+      "width": 640,
+      "height": 480,
+      "aspect_ratio": "640:480"
+    },
+    {
+      "path": "assets/result-brunch.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 277867,
+      "sha256": "0594880d5fd4024c81fbcd2b35d76a6820998504a8d6a816429a1b646dc8eee9",
+      "width": 640,
+      "height": 480,
+      "aspect_ratio": "640:480"
+    },
+    {
+      "path": "assets/result-camping.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 132714,
+      "sha256": "c00906678f04e98706cb35dab8a8e8c1daebec4ed095004cd906d601bc1ec338",
+      "width": 640,
+      "height": 480,
+      "aspect_ratio": "640:480"
+    },
+    {
+      "path": "assets/result-coffee.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 235467,
+      "sha256": "e1585b574761c4029787a492e01738b5411bd26af8719399d0b19276ae50935f",
+      "width": 611,
+      "height": 620,
+      "aspect_ratio": "611:620"
+    },
+    {
+      "path": "assets/result-movie.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 303189,
+      "sha256": "64efa0f241d25da6223306499743c04b95340bb3b8dc74de9d1d1c070fdb2e51",
+      "width": 526,
+      "height": 620,
+      "aspect_ratio": "526:620"
+    },
+    {
+      "path": "assets/result-theme.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 161026,
+      "sha256": "480d75557d19ced287a7c8a4aba66813cf30fdcfc6d57a795cf6892b93c6809d",
+      "width": 640,
+      "height": 480,
+      "aspect_ratio": "640:480"
+    },
+    {
+      "path": "assets/settle.wav",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 37088,
+      "sha256": "1fe25c87fb294652cc120496c3474035d1e9c3513fa927d3dc19f70936995d50"
+    },
+    {
+      "path": "assets/tick.wav",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 4894,
+      "sha256": "a4b7404443cf5a7e35763b5aeef5aa0980235142b2087126f24bf9284c997873"
+    },
+    {
+      "path": "assets/wheel-art.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 50922,
+      "sha256": "57d5c9935b6463a6099cd9bc0537fc09bf552cc94d27bc63513f0f5e7b5e7866",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": "320:240"
+    },
+    {
+      "path": "assets/wheel-brunch.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 81853,
+      "sha256": "b17bb014756f066005d4bd9decfd352ebdbd94ba0986ac1cd9dfb06628de4001",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": "320:240"
+    },
+    {
+      "path": "assets/wheel-camping.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 38107,
+      "sha256": "ede54e3cb5558ad620650723aa587f593afb7ee1c51cbf4af801b82366231925",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": "320:240"
+    },
+    {
+      "path": "assets/wheel-coffee.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 138641,
+      "sha256": "9871c7f8477d4a529679b1f4e6179f4877a3f32a5c8e3110dcf0b1ffae1850e3",
+      "width": 434,
+      "height": 440,
+      "aspect_ratio": "434:440"
+    },
+    {
+      "path": "assets/wheel-movie.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 174535,
+      "sha256": "8341c388ec0636fa3e89c37e612c227cf6d7d529c92059dd9028e9ec33b54e25",
+      "width": 372,
+      "height": 440,
+      "aspect_ratio": "372:440"
+    },
+    {
+      "path": "assets/wheel-texture.svg",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 46523,
+      "sha256": "0c9055e2d1286df1632952a56dd59b77ea3d4580bc27f3082d98810934e8cd32",
+      "width": 2028.0,
+      "height": 3102.0,
+      "aspect_ratio": "2028:3102"
+    },
+    {
+      "path": "assets/wheel-theme.png",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+        "original_label": "preserved_original"
+      },
+      "bytes": 50271,
+      "sha256": "9269fd79549b014262aac8da3a8a1b65e6cad7f71aaff33341e9825ba124bfd7",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": "320:240"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "5bbf9192008bc881d30ddc3feb08c0fb0724414454ab6a0f68b98b6e974b259b",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

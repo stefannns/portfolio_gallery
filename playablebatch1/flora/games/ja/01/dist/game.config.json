@@ -1,0 +1,253 @@
+{
+  "tweaks": [
+    {
+      "id": "GAME_DURATION",
+      "kind": "number",
+      "label": "1ラウンドの時間（秒）",
+      "value": 20,
+      "default": 20,
+      "min": 10,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "マイクの音量しきい値（RMS）",
+      "value": 0.012,
+      "default": 0.012,
+      "min": 0.005,
+      "max": 0.08,
+      "step": 0.001
+    },
+    {
+      "id": "COOLDOWN",
+      "kind": "number",
+      "label": "得点の加算間隔（ミリ秒）",
+      "value": 200,
+      "default": 200,
+      "min": 50,
+      "max": 500,
+      "step": 50
+    },
+    {
+      "id": "LVL_1_THRESH",
+      "kind": "number",
+      "label": "「怒り」になる得点",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "LVL_2_THRESH",
+      "kind": "number",
+      "label": "「怒り爆発」になる得点",
+      "value": 30,
+      "default": 30,
+      "min": 10,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "叫んでスッキリ！",
+      "default": "叫んでスッキリ！",
+      "max_length": 32
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "リプレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 32
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "スコア表示",
+      "value": "発散した怒り：",
+      "default": "発散した怒り：",
+      "max_length": 60
+    },
+    {
+      "id": "LVL_1",
+      "label": "レベル1",
+      "value": "穏やか",
+      "default": "穏やか",
+      "max_length": 32
+    },
+    {
+      "id": "LVL_2",
+      "label": "レベル2",
+      "value": "怒り",
+      "default": "怒り",
+      "max_length": 32
+    },
+    {
+      "id": "LVL_3",
+      "label": "レベル3",
+      "value": "怒り爆発",
+      "default": "怒り爆発",
+      "max_length": 32
+    },
+    {
+      "id": "TXT_RATING",
+      "label": "評価",
+      "value": "あなたの怒りレベル",
+      "default": "あなたの怒りレベル",
+      "max_length": 60
+    },
+    {
+      "id": "TXT_YOUR_TURN",
+      "label": "交代の合図",
+      "value": "次はあなたの番！",
+      "default": "次はあなたの番！",
+      "max_length": 60
+    },
+    {
+      "id": "BTN_RETRY",
+      "label": "再試行ボタン",
+      "value": "再試行",
+      "default": "再試行",
+      "max_length": 32
+    },
+    {
+      "id": "BTN_RESUME",
+      "label": "再開ボタン",
+      "value": "再開",
+      "default": "再開",
+      "max_length": 32
+    },
+    {
+      "id": "BTN_FALLBACK",
+      "label": "マイクなしの操作",
+      "value": "長押しで叫ぶ",
+      "default": "長押しで叫ぶ",
+      "max_length": 32
+    },
+    {
+      "id": "TXT_MIC_UNAVAILABLE",
+      "label": "マイク利用不可",
+      "value": "マイクが使えません",
+      "default": "マイクが使えません",
+      "max_length": 60
+    },
+    {
+      "id": "TXT_MIC_PAUSED",
+      "label": "マイク一時停止",
+      "value": "マイクを一時停止中",
+      "default": "マイクを一時停止中",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_WAIT_MIC",
+      "label": "読み上げ：マイク待機",
+      "value": "マイクの許可を待っています",
+      "default": "マイクの許可を待っています",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_OFF_MIC",
+      "label": "読み上げ：マイク停止",
+      "value": "マイクをオフにする",
+      "default": "マイクをオフにする",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_RETRY_MIC",
+      "label": "読み上げ：再試行",
+      "value": "マイクの接続を再試行",
+      "default": "マイクの接続を再試行",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_RESUME_MIC",
+      "label": "読み上げ：マイク再開",
+      "value": "マイクを再開",
+      "default": "マイクを再開",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_USE_MIC",
+      "label": "読み上げ：マイク使用",
+      "value": "マイクを使う",
+      "default": "マイクを使う",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_DEMO_VOLUME",
+      "label": "読み上げ：デモ音量",
+      "value": "デモ中はマイク入力を一時停止します",
+      "default": "デモ中はマイク入力を一時停止します",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_MIC_VOLUME",
+      "label": "読み上げ：マイク音量",
+      "value": "マイクの音量",
+      "default": "マイクの音量",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_MIC_INACTIVE",
+      "label": "読み上げ：マイク無効",
+      "value": "マイクはオフです",
+      "default": "マイクはオフです",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_START",
+      "label": "読み上げ：開始",
+      "value": "ゲームを始める",
+      "default": "ゲームを始める",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_SCENE",
+      "label": "読み上げ：シーン",
+      "value": "叫ぶ場面",
+      "default": "叫ぶ場面",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_RESTING",
+      "label": "読み上げ：通常",
+      "value": "落ち着いた表情",
+      "default": "落ち着いた表情",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_SHOUTING",
+      "label": "読み上げ：叫ぶ",
+      "value": "叫んでいる表情",
+      "default": "叫んでいる表情",
+      "max_length": 60
+    }
+  ],
+  "images": [
+    {
+      "id": "CHAR_FACE",
+      "label": "通常の表情（画像の左半分）",
+      "path": "./assets/frizz-two-states.png",
+      "replaceable": true
+    },
+    {
+      "id": "CHAR_SHOUT",
+      "label": "叫ぶ表情（画像の右半分）",
+      "path": "./assets/frizz-simple-shout.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 2
+  }
+}

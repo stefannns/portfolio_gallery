@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "23",
+  "locale": "en",
+  "style_anchor": "A compact English crossword board with word clues, keyboard input and completion feedback.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Provided font used by English Crossword: AmaticSC Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ad0e74dbee6cf3a02816925a7b53fb8394233da43c6c173503e3aafa51c2b8d8"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "ad0e74dbee6cf3a02816925a7b53fb8394233da43c6c173503e3aafa51c2b8d8",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

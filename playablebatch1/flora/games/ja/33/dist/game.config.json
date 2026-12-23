@@ -1,0 +1,562 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [],
+  "texts": [],
+  "images": [
+    {
+      "id": "bubble",
+      "label": "シャボン玉",
+      "path": "./assets/bubble.webp",
+      "replaceable": false
+    },
+    {
+      "id": "clasp",
+      "label": "回転式の留め具",
+      "path": "./assets/clasp.webp",
+      "replaceable": false
+    },
+    {
+      "id": "cord-tag",
+      "label": "ツリーのひも",
+      "path": "./assets/cord-tag.webp",
+      "replaceable": false
+    },
+    {
+      "id": "cord",
+      "label": "小屋のひも",
+      "path": "./assets/cord.webp",
+      "replaceable": false
+    },
+    {
+      "id": "cottage",
+      "label": "アクリルの小屋",
+      "path": "./assets/cottage.webp",
+      "replaceable": true
+    },
+    {
+      "id": "dot",
+      "label": "丸い紙吹雪",
+      "path": "./assets/dot.webp",
+      "replaceable": false
+    },
+    {
+      "id": "eyelet",
+      "label": "屋根の留め穴",
+      "path": "./assets/eyelet.webp",
+      "replaceable": false
+    },
+    {
+      "id": "house",
+      "label": "紙の家のシルエット",
+      "path": "./assets/fc4184aaca-house.webp",
+      "replaceable": true
+    },
+    {
+      "id": "jump-link",
+      "label": "銀の連結リング",
+      "path": "./assets/jump-link.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-1",
+      "label": "数字1",
+      "path": "./assets/number-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-10",
+      "label": "数字10",
+      "path": "./assets/number-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-11",
+      "label": "数字11",
+      "path": "./assets/number-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-12",
+      "label": "数字12",
+      "path": "./assets/number-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-2",
+      "label": "数字2",
+      "path": "./assets/number-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-3",
+      "label": "数字3",
+      "path": "./assets/number-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-4",
+      "label": "数字4",
+      "path": "./assets/number-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-5",
+      "label": "数字5",
+      "path": "./assets/number-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-6",
+      "label": "数字6",
+      "path": "./assets/number-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-7",
+      "label": "数字7",
+      "path": "./assets/number-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-8",
+      "label": "数字8",
+      "path": "./assets/number-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-9",
+      "label": "数字9",
+      "path": "./assets/number-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "sky",
+      "label": "銀青色の空と冬の公園",
+      "path": "./assets/fecbee9202-sky.webp",
+      "replaceable": true
+    },
+    {
+      "id": "snow",
+      "label": "雪の粒",
+      "path": "./assets/snow.webp",
+      "replaceable": false
+    },
+    {
+      "id": "star-ring",
+      "label": "銀の星のリング",
+      "path": "./assets/star-ring.webp",
+      "replaceable": false
+    },
+    {
+      "id": "tag",
+      "label": "緑のツリー",
+      "path": "./assets/tag.webp",
+      "replaceable": true
+    },
+    {
+      "id": "title",
+      "label": "クリスマスの願いの飾り文字",
+      "path": "./assets/title-paper-roof.webp",
+      "replaceable": true
+    },
+    {
+      "id": "balloon-1",
+      "label": "紙の窓1",
+      "path": "./assets/290d1f4c78-window-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-2",
+      "label": "紙の窓2",
+      "path": "./assets/321935678e-window-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-3",
+      "label": "紙の窓3",
+      "path": "./assets/aef40d9abe-window-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-4",
+      "label": "紙の窓4",
+      "path": "./assets/982f57e1bf-window-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-5",
+      "label": "紙の窓5",
+      "path": "./assets/49e396372d-window-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-6",
+      "label": "紙の窓6",
+      "path": "./assets/e32d72a98c-window-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-7",
+      "label": "紙の窓7",
+      "path": "./assets/35fcea8c46-window-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-8",
+      "label": "紙の窓8",
+      "path": "./assets/1c8000af5a-window-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-9",
+      "label": "紙の窓9",
+      "path": "./assets/ce54bba075-window-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-10",
+      "label": "紙の窓10",
+      "path": "./assets/f433eb3099-window-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-11",
+      "label": "紙の窓11",
+      "path": "./assets/be08fefaf7-window-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-12",
+      "label": "紙の窓12",
+      "path": "./assets/347e855058-window-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "charm-ring",
+      "label": "ツリーの丸カン",
+      "path": "./assets/charm-ring.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-1",
+      "label": "窓の印刷面1",
+      "path": "./assets/e01068aca7-ornament-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-1",
+      "label": "写真の縁の雪1",
+      "path": "./assets/c5dedb3ece-snow-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-1",
+      "label": "積もった粉雪1",
+      "path": "./assets/039fbb76f1-powder-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-2",
+      "label": "窓の印刷面2",
+      "path": "./assets/4928c27e69-ornament-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-2",
+      "label": "写真の縁の雪2",
+      "path": "./assets/786300db58-snow-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-2",
+      "label": "積もった粉雪2",
+      "path": "./assets/473f3c47d6-powder-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-3",
+      "label": "窓の印刷面3",
+      "path": "./assets/d760afd43a-ornament-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-3",
+      "label": "写真の縁の雪3",
+      "path": "./assets/7d22247eeb-snow-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-3",
+      "label": "積もった粉雪3",
+      "path": "./assets/b75cffc206-powder-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-4",
+      "label": "窓の印刷面4",
+      "path": "./assets/f471dfa375-ornament-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-4",
+      "label": "写真の縁の雪4",
+      "path": "./assets/a5d6108375-snow-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-4",
+      "label": "積もった粉雪4",
+      "path": "./assets/2704ec797d-powder-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-5",
+      "label": "窓の印刷面5",
+      "path": "./assets/4ada3dbaff-ornament-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-5",
+      "label": "写真の縁の雪5",
+      "path": "./assets/e7dfdf7c54-snow-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-5",
+      "label": "積もった粉雪5",
+      "path": "./assets/838f685d5f-powder-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-6",
+      "label": "窓の印刷面6",
+      "path": "./assets/ad8624516a-ornament-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-6",
+      "label": "写真の縁の雪6",
+      "path": "./assets/97c7d950b3-snow-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-6",
+      "label": "積もった粉雪6",
+      "path": "./assets/590d90857b-powder-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-7",
+      "label": "窓の印刷面7",
+      "path": "./assets/58c89e8e32-ornament-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-7",
+      "label": "写真の縁の雪7",
+      "path": "./assets/2c3b3d7e15-snow-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-7",
+      "label": "積もった粉雪7",
+      "path": "./assets/4a65383230-powder-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-8",
+      "label": "窓の印刷面8",
+      "path": "./assets/1e96dbdaf0-ornament-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-8",
+      "label": "写真の縁の雪8",
+      "path": "./assets/d96999afd5-snow-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-8",
+      "label": "積もった粉雪8",
+      "path": "./assets/e3192661b6-powder-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-9",
+      "label": "窓の印刷面9",
+      "path": "./assets/be5dc0570e-ornament-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-9",
+      "label": "写真の縁の雪9",
+      "path": "./assets/5f96be1ed9-snow-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-9",
+      "label": "積もった粉雪9",
+      "path": "./assets/f9075155ce-powder-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-10",
+      "label": "窓の印刷面10",
+      "path": "./assets/91ce4ea095-ornament-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-10",
+      "label": "写真の縁の雪10",
+      "path": "./assets/0abe07c40b-snow-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-10",
+      "label": "積もった粉雪10",
+      "path": "./assets/89893d9b0e-powder-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-11",
+      "label": "窓の印刷面11",
+      "path": "./assets/c19552ac1e-ornament-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-11",
+      "label": "写真の縁の雪11",
+      "path": "./assets/d21938f693-snow-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-11",
+      "label": "積もった粉雪11",
+      "path": "./assets/99639bea3a-powder-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-12",
+      "label": "窓の印刷面12",
+      "path": "./assets/310ff5eafc-ornament-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-12",
+      "label": "写真の縁の雪12",
+      "path": "./assets/9d0cf5b8d4-snow-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-12",
+      "label": "積もった粉雪12",
+      "path": "./assets/0f1cfc533d-powder-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "window-paper",
+      "label": "窓の裏紙",
+      "path": "./assets/window-paper-cream.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-frost",
+      "label": "初霜",
+      "path": "./assets/sock-frost.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-robin",
+      "label": "モミの枝のコマドリ",
+      "path": "./assets/sock-robin.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-fir",
+      "label": "小さなモミの森",
+      "path": "./assets/sock-fir.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-snowman",
+      "label": "しましま雪だるま",
+      "path": "./assets/sock-snowman.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-skate",
+      "label": "しましまセーターのペンギンたち",
+      "path": "./assets/sock-skate.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-sledge",
+      "label": "赤いそり",
+      "path": "./assets/sock-sledge.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-dachshund",
+      "label": "ダックスフンドとお散歩",
+      "path": "./assets/sock-dachshund.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-cocoa",
+      "label": "おうちでココア",
+      "path": "./assets/sock-cocoa.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-gingerbread",
+      "label": "ジンジャーブレッド作り",
+      "path": "./assets/sock-gingerbread.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-lights",
+      "label": "ライトの飾りつけ",
+      "path": "./assets/sock-lights.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-mail",
+      "label": "ヒイラギの赤いしま模様と緑のチェック",
+      "path": "./assets/sock-mail.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-star",
+      "label": "真夜中の吹きだまり",
+      "path": "./assets/sock-star.webp",
+      "replaceable": true
+    }
+  ],
+  "audio": {
+    "enabled": true
+  },
+  "calendar": {
+    "mode": "preview",
+    "startDate": "",
+    "timeZone": ""
+  },
+  "sounds": [
+    {
+      "id": "tear",
+      "path": "./assets/tear.wav",
+      "gain": 0.52
+    },
+    {
+      "id": "music",
+      "path": "./assets/fireplace-steady-84.mp3",
+      "gain": 0.32
+    }
+  ]
+}

@@ -6,14 +6,16 @@
     {
       "path": "assets/background.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Yellow background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Yellow background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1:1",
       "size_tier": "full",
       "recommended_size": "16x16",
       "width": 16,
       "height": 16,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Yellow background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/Poppins-Bold.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Regular.woff2",
@@ -37,80 +40,97 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/hair_0.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 1 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Hairstyle 1 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "106:91",
       "size_tier": "medium",
       "recommended_size": "424x364",
       "width": 424,
       "height": 364,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 1 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/hair_1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 2 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Hairstyle 2 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "439:387",
       "size_tier": "medium",
       "recommended_size": "439x387",
       "width": 439,
       "height": 387,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 2 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/hair_2.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 3 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Hairstyle 3 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "411:580",
       "size_tier": "medium",
       "recommended_size": "411x580",
       "width": 411,
       "height": 580,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 3 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/hair_3.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 4 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Hairstyle 4 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "29:26",
       "size_tier": "medium",
       "recommended_size": "522x468",
       "width": 522,
       "height": 468,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 4 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/hair_4.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 5 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Hairstyle 5 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "413:467",
       "size_tier": "medium",
       "recommended_size": "413x467",
       "width": 413,
       "height": 467,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Hairstyle 5 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/person.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Reference-inspired bald character artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Reference-inspired bald character artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "300:361",
       "size_tier": "full",
       "recommended_size": "900x1083",
       "width": 900,
       "height": 1083,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic hair-catching timing game with interchangeable falling hair images. Preserve the current person, background framing, endless falling preview and minimal percentage feedback. Asset requirement: Existing Reference-inspired bald character artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/Poppins-Bold.woff2",
+    "assets/fonts/Poppins-Regular.woff2"
+  ]
 }

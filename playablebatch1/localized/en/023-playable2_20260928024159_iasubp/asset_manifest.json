@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/glass-rim-v2.svg",
@@ -25,7 +26,8 @@
       "recommended_size": "100x100",
       "width": 100,
       "height": 100,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/paper-grain.svg",
@@ -37,7 +39,12 @@
       "recommended_size": "220x220",
       "width": 220,
       "height": 220,
-      "ok": true
+      "ok": true,
+      "type": "image"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/special-elite/SpecialElite-Regular.ttf"
   ]
 }

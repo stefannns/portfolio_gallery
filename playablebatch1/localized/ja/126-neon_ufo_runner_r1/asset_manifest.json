@@ -5,7 +5,7 @@
   "assets": [
     {
       "path": "assets/img/sky_neon.png",
-      "produced_by": "image-generate",
+      "produced_by": "provided_asset",
       "produced_prompt": "Retro synthwave pixel-art space sky panorama, 16-bit video game style, seamless spherical backdrop with no focal objects: deep indigo and dark navy nebula at the top blending into violet and magenta cloud bands, soft peach-pink glow along the lower horizon band, scattered crisp white pixel stars, subtle cyan stardust, limited retro palette, clean chunky pixel edges, no text, no planets, no spaceships, no sun, evenly distributed composition for wrapping around a 3D sky dome",
       "description": "Synthwave pixel nebula panorama mapped on the inverted sky sphere",
       "aspect_ratio": "16:9",
@@ -13,11 +13,13 @@
       "recommended_size": "1536x864",
       "width": 1536,
       "height": 864,
-      "ok": true
+      "ok": true,
+      "original_producer": "image-generate",
+      "type": "image"
     },
     {
       "path": "assets/img/terrain_pixel.png",
-      "produced_by": "image-generate",
+      "produced_by": "provided_asset",
       "produced_prompt": "Seamless tileable top-down pixel-art terrain texture for a floating alien island in a retro synthwave 16-bit game: vibrant teal and cyan grassy surface with darker teal pixel shading and dithering, scattered small magenta and hot-pink alien foliage dots, a few pale glowing blue crystal flecks, limited color palette, crisp square pixels, flat even lighting, no text, no large objects, tileable wrapping edges",
       "description": "Tileable teal/magenta pixel terrain for floating island tops",
       "aspect_ratio": "1:1",
@@ -25,7 +27,9 @@
       "recommended_size": "384x384",
       "width": 384,
       "height": 384,
-      "ok": true
+      "ok": true,
+      "original_producer": "image-generate",
+      "type": "image"
     },
     {
       "path": "assets/fonts/Audiowide-Regular.woff2",
@@ -37,7 +41,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Regular.woff2",
@@ -49,7 +54,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Bold.woff2",
@@ -61,11 +67,12 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/audio/laser.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized bright descending twin-saw laser zap, 0.14s, 64kbps mono",
       "description": "Player UFO laser volley",
       "aspect_ratio": "",
@@ -73,11 +80,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/audio/enemy_laser.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized harsher low-pitch saw zap, 0.12s, 64kbps mono",
       "description": "Enemy UFO red energy bolt",
       "aspect_ratio": "",
@@ -85,11 +94,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/audio/explosion.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized filtered noise burst with low sine thump, 0.55s, 64kbps mono",
       "description": "UFO destruction explosion",
       "aspect_ratio": "",
@@ -97,11 +108,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/audio/hit.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized inharmonic metallic clang, 0.28s, 64kbps mono",
       "description": "Player hull damage feedback",
       "aspect_ratio": "",
@@ -109,11 +122,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/audio/alarm.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized alternating two-tone warning beep, 0.34s, 64kbps mono",
       "description": "Low hull warning",
       "aspect_ratio": "",
@@ -121,11 +136,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/audio/ui.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized short soft UI click, 0.07s, 64kbps mono",
       "description": "Button and parachute-open UI cue",
       "aspect_ratio": "",
@@ -133,11 +150,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/audio/respawn.mp3",
-      "produced_by": "aime-synthesized",
+      "produced_by": "provided_asset",
       "produced_prompt": "Synthesized rising pentatonic shimmer arpeggio, 0.85s, 64kbps mono",
       "description": "Pilot rescue and new UFO respawn chime",
       "aspect_ratio": "",
@@ -145,7 +164,9 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "original_producer": "aime-synthesized",
+      "type": "audio"
     },
     {
       "path": "assets/fonts/Silkscreen-Regular.ttf",
@@ -154,7 +175,8 @@
       "description": "Bundled OFL Silkscreen pixel font for readable game UI",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -168,7 +190,8 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
   "localization": {
@@ -176,5 +199,12 @@
     "title": "UFOエスケープ",
     "source_locale": "it"
   },
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/Audiowide-Regular.woff2",
+    "assets/fonts/Poppins-Bold.woff2",
+    "assets/fonts/Poppins-Regular.woff2",
+    "assets/fonts/Silkscreen-Regular.ttf",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

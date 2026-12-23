@@ -3,7 +3,7 @@
     {
       "id": "WAIT_TIME",
       "kind": "number",
-      "label": "Wait time",
+      "label": "待機時間",
       "value": 1.55,
       "default": 1.55,
       "min": 0.5,
@@ -13,7 +13,7 @@
     {
       "id": "WINDUP_TIME",
       "kind": "number",
-      "label": "Windup time",
+      "label": "攻撃の準備時間",
       "value": 0.65,
       "default": 0.65,
       "min": 0.3,
@@ -23,7 +23,7 @@
     {
       "id": "LUNGE_TIME",
       "kind": "number",
-      "label": "Lunge time",
+      "label": "突進時間",
       "value": 0.48,
       "default": 0.48,
       "min": 0.3,
@@ -33,7 +33,7 @@
     {
       "id": "DRAG_SENSITIVITY",
       "kind": "number",
-      "label": "Drag sensitivity",
+      "label": "ドラッグの感度",
       "value": 0.011,
       "default": 0.011,
       "min": 0.005,
@@ -44,28 +44,28 @@
   "texts": [
     {
       "id": "GUIDE",
-      "label": "Guide",
+      "label": "操作案内",
       "value": "ドラッグでよけよう！",
       "default": "ドラッグでよけよう！",
       "max_length": 30
     },
     {
       "id": "CAUGHT",
-      "label": "Result",
+      "label": "結果",
       "value": "捕まった！",
       "default": "捕まった！",
       "max_length": 20
     },
     {
       "id": "BEST",
-      "label": "Best label",
+      "label": "ベスト記録のラベル",
       "value": "ベスト",
       "default": "ベスト",
       "max_length": 20
     },
     {
       "id": "AGAIN",
-      "label": "Replay",
+      "label": "もう一度",
       "value": "もう一度",
       "default": "もう一度",
       "max_length": 20

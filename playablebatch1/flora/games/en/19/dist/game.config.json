@@ -1,0 +1,87 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Little Hot Dog",
+      "default": "Little Hot Dog",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Move the tray to catch the ingredients in order.",
+      "value": "Move the tray to catch the ingredients in order.",
+      "default": "Move the tray to catch the ingredients in order.",
+      "max_length": 60
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Play Again",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Try Again",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Continue",
+      "value": "Continue",
+      "default": "Continue",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Mute",
+      "value": "Mute",
+      "default": "Mute",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "ROUND_SPEED_0",
+      "kind": "number",
+      "label": "Speed 1",
+      "value": 280,
+      "default": 280,
+      "min": 60,
+      "max": 800,
+      "step": 1
+    },
+    {
+      "id": "ROUND_SPEED_1",
+      "kind": "number",
+      "label": "Speed 2",
+      "value": 450,
+      "default": 450,
+      "min": 60,
+      "max": 800,
+      "step": 1
+    },
+    {
+      "id": "ROUND_SPEED_2",
+      "kind": "number",
+      "label": "Speed 3",
+      "value": 680,
+      "default": 680,
+      "min": 60,
+      "max": 800,
+      "step": 1
+    }
+  ],
+  "images": []
+}

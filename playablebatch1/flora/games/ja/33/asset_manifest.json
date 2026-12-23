@@ -1,0 +1,1571 @@
+{
+  "schema_version": 1,
+  "game_id": "33",
+  "locale": "ja",
+  "style_anchor": "A snow-covered pink paper advent house with hand-inked white panel doors. Each cream paper window reveals a photographic pair of plush knitted socks with visible yarn and a transparent silhouette.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/039fbb76f1-powder-1.webp",
+      "kind": "image",
+      "description": "Settled powder snow 1",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 4792,
+      "sha256": "039fbb76f1d7b6483689d40519ba1994772ec07eb791e88ef1340d70cb27f508",
+      "width": 353,
+      "height": 302,
+      "aspect_ratio": "353:302"
+    },
+    {
+      "path": "assets/0abe07c40b-snow-10.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 10",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 12910,
+      "sha256": "0abe07c40b9612f5176eb5cda61634784e6eb5ad948543d216e19d8a66835da7",
+      "width": 350,
+      "height": 255,
+      "aspect_ratio": "350:255"
+    },
+    {
+      "path": "assets/0f1cfc533d-powder-12.webp",
+      "kind": "image",
+      "description": "Settled powder snow 12",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 7408,
+      "sha256": "0f1cfc533dc3446863d908eed2747bd6af829797f3e64d9e5276d2a6b6fe9e05",
+      "width": 368,
+      "height": 313,
+      "aspect_ratio": "368:313"
+    },
+    {
+      "path": "assets/1c8000af5a-window-8.webp",
+      "kind": "image",
+      "description": "Paper window 8",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 12726,
+      "sha256": "1c8000af5a202a3387bae4f4afbdcf224db7d5c9b5ad149c841b236e0dd0443c",
+      "width": 285,
+      "height": 289,
+      "aspect_ratio": "285:289"
+    },
+    {
+      "path": "assets/1e96dbdaf0-ornament-8.webp",
+      "kind": "image",
+      "description": "Printed paper on window 8",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 3192,
+      "sha256": "1e96dbdaf027a35db9f02686bcbf3feecccbc9ede5cb78436513b76b93195e42",
+      "width": 285,
+      "height": 289,
+      "aspect_ratio": "285:289"
+    },
+    {
+      "path": "assets/2704ec797d-powder-4.webp",
+      "kind": "image",
+      "description": "Settled powder snow 4",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 4134,
+      "sha256": "2704ec797dbc329ec9142ba7f2fdff811913f7234eb224c7b9a1a9c8799049d7",
+      "width": 259,
+      "height": 361,
+      "aspect_ratio": "259:361"
+    },
+    {
+      "path": "assets/290d1f4c78-window-1.webp",
+      "kind": "image",
+      "description": "Paper window 1",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 11868,
+      "sha256": "290d1f4c78f90ffd04027ec120af0e8479fa901f7ddabe4b3618daee8e2dd49f",
+      "width": 353,
+      "height": 260,
+      "aspect_ratio": "353:260"
+    },
+    {
+      "path": "assets/2c3b3d7e15-snow-7.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 7",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9270,
+      "sha256": "2c3b3d7e15110f3a71661dbbc68c971219da3fb2e66e623ec2609e818cccfe61",
+      "width": 348,
+      "height": 200,
+      "aspect_ratio": "348:200"
+    },
+    {
+      "path": "assets/310ff5eafc-ornament-12.webp",
+      "kind": "image",
+      "description": "Printed paper on window 12",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 1864,
+      "sha256": "310ff5eafce076c26d8768196bce3f1d934e751ca2a98afbaedb69b55143f9c5",
+      "width": 368,
+      "height": 269,
+      "aspect_ratio": "368:269"
+    },
+    {
+      "path": "assets/321935678e-window-2.webp",
+      "kind": "image",
+      "description": "Paper window 2",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 10412,
+      "sha256": "321935678e78789471ab7b70cdca125c78e6d77ab3c7e270ff498ad3c4b77e3d",
+      "width": 249,
+      "height": 330,
+      "aspect_ratio": "249:330"
+    },
+    {
+      "path": "assets/347e855058-window-12.webp",
+      "kind": "image",
+      "description": "Paper window 12",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 17214,
+      "sha256": "347e85505827d08dab5f0a78c5dcf4e304768f4d0882c1679b5c8f7238013409",
+      "width": 368,
+      "height": 269,
+      "aspect_ratio": "368:269"
+    },
+    {
+      "path": "assets/35fcea8c46-window-7.webp",
+      "kind": "image",
+      "description": "Paper window 7",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8524,
+      "sha256": "35fcea8c46c3788b74fe9e417fd737dde3f764be06c8c46fec41125aaa433bc5",
+      "width": 348,
+      "height": 200,
+      "aspect_ratio": "348:200"
+    },
+    {
+      "path": "assets/473f3c47d6-powder-2.webp",
+      "kind": "image",
+      "description": "Settled powder snow 2",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 3596,
+      "sha256": "473f3c47d6e60b63cba87b1dda7eb9e52ddfc7b17b376adf33278fdddc910580",
+      "width": 249,
+      "height": 382,
+      "aspect_ratio": "249:382"
+    },
+    {
+      "path": "assets/4928c27e69-ornament-2.webp",
+      "kind": "image",
+      "description": "Printed paper on window 2",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 1064,
+      "sha256": "4928c27e6927a2d66a173fe60f8ccf0146503e10a247f8d07b8b732a27c94482",
+      "width": 249,
+      "height": 330,
+      "aspect_ratio": "249:330"
+    },
+    {
+      "path": "assets/49e396372d-window-5.webp",
+      "kind": "image",
+      "description": "Paper window 5",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 16220,
+      "sha256": "49e396372d8383c9ba868c80e759557545ca2f9688aac017652027e13b7c7974",
+      "width": 318,
+      "height": 301,
+      "aspect_ratio": "318:301"
+    },
+    {
+      "path": "assets/4a65383230-powder-7.webp",
+      "kind": "image",
+      "description": "Settled powder snow 7",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 7292,
+      "sha256": "4a653832300edc22d19dc873491425f8aa8568df54fd33ead266d96d26ac6110",
+      "width": 348,
+      "height": 232,
+      "aspect_ratio": "348:232"
+    },
+    {
+      "path": "assets/4ada3dbaff-ornament-5.webp",
+      "kind": "image",
+      "description": "Printed paper on window 5",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 3452,
+      "sha256": "4ada3dbaff9f1a799a437398a08644dc1fd842fbd0e24d0b87a262149bde9d91",
+      "width": 318,
+      "height": 301,
+      "aspect_ratio": "318:301"
+    },
+    {
+      "path": "assets/58c89e8e32-ornament-7.webp",
+      "kind": "image",
+      "description": "Printed paper on window 7",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 834,
+      "sha256": "58c89e8e32ce3b250ed250812ed4e4edf59350e585f7fa074cc563bd5e21b201",
+      "width": 348,
+      "height": 200,
+      "aspect_ratio": "348:200"
+    },
+    {
+      "path": "assets/590d90857b-powder-6.webp",
+      "kind": "image",
+      "description": "Settled powder snow 6",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 3228,
+      "sha256": "590d90857b62902a95ce67f12c3b7ad913c313f5d7ec4c2ad0b51e93c7a19eac",
+      "width": 315,
+      "height": 348,
+      "aspect_ratio": "315:348"
+    },
+    {
+      "path": "assets/5f96be1ed9-snow-9.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 9",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 13350,
+      "sha256": "5f96be1ed99e245519b71e4293b0137d3a77d4f5b7bdbbb573f804b807cf09a5",
+      "width": 360,
+      "height": 226,
+      "aspect_ratio": "360:226"
+    },
+    {
+      "path": "assets/786300db58-snow-2.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 2",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 11244,
+      "sha256": "786300db5829b922a5801696c700d46aa06b76d3d3add113824954e49ab95268",
+      "width": 249,
+      "height": 330,
+      "aspect_ratio": "249:330"
+    },
+    {
+      "path": "assets/7d22247eeb-snow-3.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 14770,
+      "sha256": "7d22247eeb4d9848d0ea108261601d8223d1ce3697f23f39602768258c8a15c3",
+      "width": 352,
+      "height": 259,
+      "aspect_ratio": "352:259"
+    },
+    {
+      "path": "assets/838f685d5f-powder-5.webp",
+      "kind": "image",
+      "description": "Settled powder snow 5",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 6232,
+      "sha256": "838f685d5fc592c8d7750e7a25a3578d484996c9c598e9f2da8c4d1fa5cfb985",
+      "width": 318,
+      "height": 349,
+      "aspect_ratio": "318:349"
+    },
+    {
+      "path": "assets/89893d9b0e-powder-10.webp",
+      "kind": "image",
+      "description": "Settled powder snow 10",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 4370,
+      "sha256": "89893d9b0e891ccb769a34a746b63a839d2346bff558873a2cea4f3e403ebd39",
+      "width": 350,
+      "height": 295,
+      "aspect_ratio": "350:295"
+    },
+    {
+      "path": "assets/91ce4ea095-ornament-10.webp",
+      "kind": "image",
+      "description": "Printed paper on window 10",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 2618,
+      "sha256": "91ce4ea0957eab877fed5a078c95907b2fbfc4ed78aa10c20f066ab8615cedf0",
+      "width": 350,
+      "height": 255,
+      "aspect_ratio": "350:255"
+    },
+    {
+      "path": "assets/97c7d950b3-snow-6.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 6",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 14288,
+      "sha256": "97c7d950b367a077b97fde28ef63fc6580ba8052c3e14d0a54366c0384d45ec8",
+      "width": 315,
+      "height": 300,
+      "aspect_ratio": "315:300"
+    },
+    {
+      "path": "assets/982f57e1bf-window-4.webp",
+      "kind": "image",
+      "description": "Paper window 4",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9472,
+      "sha256": "982f57e1bf7555e370a2b6dfd408c64d4405674e4b898b07e36c9805063882bf",
+      "width": 259,
+      "height": 311,
+      "aspect_ratio": "259:311"
+    },
+    {
+      "path": "assets/99639bea3a-powder-11.webp",
+      "kind": "image",
+      "description": "Settled powder snow 11",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 4004,
+      "sha256": "99639bea3a1d01d3e2b3e60b3928409c2a83767a3642aecc2bd93cd92675f1c0",
+      "width": 251,
+      "height": 368,
+      "aspect_ratio": "251:368"
+    },
+    {
+      "path": "assets/9d0cf5b8d4-snow-12.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 12",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 14708,
+      "sha256": "9d0cf5b8d43c4d72f2d64f36bd2c283691eebd921f83ace9cfde1cb5f535e485",
+      "width": 368,
+      "height": 269,
+      "aspect_ratio": "368:269"
+    },
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「クリスマスの願い」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/a5d6108375-snow-4.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 4",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 13122,
+      "sha256": "a5d6108375e18c8400237c122e487c4008a6c9f31e51fe6c1502e010941b7cba",
+      "width": 259,
+      "height": 311,
+      "aspect_ratio": "259:311"
+    },
+    {
+      "path": "assets/ad8624516a-ornament-6.webp",
+      "kind": "image",
+      "description": "Printed paper on window 6",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 1726,
+      "sha256": "ad8624516a121a9d5ad35397c605dc1d3597c43c40f3c42d7c02c5f09b1ef414",
+      "width": 315,
+      "height": 300,
+      "aspect_ratio": "315:300"
+    },
+    {
+      "path": "assets/aef40d9abe-window-3.webp",
+      "kind": "image",
+      "description": "Paper window 3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 11354,
+      "sha256": "aef40d9abe636f39b8c9abbacdbff83d2e2dc0df31a6e59b8bc14161f8af24ef",
+      "width": 352,
+      "height": 259,
+      "aspect_ratio": "352:259"
+    },
+    {
+      "path": "assets/b75cffc206-powder-3.webp",
+      "kind": "image",
+      "description": "Settled powder snow 3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 5094,
+      "sha256": "b75cffc20647d2283ea06f4df0d9fedef4e7966d40f21f3c216da416569200e3",
+      "width": 352,
+      "height": 301,
+      "aspect_ratio": "352:301"
+    },
+    {
+      "path": "assets/be08fefaf7-window-11.webp",
+      "kind": "image",
+      "description": "Paper window 11",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8472,
+      "sha256": "be08fefaf762705487e51d614c106c82e1b1f4cebbd7ece8eb39a3d8cc063c04",
+      "width": 251,
+      "height": 318,
+      "aspect_ratio": "251:318"
+    },
+    {
+      "path": "assets/be5dc0570e-ornament-9.webp",
+      "kind": "image",
+      "description": "Printed paper on window 9",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 2388,
+      "sha256": "be5dc0570ec47605a6a60fe6ce25eae210cddf531d8ba54db9a185df813e3f59",
+      "width": 360,
+      "height": 226,
+      "aspect_ratio": "360:226"
+    },
+    {
+      "path": "assets/bubble.webp",
+      "kind": "image",
+      "description": "Soap bubble",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 13518,
+      "sha256": "4e660dfbbe0ba436188fb5f6ae5be4374b0fbb04ea71ac5ba0b57eb519e9000e",
+      "width": 155,
+      "height": 153,
+      "aspect_ratio": "155:153"
+    },
+    {
+      "path": "assets/c19552ac1e-ornament-11.webp",
+      "kind": "image",
+      "description": "Printed paper on window 11",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 948,
+      "sha256": "c19552ac1ea8097f8064dd814f45bfd6a03418e8d54087d1bb97020cf413fd0c",
+      "width": 251,
+      "height": 318,
+      "aspect_ratio": "251:318"
+    },
+    {
+      "path": "assets/c5dedb3ece-snow-1.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 1",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 15848,
+      "sha256": "c5dedb3ece76fffde870948f83dfe40b8f64f8e1c740cb209fb86641ef1f8ada",
+      "width": 353,
+      "height": 260,
+      "aspect_ratio": "353:260"
+    },
+    {
+      "path": "assets/ce54bba075-window-9.webp",
+      "kind": "image",
+      "description": "Paper window 9",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 10882,
+      "sha256": "ce54bba0757657b7aa53e094a95918d72043e97ecaa30eec72407605125d2146",
+      "width": 360,
+      "height": 226,
+      "aspect_ratio": "360:226"
+    },
+    {
+      "path": "assets/charm-ring.webp",
+      "kind": "image",
+      "description": "Tree charm jump ring",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 5474,
+      "sha256": "e6a111f20fa2553c842d4d11db88118d081794ae2337de10e146f778e5e37ff9",
+      "width": 72,
+      "height": 130,
+      "aspect_ratio": "72:130"
+    },
+    {
+      "path": "assets/clasp.webp",
+      "kind": "image",
+      "description": "Swivel clasp",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 24114,
+      "sha256": "9cee24977bc9ce4fb17583b323099654aca560f9ac036ffc5329c47703e91934",
+      "width": 140,
+      "height": 440,
+      "aspect_ratio": "140:440"
+    },
+    {
+      "path": "assets/cord-tag.webp",
+      "kind": "image",
+      "description": "Tree charm cord",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9730,
+      "sha256": "f73c00c087061602591339312bccc6f59ca55b706f554df0e28f0da3f51585bd",
+      "width": 35,
+      "height": 310,
+      "aspect_ratio": "35:310"
+    },
+    {
+      "path": "assets/cord.webp",
+      "kind": "image",
+      "description": "Cottage charm cord",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 17648,
+      "sha256": "7394220398d9a6d073368c0e2cef7adfd29eaae3c746fae3028f9a2c6aa7ce1d",
+      "width": 98,
+      "height": 260,
+      "aspect_ratio": "98:260"
+    },
+    {
+      "path": "assets/cottage.webp",
+      "kind": "image",
+      "description": "Acrylic cottage charm",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 16376,
+      "sha256": "4664f60fb39e32aac1ff40580c8c6f5005dd465eea464538465b38cf4c1f5d7d",
+      "width": 175,
+      "height": 210,
+      "aspect_ratio": "175:210"
+    },
+    {
+      "path": "assets/d21938f693-snow-11.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 11",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 11768,
+      "sha256": "d21938f693ba2ec25443e54b26befd0fa0c8643764f5080e90a3bb46b237812f",
+      "width": 251,
+      "height": 318,
+      "aspect_ratio": "251:318"
+    },
+    {
+      "path": "assets/d760afd43a-ornament-3.webp",
+      "kind": "image",
+      "description": "Printed paper on window 3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 1610,
+      "sha256": "d760afd43a59222ab2d581be7db566c5528881aa41ee7eddc3a1807cae2bce2b",
+      "width": 352,
+      "height": 259,
+      "aspect_ratio": "352:259"
+    },
+    {
+      "path": "assets/d96999afd5-snow-8.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 8",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 12360,
+      "sha256": "d96999afd5f60be383a46e321ca4d03151318a33bc1a6b30c7b4d89b6e9d091c",
+      "width": 285,
+      "height": 289,
+      "aspect_ratio": "285:289"
+    },
+    {
+      "path": "assets/dot.webp",
+      "kind": "image",
+      "description": "Confetti dot",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 472,
+      "sha256": "e4f6e1bafe48c7685d4c0f7cb2c29ad8d5ac3dd24366599b475ccb2be9548013",
+      "width": 36,
+      "height": 36,
+      "aspect_ratio": "36:36"
+    },
+    {
+      "path": "assets/e01068aca7-ornament-1.webp",
+      "kind": "image",
+      "description": "Printed paper on window 1",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 2112,
+      "sha256": "e01068aca73aaaccec33f0030ef2e3960e1877216a2f673141a165f4374e130a",
+      "width": 353,
+      "height": 260,
+      "aspect_ratio": "353:260"
+    },
+    {
+      "path": "assets/e3192661b6-powder-8.webp",
+      "kind": "image",
+      "description": "Settled powder snow 8",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 3838,
+      "sha256": "e3192661b69aae0847744074b2443291843dedfa14934ab9f9c453532bdd885e",
+      "width": 285,
+      "height": 335,
+      "aspect_ratio": "285:335"
+    },
+    {
+      "path": "assets/e32d72a98c-window-6.webp",
+      "kind": "image",
+      "description": "Paper window 6",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9706,
+      "sha256": "e32d72a98cfd1170280edb0d83821a674ffeed1264da6d48d9558c287d23f959",
+      "width": 315,
+      "height": 300,
+      "aspect_ratio": "315:300"
+    },
+    {
+      "path": "assets/e7dfdf7c54-snow-5.webp",
+      "kind": "image",
+      "description": "Powder along revealed photo 5",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 16408,
+      "sha256": "e7dfdf7c540542d2bdb35da2fc16085f62a7c88a6cea99e682fa66d543e8ae00",
+      "width": 318,
+      "height": 301,
+      "aspect_ratio": "318:301"
+    },
+    {
+      "path": "assets/eyelet.webp",
+      "kind": "image",
+      "description": "Roof eyelet",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 5508,
+      "sha256": "31b9a2e9c38c763ea629901056ecc1f81d4bc49a7c757b7a86fa6b31f26c35de",
+      "width": 89,
+      "height": 90,
+      "aspect_ratio": "89:90"
+    },
+    {
+      "path": "assets/f433eb3099-window-10.webp",
+      "kind": "image",
+      "description": "Paper window 10",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9328,
+      "sha256": "f433eb309932d0ebb5fff2271559cd6caa5247042a046542fa6b3077229f7436",
+      "width": 350,
+      "height": 255,
+      "aspect_ratio": "350:255"
+    },
+    {
+      "path": "assets/f471dfa375-ornament-4.webp",
+      "kind": "image",
+      "description": "Printed paper on window 4",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 1440,
+      "sha256": "f471dfa375fcd80e5af5d5a616415978b26608be68faf9e1e7b171f924070c61",
+      "width": 259,
+      "height": 311,
+      "aspect_ratio": "259:311"
+    },
+    {
+      "path": "assets/f9075155ce-powder-9.webp",
+      "kind": "image",
+      "description": "Settled powder snow 9",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 6312,
+      "sha256": "f9075155ceb1857c01fccd4953e554174406ec095198d0f3c5daf7f4cd208fd6",
+      "width": 360,
+      "height": 262,
+      "aspect_ratio": "360:262"
+    },
+    {
+      "path": "assets/fc4184aaca-house.webp",
+      "kind": "image",
+      "description": "Paper house silhouette",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 22568,
+      "sha256": "fc4184aacab5cacd3ad831ba3c9e59b6f452eaafb835bd38554e1768d3492f15",
+      "width": 686,
+      "height": 1000,
+      "aspect_ratio": "686:1000"
+    },
+    {
+      "path": "assets/fecbee9202-sky.webp",
+      "kind": "image",
+      "description": "Winter park under a silver-blue sky",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 151940,
+      "sha256": "e4a2a9418765dab8d660e2d83a851b38090392c6d9d72c817fad12a86d7b72ee",
+      "width": 675,
+      "height": 1200,
+      "aspect_ratio": "675:1200"
+    },
+    {
+      "path": "assets/fireplace-steady-84.mp3",
+      "kind": "audio",
+      "description": "music",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 732263,
+      "sha256": "082184ec48feb695bfd0339343844a279e7521891e408ce6e856f08ff6defd9c"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「クリスマスの願い」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 95864,
+      "sha256": "db558be3745c22b58b64a9d8855830b51d49174241e11506f0e5cb434cb9b009"
+    },
+    {
+      "path": "assets/jump-link.webp",
+      "kind": "image",
+      "description": "Silver connecting link",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 28608,
+      "sha256": "9c2049a2fa186f3a5c7e4f8dccfa356b8b5ac4dd8a9623cac52495305ca743d6",
+      "width": 214,
+      "height": 440,
+      "aspect_ratio": "214:440"
+    },
+    {
+      "path": "assets/number-1.webp",
+      "kind": "image",
+      "description": "Printed number 1",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 5120,
+      "sha256": "0d5a311ddd8befedf49896b757a529edea286d4a03bd50a6bb9c58d85f6dab0b",
+      "width": 72,
+      "height": 192,
+      "aspect_ratio": "72:192"
+    },
+    {
+      "path": "assets/number-10.webp",
+      "kind": "image",
+      "description": "Printed number 10",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 10568,
+      "sha256": "b582b4780fdc33e4e6dd7b7f79c6a9cc793590bfdf533e78f1d531a40ea4aa6a",
+      "width": 160,
+      "height": 169,
+      "aspect_ratio": "160:169"
+    },
+    {
+      "path": "assets/number-11.webp",
+      "kind": "image",
+      "description": "Printed number 11",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9424,
+      "sha256": "e2d39a5e5b1c0488cbb3a308ea19d14427b504310d2c823936224e9a952bffbb",
+      "width": 157,
+      "height": 192,
+      "aspect_ratio": "157:192"
+    },
+    {
+      "path": "assets/number-12.webp",
+      "kind": "image",
+      "description": "Printed number 12",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 12216,
+      "sha256": "c60048287d8bdfe566a8c74a91f7132d79cefb100db07d71629b581657a6af20",
+      "width": 160,
+      "height": 171,
+      "aspect_ratio": "160:171"
+    },
+    {
+      "path": "assets/number-2.webp",
+      "kind": "image",
+      "description": "Printed number 2",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 10500,
+      "sha256": "7add6668f67eca449dfd1b2a7ef4f3cb562b7031a90ae9795b5553bbae941d65",
+      "width": 128,
+      "height": 192,
+      "aspect_ratio": "128:192"
+    },
+    {
+      "path": "assets/number-3.webp",
+      "kind": "image",
+      "description": "Printed number 3",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8690,
+      "sha256": "6002f27cbf3433ef6ea0639d5f582b38f891b4608413d987bc446c8aa080e572",
+      "width": 124,
+      "height": 192,
+      "aspect_ratio": "124:192"
+    },
+    {
+      "path": "assets/number-4.webp",
+      "kind": "image",
+      "description": "Printed number 4",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 7200,
+      "sha256": "310d146ed81d414bf85b7ba34f64300c72d26587b87fcd34e8c63e92a07d517a",
+      "width": 118,
+      "height": 192,
+      "aspect_ratio": "118:192"
+    },
+    {
+      "path": "assets/number-5.webp",
+      "kind": "image",
+      "description": "Printed number 5",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 9206,
+      "sha256": "810b5391ef63d6f5c6be364ffd6709415250926e0799558c7f2fbd7a4183d282",
+      "width": 120,
+      "height": 192,
+      "aspect_ratio": "120:192"
+    },
+    {
+      "path": "assets/number-6.webp",
+      "kind": "image",
+      "description": "Printed number 6",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8134,
+      "sha256": "e8e94553c1cee42a7c05621f836ec18a11c777a0b2f19d7008a58f8426094c30",
+      "width": 103,
+      "height": 192,
+      "aspect_ratio": "103:192"
+    },
+    {
+      "path": "assets/number-7.webp",
+      "kind": "image",
+      "description": "Printed number 7",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 6396,
+      "sha256": "cb819e306824469bc48eb8091f690b45aa5ef64cefc81a2cf8463047282adc04",
+      "width": 111,
+      "height": 192,
+      "aspect_ratio": "111:192"
+    },
+    {
+      "path": "assets/number-8.webp",
+      "kind": "image",
+      "description": "Printed number 8",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 7982,
+      "sha256": "7de2bd49582aff9812b9aea2cd072e865fcfc7572dd5e3beac301ec46a12287a",
+      "width": 96,
+      "height": 192,
+      "aspect_ratio": "96:192"
+    },
+    {
+      "path": "assets/number-9.webp",
+      "kind": "image",
+      "description": "Printed number 9",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 8154,
+      "sha256": "d1547d52e9c449dcf8a696763c201a5907d17a4442f535d85731bff4cbfdef11",
+      "width": 102,
+      "height": 192,
+      "aspect_ratio": "102:192"
+    },
+    {
+      "path": "assets/snow.webp",
+      "kind": "image",
+      "description": "Snow particle",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 844,
+      "sha256": "3af07c43ed84571c5089f552b85867c09829ac86d7d4861e477e02ba79c9a816",
+      "width": 28,
+      "height": 26,
+      "aspect_ratio": "28:26"
+    },
+    {
+      "path": "assets/sock-cocoa.webp",
+      "kind": "image",
+      "description": "Back home for cocoa",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 153726,
+      "sha256": "b1dd9d2d003934e4276f6687a144ba7efe8f29ead24e96b5ad24e8bcc2ac2d89",
+      "width": 541,
+      "height": 680,
+      "aspect_ratio": "541:680"
+    },
+    {
+      "path": "assets/sock-dachshund.webp",
+      "kind": "image",
+      "description": "Walking the dachshund",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 125318,
+      "sha256": "7f04f033f2dfe9b7cf957e59f8e2da6bbe79f0f7b0520a2e9f63c9fd8315aec4",
+      "width": 538,
+      "height": 690,
+      "aspect_ratio": "538:690"
+    },
+    {
+      "path": "assets/sock-fir.webp",
+      "kind": "image",
+      "description": "The little fir forest",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 121720,
+      "sha256": "b4a0014b32ec26c0474601132d7dabd512511cb27d97af1abc32151b4f714aa3",
+      "width": 547,
+      "height": 690,
+      "aspect_ratio": "547:690"
+    },
+    {
+      "path": "assets/sock-frost.webp",
+      "kind": "image",
+      "description": "First frost",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 105140,
+      "sha256": "11096032bcc85a75cb67d2c44637acc70f5f04c511b47a4fbdea5036509b18f8",
+      "width": 596,
+      "height": 690,
+      "aspect_ratio": "596:690"
+    },
+    {
+      "path": "assets/sock-gingerbread.webp",
+      "kind": "image",
+      "description": "Gingerbread baking",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 112496,
+      "sha256": "59864626ed12221425755b6a1c23aebd199cfd08be15d588f2e2d742a2b8144d",
+      "width": 569,
+      "height": 690,
+      "aspect_ratio": "569:690"
+    },
+    {
+      "path": "assets/sock-lights.webp",
+      "kind": "image",
+      "description": "Stringing the lights",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 132686,
+      "sha256": "0a3aa7571474606763b7ba001fa0c13252471ebc4657416a931900402e5d4676",
+      "width": 536,
+      "height": 680,
+      "aspect_ratio": "536:680"
+    },
+    {
+      "path": "assets/sock-mail.webp",
+      "kind": "image",
+      "description": "Holly red stripes and green checks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 137420,
+      "sha256": "eca32b6749352df3fc58441369fbc314dca59d63559b8c814cdd858647617c40",
+      "width": 539,
+      "height": 680,
+      "aspect_ratio": "539:680"
+    },
+    {
+      "path": "assets/sock-robin.webp",
+      "kind": "image",
+      "description": "Robin on a fir branch",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 139348,
+      "sha256": "e1acdbd520caa891b27adf6608f299d30d6382af544a80ae350007b0df366866",
+      "width": 538,
+      "height": 680,
+      "aspect_ratio": "538:680"
+    },
+    {
+      "path": "assets/sock-skate.webp",
+      "kind": "image",
+      "description": "Two penguins in striped jumpers",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 146920,
+      "sha256": "2a1af0de0316f9e44162866726f03a3448a242749ab7dae0181e7b55267188d8",
+      "width": 542,
+      "height": 680,
+      "aspect_ratio": "542:680"
+    },
+    {
+      "path": "assets/sock-sledge.webp",
+      "kind": "image",
+      "description": "The red sled",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 159772,
+      "sha256": "57657dc83d956d1fbc75791df17745ed5e7a2a7400bdcd620eaece063210dd72",
+      "width": 542,
+      "height": 680,
+      "aspect_ratio": "542:680"
+    },
+    {
+      "path": "assets/sock-snowman.webp",
+      "kind": "image",
+      "description": "A striped snowman",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 97806,
+      "sha256": "376e5b18bc1b10c5cc9c002039f49f6b1301d9b1b4d5b724e3b2efa2bc9a7af0",
+      "width": 498,
+      "height": 690,
+      "aspect_ratio": "498:690"
+    },
+    {
+      "path": "assets/sock-star.webp",
+      "kind": "image",
+      "description": "Midnight snowdrifts",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 144868,
+      "sha256": "8d80e41891279af0f8d226683929a22aada707977093bb506dcee2d9a119c454",
+      "width": 536,
+      "height": 680,
+      "aspect_ratio": "536:680"
+    },
+    {
+      "path": "assets/star-ring.webp",
+      "kind": "image",
+      "description": "Silver star ring",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 41308,
+      "sha256": "01bf266871e9e78783fec5ad641e11313ecb9239c51280d2adc5178138331180",
+      "width": 360,
+      "height": 338,
+      "aspect_ratio": "360:338"
+    },
+    {
+      "path": "assets/tag.webp",
+      "kind": "image",
+      "description": "Green Christmas tree charm",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 19016,
+      "sha256": "6997dea12ca86162fcb7aad319ae073d98289a62ff7bf1907034220b1bc6af0a",
+      "width": 156,
+      "height": 200,
+      "aspect_ratio": "156:200"
+    },
+    {
+      "path": "assets/tear.wav",
+      "kind": "audio",
+      "description": "tear",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 16844,
+      "sha256": "4ed69cfb8bc1191921cc0925e344e7881e085adbbd7d3dd6522f18250027df28"
+    },
+    {
+      "path": "assets/title-paper-roof.webp",
+      "kind": "image",
+      "description": "Christmas Wishes lettering",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 85760,
+      "sha256": "30d21125859fd4b98578aa17a7d608396cc16a3d367f32069d9554123c548b46",
+      "width": 910,
+      "height": 393,
+      "aspect_ratio": "910:393"
+    },
+    {
+      "path": "assets/window-paper-cream.webp",
+      "kind": "image",
+      "description": "Window lining paper",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+        "original_label": "existing_asset"
+      },
+      "bytes": 66458,
+      "sha256": "78728331a89a3f19abefdb3bd730a4171f776d38330db045b5c932b2f5a0daea",
+      "width": 1050,
+      "height": 700,
+      "aspect_ratio": "1050:700"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "5fd53465e89c39611f5241d6d749ed07e33145814515e5ce71951e6693b1c738",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

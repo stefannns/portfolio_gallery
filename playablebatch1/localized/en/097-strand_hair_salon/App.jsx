@@ -65,13 +65,32 @@ function mountPlayableMarkup(target, markup) {
 }
 
 document.documentElement.lang = 'en';
+
+async function loadPlayableConfig() {
+  let timer;
+  try {
+    const timeout = new Promise(resolve => {timer = setTimeout(() => resolve(null), 2400);});
+    const read = fetch('./game.config.json').then(response => response.ok ? response.json() : null);
+    const config = await Promise.race([read, timeout]);
+    return Array.isArray(config?.texts) ? config.texts : [];
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+loadPlayableConfig().then(entries => {
+  const copy = Object.fromEntries(entries.filter(entry => typeof entry?.value === 'string').map(entry => [entry.id,entry.value]));
+  const text = (id, fallback) => copy[id] ?? fallback;
+  const escapeCopy = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+  document.title = text("TITLE", "Hair Salon");
 (() => {
   'use strict';
   const root=document.getElementById('root');
   const style=document.createElement('style');
   style.textContent=`*{box-sizing:border-box}html,body,#root{height:100%;width:100%;margin:0;overflow:hidden;background:#09090b;color:white;font-family:system-ui,sans-serif}button{font:700 13px system-ui;color:white;background:#111;border:2px solid #eee;border-radius:30px;padding:8px 11px;touch-action:manipulation}.scene{height:100%;position:relative;overflow:hidden}canvas{position:absolute;width:100%;height:100%;touch-action:none}.guide{position:absolute;top:15%;width:100%;text-align:center;font-weight:800;font-size:19px;pointer-events:none}.top{position:absolute;top:3%;left:4%;right:4%;display:flex;justify-content:space-between;gap:5px}.reset{border-color:#ff5559;color:#ff6a6c}.tools{position:absolute;bottom:4%;left:3%;right:3%;display:flex;justify-content:center;flex-wrap:wrap;gap:5px}.tools button.active{background:#fff;color:#111}.hold-tool{position:relative;display:flex}.drop{position:absolute;bottom:calc(100% + 7px);left:50%;transform:translateX(-50%);z-index:3;min-height:36px;white-space:nowrap}.palette{position:absolute;z-index:5;top:11%;left:5%;width:min(245px,65%);background:#101010;border:2px solid #eee;border-radius:10px;padding:12px;box-shadow:0 4px 20px #0008}.palette-head{display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:700}.palette .done{font-size:12px;padding:4px 9px}.color-wheel{width:145px;height:145px;max-width:90%;aspect-ratio:1;border-radius:50%;margin:14px auto;touch-action:none;background:radial-gradient(circle,white,transparent 70%),conic-gradient(red,#ff0,lime,cyan,blue,magenta,red);border:2px solid white}.brightness-label{display:flex;justify-content:space-between;font-size:11px;color:#ddd}.brightness{width:100%;accent-color:white;margin:7px 0}.color-preview{height:25px;border:2px solid white;border-radius:5px}.hidden{display:none}`;
   document.head.append(style);
-  mountPlayableMarkup(root, `<div class="scene"><canvas aria-label="Hair styling area"></canvas><div class="guide">Choose a tool to style</div><div class="top"><button class="reset">Reset</button><button class="brush">Brush: S</button><button class="pause">Pause</button></div><div class="palette hidden"></div><div class="tools"></div></div>`);
+  mountPlayableMarkup(root, `<div class="scene"><canvas aria-label="${escapeCopy(text("AREA", "Hair styling area"))}"></canvas><div class="guide">${escapeCopy(text("GUIDE", "Choose a tool to style"))}</div><div class="top"><button class="reset">${escapeCopy(text("RESET", "Reset"))}</button><button class="brush">${escapeCopy(text("BRUSH_START", "Brush: S"))}</button><button class="pause">${escapeCopy(text("PAUSE", "Pause"))}</button></div><div class="palette hidden"></div><div class="tools"></div></div>`);
   const canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d'),guide=root.querySelector('.guide'),palette=root.querySelector('.palette');
   style.textContent+=`#root .top{top:30px;left:30px;right:30px;gap:12px;align-items:center}
 #root .top button{min-height:44px;padding:0 4px;border:0;border-radius:0;background:transparent;box-shadow:none;font:700 14px/1.3 UIBody,system-ui,sans-serif;color:#d3d3d9}
@@ -89,16 +108,16 @@ document.documentElement.lang = 'en';
 #root .tool-hint[hidden]{display:none!important}
 #root .tools>.drop{position:absolute;bottom:calc(100% + 7px);z-index:4;min-height:44px;padding:9px 12px;font:700 14px/1.3 UIBody,system-ui,sans-serif}
 `;
-  const toolNames={Hand:"Hand",Hold:"Hold",Scissors:"Scissors",Regrow:"Regrow",Colors:"Colors",Wash:"Wash",Blow:"Blow"};
+  const toolNames={Hand:text("HAND", "Hand"),Hold:text("HOLD", "Hold"),Scissors:text("SCISSORS", "Scissors"),Regrow:text("REGROW", "Regrow"),Colors:text("COLORS", "Colors"),Wash:text("WASH", "Wash"),Blow:text("BLOW", "Blow")};
   const toolRows=[['Hand','Hold','Scissors','Regrow'],['Colors','Wash','Blow']];let tool='Hand',color='#fafafa',brush=0,paused=false,drag=false,last=null,active=new URLSearchParams(location.search).get('feedReview')!=='1',strands=[],held=[],fragments=[],particles=[],activePointer=null;
-  mountPlayableMarkup(palette, "<div class=\"palette-head\"><span>Color Picker</span><button class=\"done\">Done</button></div><div class=\"color-wheel\" role=\"slider\" aria-label=\"Choose hair color\" tabindex=\"0\"></div><div class=\"brightness-label\"><span>Dark</span><span>Light</span></div><input class=\"brightness\" aria-label=\"Color brightness\" type=\"range\" min=\"0\" max=\"100\" value=\"100\"><div class=\"color-preview\"></div>");
+  mountPlayableMarkup(palette, "<div class=\"palette-head\"><span>"+escapeCopy(text("PICKER", "Color Picker"))+"</span><button class=\"done\">"+escapeCopy(text("DONE", "Done"))+"</button></div><div class=\"color-wheel\" role=\"slider\" aria-label=\"Choose hair color\" tabindex=\"0\"></div><div class=\"brightness-label\"><span>"+escapeCopy(text("DARK", "Dark"))+"</span><span>"+escapeCopy(text("LIGHT", "Light"))+"</span></div><input class=\"brightness\" aria-label=\"Color brightness\" type=\"range\" min=\"0\" max=\"100\" value=\"100\"><div class=\"color-preview\"></div>");
   let hue=50,saturation=1,brightness=1;const wheel=palette.querySelector('.color-wheel'),brightnessSlider=palette.querySelector('.brightness'),colorPreview=palette.querySelector('.color-preview');
   function updateColor(){const c=brightness*saturation,x=c*(1-Math.abs((hue/60)%2-1)),m=brightness-c;const rgb=hue<60?[c,x,0]:hue<120?[x,c,0]:hue<180?[0,c,x]:hue<240?[0,x,c]:hue<300?[x,0,c]:[c,0,x];color=`rgb(${rgb.map(v=>Math.round((v+m)*255)).join(',')})`;colorPreview.style.background=color;}
   function chooseColor(e){const r=wheel.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/(r.width/2),y=(e.clientY-r.top-r.height/2)/(r.height/2);hue=(Math.atan2(x,-y)*180/Math.PI+360)%360;saturation=Math.min(1,Math.hypot(x,y));updateColor();}
   wheel.addEventListener('pointerdown',e=>{wheel.setPointerCapture(e.pointerId);chooseColor(e)});wheel.addEventListener('pointermove',e=>{if(wheel.hasPointerCapture(e.pointerId))chooseColor(e)});brightnessSlider.addEventListener('input',()=>{brightness=Number(brightnessSlider.value)/100;updateColor()});palette.querySelector('.done').onclick=()=>palette.classList.add('hidden');updateColor();
   mountPlayableMarkup(root.querySelector('.tools'), "<div class=\"tool-scroll\" role=\"toolbar\" aria-label=\"Hair tools\"><div class=\"tool-row\">"+toolRows.flat().map(t=>{
-    const button=`<button data-tool="${t}" class="${t===tool?'active':''}">${toolNames[t]}</button>`;
-    return t==='Hold'?`<span class="hold-tool">${button}<button class="drop hidden" data-action="drop">Drop</button></span>`:button;
+    const button=`<button data-tool="${t}" class="${t===tool?'active':''}">${escapeCopy(toolNames[t])}</button>`;
+    return t==='Hold'?`<span class="hold-tool">${button}<button class="drop hidden" data-action="drop">${escapeCopy(text("DROP", "Drop"))}</button></span>`:button;
   }).join('')+'</div></div>');
   const dropButton=root.querySelector('.drop');
   const tools=root.querySelector('.tools'),toolScroll=root.querySelector('.tool-scroll');
@@ -137,8 +156,8 @@ document.documentElement.lang = 'en';
   },true);
   tools.append(dropButton);
   const toolHint=document.createElement('span'),hintItalian=(new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'en').toLowerCase().startsWith('it');
-  toolHint.className='tool-hint';toolHint.setAttribute('aria-label',hintItalian?"Swipe or drag to browse tools":"Swipe or drag tools left or right");
-  mountPlayableMarkup(toolHint, '<span>'+(hintItalian?"Swipe / drag tools":"Swipe / drag tools")+'</span><svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h20M6 3 2 8l4 5M18 3l4 5-4 5"/></svg>');
+  toolHint.className='tool-hint';toolHint.setAttribute('aria-label',hintItalian?text("SWIPE_BROWSE", "Swipe or drag to browse tools"):text("SWIPE_TOOLS", "Swipe or drag tools left or right"));
+  mountPlayableMarkup(toolHint, '<span>'+(hintItalian?escapeCopy(text("SWIPE_HINT", "Swipe / drag tools")):escapeCopy(text("SWIPE_HINT", "Swipe / drag tools")))+'</span><svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h20M6 3 2 8l4 5M18 3l4 5-4 5"/></svg>');
   tools.append(toolHint);
   function updateToolScrollHint(){
     toolHint.hidden=toolScroll.scrollWidth<=toolScroll.clientWidth+1;
@@ -390,7 +409,7 @@ document.documentElement.lang = 'en';
     if(tool==='Regrow')growAll();
     positionDropButton();
   });
-  root.querySelector('.reset').onclick=()=>{endDrag();init();palette.classList.add('hidden');draw()};root.querySelector('.brush').onclick=e=>{brush=(brush+1)%3;e.currentTarget.textContent="Brush: "+['S','M','L'][brush]};root.querySelector('.pause').onclick=e=>{paused=!paused;if(paused){endDrag();stopScissorSnip();}e.currentTarget.textContent=paused?"Resume":"Pause"};
+  root.querySelector('.reset').onclick=()=>{endDrag();init();palette.classList.add('hidden');draw()};root.querySelector('.brush').onclick=e=>{brush=(brush+1)%3;e.currentTarget.textContent=text("BRUSH", "Brush: ")+['S','M','L'][brush]};root.querySelector('.pause').onclick=e=>{paused=!paused;if(paused){endDrag();stopScissorSnip();}e.currentTarget.textContent=paused?text("RESUME", "Resume"):text("PAUSE", "Pause")};
   document.addEventListener('visibilitychange',()=>{if(document.hidden){endDrag();stopScissorSnip();}});window.addEventListener('pagehide',endDrag);window.addEventListener('pagehide',()=>{stopScissorSnip();audioContext?.close().catch(()=>{});});
   window.addEventListener('message',e=>{if(e.source===parent&&e.data?.type==='playable-active'){active=!!e.data.active;if(!active){endDrag();stopScissorSnip();}draw()}});init();draw();requestAnimationFrame(tick);
 })();
@@ -403,3 +422,5 @@ document.documentElement.lang = 'en';
   uiStyle.textContent="\n@font-face{font-family:UIBody;src:url('./assets/ui/Poppins-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}\n@font-face{font-family:UIBody;src:url('./assets/ui/Poppins-Bold.woff2') format('woff2');font-weight:600 900;font-style:normal;font-display:swap}\nhtml,body,#root{font-family:UIBody,system-ui,sans-serif;-webkit-text-size-adjust:100%}\nbutton{font-family:UIBody,system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.3;min-height:44px}\nbutton:focus-visible{outline:3px solid currentColor;outline-offset:4px}\nbutton:disabled{opacity:.55}\n[hidden]{display:none!important}\n.guide{font-size:18px;line-height:1.4;text-wrap:balance}\n.hud{top:30px;left:30px;right:30px;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}\n.hud.center{justify-content:center}\n.bottom{bottom:50px;left:30px;right:30px;gap:10px}\n.bottom .capability{min-height:44px;padding:10px 14px;font-size:14px;line-height:1.25;white-space:normal}\n.status{font-size:13px;line-height:1.4;bottom:108px;text-wrap:balance}\n.pill{font-size:16px;line-height:1.3;min-height:44px;padding:11px 22px}\n.modal{padding:30px 30px 50px}\n.result{max-height:100%;overflow-y:auto;padding:28px 22px}\n.result h2{font-family:Playful,UIBody,sans-serif;font-size:24px;line-height:1.25;text-wrap:balance;overflow-wrap:anywhere}\n.result p{font-size:15px;line-height:1.6;overflow-wrap:anywhere}\n.result .value{line-height:1.2;overflow-wrap:anywhere}\n.smallcaps{font-size:12px;letter-spacing:1.4px;line-height:1.4}\n\n.top{top:30px;left:30px;right:30px;gap:8px}\n.top button{min-height:44px;padding:9px 13px;font:700 14px/1.3 UIBody,system-ui,sans-serif}\n.guide{top:24%;left:30px;right:30px;width:auto;font:700 18px/1.4 UIBody,system-ui,sans-serif}\n.tools button{font:700 14px/1.3 UIBody,system-ui,sans-serif;min-height:44px;padding:9px 11px}\n.tool-row{gap:6px}\n.palette{top:90px;left:30px;width:min(245px,calc(100% - 60px));font-family:UIBody,system-ui,sans-serif}\n.palette-head{font-size:16px}.palette .done{font-size:14px;min-height:40px}\n.brightness-label{font-size:13px}.drop{min-height:44px!important}\n@media(max-width:350px){.tools{left:25px;right:25px}.tools button{padding:9px 8px}.top button{padding:9px 10px}}\n";
   document.head.append(uiStyle);
 })();
+
+});

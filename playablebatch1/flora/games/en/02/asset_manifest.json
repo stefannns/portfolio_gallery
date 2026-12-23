@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "game_id": "02",
+  "locale": "en",
+  "style_anchor": "A playful canvas sketchpad with colored strokes that become a musical composition.",
+  "font_profile": {
+    "bundled_files": [
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "Provided font used by Symphony Sketchpad: Poppins Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e38b45f06f29d168cad805bf848a9c7c4e6e7111615daa70ec4d6b6c89a9b65d"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "Provided font used by Symphony Sketchpad: Poppins Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e38b45f06f29d168cad805bf848a9c7c4e6e7111615daa70ec4d6b6c89a9b65d"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "e38b45f06f29d168cad805bf848a9c7c4e6e7111615daa70ec4d6b6c89a9b65d",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

@@ -3,7 +3,7 @@
     {
       "id": "BRUSH_1",
       "kind": "number",
-      "label": "Brush size one",
+      "label": "ブラシの太さ1",
       "value": 7,
       "default": 7,
       "min": 4,
@@ -13,7 +13,7 @@
     {
       "id": "BRUSH_2",
       "kind": "number",
-      "label": "Brush size two",
+      "label": "ブラシの太さ2",
       "value": 10,
       "default": 10,
       "min": 4,
@@ -23,7 +23,7 @@
     {
       "id": "BRUSH_3",
       "kind": "number",
-      "label": "Brush size three",
+      "label": "ブラシの太さ3",
       "value": 14,
       "default": 14,
       "min": 4,
@@ -33,7 +33,7 @@
     {
       "id": "BRUSH_4",
       "kind": "number",
-      "label": "Brush size four",
+      "label": "ブラシの太さ4",
       "value": 20,
       "default": 20,
       "min": 4,
@@ -43,7 +43,7 @@
     {
       "id": "BRUSH_5",
       "kind": "number",
-      "label": "Brush size five",
+      "label": "ブラシの太さ5",
       "value": 27,
       "default": 27,
       "min": 4,
@@ -53,7 +53,7 @@
     {
       "id": "INK_FADE_MS",
       "kind": "number",
-      "label": "Cover recovery time",
+      "label": "ガードの回復時間",
       "value": 3000,
       "default": 3000,
       "min": 2500,
@@ -63,7 +63,7 @@
     {
       "id": "INK_STEP",
       "kind": "number",
-      "label": "Word spacing",
+      "label": "単語の間隔",
       "value": 15,
       "default": 15,
       "min": 6,
@@ -73,7 +73,7 @@
     {
       "id": "ACCENT_RATE",
       "kind": "number",
-      "label": "Accent rhythm",
+      "label": "アクセントのリズム",
       "value": 6,
       "default": 6,
       "min": 3,
@@ -84,98 +84,98 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "Title",
+      "label": "タイトル",
       "value": "言葉のスケッチ",
       "default": "言葉のスケッチ",
       "max_length": 30
     },
     {
       "id": "DRAW_HINT",
-      "label": "Drawing hint",
+      "label": "描き方のヒント",
       "value": "なぞって言葉を見つけよう",
       "default": "なぞって言葉を見つけよう",
       "max_length": 30
     },
     {
       "id": "CLEAR_CANVAS",
-      "label": "Clear canvas label",
+      "label": "キャンバスを消すラベル",
       "value": "画面を消す",
       "default": "画面を消す",
       "max_length": 30
     },
     {
       "id": "BRUSH_LABEL_1",
-      "label": "Fine brush label",
+      "label": "極細ブラシのラベル",
       "value": "極細ブラシ",
       "default": "極細ブラシ",
       "max_length": 30
     },
     {
       "id": "BRUSH_LABEL_2",
-      "label": "Small brush label",
+      "label": "小さいブラシのラベル",
       "value": "小ブラシ",
       "default": "小ブラシ",
       "max_length": 30
     },
     {
       "id": "BRUSH_LABEL_3",
-      "label": "Medium brush label",
+      "label": "中くらいのブラシのラベル",
       "value": "中ブラシ",
       "default": "中ブラシ",
       "max_length": 30
     },
     {
       "id": "BRUSH_LABEL_4",
-      "label": "Large brush label",
+      "label": "大きいブラシのラベル",
       "value": "大ブラシ",
       "default": "大ブラシ",
       "max_length": 30
     },
     {
       "id": "BRUSH_LABEL_5",
-      "label": "Wide brush label",
+      "label": "太いブラシのラベル",
       "value": "特大ブラシ",
       "default": "特大ブラシ",
       "max_length": 30
     },
     {
       "id": "POEM_1",
-      "label": "Poem line one",
+      "label": "詩の1行目",
       "value": "静けさのために余白を",
       "default": "静けさのために余白を",
       "max_length": 40
     },
     {
       "id": "POEM_2",
-      "label": "Poem line two",
+      "label": "詩の2行目",
       "value": "小さな光が道になる",
       "default": "小さな光が道になる",
       "max_length": 40
     },
     {
       "id": "POEM_3",
-      "label": "Poem line three",
+      "label": "詩の3行目",
       "value": "この瞬間をそっと抱いて",
       "default": "この瞬間をそっと抱いて",
       "max_length": 40
     },
     {
       "id": "POEM_4",
-      "label": "Poem line four",
+      "label": "詩の4行目",
       "value": "手は空を覚えている",
       "default": "手は空を覚えている",
       "max_length": 40
     },
     {
       "id": "POEM_5",
-      "label": "Poem line five",
+      "label": "詩の5行目",
       "value": "やさしい動きでまた始めよう",
       "default": "やさしい動きでまた始めよう",
       "max_length": 40
     },
     {
       "id": "POEM_6",
-      "label": "Poem line six",
+      "label": "詩の6行目",
       "value": "消えても跡は残る",
       "default": "消えても跡は残る",
       "max_length": 40

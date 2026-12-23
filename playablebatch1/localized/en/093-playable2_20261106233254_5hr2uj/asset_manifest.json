@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/sfx_block.mp3",
@@ -25,7 +26,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_click.mp3",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_draw.mp3",
@@ -49,7 +52,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_footstep.mp3",
@@ -61,7 +65,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_guard.mp3",
@@ -73,7 +78,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_hit.mp3",
@@ -85,7 +91,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_punch.mp3",
@@ -97,7 +104,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_result.mp3",
@@ -109,7 +117,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_step.mp3",
@@ -121,7 +130,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_swoosh.mp3",
@@ -133,7 +143,12 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2"
   ]
 }

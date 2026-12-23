@@ -1,0 +1,723 @@
+{
+  "schema_version": 1,
+  "game_id": "22",
+  "locale": "ja",
+  "style_anchor": "A football-player identification quiz with collectible portrait cards.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff2",
+      "BarlowCondensed-BoldItalic-latin-ext.woff2",
+      "BarlowCondensed-BoldItalic-latin.woff2",
+      "BarlowCondensed-BoldItalic-vietnamese.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「このサッカー選手はだれ？」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/background-user-1532.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（background user 1532）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 84148,
+      "sha256": "43a7e80673c27e98e4c53da9b4ada825547ea245dc0c1160962b82d21736ce4f",
+      "width": 1532,
+      "height": 2048,
+      "aspect_ratio": "1532:2048"
+    },
+    {
+      "path": "assets/background-user-960.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（background user 960）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 15930,
+      "sha256": "8287a1580ee4486147e5f89977db4d43b9fd53f54b2ff917f86a7e63836562ab",
+      "width": 960,
+      "height": 1283,
+      "aspect_ratio": "960:1283"
+    },
+    {
+      "path": "assets/card-catalog.json",
+      "kind": "resource",
+      "description": "「このサッカー選手はだれ？」で使用する素材（card catalog）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 12717,
+      "sha256": "8d32fdfb5e0bcd46e8637b93fc983d4acaf87c06671031826a8cd714e89bd88c"
+    },
+    {
+      "path": "assets/flora-jp.woff2",
+      "kind": "font",
+      "description": "「このサッカー選手はだれ？」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 38216,
+      "sha256": "0ae073e63654104bb655ef816c0c8b51735be8b1c67e955da9bc97da4021c1a5"
+    },
+    {
+      "path": "assets/fonts/BarlowCondensed-BoldItalic-latin-ext.woff2",
+      "kind": "font",
+      "description": "「このサッカー選手はだれ？」で使用する素材（BarlowCondensed BoldItalic latin ext）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 9988,
+      "sha256": "241d0840af819ac18027933c98a818e5afbdbcb81b288c977fe017d6b30e5cfe"
+    },
+    {
+      "path": "assets/fonts/BarlowCondensed-BoldItalic-latin.woff2",
+      "kind": "font",
+      "description": "「このサッカー選手はだれ？」で使用する素材（BarlowCondensed BoldItalic latin）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 16348,
+      "sha256": "d55f5f9f9adf4928557a328efd8cdfd9acf21e72f9dd0ed9c8d1a3538df1418b"
+    },
+    {
+      "path": "assets/fonts/BarlowCondensed-BoldItalic-vietnamese.woff2",
+      "kind": "font",
+      "description": "「このサッカー選手はだれ？」で使用する素材（BarlowCondensed BoldItalic vietnamese）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 4800,
+      "sha256": "7c32b2ff4e84992604b46f342a6182070fe8605119d6737e5f26ae0bf4c9b69b"
+    },
+    {
+      "path": "assets/fonts/BarlowCondensed-OFL.txt",
+      "kind": "license",
+      "description": "「このサッカー選手はだれ？」で使用する素材（BarlowCondensed OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 4376,
+      "sha256": "10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817"
+    },
+    {
+      "path": "assets/idle-bellingham-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle bellingham 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 51260,
+      "sha256": "a057bfa9b810ce9c427bd40d4e90c22ddee62fc168d8ee36f2085ecbde1ef414",
+      "width": 640,
+      "height": 960,
+      "aspect_ratio": "640:960"
+    },
+    {
+      "path": "assets/idle-benzema-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle benzema 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 38578,
+      "sha256": "5c6a3277085d0455ae81a57cabf2c27fc324418fa630e564a0abc8be9edc3c24",
+      "width": 640,
+      "height": 786,
+      "aspect_ratio": "640:786"
+    },
+    {
+      "path": "assets/idle-de-bruyne-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle de bruyne 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 61034,
+      "sha256": "618fd14a9f0a562bea63c1697a292c25f23f34fb221010cf323802a1b2316a36",
+      "width": 640,
+      "height": 960,
+      "aspect_ratio": "640:960"
+    },
+    {
+      "path": "assets/idle-griezmann-768.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle griezmann 768）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 89466,
+      "sha256": "de5d92c56851559f3bb1c1a270b021996aab84a8d9d30aed23ab49d18390fea2",
+      "width": 768,
+      "height": 1022,
+      "aspect_ratio": "768:1022"
+    },
+    {
+      "path": "assets/idle-haaland-768.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle haaland 768）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 68862,
+      "sha256": "0a1103a70664e48a5474f2b28e463a2258b10db85ea451fa73a1fa3e5d4233cb",
+      "width": 768,
+      "height": 1003,
+      "aspect_ratio": "768:1003"
+    },
+    {
+      "path": "assets/idle-kane-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle kane 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 45418,
+      "sha256": "745322e7610c453738c8abf1a791bd2e4ed70bab1303bd6786ebecb7f5fe0942",
+      "width": 640,
+      "height": 833,
+      "aspect_ratio": "640:833"
+    },
+    {
+      "path": "assets/idle-lewandowski-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle lewandowski 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 71702,
+      "sha256": "432db2c01cb806354624d73767e1110570fffd0771e67b9240aa9deff513c4b5",
+      "width": 640,
+      "height": 960,
+      "aspect_ratio": "640:960"
+    },
+    {
+      "path": "assets/idle-mbappe-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle mbappe 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 35358,
+      "sha256": "c6e603626f058990a471a34adb92f9974cfaef81a3ed34e2e81f388a3883cc29",
+      "width": 640,
+      "height": 795,
+      "aspect_ratio": "640:795"
+    },
+    {
+      "path": "assets/idle-messi-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle messi 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 56878,
+      "sha256": "4fc66807ca51834ebcc274977d9d8578f1cc67017842f7e591c258ab28f2e957",
+      "width": 640,
+      "height": 960,
+      "aspect_ratio": "640:960"
+    },
+    {
+      "path": "assets/idle-modric-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle modric 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 72876,
+      "sha256": "9f5cb40abd5ef137a1fcbec4f423611793ac1ccbb077ef60b04173ad7b049f7b",
+      "width": 640,
+      "height": 960,
+      "aspect_ratio": "640:960"
+    },
+    {
+      "path": "assets/idle-neymar-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle neymar 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 50552,
+      "sha256": "2fb71d5b850e22dd78d8e3e9c965dafc194e44850d1af0c4d2a458d8e9fe2782",
+      "width": 640,
+      "height": 757,
+      "aspect_ratio": "640:757"
+    },
+    {
+      "path": "assets/idle-ronaldo-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle ronaldo 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 113706,
+      "sha256": "902511a54e5f57ceff70ea60fe0e2edd120807f92994c609accca871bb43ecda",
+      "width": 640,
+      "height": 959,
+      "aspect_ratio": "640:959"
+    },
+    {
+      "path": "assets/idle-saka-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle saka 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 70806,
+      "sha256": "06b8575ed3a3709fa16047667fe451a86ed073c45d7f23221c88c830a247d6e0",
+      "width": 640,
+      "height": 756,
+      "aspect_ratio": "640:756"
+    },
+    {
+      "path": "assets/idle-salah-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle salah 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 33006,
+      "sha256": "ed53b5ca9aea45e63372fca5fd01f7fab29a252bce547ad3ca6e1d5df8148e90",
+      "width": 640,
+      "height": 766,
+      "aspect_ratio": "640:766"
+    },
+    {
+      "path": "assets/idle-son-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle son 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 28302,
+      "sha256": "99e79a224e882e3ae98c73e5e8ea3fd4f1ab73c1ed82e50c70412c94e14bddf9",
+      "width": 640,
+      "height": 824,
+      "aspect_ratio": "640:824"
+    },
+    {
+      "path": "assets/idle-vinicius-640.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle vinicius 640）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 81994,
+      "sha256": "5293545a9b5b7c6a6979b03444cce7e742aa91bb1f58661cb91aea87bedfedc6",
+      "width": 640,
+      "height": 960,
+      "aspect_ratio": "640:960"
+    },
+    {
+      "path": "assets/idle-yamal-768.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（idle yamal 768）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 71842,
+      "sha256": "8b077abb228e567e4bd3e2663177240267765e9bc1c19a45f4d72c62be3c49bb",
+      "width": 768,
+      "height": 1025,
+      "aspect_ratio": "768:1025"
+    },
+    {
+      "path": "assets/portrait-bellingham-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait bellingham prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 134416,
+      "sha256": "bd0f45de2b55fc365335d88bb42cf65857789b50c3917a7a3ac2a5fb1b03b704",
+      "width": 1280,
+      "height": 1920,
+      "aspect_ratio": "1280:1920"
+    },
+    {
+      "path": "assets/portrait-benzema-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait benzema prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 86712,
+      "sha256": "2ee83c86671818369570623898f95bb6b66f006b487c08804af5b93d22902fd8",
+      "width": 1280,
+      "height": 1572,
+      "aspect_ratio": "1280:1572"
+    },
+    {
+      "path": "assets/portrait-de-bruyne-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait de bruyne prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 184000,
+      "sha256": "f5df1bb8b8f45577260097bc24d26406725d41c36bf8bc7cd5ad37b1f3060dfa",
+      "width": 1280,
+      "height": 1920,
+      "aspect_ratio": "1280:1920"
+    },
+    {
+      "path": "assets/portrait-griezmann-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait griezmann prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 342608,
+      "sha256": "7ff7ad676d79bc6bc2c85135928c2966f586f79aa963875da97a9660379852fe",
+      "width": 1280,
+      "height": 1703,
+      "aspect_ratio": "1280:1703"
+    },
+    {
+      "path": "assets/portrait-haaland-prism-1224.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait haaland prism 1224）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 137536,
+      "sha256": "9d2e2af5551e27145fc7fa61ef93100a08f90e4b29239c6f6baa5db0787b890a",
+      "width": 1224,
+      "height": 1599,
+      "aspect_ratio": "1224:1599"
+    },
+    {
+      "path": "assets/portrait-kane-prism-1076.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait kane prism 1076）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 126966,
+      "sha256": "1ca7da99a73817df54865fd92deb8a4fa13878a314a3201bd13bbfe3c03d561c",
+      "width": 1076,
+      "height": 1400,
+      "aspect_ratio": "1076:1400"
+    },
+    {
+      "path": "assets/portrait-lewandowski-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait lewandowski prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 407642,
+      "sha256": "7e094c213769fda40a5cb5c8d6192b4b5a5231e46e3cb3e025c319db818ca1d7",
+      "width": 1280,
+      "height": 1920,
+      "aspect_ratio": "1280:1920"
+    },
+    {
+      "path": "assets/portrait-original-1-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait original 1 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 276970,
+      "sha256": "11ac22a7caf13f02254cc0a09d1306c2534aeb3e2cad134dc917057b793bfee6",
+      "width": 1280,
+      "height": 1920,
+      "aspect_ratio": "1280:1920"
+    },
+    {
+      "path": "assets/portrait-original-2-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait original 2 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 371318,
+      "sha256": "670a2064adc55b345bc507a937a6e9185eb3d13ab4c1e6e34a976fb760b671cd",
+      "width": 1280,
+      "height": 1919,
+      "aspect_ratio": "1280:1919"
+    },
+    {
+      "path": "assets/portrait-original-3-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait original 3 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 117822,
+      "sha256": "2c21dc8431e59a31ed8c0301620cef8d13c964eba0ed3c4fe4115cb1359be007",
+      "width": 1280,
+      "height": 1591,
+      "aspect_ratio": "1280:1591"
+    },
+    {
+      "path": "assets/portrait-original-4-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait original 4 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 245852,
+      "sha256": "73df65213f112549dacf93e139fb18870fe6faf6aa3501f209257be5773a4fe7",
+      "width": 1280,
+      "height": 1515,
+      "aspect_ratio": "1280:1515"
+    },
+    {
+      "path": "assets/portrait-original-5-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait original 5 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 426358,
+      "sha256": "3bced2e9d97dd0dcdfa5a7eb939c645c642fa7c719b0e499f32075a17446c7ee",
+      "width": 1280,
+      "height": 1920,
+      "aspect_ratio": "1280:1920"
+    },
+    {
+      "path": "assets/portrait-saka-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait saka prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 207494,
+      "sha256": "e92a1b97a2595e6cea7f3a7079f786649e48b0debc16f25c87cdea8780207805",
+      "width": 1280,
+      "height": 1512,
+      "aspect_ratio": "1280:1512"
+    },
+    {
+      "path": "assets/portrait-salah-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait salah prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 83430,
+      "sha256": "418da610a1c337f46bda89fbe8d7457254703aaf27dd169a33b629c24a14f556",
+      "width": 1280,
+      "height": 1531,
+      "aspect_ratio": "1280:1531"
+    },
+    {
+      "path": "assets/portrait-son-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait son prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 59660,
+      "sha256": "c71445959dea1338dca65f4f67b52096e61dcda08a1bc4cdb1440b7abc316d47",
+      "width": 1280,
+      "height": 1647,
+      "aspect_ratio": "1280:1647"
+    },
+    {
+      "path": "assets/portrait-vinicius-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait vinicius prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 255816,
+      "sha256": "a9590d775c38e102e065756bb81ca499f9a085cfa396e9e4fb2c5698758e7c2c",
+      "width": 1280,
+      "height": 1919,
+      "aspect_ratio": "1280:1919"
+    },
+    {
+      "path": "assets/portrait-yamal-prism-1280.webp",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（portrait yamal prism 1280）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 130602,
+      "sha256": "e602bca26b6ae560c72b9f9f95ba9e5cd3521728345646bba7a1b9f2ca733ce0",
+      "width": 1280,
+      "height": 1708,
+      "aspect_ratio": "1280:1708"
+    },
+    {
+      "path": "assets/scene-grain.svg",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（scene grain）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 371,
+      "sha256": "4c506615298fce7946eb9b0f45e7074491aeb8d0d1a1a3f8c76de989dd9dd79d",
+      "width": 192.0,
+      "height": 192.0,
+      "aspect_ratio": "192:192"
+    },
+    {
+      "path": "assets/scene-spectrum.svg",
+      "kind": "image",
+      "description": "「このサッカー選手はだれ？」で使用する素材（scene spectrum）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa"
+      },
+      "bytes": 1411,
+      "sha256": "230cf92183438fbac6f18442594038e1c3b2e00ab299ab287a5dc5375354f931",
+      "width": 390.0,
+      "height": 694.0,
+      "aspect_ratio": "390:694"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "6b90a66788a8d8f38f1cf13c8025c52c8e5ded170b1f78297dc369e89cbb1faa",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

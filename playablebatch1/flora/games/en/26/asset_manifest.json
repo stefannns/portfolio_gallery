@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "game_id": "26",
+  "locale": "en",
+  "style_anchor": "A hand-lettered food decision wheel with illustrated food outcomes.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Provided font used by Food Wheel: AmaticSC Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/food-atlas-fine-r5.webp",
+      "kind": "image",
+      "description": "Provided image used by Food Wheel: food atlas fine r5.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7"
+      },
+      "bytes": 939914,
+      "sha256": "85178afd3f64f761f8355f0ab8185f17a60dae3ecff9a8671791d29a699eafe7",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/italian-atlas-fine-r5.webp",
+      "kind": "image",
+      "description": "Provided image used by Food Wheel: italian atlas fine r5.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7"
+      },
+      "bytes": 1203772,
+      "sha256": "f4b7b64de4d58d0b145c532937c4f7857e99bc51aba599d3ee297938dd006688",
+      "width": 1448,
+      "height": 1086,
+      "aspect_ratio": "1448:1086"
+    },
+    {
+      "path": "assets/settle.wav",
+      "kind": "audio",
+      "description": "Provided audio used by Food Wheel: settle.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7"
+      },
+      "bytes": 37088,
+      "sha256": "1fe25c87fb294652cc120496c3474035d1e9c3513fa927d3dc19f70936995d50"
+    },
+    {
+      "path": "assets/sprite-layout-fine-r5.json",
+      "kind": "resource",
+      "description": "Provided resource used by Food Wheel: sprite layout fine r5.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7"
+      },
+      "bytes": 9201,
+      "sha256": "a8ccfabccd1c4a545742573ca6ffa0caf3183fa72a797385fa692325a903c597"
+    },
+    {
+      "path": "assets/tick.wav",
+      "kind": "audio",
+      "description": "Provided audio used by Food Wheel: tick.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7"
+      },
+      "bytes": 4894,
+      "sha256": "a4b7404443cf5a7e35763b5aeef5aa0980235142b2087126f24bf9284c997873"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "ce69c7ffef57ced079a92931a03584eb3f8dc3aeef834bfa4b7f6c93937380c7",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

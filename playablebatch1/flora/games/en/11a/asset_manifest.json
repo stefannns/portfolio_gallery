@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "game_id": "11a",
+  "locale": "en",
+  "style_anchor": "Warm ivory printed paper, fine irregular ink lines, muted yellow, blue and brick red; eccentric framed portrait illustrations and Amatic SC hand lettering.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/clue-divider.svg",
+      "kind": "image",
+      "description": "Thin irregular hand-drawn horizontal divider in muted brown.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_svg",
+        "original_creation_prompt": "Original hand-drawn divider authored in SVG."
+      },
+      "bytes": 509,
+      "sha256": "359e190a400d2338e4195b6479256135a1b7710c0355ffee6a47d1920e5fa35d",
+      "width": 330.0,
+      "height": 9.0,
+      "aspect_ratio": "330:9"
+    },
+    {
+      "path": "assets/fonts/amatic_sc/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "preserved_original"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/portraits-extra-a.jpg",
+      "kind": "image",
+      "description": "Six additional framed portraits in a 3 by 2 atlas: pear, fish, mushroom, teapot, leaf and party hats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "generate_image",
+        "original_creation_prompt": "Use case: illustration-story. Asset type: a production sprite atlas for a hand-drawn portrait deduction game. The first input is the exact existing art style and atlas layout reference; second input is the user's original style reference. Create a NEW sheet of six different eccentric people, no repeated identities from the reference. Match the first image very strictly: delicate uneven black ink outlines, warm ivory paper, soft printed pencil-grain texture, flat muted red/yellow/blue/purple/green, quirky long noses, expressive eyes, odd whimsical hats, cream scalloped rectangular picture frames alternating brown wooden oval frames. NOT realistic, NOT 3D, NOT glossy. Landscape 1536x1024. Exactly 3 columns x 2 rows. Each complete frame centered in an equal 512x512 cell, with approximate frame bounds x=105..435 and y=35..487 within each cell; keep consistent scale, white/ivory gap outside frames, nothing crosses cell boundaries. Upper-body portraits, both hands and held object clearly visible inside frame. Distinct glasses, clothing pattern and objects MUST be legible at small size. No names, letters, labels, typography, UI or extra decorations outside frames. Objects are single clear items, not ambiguous. Exactly one person per frame. SHEET A: top left cream rectangular scalloped frame: older tan woman with silver braided hair, a yellow PEAR-shaped hat, ROUND BLACK GLASSES, blue-and-white STRIPED blouse, holding a red TEACUP. Top middle brown OVAL frame: young dark-skinned man with short red curls, a blue FISH-shaped hat, NO GLASSES, yellow POLKA-DOT shirt, holding a closed purple BOOK. Top right cream rectangular scalloped frame: pale woman with straight turquoise bob hair, a red MUSHROOM hat with cream dots, ROUND BLACK GLASSES, purple POLKA-DOT shirt, holding a large brass KEY. Bottom left brown OVAL frame: older dark-skinned woman with white coiled hair, a purple TEAPOT-shaped hat, NO GLASSES, red-and-white STRIPED blouse, holding an open blue folding FAN. Bottom middle cream rectangular scalloped frame: young brown-skinned man with wavy dark hair, a green LEAF-shaped hat, ROUND BLACK GLASSES, a completely PLAIN solid-yellow shirt with NO spots or stripes, holding a large red FLOWER. Bottom right brown OVAL frame: freckled pale man with thick black moustache, a red-and-white striped conical PARTY HAT, NO GLASSES, a completely PLAIN solid-blue shirt with NO spots or stripes, holding a large MAGNIFYING GLASS."
+      },
+      "bytes": 631711,
+      "sha256": "52abab92c1a2e9e1f3a246fe146a1e0cab49a30cd1cf6944d40cb4985765417b",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/portraits-extra-b.jpg",
+      "kind": "image",
+      "description": "Six additional framed portraits in a 3 by 2 atlas: mushroom, pear, fish, teapot, leaf and party hats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "generate_image",
+        "original_creation_prompt": "Use case: illustration-story. Asset type: a production sprite atlas for a hand-drawn portrait deduction game. The first input is the exact existing art style and atlas layout reference; second input is the user's original style reference. Create a NEW sheet of six different eccentric people, no repeated identities from the reference. Match the first image very strictly: delicate uneven black ink outlines, warm ivory paper, soft printed pencil-grain texture, flat muted red/yellow/blue/purple/green, quirky long noses, expressive eyes, odd whimsical hats, cream scalloped rectangular picture frames alternating brown wooden oval frames. NOT realistic, NOT 3D, NOT glossy. Landscape 1536x1024. Exactly 3 columns x 2 rows. Each complete frame centered in an equal 512x512 cell, with approximate frame bounds x=105..435 and y=35..487 within each cell; keep consistent scale, white/ivory gap outside frames, nothing crosses cell boundaries. Upper-body portraits, both hands and held object clearly visible inside frame. Distinct glasses, clothing pattern and objects MUST be legible at small size. No names, letters, labels, typography, UI or extra decorations outside frames. Objects are single clear items, not ambiguous. Exactly one person per frame. SHEET B: top left cream rectangular scalloped frame: dark-skinned young woman with short blue curls, a red MUSHROOM hat with cream dots, NO GLASSES, yellow-and-white STRIPED blouse, holding a blue TEACUP. Top middle brown OVAL frame: pale older man with a white beard, a yellow PEAR-shaped hat, ROUND BLACK GLASSES, red POLKA-DOT shirt, holding a purple folding FAN. Top right cream rectangular scalloped frame: brown-skinned woman with black plaits, a blue FISH-shaped hat, ROUND BLACK GLASSES, purple-and-white STRIPED blouse, holding a large brass KEY. Bottom left brown OVAL frame: pale woman with orange hair in two buns, a purple TEAPOT-shaped hat, NO GLASSES, blue POLKA-DOT blouse, holding a yellow FLOWER. Bottom middle cream rectangular scalloped frame: dark-skinned older man with a curly white moustache, a green LEAF-shaped hat, NO GLASSES, purple POLKA-DOT shirt, holding a closed red BOOK. Bottom right brown OVAL frame: tan woman with a black pixie cut and long nose, a red-and-white striped conical PARTY HAT, ROUND BLACK GLASSES, a completely PLAIN solid-red blouse with NO spots or stripes, holding a large silver SPOON."
+      },
+      "bytes": 641938,
+      "sha256": "b013f41a84419c833531b0051fdd00d60ff3279006c85c6ae49c5c1226a80300",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/portraits.webp",
+      "kind": "image",
+      "description": "Six original portraits in a 3 by 2 atlas, rectangular and oval frames, tomato, moon, flower, cloud, moth and star hats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "generate_image",
+        "original_creation_prompt": "Use case: illustration-story. Asset type: ONE game portrait sprite sheet, 3 columns by 2 rows, six original quirky human portraits with ornate frames. Input image is STYLE REFERENCE only, not content to reproduce.\nClosely follow the uploaded reference's indie editorial hand-drawn look: thin slightly uneven black pen contours, flat muted spot colors, subtle paper print grain, antique creamy yellow scalloped rectangular frames alternating with warm brown oval wooden frames, deadpan eccentric funny faces, odd costume accessories. Strong personality, restrained antique coloring, white/off-white background. No glossy/vector corporate look, no 3D shading. Faces and costume features must remain readable at tiny size.\nExact sheet geometry: landscape 1536 x 1024, exactly six equally-sized cells in a regular 3 columns x 2 rows grid. Each cell is 512x512. A complete tall framed bust sits in the center of each cell, x margin at least 70 and y margin 40; all frames approximately 320x420; large clear blank gutters; no overlaps. Background in gutters uniform ivory #faf7ed. Every frame wholly contained in its cell.\nTop left: woman with black bob hair, huge tomato-red beret with a small green leaf, NO glasses, pale yellow polka-dot blouse. Coral pink painting background. Ornate pale yellow rectangular frame.\nTop middle: dark-haired long-faced man with a purple crescent-moon cap, round black-rimmed glasses clearly over both eyes, blue-and-cream striped shirt, holding an open cream book. Pale sage background. Oval brown wooden frame.\nTop right: freckled woman with orange curly hair, NO glasses, wide sunflower-yellow petal-shaped hat and purple striped blouse, holding a single red tulip. Dusty blue background. Ornate pale yellow rectangular frame.\nBottom left: silver-haired elderly man with a puffy cloud-shaped blue hat, round black-rimmed glasses clearly over both eyes, red-and-cream striped sailor shirt. Lavender background. Oval brown wooden frame.\nBottom middle: woman with dark bob hair, a broad green hat topped with a yellow moth, round black-rimmed glasses clearly over both eyes, red polka-dot blouse, holding a tiny butterfly net. Sage green background. Ornate pale yellow rectangular frame.\nBottom right: dark-skinned cheerful man with blue curly hair, wearing a big yellow five-point STAR-shaped hat, NO glasses, a green polka-dot jacket with scalloped navy collar, holding a tiny golden trumpet. Dusty rose background. Oval brown wooden frame.\nALL portraits are human, expressive and individually drawn. No names, no letters, no symbols outside the paintings, no UI, no headings, no watermark. Each hat fits fully inside the frame. Use the exact visual grammar and line weight of the supplied reference.\n"
+      },
+      "bytes": 428252,
+      "sha256": "5461eb38f31bd0ed45297626f4bad839eb56133a04863596655a6d8a5fe87de9",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/sfx_answer_correct.mp3",
+      "kind": "audio",
+      "description": "answer correct cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 4485,
+      "sha256": "fa16a0ccc6004c439a152255153a3b7b15ddc5a817d2ae1745fd56808c5ccdc3"
+    },
+    {
+      "path": "assets/sfx_answer_wrong.mp3",
+      "kind": "audio",
+      "description": "answer wrong cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 3701,
+      "sha256": "98d63f553643e2aaabfc90f5e9e60f7a4573fa1c356da3c430ca77186237d009"
+    },
+    {
+      "path": "assets/sfx_frame_select.mp3",
+      "kind": "audio",
+      "description": "frame select cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 1873,
+      "sha256": "7d8af88c3738f3ba9296075c7830e6d5a85b2b9683aefe219fb70df40781308b"
+    },
+    {
+      "path": "assets/sfx_gallery_complete.mp3",
+      "kind": "audio",
+      "description": "gallery complete cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 7097,
+      "sha256": "fba5d644c96a1f7a5dc7eacc41e890a58ee453743452d06bb16eec6d0af6a080"
+    },
+    {
+      "path": "assets/sfx_gallery_failed.mp3",
+      "kind": "audio",
+      "description": "gallery failed cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 5530,
+      "sha256": "91bae77671927a2ca957a3ca51190ed049339372031573f130e9a6e473380241"
+    },
+    {
+      "path": "assets/sfx_gallery_open.mp3",
+      "kind": "audio",
+      "description": "gallery open cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 3179,
+      "sha256": "5af7bac7c3e05d8927b4da0913afc7c62c5e43b24ed5658b8d2fbb72bc9ba1f2"
+    },
+    {
+      "path": "assets/sfx_next_gallery.mp3",
+      "kind": "audio",
+      "description": "next gallery cue; preserved approved MP3 bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "original_offline_synthesis",
+        "original_creation_prompt": "Project-original short modal mallet synthesis. No third-party recordings or samples."
+      },
+      "bytes": 2656,
+      "sha256": "b3f8020a1ba735463fb328077aae14e2f11d236502707b8701b677d1fd387642"
+    },
+    {
+      "path": "assets/teapot-fan-distinct.jpg",
+      "kind": "image",
+      "description": "Single oval framed portrait: purple teapot hat, long black braid, teal striped blouse and blue fan.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+        "original_label": "generate_image",
+        "original_creation_prompt": "Use case: illustration-story. Asset: ONE new portrait sprite, redesigning the woman with a purple teapot hat and blue fan (bottom left in the attached sprite sheet). Use attached image ONLY as art style reference, not as a sheet layout. Create exactly ONE portrait in one complete brown wooden oval frame on warm ivory paper. Canvas exactly 768x1024 (3:4). Oval frame occupies x=35..733,y=35..989, centered, all frame edges visible, narrow ivory outside. Match the reference's uneven fine black ink line, matte muted watercolor/printed-pencil texture, eccentric storybook proportions, flat natural colors. The existing fan woman resembles an old sailor; make a COMPLETELY DIFFERENT distinctive identity: a young adult woman with a long angular warm dark-brown face, pronounced high cheekbones, strong slanted eyebrows, a long narrow nose, small asymmetric smile, and very long sleek BLACK hair in one thick side braid falling over her RIGHT shoulder. NO white hair, NO curls, NO glasses, NO facial wrinkles, NO round earrings. She wears a clearly PURPLE TEAPOT-shaped hat, and a TEAL-AND-IVORY VERTICALLY STRIPED high-neck blouse (NOT red horizontal sailor stripes). She holds an OPEN PALE BLUE FOLDING FAN off-center in her LEFT hand; fan is clear, recognizable, entirely inside frame. Her other hand rests on the braid. Inner portrait background is muted warm MUSTARD / OCHRE, NOT purple. Show bust and both hands. Her silhouette must clearly differ from the round white-haired old sailor and white-curly-haired previous fan woman. Keep the purple hat, lack of glasses, striped clothing, oval frame and fan unambiguous as playable clues. No text, no names, no labels, no UI, no extra portrait, no glamour realism, no 3D.\n"
+      },
+      "bytes": 694156,
+      "sha256": "0c219b6dd72e15498a3090c6a40dec86496e90ef193fba96320b339aed78b545",
+      "width": 1086,
+      "height": 1448,
+      "aspect_ratio": "1086:1448"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "04dfd7852defa8f93d2a7c7a3a2c8ecc85783ea36f957a5c19b0bccf99349cc8",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

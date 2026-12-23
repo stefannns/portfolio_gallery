@@ -1,0 +1,105 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Slime Launch",
+      "default": "Slime Launch",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Soft Launch number game",
+      "value": "Soft Launch number game",
+      "default": "Soft Launch number game",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Full to the brim.",
+      "value": "Full to the brim.",
+      "default": "Full to the brim.",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Drag to launch!",
+      "value": "Drag to launch!",
+      "default": "Drag to launch!",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Round complete",
+      "value": "Round complete",
+      "default": "Round complete",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Restart game",
+      "value": "Restart game",
+      "default": "Restart game",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Try Again",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "points",
+      "value": "points",
+      "default": "points",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Share",
+      "value": "Share",
+      "default": "Share",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Score",
+      "value": "Score",
+      "default": "Score",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Play",
+      "value": "Play",
+      "default": "Play",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Save",
+      "value": "Save",
+      "default": "Save",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Drag",
+      "value": "Drag",
+      "default": "Drag",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

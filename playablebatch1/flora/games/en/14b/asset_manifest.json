@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "game_id": "14b",
+  "locale": "en",
+  "style_anchor": "A comic office scene with a punching cat, reaction poses and visual damage.",
+  "font_profile": {
+    "bundled_files": [
+      "font-anton.woff",
+      "font-comic-relief-bold.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/boss-furious.webp",
+      "kind": "image",
+      "description": "boss furious",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 7454,
+      "sha256": "696b632ea0accb33a2dcf3f3fd3038dcbba332d1d68f618acb376e8959ee5693",
+      "width": 227,
+      "height": 217,
+      "aspect_ratio": "227:217"
+    },
+    {
+      "path": "assets/boss-glance.webp",
+      "kind": "image",
+      "description": "boss glance",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 6720,
+      "sha256": "a65b7edd92b05a3e9992483bd5321cbabac892613e85f1e333bd5a03385e8cb3",
+      "width": 174,
+      "height": 235,
+      "aspect_ratio": "174:235"
+    },
+    {
+      "path": "assets/boss-happy.webp",
+      "kind": "image",
+      "description": "boss happy",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 7884,
+      "sha256": "26df8d8f3d09d82eedbae9b7c66f985c8a5c84aa42ede8fc21808fd51486b599",
+      "width": 305,
+      "height": 202,
+      "aspect_ratio": "305:202"
+    },
+    {
+      "path": "assets/boss-point.webp",
+      "kind": "image",
+      "description": "boss point",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 7338,
+      "sha256": "6bc06c6966c17deae273c5ee999056c0102c79bdfb4498ec6663560dceda7a5a",
+      "width": 235,
+      "height": 205,
+      "aspect_ratio": "235:205"
+    },
+    {
+      "path": "assets/boss-talk.webp",
+      "kind": "image",
+      "description": "boss talk",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 7754,
+      "sha256": "95b585452c90f6b3caadb6f7a9954a49ed79ecedee7738373a52ebedd44e0518",
+      "width": 235,
+      "height": 220,
+      "aspect_ratio": "235:220"
+    },
+    {
+      "path": "assets/boss-watch.webp",
+      "kind": "image",
+      "description": "boss watch",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 7512,
+      "sha256": "752289ddacee5ffc7290d0c8b210333b0dfa4a92c876b52219ff5e8ad0f7f45e",
+      "width": 235,
+      "height": 217,
+      "aspect_ratio": "235:217"
+    },
+    {
+      "path": "assets/cart.webp",
+      "kind": "image",
+      "description": "cart",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 5330,
+      "sha256": "d9fcde53873a4b2caf5fc4fccb59014dcf6b7b1b61bb39cd9457e0a84a245312",
+      "width": 224,
+      "height": 132,
+      "aspect_ratio": "224:132"
+    },
+    {
+      "path": "assets/cat-caught.webp",
+      "kind": "image",
+      "description": "cat caught",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 8172,
+      "sha256": "9bea3c4eee1755f053e139e392cbef1865fe194315f6392e539e1d94e0fb0f43",
+      "width": 226,
+      "height": 250,
+      "aspect_ratio": "226:250"
+    },
+    {
+      "path": "assets/cat-defeated.webp",
+      "kind": "image",
+      "description": "cat defeated",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 7120,
+      "sha256": "10eb6fe140bf3065e64f0a57269cbe3870b80c55e4faa610b5ecc428dd9fd0ac",
+      "width": 216,
+      "height": 238,
+      "aspect_ratio": "216:238"
+    },
+    {
+      "path": "assets/cat-evil.webp",
+      "kind": "image",
+      "description": "cat evil",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 6942,
+      "sha256": "994145ca69c2e89e8f93449226a124f2d5008aae8e3b9909ff6d76489206fa65",
+      "width": 200,
+      "height": 250,
+      "aspect_ratio": "200:250"
+    },
+    {
+      "path": "assets/cat-innocent.webp",
+      "kind": "image",
+      "description": "cat innocent",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 11096,
+      "sha256": "6060fca7e7bf3d230dc643b760ff8388b776dc7c9ca3cacf466b0f0cdcb93839",
+      "width": 212,
+      "height": 250,
+      "aspect_ratio": "212:250"
+    },
+    {
+      "path": "assets/cat-punch.webp",
+      "kind": "image",
+      "description": "cat punch",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 9936,
+      "sha256": "be1380d08c87bd89561b905366ae899badf58d34804364669a6aa6356953a1b1",
+      "width": 250,
+      "height": 217,
+      "aspect_ratio": "250:217"
+    },
+    {
+      "path": "assets/cat-windup.webp",
+      "kind": "image",
+      "description": "cat windup",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 10116,
+      "sha256": "7249f75b4e7c9def2199bdfbba826cea131602a93182d2efe24eee36afe44592",
+      "width": 197,
+      "height": 250,
+      "aspect_ratio": "197:250"
+    },
+    {
+      "path": "assets/font-anton-OFL.txt",
+      "kind": "license",
+      "description": "Anton font licence (SIL OFL 1.1)",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 4484,
+      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+    },
+    {
+      "path": "assets/font-anton.woff",
+      "kind": "font",
+      "description": "caption and button font (Anton, OFL, Latin subset)",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 18108,
+      "sha256": "9a95cdfc686d1b3b7f73587cc1417f6bab4cbd2d8bd04b80f28910bce301213e"
+    },
+    {
+      "path": "assets/font-comic-relief-OFL.txt",
+      "kind": "license",
+      "description": "Comic Relief font licence (SIL OFL 1.1)",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 4396,
+      "sha256": "009b3056cef5c9bcaff872bfb0e27fa4a0f8cc6f6984cc490caf5618748d766b"
+    },
+    {
+      "path": "assets/font-comic-relief-bold.woff",
+      "kind": "font",
+      "description": "slide font (Comic Relief Bold, OFL, Latin subset)",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 25632,
+      "sha256": "c48d7b3c082d8fad28c1f000f37a0d8cbaa97fe856eaf83ddd555bce6429a236"
+    },
+    {
+      "path": "assets/lectern.webp",
+      "kind": "image",
+      "description": "lectern",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 2868,
+      "sha256": "ca5ab3eed534d011d35739e4f6b51fd03534bac0edf4b184a8a9efe8ddbad48f",
+      "width": 115,
+      "height": 168,
+      "aspect_ratio": "115:168"
+    },
+    {
+      "path": "assets/meeting-room.webp",
+      "kind": "image",
+      "description": "meeting room",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 1412,
+      "sha256": "0a5ab0a27bbdf1c1b82ec3815555efc35723995ac5d1a9ef91975159cb58f4dc",
+      "width": 227,
+      "height": 302,
+      "aspect_ratio": "227:302"
+    },
+    {
+      "path": "assets/sfx_caught.mp3",
+      "kind": "audio",
+      "description": "sfx caught",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 3969,
+      "sha256": "a7a448b6092452343991e328d8276dd0226fd53220e0c8699c7c9102f0a5f133"
+    },
+    {
+      "path": "assets/sfx_glass.mp3",
+      "kind": "audio",
+      "description": "sfx glass",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 4178,
+      "sha256": "bf21ddcd2979cd21a62fe4e051a3cd42d878319e048c44a0ab5e0ba801a75d19"
+    },
+    {
+      "path": "assets/sfx_keycap.mp3",
+      "kind": "audio",
+      "description": "sfx keycap",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 3133,
+      "sha256": "fc4f74e566e70ccdbc8c59159ec2e0ec1b4a2af285885550917aa60e6b21e0ce"
+    },
+    {
+      "path": "assets/sfx_pause.mp3",
+      "kind": "audio",
+      "description": "sfx pause",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 2297,
+      "sha256": "7ce8e8fc6b466e44a4b11ae35c1b6d5f0c116353041e9d3ca08b8704605bd06f"
+    },
+    {
+      "path": "assets/sfx_thump.mp3",
+      "kind": "audio",
+      "description": "sfx thump",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 1670,
+      "sha256": "b5b6f1923ad1e8ea7fc0d24fb70edf651322ac04cf5080f9b24667b7bb20544e"
+    },
+    {
+      "path": "assets/sfx_win.mp3",
+      "kind": "audio",
+      "description": "win sting: short smash, then a rising major arpeggio (synthesised by tools/make_win.py)",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc"
+      },
+      "bytes": 9030,
+      "sha256": "a4238186d404becf25cabfc49f4c90940eaab40fd651e2fba866502a60c150c9"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "c22cf5806c4e061ebdaea58c6a7f42abf9c4d37b2a16b03faf11b496a0d4a8cc",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

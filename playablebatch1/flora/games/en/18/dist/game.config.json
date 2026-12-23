@@ -1,0 +1,185 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_QUESTIONS",
+      "kind": "number",
+      "label": "[Gameplay] Questions per round (fixed)",
+      "value": 10,
+      "default": 10,
+      "min": 10,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "QUESTION_TIME_SECONDS",
+      "kind": "number",
+      "label": "[Gameplay] Seconds per question (fixed)",
+      "value": 10,
+      "default": 10,
+      "min": 10,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "FEEDBACK_DELAY_MS",
+      "kind": "number",
+      "label": "[Gameplay] Feedback display time (ms)",
+      "value": 1100,
+      "default": 1100,
+      "min": 500,
+      "max": 3000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "[Copy / Quiz] Quiz title",
+      "value": "WORLD FLAG QUIZ",
+      "default": "WORLD FLAG QUIZ",
+      "max_length": 30
+    },
+    {
+      "id": "QUESTION_PROMPT",
+      "label": "[Copy / Quiz] Optional shared question (blank hides it)",
+      "value": "",
+      "default": "",
+      "max_length": 90
+    },
+    {
+      "id": "TXT_START_HINT",
+      "label": "[Copy / Quiz] First-answer instruction",
+      "value": "TAP AN ANSWER TO BEGIN",
+      "default": "TAP AN ANSWER TO BEGIN",
+      "max_length": 45
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "[Copy / Quiz] Score label",
+      "value": "SCORE",
+      "default": "SCORE",
+      "max_length": 15
+    },
+    {
+      "id": "MSG_CORRECT",
+      "label": "[Copy / Feedback] Correct message",
+      "value": "CORRECT",
+      "default": "CORRECT",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_INCORRECT",
+      "label": "[Copy / Feedback] Correct-answer prefix",
+      "value": "ANSWER:",
+      "default": "ANSWER:",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_KICKER",
+      "label": "[Copy / Result] Result label",
+      "value": "RESULT",
+      "default": "RESULT",
+      "max_length": 20
+    },
+    {
+      "id": "EVAL_PERFECT",
+      "label": "[Copy / Result] Perfect-score result",
+      "value": "FLAG EXPERT",
+      "default": "FLAG EXPERT",
+      "max_length": 24
+    },
+    {
+      "id": "EVAL_GREAT",
+      "label": "[Copy / Result] Passing result",
+      "value": "SHARP EYES",
+      "default": "SHARP EYES",
+      "max_length": 24
+    },
+    {
+      "id": "EVAL_GOOD",
+      "label": "[Copy / Result] Low-score result",
+      "value": "KEEP EXPLORING",
+      "default": "KEEP EXPLORING",
+      "max_length": 24
+    },
+    {
+      "id": "BTN_PLAY_AGAIN",
+      "label": "[Copy / Result] Replay button",
+      "value": "TRY AGAIN",
+      "default": "TRY AGAIN",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_BACKGROUND",
+      "label": "[Visual] Background color (HEX)",
+      "value": "#f4efe5",
+      "default": "#f4efe5",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_PRIMARY",
+      "label": "[Visual] Card color 1 (HEX)",
+      "value": "#f4d942",
+      "default": "#f4d942",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_SECONDARY",
+      "label": "[Visual] Card color 2 (HEX)",
+      "value": "#61c98a",
+      "default": "#61c98a",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_TERTIARY",
+      "label": "[Visual] Card color 3 (HEX)",
+      "value": "#c38be8",
+      "default": "#c38be8",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_OPTION",
+      "label": "[Visual] Answer button color (HEX)",
+      "value": "#fffdf5",
+      "default": "#fffdf5",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_TEXT",
+      "label": "[Visual] Main text color (HEX)",
+      "value": "#171714",
+      "default": "#171714",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_ACCENT",
+      "label": "[Visual] Accent color (HEX)",
+      "value": "#3d79cf",
+      "default": "#3d79cf",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CORRECT",
+      "label": "[Visual] Correct-answer color (HEX)",
+      "value": "#0b6f3c",
+      "default": "#0b6f3c",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_INCORRECT",
+      "label": "[Visual] Incorrect-answer color (HEX)",
+      "value": "#b92f29",
+      "default": "#b92f29",
+      "max_length": 9
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

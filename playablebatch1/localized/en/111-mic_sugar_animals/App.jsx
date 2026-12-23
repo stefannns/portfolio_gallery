@@ -68,7 +68,7 @@ function mountPlayableMarkup(target, markup) {
 document.documentElement.lang = 'en';
 import * as THREE from 'three';
 // Readable editable source: styles, markup and game logic are contained here.
-(()=>{
+(async()=>{
 "use strict";
 // These helpers are inlined into each readable App.jsx; no external game scripts.
 const root = document.getElementById('root');
@@ -296,7 +296,22 @@ function installSingleGuideStatus(kind){
 mount(`.fit{background:#f4e8d6}.scene{position:absolute;inset:0}.scene canvas{width:100%;height:100%;display:block}.target{position:absolute;inset:0;width:390px;height:598px;pointer-events:none;z-index:2}.guide{top:93px;font:17px Playful,Arial;color:#a87952}.hud{font-size:18px;gap:13px}.dots{display:flex;gap:9px}.dot{width:7px;height:7px;background:#d5b394;border-radius:50%}.dot.done{background:#a3633c}.meter{position:absolute;left:80px;right:80px;bottom:115px;height:7px;background:#e1cbb0;border-radius:8px;overflow:hidden}.meter div{height:100%;background:#bf8054;width:0}.target-label{position:absolute;top:451px;left:30px;right:30px;text-align:center;font-size:11px;color:#b09270}.stop-sugar{position:absolute;right:29px;top:30px;background:transparent;border:1px solid #b69a73;border-radius:20px;min-height:34px;font-size:13px;padding:5px 14px}.capability{background:#fff9ed;color:#96704f;border-color:#d8c4ac}.result{background:#fff6e8}.pill{background:#b88155}`,`<div class="scene"></div><svg class="target" viewBox="0 0 390 598"><g class="outline" fill="none" stroke="#9b7350" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5" opacity=".8"><ellipse cx="195" cy="322" rx="66" ry="75"/><circle cx="195" cy="225" r="51"/><ellipse cx="160" cy="177" rx="20" ry="24"/><ellipse cx="230" cy="177" rx="20" ry="24"/></g></svg><div class="hud center"><div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div></div><button class="stop-sugar">Stop</button><div class="guide">Blow to fill · stop at the outline</div><div class="target-label"></div><div class="meter"><div></div></div>${micMarkup("Hold to blow")}${resultMarkup()}`,'#f4e8d6');
 installSingleGuideStatus('microphone');
 installPrintedPaper();
-const scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1.95,1.95,2.99,-2.99,.1,50),renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});renderer.setSize(390,598);renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.outputColorSpace=THREE.SRGBColorSpace;$('.scene').append(renderer.domElement);cam.position.set(0,0,8);scene.add(new THREE.HemisphereLight(0xfff8e2,0xcda181,1.8));const light=new THREE.DirectionalLight(0xffffff,2.6);light.position.set(-3,5,6);scene.add(light);
+// A host switching graphics backends at launch may invalidate the first
+// context. Check it before compiling programs or creating render targets.
+const gameCanvas=document.createElement('canvas');
+const gl=gameCanvas.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});
+if(!gl)throw new Error('WebGL 2 unavailable');
+gameCanvas.addEventListener('webglcontextlost',event=>{
+  event.preventDefault();
+  delete gameCanvas.dataset.rendered;
+});
+await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+if(gl.isContextLost()){
+  await new Promise(resolve=>gameCanvas.addEventListener('webglcontextrestored',resolve,{once:true}));
+}
+if(disposed)return;
+
+const scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1.95,1.95,2.99,-2.99,.1,50),renderer=new THREE.WebGLRenderer({canvas:gameCanvas,context:gl,alpha:true,antialias:true,powerPreference:'low-power'});renderer.setSize(390,598);renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.outputColorSpace=THREE.SRGBColorSpace;$('.scene').append(renderer.domElement);cam.position.set(0,0,8);scene.add(new THREE.HemisphereLight(0xfff8e2,0xcda181,1.8));const light=new THREE.DirectionalLight(0xffffff,2.6);light.position.set(-3,5,6);scene.add(light);
 // A small reflected studio gives the sugar bright glints while the paper
 // remains visible through the transmissive material and transparent canvas.
 const studio=document.createElement('canvas');studio.width=256;studio.height=128;
@@ -386,7 +401,7 @@ function breathLevel(){
 }
 function reset(){growth=.18;roundNo=0;phase='ready';quiet=0;wasBlowing=false;celebrate=0;$('.target-label').textContent='';$('.target').style.opacity='1';root.querySelectorAll('.dot').forEach(e=>e.classList.remove('done'));buildAnimal();setOutline();state('ready');}
 function stop(){if(phase!=='playing')return;if(growth>=.9&&growth<=1.13){phase='celebrate';celebrate=1.2;success();root.querySelectorAll('.dot')[roundNo].classList.add('done');$('.target-label').textContent="Perfect!";state('matched');}else if(growth>1.13){phase='result';fail();result("Too much air!",roundNo+'/3',"Keep a little room for the last breath.",reset);}else{$('.target-label').textContent="A little more air…";}}
-on($('.stop-sugar'),'click',()=>{gesture();stop();});micControls();installMicrophoneRecordingControl();reset();loop((dt,t)=>{const v=breathLevel();if(v>.12&&phase==='ready'){phase='playing';gesture();state('playing');}if(phase==='playing'){if(v>.12){growth+=dt*v*.32;wasBlowing=true;quiet=0;}else if(wasBlowing){quiet+=dt;if(quiet>.55){wasBlowing=false;stop();}}if(growth>1.32){phase='result';fail();result('Pop!',roundNo+'/3',"Stop when the sugar meets the outline.",reset);}}if(phase==='celebrate'){celebrate-=dt;if(celebrate<=0){roundNo++;if(roundNo===3){phase='result';result("Sweet little collection",'3/3',"Three sugar animals, made with a breath.",reset);}else{phase='ready';growth=.18;quiet=0;wasBlowing=false;buildAnimal();setOutline();$('.target-label').textContent="Blow the next little friend";state('ready');}}}const s=Math.min(1.32,growth);animal.scale.set(s,s,s);animal.rotation.y=Math.sin(t*.8)*.07;$('.meter div').style.width=clamp(growth/1.32*100,0,100)+'%';root.dataset.growth=growth.toFixed(3);renderer.render(scene,cam);});cleanups.push(()=>{animal.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose();}});renderer.dispose();});
+on($('.stop-sugar'),'click',()=>{gesture();stop();});micControls();installMicrophoneRecordingControl();reset();loop((dt,t)=>{const v=breathLevel();if(v>.12&&phase==='ready'){phase='playing';gesture();state('playing');}if(phase==='playing'){if(v>.12){growth+=dt*v*.32;wasBlowing=true;quiet=0;}else if(wasBlowing){quiet+=dt;if(quiet>.55){wasBlowing=false;stop();}}if(growth>1.32){phase='result';fail();result('Pop!',roundNo+'/3',"Stop when the sugar meets the outline.",reset);}}if(phase==='celebrate'){celebrate-=dt;if(celebrate<=0){roundNo++;if(roundNo===3){phase='result';result("Sweet little collection",'3/3',"Three sugar animals, made with a breath.",reset);}else{phase='ready';growth=.18;quiet=0;wasBlowing=false;buildAnimal();setOutline();$('.target-label').textContent="Blow the next little friend";state('ready');}}}const s=Math.min(1.32,growth);animal.scale.set(s,s,s);animal.rotation.y=Math.sin(t*.8)*.07;$('.meter div').style.width=clamp(growth/1.32*100,0,100)+'%';root.dataset.growth=growth.toFixed(3);renderer.render(scene,cam);if(!gl.isContextLost()&&!gameCanvas.dataset.rendered&&renderer.info.render.calls>0&&gl.getError()===gl.NO_ERROR)gameCanvas.dataset.rendered='true';});cleanups.push(()=>{animal.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose();}});renderer.dispose();});
 
 configure(()=>{paintPaperBackdrop();syncCandyPaper();if($('.guide'))$('.guide').textContent=String(setting('GUIDE',"Blow to fill the outline · stop in time"));});
 })();

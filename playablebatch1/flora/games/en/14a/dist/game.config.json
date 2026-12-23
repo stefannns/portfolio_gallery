@@ -1,0 +1,467 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "walk_window",
+      "kind": "number",
+      "label": "Base interval for random look-backs",
+      "value": 2,
+      "default": 2,
+      "min": 1.25,
+      "max": 6,
+      "step": 0.05
+    },
+    {
+      "id": "turn_warning",
+      "label": "Shoulder warning length",
+      "kind": "number",
+      "value": 0.85,
+      "default": 0.85,
+      "min": 0.65,
+      "max": 1.6,
+      "step": 0.01
+    },
+    {
+      "id": "look_length",
+      "label": "Look-back length",
+      "kind": "number",
+      "value": 1.22,
+      "default": 1.22,
+      "min": 0.85,
+      "max": 2.5,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "line1",
+      "label": "Opening remark",
+      "value": "I made a billion dollars today.",
+      "default": "I made a billion dollars today.",
+      "max_length": 70
+    },
+    {
+      "id": "line2",
+      "label": "Second remark",
+      "value": "I just bought a sports car.",
+      "default": "I just bought a sports car.",
+      "max_length": 70
+    },
+    {
+      "id": "line3",
+      "label": "Interrupted remark",
+      "value": "Which beach house? I have three.",
+      "default": "Which beach house? I have three.",
+      "max_length": 70
+    },
+    {
+      "id": "aside",
+      "label": "Idle remark",
+      "value": "My yacht feels small lately.",
+      "default": "My yacht feels small lately.",
+      "max_length": 70
+    },
+    {
+      "id": "firstHint",
+      "label": "First throw hint",
+      "value": "Score 50 points. Stop throwing when you see “!”",
+      "default": "Score 50 points. Stop throwing when you see “!”",
+      "max_length": 70
+    },
+    {
+      "id": "warning",
+      "label": "Shoulder warning",
+      "value": "Turning…",
+      "default": "Turning…",
+      "max_length": 70
+    },
+    {
+      "id": "watching",
+      "label": "Look-back hint",
+      "value": "Hold still.",
+      "default": "Hold still.",
+      "max_length": 70
+    },
+    {
+      "id": "win",
+      "label": "Win line",
+      "value": "Loot dropped.",
+      "default": "Loot dropped.",
+      "max_length": 70
+    },
+    {
+      "id": "fail",
+      "label": "Caught line",
+      "value": "Caught!",
+      "default": "Caught!",
+      "max_length": 70
+    },
+    {
+      "id": "replay",
+      "label": "Replay button",
+      "value": "Replay",
+      "default": "Replay",
+      "max_length": 70
+    },
+    {
+      "id": "retry",
+      "label": "Retry button",
+      "value": "Retry",
+      "default": "Retry",
+      "max_length": 70
+    },
+    {
+      "id": "line5",
+      "label": "Boast 5",
+      "value": "This watch? Fifty grand.",
+      "default": "This watch? Fifty grand.",
+      "max_length": 70
+    },
+    {
+      "id": "line6",
+      "label": "Boast 6",
+      "value": "A mortgage? I paid cash.",
+      "default": "A mortgage? I paid cash.",
+      "max_length": 70
+    },
+    {
+      "id": "line7",
+      "label": "Boast 7",
+      "value": "Full hotel? I own it.",
+      "default": "Full hotel? I own it.",
+      "max_length": 70
+    },
+    {
+      "id": "line10",
+      "label": "Boast 10",
+      "value": "I tipped the waiter $1,000.",
+      "default": "I tipped the waiter $1,000.",
+      "max_length": 70
+    },
+    {
+      "id": "line13",
+      "label": "Boast 13",
+      "value": "That's my island over there.",
+      "default": "That's my island over there.",
+      "max_length": 70
+    },
+    {
+      "id": "line15",
+      "label": "Boast 15",
+      "value": "My dog's collar is solid gold.",
+      "default": "My dog's collar is solid gold.",
+      "max_length": 70
+    },
+    {
+      "id": "line17",
+      "label": "Boast 17",
+      "value": "Does anyone actually fly coach?",
+      "default": "Does anyone actually fly coach?",
+      "max_length": 70
+    },
+    {
+      "id": "line18",
+      "label": "Boast 18",
+      "value": "These are my cheap shoes. Three grand.",
+      "default": "These are my cheap shoes. Three grand.",
+      "max_length": 70
+    },
+    {
+      "id": "line22",
+      "label": "Boast 22",
+      "value": "My wine comes from my own vineyard.",
+      "default": "My wine comes from my own vineyard.",
+      "max_length": 70
+    },
+    {
+      "id": "line23",
+      "label": "Boast 23",
+      "value": "Dinner was only five grand.",
+      "default": "Dinner was only five grand.",
+      "max_length": 70
+    },
+    {
+      "id": "line25",
+      "label": "Boast 25",
+      "value": "The bigger diamond is mine.",
+      "default": "The bigger diamond is mine.",
+      "max_length": 70
+    },
+    {
+      "id": "line27",
+      "label": "Boast 27",
+      "value": "My dog has a private chef.",
+      "default": "My dog has a private chef.",
+      "max_length": 70
+    },
+    {
+      "id": "line28",
+      "label": "Boast 28",
+      "value": "I don't buy tickets. I own the team.",
+      "default": "I don't buy tickets. I own the team.",
+      "max_length": 70
+    },
+    {
+      "id": "line30",
+      "label": "Boast 30",
+      "value": "My nap earned me ten grand.",
+      "default": "My nap earned me ten grand.",
+      "max_length": 70
+    },
+    {
+      "id": "line32",
+      "label": "Boast 32",
+      "value": "Twelve bedrooms. Just me.",
+      "default": "Twelve bedrooms. Just me.",
+      "max_length": 70
+    },
+    {
+      "id": "line35",
+      "label": "Boast 35",
+      "value": "My basement has a bowling alley.",
+      "default": "My basement has a bowling alley.",
+      "max_length": 70
+    },
+    {
+      "id": "line37",
+      "label": "Boast 37",
+      "value": "Fifteen grand for a guitar? Sold.",
+      "default": "Fifteen grand for a guitar? Sold.",
+      "max_length": 70
+    },
+    {
+      "id": "line40",
+      "label": "Boast 40",
+      "value": "I bought a painting for a million.",
+      "default": "I bought a painting for a million.",
+      "max_length": 70
+    },
+    {
+      "id": "line41",
+      "label": "Boast 41",
+      "value": "My closet is bigger than my first house.",
+      "default": "My closet is bigger than my first house.",
+      "max_length": 70
+    },
+    {
+      "id": "line45",
+      "label": "Boast 45",
+      "value": "I flew my chef in from Italy.",
+      "default": "I flew my chef in from Italy.",
+      "max_length": 70
+    },
+    {
+      "id": "line46",
+      "label": "Boast 46",
+      "value": "I just sold my company for millions.",
+      "default": "I just sold my company for millions.",
+      "max_length": 70
+    },
+    {
+      "id": "line50",
+      "label": "Boast 50",
+      "value": "Traffic? I'll take my helicopter.",
+      "default": "Traffic? I'll take my helicopter.",
+      "max_length": 70
+    },
+    {
+      "id": "line53",
+      "label": "Boast 53",
+      "value": "I bought the top floor for my cat.",
+      "default": "I bought the top floor for my cat.",
+      "max_length": 70
+    },
+    {
+      "id": "line54",
+      "label": "Boast 54",
+      "value": "My new watch cost more than my first car.",
+      "default": "My new watch cost more than my first car.",
+      "max_length": 70
+    },
+    {
+      "id": "line57",
+      "label": "Boast 57",
+      "value": "I booked the whole hotel for one night.",
+      "default": "I booked the whole hotel for one night.",
+      "max_length": 70
+    },
+    {
+      "id": "finalAside",
+      "label": "Interrupted boast",
+      "value": "My second private jet cost—",
+      "default": "My second private jet cost—",
+      "max_length": 70
+    }
+  ],
+  "images": [
+    {
+      "id": "cake",
+      "label": "Bitten Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    },
+    {
+      "id": "catch",
+      "label": "Catch",
+      "path": "./assets/catch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "flinch",
+      "label": "Flinch",
+      "path": "./assets/flinch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "look",
+      "label": "Look",
+      "path": "./assets/look.webp",
+      "replaceable": false
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "path": "./assets/paper.png",
+      "replaceable": true
+    },
+    {
+      "id": "peel",
+      "label": "Banana Peel",
+      "path": "./assets/peel.png",
+      "replaceable": true
+    },
+    {
+      "id": "prone",
+      "label": "Prone",
+      "path": "./assets/prone.webp",
+      "replaceable": false
+    },
+    {
+      "id": "shoulder",
+      "label": "Shoulder",
+      "path": "./assets/shoulder.webp",
+      "replaceable": false
+    },
+    {
+      "id": "star",
+      "label": "Star",
+      "path": "./assets/star.png",
+      "replaceable": false
+    },
+    {
+      "id": "stride0",
+      "label": "Stair tracking sheet 0",
+      "path": "./assets/stride-0.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride1",
+      "label": "Stair tracking sheet 1",
+      "path": "./assets/stride-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride2",
+      "label": "Stair tracking sheet 2",
+      "path": "./assets/stride-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride3",
+      "label": "Stair tracking sheet 3",
+      "path": "./assets/stride-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride4",
+      "label": "Stair tracking sheet 4",
+      "path": "./assets/stride-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride5",
+      "label": "Stair tracking sheet 5",
+      "path": "./assets/stride-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride6",
+      "label": "Stair tracking sheet 6",
+      "path": "./assets/stride-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride7",
+      "label": "Stair tracking sheet 7",
+      "path": "./assets/stride-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stumble",
+      "label": "Stumble",
+      "path": "./assets/stumble.webp",
+      "replaceable": false
+    },
+    {
+      "id": "pose0",
+      "path": "assets/pose0.webp",
+      "label": "Stair pose 1",
+      "replaceable": false
+    },
+    {
+      "id": "pose1",
+      "path": "assets/pose1.webp",
+      "label": "Stair pose 2",
+      "replaceable": false
+    },
+    {
+      "id": "pose2",
+      "path": "assets/pose2.webp",
+      "label": "Stair pose 3",
+      "replaceable": false
+    },
+    {
+      "id": "pose3",
+      "path": "assets/pose3.webp",
+      "label": "Stair pose 4",
+      "replaceable": false
+    },
+    {
+      "id": "bottle",
+      "path": "./assets/bottle.png",
+      "label": "Plastic Bottle",
+      "replaceable": true
+    },
+    {
+      "id": "eggshell",
+      "path": "./assets/eggshell.png",
+      "label": "Eggshell",
+      "replaceable": true
+    },
+    {
+      "id": "slime",
+      "path": "./assets/slime.png",
+      "label": "Green Slime",
+      "replaceable": true
+    },
+    {
+      "id": "chocolate",
+      "path": "./assets/chocolate.png",
+      "label": "Odd-Shaped Chocolate",
+      "replaceable": true
+    },
+    {
+      "id": "angry",
+      "path": "./assets/angry.webp",
+      "label": "Caught Reaction",
+      "replaceable": false
+    }
+  ]
+}

@@ -11,7 +11,7 @@
     {
       "id": "fallSpeed",
       "kind": "number",
-      "label": "fallSpeed",
+      "label": "落下速度",
       "value": 900,
       "default": 900,
       "min": 200,
@@ -21,7 +21,7 @@
     {
       "id": "wigFitFactor",
       "kind": "number",
-      "label": "wigFitFactor",
+      "label": "かつらのフィット率",
       "value": 2.05,
       "default": 2.05,
       "min": 1.2,
@@ -34,7 +34,8 @@
       "id": "GUIDE",
       "label": "開始時の案内",
       "value": "タップでかつらを止めよう",
-      "max_length": 64
+      "max_length": 64,
+      "default": "タップでかつらを止めよう"
     }
   ],
   "images": [

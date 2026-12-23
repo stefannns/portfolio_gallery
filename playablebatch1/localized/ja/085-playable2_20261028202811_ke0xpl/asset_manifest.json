@@ -13,7 +13,8 @@
       "recommended_size": "800x800",
       "width": 800,
       "height": 800,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/cat-phone-sofa.webp",
@@ -25,7 +26,8 @@
       "recommended_size": "800x800",
       "width": 800,
       "height": 800,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/cat-phone-window.webp",
@@ -37,7 +39,8 @@
       "recommended_size": "800x800",
       "width": 800,
       "height": 800,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -49,7 +52,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -61,7 +65,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/sfx_click_soft.mp3",
@@ -73,7 +78,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_squish.mp3",
@@ -85,7 +91,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -99,8 +106,14 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2"
+  ]
 }

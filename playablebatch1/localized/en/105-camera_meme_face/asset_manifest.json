@@ -19,7 +19,10 @@
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "changes": "Expanded source crop to square preserving the full facial expression; resize512×512 and WebP conversion. No letterboxing.",
-      "attribution": "Grumpy Cat — Gage Skidmore; CC BY-SA 3.0; Portrait crop, resize and placement on a neutral512×320 paper-colored target frame; converted to WebP."
+      "attribution": "Grumpy Cat — Gage Skidmore; CC BY-SA 3.0; Portrait crop, resize and placement on a neutral512×320 paper-colored target frame; converted to WebP.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "MEME_2",
@@ -34,7 +37,10 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "Expanded source crop to square preserving the full facial expression; resize512×512 and WebP conversion. No letterboxing.",
-      "attribution": "Sleepy tongue-out cat — .Jennifer Leigh.; CC BY 2.0; Portrait crop, resize and placement on a neutral512×320 paper-colored target frame; converted to WebP."
+      "attribution": "Sleepy tongue-out cat — .Jennifer Leigh.; CC BY 2.0; Portrait crop, resize and placement on a neutral512×320 paper-colored target frame; converted to WebP.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "MEME_3",
@@ -49,28 +55,42 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "Expanded source crop to square preserving the full facial expression; resize512×512 and WebP conversion. No letterboxing.",
-      "attribution": "Wide-eyed surprised cat — Feitidede; CC BY 4.0; Portrait crop, resize and placement on a neutral512×320 paper-colored target frame; converted to WebP."
+      "attribution": "Wide-eyed surprised cat — Feitidede; CC BY 4.0; Portrait crop, resize and placement on a neutral512×320 paper-colored target frame; converted to WebP.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "PLAYFUL_FONT",
       "path": "assets/playful.woff2",
       "type": "font",
       "source": "provided",
-      "description": "Existing collection DynaPuff SemiBold display font"
+      "description": "Existing collection DynaPuff SemiBold display font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "id": "PAPER_BACKDROP",
@@ -79,7 +99,10 @@
       "width": 256,
       "height": 256,
       "source": "procedural",
-      "description": "Game 105: seamless flat #e9e0c7 print paper with restrained ink dots, fibers and grain; code-native SVG."
+      "description": "Game 105: seamless flat #e9e0c7 print paper with restrained ink dots, fibers and grain; code-native SVG.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "MEME_4",
@@ -90,12 +113,23 @@
       "source": "user-provided",
       "description": "User-supplied wet kitten expression. Original PNG preserved byte-for-byte; native UI frames source rectangle (0,25,360,360), consistently used for main reference, result original and visual-match analysis.",
       "changes": "No raster edits, redraw, conversion or resampling. Crop and presentation occur only in editable App.jsx.",
-      "sha256": "644fb74e02023b84c1cae78b75719edeb82ecd4d9e9e2975df6ded9dcb2989d1"
+      "sha256": "644fb74e02023b84c1cae78b75719edeb82ecd4d9e9e2975df6ded9dcb2989d1",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     }
   ],
   "localization": {
     "locale": "en",
     "title": "Match the Face",
     "source_locale": "it"
-  }
+  },
+  "content_locale": "en",
+  "style_anchor": "Reference recreation; portrait FYP; static live first frame — Match the Face",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/playful.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

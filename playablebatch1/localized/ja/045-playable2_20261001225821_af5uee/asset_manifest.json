@@ -6,14 +6,16 @@
     {
       "path": "assets/beach-sand-v1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A star drawing challenge on a beach and coconut scene. Preserve the current sand texture, coconut image, high-contrast drawing marks and readable guide capsule. Asset requirement: Existing Main Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Main Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "2:3",
       "size_tier": "full",
       "recommended_size": "780x1170",
       "width": 780,
       "height": 1170,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A star drawing challenge on a beach and coconut scene. Preserve the current sand texture, coconut image, high-contrast drawing marks and readable guide capsule. Asset requirement: Existing Main Background artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -37,19 +40,22 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/img_coconut_uncarved.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A star drawing challenge on a beach and coconut scene. Preserve the current sand texture, coconut image, high-contrast drawing marks and readable guide capsule. Asset requirement: Existing Coconut Object artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Coconut Object artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "128:119",
       "size_tier": "medium",
       "recommended_size": "640x595",
       "width": 640,
       "height": 595,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A star drawing challenge on a beach and coconut scene. Preserve the current sand texture, coconut image, high-contrast drawing marks and readable guide capsule. Asset requirement: Existing Coconut Object artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -63,8 +69,14 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2"
+  ]
 }

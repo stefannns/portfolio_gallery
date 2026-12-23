@@ -11,14 +11,20 @@
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -32,7 +38,8 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
   "content_locale": "ja",
@@ -40,5 +47,12 @@
     "locale": "ja",
     "title": "魔法のボール",
     "source_locale": "it"
-  }
+  },
+  "style_anchor": "Source-reference recreation; portrait FYP 390x598 baseline — 魔法のボール",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

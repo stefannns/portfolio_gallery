@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "game_id": "28",
+  "locale": "ja",
+  "style_anchor": "A compact minecart adventure with a readable track, scenery and action feedback.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "TikTokSans-variable.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「トロッコ大冒険」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "fcf75a445907e198154e3d83575293e77ea189dde6fcda833e7640268c564b83"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/characters/riders-v4.webp",
+      "kind": "image",
+      "description": "「トロッコ大冒険」で使用する素材（riders v4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "fcf75a445907e198154e3d83575293e77ea189dde6fcda833e7640268c564b83"
+      },
+      "bytes": 954832,
+      "sha256": "f6f541666a8d7306af39becffba19e35ca69fdf91af7154ac60ad4a6cff7e3de",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「トロッコ大冒険」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "fcf75a445907e198154e3d83575293e77ea189dde6fcda833e7640268c564b83",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 69352,
+      "sha256": "0844bb1f4cc2f01e7e6d444c9f40ac71ec49db08bdae9d0ed6903e79cd39d70c"
+    },
+    {
+      "path": "assets/ui/fonts/TikTokSans-variable.ttf",
+      "kind": "font",
+      "description": "「トロッコ大冒険」で使用する素材（TikTokSans variable）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "fcf75a445907e198154e3d83575293e77ea189dde6fcda833e7640268c564b83"
+      },
+      "bytes": 761964,
+      "sha256": "0e7f0a3e924c9a86478fc6fc2946de2e4ab8fc704ed72ee40434ade94bb9b0c6"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "fcf75a445907e198154e3d83575293e77ea189dde6fcda833e7640268c564b83",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

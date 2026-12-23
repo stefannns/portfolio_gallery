@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 884" fill="none">
+  <g stroke="#fffdf5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".38">
+    <!-- Loose chalk player positions and curved runs; no text or field frame. -->
+    <g transform="translate(0 56)">
+    <path d="M67 124c-15-3-20 17-7 23 16 6 25-17 7-23ZM180 110l16 18m0-19-17 20M336 143c-16-5-23 16-9 23 17 7 27-18 9-23"/>
+    <path d="M88 139c31 7 53 3 76-12m-13-2 14 1-5 13M350 143c13-22 28-29 51-30m-10-7 11 7-10 8"/>
+    </g>
+    <g transform="translate(0 -64)">
+    <path d="M76 732c-14-4-21 16-8 22 18 8 26-18 8-22ZM216 801c-15-3-22 18-7 23 17 5 24-20 7-23ZM373 748l18 17m-1-19-16 22M292 725l15 16m-1-18-16 19"/>
+    <path d="M92 740c46-8 72 10 105 46m-1-14 2 16-16-4M235 804c56 3 93-9 124-37m-15 1 17-3-5 16"/>
+    <path d="M117 830c27-22 45-31 67-30" stroke-dasharray="7 8"/>
+    <path d="m174 794 12 6-10 9"/>
+    </g>
+  </g>
+</svg>

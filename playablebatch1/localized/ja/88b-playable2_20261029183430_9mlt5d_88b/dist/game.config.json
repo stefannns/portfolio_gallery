@@ -3,7 +3,7 @@
     {
       "id": "ORBIT_SPEED",
       "kind": "number",
-      "label": "Orbit speed",
+      "label": "軌道上の速度",
       "value": 0.0018,
       "default": 0.0018,
       "min": 0.0008,
@@ -13,7 +13,7 @@
     {
       "id": "FLIGHT_MS",
       "kind": "number",
-      "label": "Flight duration",
+      "label": "飛行時間",
       "value": 560,
       "default": 560,
       "min": 360,
@@ -23,7 +23,7 @@
     {
       "id": "TARGET_RADIUS",
       "kind": "number",
-      "label": "Target orbit radius",
+      "label": "目標軌道の半径",
       "value": 52,
       "default": 52,
       "min": 42,
@@ -33,7 +33,7 @@
     {
       "id": "SCORE_PER_CATCH",
       "kind": "number",
-      "label": "Catch score",
+      "label": "キャッチ時の得点",
       "value": 1,
       "default": 1,
       "min": 1,
@@ -43,7 +43,7 @@
     {
       "id": "SWEET_HALF_ANGLE",
       "kind": "number",
-      "label": "Sweet range half-width (radians)",
+      "label": "最適範囲の半幅（ラジアン）",
       "value": 0.42,
       "default": 0.42,
       "min": 0.2,
@@ -53,7 +53,7 @@
     {
       "id": "FLIGHT_SPEED",
       "kind": "number",
-      "label": "Free-flight speed",
+      "label": "自由飛行の速さ",
       "value": 0.42,
       "default": 0.42,
       "min": 0.2,
@@ -63,7 +63,7 @@
     {
       "id": "CAPTURE_BAND",
       "kind": "number",
-      "label": "Orbit ring tolerance",
+      "label": "軌道リングの許容幅",
       "value": 8,
       "default": 8,
       "min": 3,
@@ -73,7 +73,7 @@
     {
       "id": "SPEED_PER_LAUNCH",
       "kind": "number",
-      "label": "Speed increase per launch (%)",
+      "label": "発射ごとの速度増加率（％）",
       "value": 15,
       "default": 15,
       "min": 0,
@@ -84,77 +84,77 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "Title",
+      "label": "タイトル",
       "value": "オービットジャンプ",
       "default": "オービットジャンプ",
       "max_length": 20
     },
     {
       "id": "GUIDE",
-      "label": "Gameplay guide",
+      "label": "遊び方の案内",
       "value": "タップで発射、次の軌道を狙おう",
       "default": "タップで発射、次の軌道を狙おう",
       "max_length": 48
     },
     {
       "id": "SCORE_LABEL",
-      "label": "Score label",
+      "label": "スコアのラベル",
       "value": "スコア",
       "default": "スコア",
       "max_length": 12
     },
     {
       "id": "BEST_LABEL",
-      "label": "Best label",
+      "label": "ベスト記録のラベル",
       "value": "ベスト",
       "default": "ベスト",
       "max_length": 12
     },
     {
       "id": "PERFECT_LABEL",
-      "label": "Perfect feedback",
+      "label": "パーフェクト時の表示",
       "value": "パーフェクト",
       "default": "パーフェクト",
       "max_length": 12
     },
     {
       "id": "MISS_LABEL",
-      "label": "Miss feedback",
+      "label": "ミス時の表示",
       "value": "ミス",
       "default": "ミス",
       "max_length": 12
     },
     {
       "id": "PAUSED_LABEL",
-      "label": "Paused label",
+      "label": "一時停止中のラベル",
       "value": "一時停止中",
       "default": "一時停止中",
       "max_length": 12
     },
     {
       "id": "PLAY_AGAIN",
-      "label": "Retry button",
+      "label": "再挑戦ボタン",
       "value": "もう一度",
       "default": "もう一度",
       "max_length": 20
     },
     {
       "id": "UNLOCKED_LABEL",
-      "label": "Unlocks label",
+      "label": "解放のラベル",
       "value": "解放済み",
       "default": "解放済み",
       "max_length": 20
     },
     {
       "id": "PAUSE_LABEL",
-      "label": "Pause accessibility label",
+      "label": "一時停止の読み上げラベル",
       "value": "一時停止",
       "default": "一時停止",
       "max_length": 12
     },
     {
       "id": "RESUME_LABEL",
-      "label": "Resume accessibility label",
+      "label": "再開の読み上げラベル",
       "value": "再開",
       "default": "再開",
       "max_length": 12
@@ -163,7 +163,7 @@
   "images": [
     {
       "id": "BG_PAPER",
-      "label": "Yellow paper with faint printed dots",
+      "label": "薄いドット模様の黄色い紙",
       "path": "./assets/yellow-paper-dots-v3.svg",
       "replaceable": true
     }

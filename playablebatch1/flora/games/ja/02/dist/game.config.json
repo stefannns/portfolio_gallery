@@ -1,0 +1,88 @@
+{
+  "tweaks": [
+    {
+      "id": "DEFAULT_BPM",
+      "kind": "number",
+      "label": "初期テンポ（BPM）",
+      "value": 120,
+      "default": 120,
+      "min": 80,
+      "max": 160,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "お絵描きシンフォニー",
+      "default": "お絵描きシンフォニー",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始ボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_PLAY",
+      "label": "再生ボタン",
+      "value": "再生",
+      "default": "再生",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_PAUSE",
+      "label": "一時停止ボタン",
+      "value": "一時停止",
+      "default": "一時停止",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_UNDO",
+      "label": "元に戻すボタン",
+      "value": "元に戻す",
+      "default": "元に戻す",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_CLEAR",
+      "label": "全消去ボタン",
+      "value": "全消去",
+      "default": "全消去",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_SAVE",
+      "label": "保存ボタン",
+      "value": "保存",
+      "default": "保存",
+      "max_length": 15
+    },
+    {
+      "id": "LBL_BPM",
+      "label": "テンポの単位",
+      "value": "BPM",
+      "default": "BPM",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_EMPTY",
+      "label": "空白時のメッセージ",
+      "value": "まず絵を描いてみよう！",
+      "default": "まず絵を描いてみよう！",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "START_LEVEL",
+      "kind": "number",
+      "label": "Starting level",
+      "value": 1,
+      "default": 1,
+      "min": 1,
+      "max": 4,
+      "step": 1
+    },
+    {
+      "id": "SOUND_ENABLED",
+      "kind": "boolean",
+      "label": "Sound enabled",
+      "value": true,
+      "default": true
+    },
+    {
+      "id": "HINT_ENABLED",
+      "kind": "boolean",
+      "label": "Hints enabled",
+      "value": true,
+      "default": true
+    },
+    {
+      "id": "CELEBRATION_ENABLED",
+      "kind": "boolean",
+      "label": "Celebration enabled",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Cozy Critters",
+      "default": "Cozy Critters",
+      "max_length": 32
+    },
+    {
+      "id": "INVALID",
+      "label": "Invalid placement hint",
+      "value": "Try an empty spot.",
+      "default": "Try an empty spot.",
+      "max_length": 80
+    },
+    {
+      "id": "ROTATION_BLOCKED",
+      "label": "Blocked rotation hint",
+      "value": "Another pet is in the way. Make some room.",
+      "default": "Another pet is in the way. Make some room.",
+      "max_length": 80
+    },
+    {
+      "id": "HINT_MESSAGE",
+      "label": "Hint instructions",
+      "value": "Fill this outline.",
+      "default": "Fill this outline.",
+      "max_length": 80
+    },
+    {
+      "id": "BLOCKED",
+      "label": "Adjustment hint",
+      "value": "Move this pet or tap Undo.",
+      "default": "Move this pet or tap Undo.",
+      "max_length": 100
+    },
+    {
+      "id": "BLOCKED_MANY",
+      "label": "Multiple undo hint",
+      "value": "Undo a few moves, then ask for a hint.",
+      "default": "Undo a few moves, then ask for a hint.",
+      "max_length": 100
+    },
+    {
+      "id": "TRAY_LABEL",
+      "label": "Waiting area title",
+      "value": "Pets to Place",
+      "default": "Pets to Place",
+      "max_length": 50
+    },
+    {
+      "id": "RESET_LABEL",
+      "label": "Reset button",
+      "value": "Restart",
+      "default": "Restart",
+      "max_length": 40
+    },
+    {
+      "id": "UNDO_LABEL",
+      "label": "Undo button",
+      "value": "Undo",
+      "default": "Undo",
+      "max_length": 40
+    },
+    {
+      "id": "ROTATE_LABEL",
+      "label": "Rotate button",
+      "value": "Rotate",
+      "default": "Rotate",
+      "max_length": 26
+    },
+    {
+      "id": "HINT_LABEL",
+      "label": "Hint button",
+      "value": "Hint",
+      "default": "Hint",
+      "max_length": 40
+    },
+    {
+      "id": "SOUND_ON",
+      "label": "Sound on label",
+      "value": "Turn sound on",
+      "default": "Turn sound on",
+      "max_length": 40
+    },
+    {
+      "id": "SOUND_OFF",
+      "label": "Sound off label",
+      "value": "Mute sound",
+      "default": "Mute sound",
+      "max_length": 40
+    },
+    {
+      "id": "BOARD_LABEL",
+      "label": "Board label",
+      "value": "Puzzle mat",
+      "default": "Puzzle mat",
+      "max_length": 50
+    },
+    {
+      "id": "CONTROLS_LABEL",
+      "label": "Controls label",
+      "value": "Game controls",
+      "default": "Game controls",
+      "max_length": 33
+    },
+    {
+      "id": "CAT_LABEL",
+      "label": "Cat label",
+      "value": "Cat",
+      "default": "Cat",
+      "max_length": 23
+    },
+    {
+      "id": "DOG_LABEL",
+      "label": "Dog label",
+      "value": "Dachshund",
+      "default": "Dachshund",
+      "max_length": 29
+    },
+    {
+      "id": "WIN_TITLE",
+      "label": "Level complete title",
+      "value": "All snug!",
+      "default": "All snug!",
+      "max_length": 48
+    },
+    {
+      "id": "ALL_WIN_TITLE",
+      "label": "All levels complete title",
+      "value": "Sweet dreams!",
+      "default": "Sweet dreams!",
+      "max_length": 48
+    },
+    {
+      "id": "REPLAY_LABEL",
+      "label": "Replay button",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 48
+    },
+    {
+      "id": "NEXT_LABEL",
+      "label": "Next button",
+      "value": "Next",
+      "default": "Next",
+      "max_length": 40
+    },
+    {
+      "id": "LEVEL_LABEL",
+      "label": "Level label",
+      "value": "Level",
+      "default": "Level",
+      "max_length": 24
+    },
+    {
+      "id": "PREV_ANIMALS",
+      "label": "Previous animals",
+      "value": "Previous pets",
+      "default": "Previous pets",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT_ANIMALS",
+      "label": "More animals",
+      "value": "More pets",
+      "default": "More pets",
+      "max_length": 40
+    },
+    {
+      "id": "ROTATION_SPACE",
+      "label": "Rotation larger than board hint",
+      "value": "There’s no room to rotate on the mat.",
+      "default": "There’s no room to rotate on the mat.",
+      "max_length": 80
+    },
+    {
+      "id": "TRAY_RETURN_GUIDE",
+      "label": "Tray return and rotate guide",
+      "value": "Drag here, then tap Rotate.",
+      "default": "Drag here, then tap Rotate.",
+      "max_length": 60
+    },
+    {
+      "id": "TRAY_TURN_GUIDE",
+      "label": "Tray rotate guide",
+      "value": "Tap Rotate to turn the pet.",
+      "default": "Tap Rotate to turn the pet.",
+      "max_length": 60
+    }
+  ],
+  "images": [
+    {
+      "id": "ANIMALS_FITTED",
+      "label": "Cell-filling original animal atlas",
+      "path": "./assets/animals_fitted.png",
+      "replaceable": false
+    },
+    {
+      "id": "WOOD_FLOOR",
+      "label": "Warm wooden floor texture",
+      "path": "./assets/floor_wood.webp",
+      "replaceable": true
+    },
+    {
+      "id": "STRAW_MAT",
+      "label": "Woven straw waiting mat texture",
+      "path": "./assets/tray_straw.webp",
+      "replaceable": true
+    }
+  ],
+  "licenses": [
+    {
+      "asset": "assets/fonts/amatic/AmaticSC-Bold.ttf",
+      "license": "SIL Open Font License 1.1",
+      "notice": "Copyright 2015 The Amatic SC Project Authors (https://github.com/googlefonts/AmaticSC)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    }
+  ]
+}

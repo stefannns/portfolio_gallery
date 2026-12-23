@@ -1,0 +1,189 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "自分だけのゲームを作ろう",
+      "default": "自分だけのゲームを作ろう",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "「投稿」をタップ",
+      "value": "「投稿」をタップ",
+      "default": "「投稿」をタップ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "「次へ」をタップ",
+      "value": "「次へ」をタップ",
+      "default": "「次へ」をタップ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "タップして作成",
+      "value": "タップして作成",
+      "default": "タップして作成",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "アイデアをタップ",
+      "value": "アイデアをタップ",
+      "default": "アイデアをタップ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "スワイプでゲームへ",
+      "value": "スワイプでゲームへ",
+      "default": "スワイプでゲームへ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "最初から",
+      "value": "最初から",
+      "default": "最初から",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "スワイプ、端末の傾き、矢印キーで白いボールを輪の中まで転がそう。",
+      "value": "スワイプ、端末の傾き、矢印キーで白いボールを輪の中まで転がそう。",
+      "default": "スワイプ、端末の傾き、矢印キーで白いボールを輪の中まで転がそう。",
+      "max_length": 44
+    },
+    {
+      "id": "LABEL_8",
+      "label": "投稿",
+      "value": "投稿",
+      "default": "投稿",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "送信",
+      "value": "送信",
+      "default": "送信",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "説明を追加",
+      "value": "説明を追加",
+      "default": "説明を追加",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "あなたのゲーム",
+      "value": "あなたのゲーム",
+      "default": "あなたのゲーム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "新しいゲーム",
+      "value": "新しいゲーム",
+      "default": "新しいゲーム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "次へ",
+      "value": "次へ",
+      "default": "次へ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "アイデアを入力…",
+      "value": "アイデアを入力…",
+      "default": "アイデアを入力…",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "作成した迷路ゲーム",
+      "value": "作成した迷路ゲーム",
+      "default": "作成した迷路ゲーム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "ゲーム",
+      "value": "ゲーム",
+      "default": "ゲーム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "テンプレート",
+      "value": "テンプレート",
+      "default": "テンプレート",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_18",
+      "label": "仕掛け",
+      "value": "仕掛け",
+      "default": "仕掛け",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_19",
+      "label": "画像",
+      "value": "画像",
+      "default": "画像",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_20",
+      "label": "傾き迷路を作る",
+      "value": "傾き迷路を作る",
+      "default": "傾き迷路を作る",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_21",
+      "label": "傾き操作",
+      "value": "傾き操作",
+      "default": "傾き操作",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_22",
+      "label": "アイデアを入力",
+      "value": "アイデアを入力",
+      "default": "アイデアを入力",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_23",
+      "label": "作成",
+      "value": "作成",
+      "default": "作成",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_24",
+      "label": "ゲーム作成に切り替える",
+      "value": "ゲーム作成に切り替える",
+      "default": "ゲーム作成に切り替える",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

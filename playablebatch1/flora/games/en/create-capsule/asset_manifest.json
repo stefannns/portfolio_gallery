@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "game_id": "create-capsule",
+  "locale": "en",
+  "style_anchor": "A simulated creative workflow with an interactive maze, preview screens and playful paper details.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf",
+      "GochiHand-Regular.ttf",
+      "SpecialElite-Regular.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/at.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: at.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 7003,
+      "sha256": "5e358ac444a9d7821ba05f09bb92ae10c2e887aee3660cd5f8e9fd50d02bf3f0",
+      "width": 94,
+      "height": 100,
+      "aspect_ratio": "94:100"
+    },
+    {
+      "path": "assets/bulb_off.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: bulb off.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 17021,
+      "sha256": "7586055251961cec78b3c6e123c82eb40137a613d74328c999cae18eb0fea163",
+      "width": 114,
+      "height": 132,
+      "aspect_ratio": "114:132"
+    },
+    {
+      "path": "assets/bulb_on.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: bulb on.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 8909,
+      "sha256": "69c9cb41c2ecffd25b580622a72d61a20c778f6a92eb151e65d4faef415c481e",
+      "width": 70,
+      "height": 90,
+      "aspect_ratio": "70:90"
+    },
+    {
+      "path": "assets/fonts/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Provided font used by Make Your Own Game: AmaticSC Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/fonts/FONTS.txt",
+      "kind": "resource",
+      "description": "Provided resource used by Make Your Own Game: FONTS.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 375,
+      "sha256": "4d29751032c05a564ae1f4ecdbbca78491aeaf102917da77237af25ff1d2dba4"
+    },
+    {
+      "path": "assets/fonts/GochiHand-OFL.txt",
+      "kind": "license",
+      "description": "Provided license used by Make Your Own Game: GochiHand OFL.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 4423,
+      "sha256": "b36cb03d6ddc163452d9935ce6f325741434272d3889acf42cc23584f31a85bf"
+    },
+    {
+      "path": "assets/fonts/GochiHand-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by Make Your Own Game: GochiHand Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 37352,
+      "sha256": "c46b029ab4846b2935e301af0b2cf85a1d74d2858e6a33636a3e64cf3cc4696b"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-LICENSE.txt",
+      "kind": "license",
+      "description": "Provided license used by Make Your Own Game: SpecialElite LICENSE.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by Make Your Own Game: SpecialElite Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4"
+    },
+    {
+      "path": "assets/maze.jpg",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: maze.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 172683,
+      "sha256": "b7ecbc5f7ce17a827e614af7195d77b7382d62e8ffce73932980851bd39abd35",
+      "width": 780,
+      "height": 1196,
+      "aspect_ratio": "780:1196"
+    },
+    {
+      "path": "assets/next.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: next.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 5229,
+      "sha256": "1e292e95a5219d06348efe85aaa01f8b987cdff1c2c951a41d6bab4e29206ee5",
+      "width": 144,
+      "height": 143,
+      "aspect_ratio": "144:143"
+    },
+    {
+      "path": "assets/post.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: post.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 10951,
+      "sha256": "11ed1f972f3599583f51e83eaca5ac25062addb4c65207011460bc49f2eefa0b",
+      "width": 524,
+      "height": 155,
+      "aspect_ratio": "524:155"
+    },
+    {
+      "path": "assets/star.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: star.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 25566,
+      "sha256": "42bd75ed033cc8007302119cfbd7f822deb69eb0ab9258be431dd0067b063862",
+      "width": 194,
+      "height": 120,
+      "aspect_ratio": "194:120"
+    },
+    {
+      "path": "assets/tilt.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: tilt.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 34257,
+      "sha256": "25872db73f872f930b6a249e2e167d7522cea42d4a64f8f1e14b814afc22d870",
+      "width": 320,
+      "height": 120,
+      "aspect_ratio": "320:120"
+    },
+    {
+      "path": "assets/toolbar.png",
+      "kind": "image",
+      "description": "Provided image used by Make Your Own Game: toolbar.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24"
+      },
+      "bytes": 12760,
+      "sha256": "d32e7d8149ced0e0ac2738d55f872e918f41e0d7205c5924855b2f6b68d588f8",
+      "width": 667,
+      "height": 144,
+      "aspect_ratio": "667:144"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "46d2cc9d9bf4d2002562deecf94a8bf93c333f2c683e684a74ae925b26726c24",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

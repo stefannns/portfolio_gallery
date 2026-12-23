@@ -3,7 +3,7 @@
     {
       "id": "MAX_SHAPES",
       "kind": "number",
-      "label": "Maximum soft shapes",
+      "label": "柔らかい図形の最大数",
       "value": 9,
       "default": 9,
       "min": 3,
@@ -13,7 +13,7 @@
     {
       "id": "CALM_GRAVITY",
       "kind": "number",
-      "label": "Calm gravity",
+      "label": "安定時の重力",
       "value": 0.04,
       "default": 0.04,
       "min": 0,
@@ -23,7 +23,7 @@
     {
       "id": "SETTLE_GRAVITY",
       "kind": "number",
-      "label": "Settling gravity",
+      "label": "落ち着くときの重力",
       "value": 1,
       "default": 1,
       "min": 0.5,
@@ -33,7 +33,7 @@
     {
       "id": "MIN_POINTS",
       "kind": "number",
-      "label": "Minimum drawing points",
+      "label": "描画点の最小数",
       "value": 14,
       "default": 14,
       "min": 8,
@@ -43,7 +43,7 @@
     {
       "id": "CLOSE_DISTANCE",
       "kind": "number",
-      "label": "Shape close distance",
+      "label": "図形を閉じる距離",
       "value": 42,
       "default": 42,
       "min": 20,
@@ -53,7 +53,7 @@
     {
       "id": "MAX_POINT_DISTANCE",
       "kind": "number",
-      "label": "Maximum point spacing",
+      "label": "点の間隔の上限",
       "value": 18,
       "default": 18,
       "min": 8,
@@ -64,7 +64,7 @@
   "texts": [
     {
       "id": "DRAW_HINT",
-      "label": "Drawing hint",
+      "label": "描き方のヒント",
       "value": "形を描こう",
       "default": "形を描こう",
       "max_length": 20
@@ -73,23 +73,27 @@
   "images": [
     {
       "id": "EYES_CLASSIC",
-      "label": "Classic eyes",
-      "path": "./assets/eyes-frame-classic.webp"
+      "label": "基本の目",
+      "path": "./assets/eyes-frame-classic.webp",
+      "replaceable": true
     },
     {
       "id": "EYES_SLEEPY",
-      "label": "Sleepy eyes",
-      "path": "./assets/eyes-frame-sleepy.webp"
+      "label": "眠そうな目",
+      "path": "./assets/eyes-frame-sleepy.webp",
+      "replaceable": true
     },
     {
       "id": "EYES_GOOGLY",
-      "label": "Googly eyes",
-      "path": "./assets/eyes-frame-googly.webp"
+      "label": "きょろきょろした目",
+      "path": "./assets/eyes-frame-googly.webp",
+      "replaceable": true
     },
     {
       "id": "EYES_HAPPY",
-      "label": "Happy eyes",
-      "path": "./assets/eyes-frame-happy.webp"
+      "label": "うれしそうな目",
+      "path": "./assets/eyes-frame-happy.webp",
+      "replaceable": true
     }
   ],
   "config_version": "2.0",

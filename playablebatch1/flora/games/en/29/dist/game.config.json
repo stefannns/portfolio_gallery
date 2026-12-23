@@ -1,0 +1,650 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "SOUND_ENABLED",
+      "kind": "boolean",
+      "label": "Sound enabled",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "PET_NAME",
+      "label": "Pet Name",
+      "value": "Name",
+      "default": "Name",
+      "max_length": 64
+    },
+    {
+      "id": "SAVE_SUCCESS",
+      "label": "Save Success",
+      "value": "Saved to your photos.",
+      "default": "Saved to your photos.",
+      "max_length": 64
+    },
+    {
+      "id": "SAVE_ERROR",
+      "label": "Save Error",
+      "value": "Couldn’t save. Try again.",
+      "default": "Couldn’t save. Try again.",
+      "max_length": 64
+    },
+    {
+      "id": "SAVE_UNAVAILABLE",
+      "label": "Save Unavailable",
+      "value": "You can save the image in the app.",
+      "default": "You can save the image in the app.",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_1",
+      "label": "UI Text 1",
+      "value": "Save Look",
+      "default": "Save Look",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_2",
+      "label": "UI Text 2",
+      "value": "Some items didn’t load. ",
+      "default": "Some items didn’t load. ",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_3",
+      "label": "UI Text 3",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_001",
+      "label": "Denim Jacket",
+      "value": "Denim Jacket",
+      "default": "Denim Jacket",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_002",
+      "label": "Raincoat",
+      "value": "Raincoat",
+      "default": "Raincoat",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_003",
+      "label": "Holiday Cape",
+      "value": "Holiday Cape",
+      "default": "Holiday Cape",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_004",
+      "label": "Christmas Hood",
+      "value": "Christmas Hood",
+      "default": "Christmas Hood",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_005",
+      "label": "Bee Outfit",
+      "value": "Bee Outfit",
+      "default": "Bee Outfit",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_006",
+      "label": "Tree Hat",
+      "value": "Tree Hat",
+      "default": "Tree Hat",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_007",
+      "label": "Bunny Ears",
+      "value": "Bunny Ears",
+      "default": "Bunny Ears",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_008",
+      "label": "Reindeer Antlers",
+      "value": "Reindeer Antlers",
+      "default": "Reindeer Antlers",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_009",
+      "label": "Witch Hat",
+      "value": "Witch Hat",
+      "default": "Witch Hat",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_010",
+      "label": "Alien Glasses",
+      "value": "Alien Glasses",
+      "default": "Alien Glasses",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_011",
+      "label": "Pumpkin Glasses",
+      "value": "Pumpkin Glasses",
+      "default": "Pumpkin Glasses",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_012",
+      "label": "Three-hole White Sheet",
+      "value": "Three-hole White Sheet",
+      "default": "Three-hole White Sheet",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_013",
+      "label": "Paper Bag",
+      "value": "Paper Bag",
+      "default": "Paper Bag",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_014",
+      "label": "Foil Hat",
+      "value": "Foil Hat",
+      "default": "Foil Hat",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_015",
+      "label": "Casually charming.",
+      "value": "Casually charming.",
+      "default": "Casually charming.",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_016",
+      "label": "Sunday in Denim",
+      "value": "Sunday in Denim",
+      "default": "Sunday in Denim",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_017",
+      "label": "Ready for a rainy day.",
+      "value": "Ready for a rainy day.",
+      "default": "Ready for a rainy day.",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_018",
+      "label": "A Little Sunshine",
+      "value": "A Little Sunshine",
+      "default": "A Little Sunshine",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_019",
+      "label": "Season of joy.",
+      "value": "Season of joy.",
+      "default": "Season of joy.",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_020",
+      "label": "A Cozy Celebration",
+      "value": "A Cozy Celebration",
+      "default": "A Cozy Celebration",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_021",
+      "label": "Sweet as honey.",
+      "value": "Sweet as honey.",
+      "default": "Sweet as honey.",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_022",
+      "label": "Little Bumblebee",
+      "value": "Little Bumblebee",
+      "default": "Little Bumblebee",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_023",
+      "label": "Soft and sweet.",
+      "value": "Soft and sweet.",
+      "default": "Soft and sweet.",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_024",
+      "label": "Bunny Day",
+      "value": "Bunny Day",
+      "default": "Bunny Day",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_025",
+      "label": "A little magic.",
+      "value": "A little magic.",
+      "default": "A little magic.",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_026",
+      "label": "Pumpkin Party",
+      "value": "Pumpkin Party",
+      "default": "Pumpkin Party",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_027",
+      "label": "Alien Day",
+      "value": "Alien Day",
+      "default": "Alien Day",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_028",
+      "label": "Small Christmas Hat",
+      "value": "Small Christmas Hat",
+      "default": "Small Christmas Hat",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_029",
+      "label": "Reindeer Day",
+      "value": "Reindeer Day",
+      "default": "Reindeer Day",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_030",
+      "label": "Paper Play",
+      "value": "Paper Play",
+      "default": "Paper Play",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_031",
+      "label": "Little Ghost",
+      "value": "Little Ghost",
+      "default": "Little Ghost",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_032",
+      "label": "American Shorthair",
+      "value": "American Shorthair",
+      "default": "American Shorthair",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_033",
+      "label": "Mackerel Tabby",
+      "value": "Mackerel Tabby",
+      "default": "Mackerel Tabby",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_034",
+      "label": "Calico",
+      "value": "Calico",
+      "default": "Calico",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_035",
+      "label": "Siamese",
+      "value": "Siamese",
+      "default": "Siamese",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_036",
+      "label": "Orange and White",
+      "value": "Orange and White",
+      "default": "Orange and White",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_037",
+      "label": "Black",
+      "value": "Black",
+      "default": "Black",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_038",
+      "label": "Black and White",
+      "value": "Black and White",
+      "default": "Black and White",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_AI_REFERENCE_BLACK_AI_WEBP",
+      "label": "black ai",
+      "path": "./assets/ai-reference/black-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_CALICO_AI_WEBP",
+      "label": "calico ai",
+      "path": "./assets/ai-reference/calico-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_COW_AI_WEBP",
+      "label": "cow ai",
+      "path": "./assets/ai-reference/cow-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_SHORTHAIR_CLASSIC_R6_WEBP",
+      "label": "shorthair classic r6",
+      "path": "./assets/ai-reference/shorthair-classic-r6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_SIAMESE_AI_WEBP",
+      "label": "siamese ai",
+      "path": "./assets/ai-reference/siamese-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_TABBY_MACKEREL_R6_WEBP",
+      "label": "tabby mackerel r6",
+      "path": "./assets/ai-reference/tabby-mackerel-r6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ALIEN_REPAIR_V11_WEBP",
+      "label": "alien repair v11",
+      "path": "./assets/alien-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ANTLERS_REPAIR_V11_WEBP",
+      "label": "antlers repair v11",
+      "path": "./assets/antlers-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BEE_FITTED_V10_WEBP",
+      "label": "bee fitted v10",
+      "path": "./assets/bee-fitted-v10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BUNNY_EARS_V12_WEBP",
+      "label": "bunny ears v12",
+      "path": "./assets/bunny-ears-v12.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_BLACK_WEBP",
+      "label": "coat swatch black",
+      "path": "./assets/cache/coat-swatch-black.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_CALICO_WEBP",
+      "label": "coat swatch calico",
+      "path": "./assets/cache/coat-swatch-calico.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_COW_WEBP",
+      "label": "coat swatch cow",
+      "path": "./assets/cache/coat-swatch-cow.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_ORIGINAL_WEBP",
+      "label": "coat swatch original",
+      "path": "./assets/cache/coat-swatch-original.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_SHORTHAIR_WEBP",
+      "label": "coat swatch shorthair",
+      "path": "./assets/cache/coat-swatch-shorthair.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_SIAMESE_WEBP",
+      "label": "coat swatch siamese",
+      "path": "./assets/cache/coat-swatch-siamese.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_TABBY_WEBP",
+      "label": "coat swatch tabby",
+      "path": "./assets/cache/coat-swatch-tabby.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_ALIEN_WEBP",
+      "label": "thumb alien",
+      "path": "./assets/cache/thumb-alien.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_ANTLERS_WEBP",
+      "label": "thumb antlers",
+      "path": "./assets/cache/thumb-antlers.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_BEE_WEBP",
+      "label": "thumb bee",
+      "path": "./assets/cache/thumb-bee.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_BUNNY_WEBP",
+      "label": "thumb bunny",
+      "path": "./assets/cache/thumb-bunny.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_CHRISTMAS_WEBP",
+      "label": "thumb christmas",
+      "path": "./assets/cache/thumb-christmas.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_DENIM_WEBP",
+      "label": "thumb denim",
+      "path": "./assets/cache/thumb-denim.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_HOLIDAY_WEBP",
+      "label": "thumb holiday",
+      "path": "./assets/cache/thumb-holiday.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_PAPER_WEBP",
+      "label": "thumb paper",
+      "path": "./assets/cache/thumb-paper.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_PUMPKIN_WEBP",
+      "label": "thumb pumpkin",
+      "path": "./assets/cache/thumb-pumpkin.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_RAINCOAT_WEBP",
+      "label": "thumb raincoat",
+      "path": "./assets/cache/thumb-raincoat.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_SHEET_WEBP",
+      "label": "thumb sheet",
+      "path": "./assets/cache/thumb-sheet.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_TREE_WEBP",
+      "label": "thumb tree",
+      "path": "./assets/cache/thumb-tree.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_WITCH_WEBP",
+      "label": "thumb witch",
+      "path": "./assets/cache/thumb-witch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CHRISTMAS_HOOD_V13_WEBP",
+      "label": "christmas hood v13",
+      "path": "./assets/christmas-hood-v13.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_APPROVED_WEBP",
+      "label": "coco approved",
+      "path": "./assets/coco-approved.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_FACE_CLOSED_V12_WEBP",
+      "label": "coco face closed v12",
+      "path": "./assets/coco-face-closed-v12.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_FITTED_DENIM_WEBP",
+      "label": "coco fitted denim",
+      "path": "./assets/coco-fitted-denim.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_FITTED_RAINCOAT_V4_WEBP",
+      "label": "coco fitted raincoat v4",
+      "path": "./assets/coco-fitted-raincoat-v4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_LEFT_WINK_V14_WEBP",
+      "label": "coco left wink v14",
+      "path": "./assets/coco-left-wink-v14.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_DENIM_REPAIR_V11_WEBP",
+      "label": "denim repair v11",
+      "path": "./assets/denim-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_FOIL_HAT_ORIGINAL_WEBP",
+      "label": "foil hat original",
+      "path": "./assets/foil-hat-original.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_HOLIDAY_REPAIR_V11_WEBP",
+      "label": "holiday repair v11",
+      "path": "./assets/holiday-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_IVORY_RUG_R1_WEBP",
+      "label": "ivory rug r1",
+      "path": "./assets/ivory-rug-r1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MATERIAL_BARE_WEBP",
+      "label": "material bare",
+      "path": "./assets/material-bare.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_BEE_WEBP",
+      "label": "material bee",
+      "path": "./assets/material-bee.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_CHRISTMAS_WEBP",
+      "label": "material christmas",
+      "path": "./assets/material-christmas.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_DENIM_WEBP",
+      "label": "material denim",
+      "path": "./assets/material-denim.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_HOLIDAY_WEBP",
+      "label": "material holiday",
+      "path": "./assets/material-holiday.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_RAINCOAT_WEBP",
+      "label": "material raincoat",
+      "path": "./assets/material-raincoat.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_ORANGE_AI_TRANSPARENT_Q92_WEBP",
+      "label": "orange ai transparent q92",
+      "path": "./assets/orange-ai-transparent-q92.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PAPER_OVERLAY_R10_WEBP",
+      "label": "paper overlay r10",
+      "path": "./assets/paper-overlay-r10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PUMPKIN_REPAIR_V11_WEBP",
+      "label": "pumpkin repair v11",
+      "path": "./assets/pumpkin-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_SHEET_OVERLAY_R9_WEBP",
+      "label": "sheet overlay r9",
+      "path": "./assets/sheet-overlay-r9.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_TREE_RIM_V10_WEBP",
+      "label": "tree rim v10",
+      "path": "./assets/tree-rim-v10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WITCH_HAT_V10_WEBP",
+      "label": "witch_hat v10",
+      "path": "./assets/witch_hat-v10.webp",
+      "replaceable": true
+    }
+  ]
+}

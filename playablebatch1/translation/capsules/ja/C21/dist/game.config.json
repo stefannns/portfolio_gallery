@@ -1,0 +1,137 @@
+{
+  "config_version": "2.0",
+  "images": [
+    {
+      "id": "IMG_BASE",
+      "label": "コンゴウインコの元画像",
+      "path": "./assets/image_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_1",
+      "label": "バリエーション1　胸の大きな黄色い部分だけを鮮やかな赤に変え、羽の質感と青い羽はすべて保ちます。",
+      "path": "./assets/var_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_2",
+      "label": "バリエーション2　向かって左側の翼の青い羽だけを鮮やかなエメラルドグリーンに変えます。",
+      "path": "./assets/var_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_3",
+      "label": "バリエーション3　黒いくちばしだけを鮮やかなオレンジ色に変え、形と質感はそのまま保ちます。",
+      "path": "./assets/var_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_4",
+      "label": "バリエーション4　喉の黒い部分のすぐ下、黄色い胸の上部に、小さくてもはっきり見える真っ赤なリボンを付けます。",
+      "path": "./assets/var_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_5",
+      "label": "バリエーション5　向かって左側の大きな青い翼の中央に、羽の質感を保ったまま真っ白な線を1本入れます。",
+      "path": "./assets/var_5.webp",
+      "replaceable": true
+    }
+  ],
+  "playable": {
+    "content_locale": "ja",
+    "h5_playstyle_type": "general_game",
+    "runtime_target": "h5",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "default": "レベル",
+      "id": "TEXT_LEVEL",
+      "label": "レベル表示",
+      "max_length": 10,
+      "value": "レベル"
+    },
+    {
+      "default": "タイム",
+      "id": "TEXT_TIME",
+      "label": "タイム表示",
+      "max_length": 10,
+      "value": "タイム"
+    },
+    {
+      "default": "ミス",
+      "id": "TEXT_MISTAKES",
+      "label": "ミス回数の表示",
+      "max_length": 10,
+      "value": "ミス"
+    },
+    {
+      "default": "全レベルクリア！",
+      "id": "TEXT_COMPLETE",
+      "label": "クリアメッセージ",
+      "max_length": 20,
+      "value": "全レベルクリア！"
+    },
+    {
+      "default": "もう一度",
+      "id": "TEXT_PLAY_AGAIN",
+      "label": "リプレイボタン",
+      "max_length": 15,
+      "value": "もう一度"
+    }
+  ],
+  "tweaks": [
+    {
+      "default": 5,
+      "id": "PENALTY_PER_MISTAKE",
+      "kind": "number",
+      "label": "ミス1回あたりの加算時間（秒）",
+      "max": 20,
+      "min": 0,
+      "step": 1,
+      "value": 5
+    },
+    {
+      "default": 15,
+      "id": "RANK_S_THRESHOLD",
+      "kind": "number",
+      "label": "Sランクの基準（低いほど高評価）",
+      "max": 50,
+      "min": 5,
+      "step": 1,
+      "value": 15
+    },
+    {
+      "default": 25,
+      "id": "RANK_A_THRESHOLD",
+      "kind": "number",
+      "label": "Aランクの基準",
+      "max": 80,
+      "min": 10,
+      "step": 1,
+      "value": 25
+    },
+    {
+      "default": 40,
+      "id": "RANK_B_THRESHOLD",
+      "kind": "number",
+      "label": "Bランクの基準",
+      "max": 100,
+      "min": 20,
+      "step": 1,
+      "value": 40
+    },
+    {
+      "default": 60,
+      "id": "RANK_C_THRESHOLD",
+      "kind": "number",
+      "label": "Cランクの基準",
+      "max": 150,
+      "min": 30,
+      "step": 1,
+      "value": 60
+    }
+  ]
+}

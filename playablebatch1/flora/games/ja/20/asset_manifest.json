@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "game_id": "20",
+  "locale": "ja",
+  "style_anchor": "A football trivia quiz with photographic references, large choices and a score result.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "Bangers-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「サッカー通クイズ」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「サッカー通クイズ」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 123652,
+      "sha256": "405a682690997c1d05a67dcbaab113bb9200788cda2a1f0015365e6abe4d02c3"
+    },
+    {
+      "path": "assets/fonts/bangers/Bangers-Regular.woff2",
+      "kind": "font",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6",
+        "original_label": "preserved_original"
+      },
+      "bytes": 37004,
+      "sha256": "50327be584f4c9871e22d1a39f6ca77ca68109148a3f5d72b5e37a8efbfefa34"
+    },
+    {
+      "path": "assets/grass.jpg",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6",
+        "original_label": "preserved_original"
+      },
+      "bytes": 200537,
+      "sha256": "309e2f02c3f7174bbd1d374f5452a25f45b8d35eb974646415a6870cb3afa299",
+      "width": 768,
+      "height": 768,
+      "aspect_ratio": "768:768"
+    },
+    {
+      "path": "assets/guide-hand.svg",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6",
+        "original_label": "preserved_original"
+      },
+      "bytes": 535,
+      "sha256": "edf7191752592f3ecbf21c23f8f2a64068346c48b31b9559def6aa984463f4a8",
+      "width": 50.0,
+      "height": 56.0,
+      "aspect_ratio": "50:56"
+    },
+    {
+      "path": "assets/strategy.svg",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6",
+        "original_label": "preserved_original"
+      },
+      "bytes": 940,
+      "sha256": "76a87fad5549126b69adc2a1eaa1a75112d47de4bb660706ed243ade85850f05",
+      "width": 475.0,
+      "height": 884.0,
+      "aspect_ratio": "475:884"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "e931d3d60509ec0bfba014499655cfbd0855e7bc8494c80c999b0cdefa14f0b6",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

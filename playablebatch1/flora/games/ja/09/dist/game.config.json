@@ -1,0 +1,1384 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "D_LEMON_AMOUNT1",
+      "kind": "number",
+      "label": "レモン：レモン果汁の量",
+      "value": 30,
+      "default": 30,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_LEMON_AMOUNT2",
+      "kind": "number",
+      "label": "レモン：シュガーシロップ（砂糖と水1：1）の量",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_LEMON_AMOUNT3",
+      "kind": "number",
+      "label": "レモン：炭酸水の量",
+      "value": 180,
+      "default": 180,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_LEMON_AMOUNT4",
+      "kind": "number",
+      "label": "レモン：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT1",
+      "kind": "number",
+      "label": "ベリー：ベリーティーの量",
+      "value": 180,
+      "default": 180,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT2",
+      "kind": "number",
+      "label": "ベリー：ブラックベリーシロップの量",
+      "value": 15,
+      "default": 15,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT3",
+      "kind": "number",
+      "label": "ベリー：レモン果汁の量",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT4",
+      "kind": "number",
+      "label": "ベリー：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT1",
+      "kind": "number",
+      "label": "ピーチ：ピーチピューレの量",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT2",
+      "kind": "number",
+      "label": "ピーチ：レモン果汁の量",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT3",
+      "kind": "number",
+      "label": "ピーチ：シュガーシロップ（砂糖と水1：1）の量",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT4",
+      "kind": "number",
+      "label": "ピーチ：炭酸水の量",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT5",
+      "kind": "number",
+      "label": "ピーチ：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT1",
+      "kind": "number",
+      "label": "ミント：ミントの葉の量",
+      "value": 8,
+      "default": 8,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT2",
+      "kind": "number",
+      "label": "ミント：ライム果汁の量",
+      "value": 25,
+      "default": 25,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT3",
+      "kind": "number",
+      "label": "ミント：シュガーシロップ（砂糖と水1：1）の量",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT4",
+      "kind": "number",
+      "label": "ミント：炭酸水の量",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT5",
+      "kind": "number",
+      "label": "ミント：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT1",
+      "kind": "number",
+      "label": "バタフライピー：バタフライピーティーの量",
+      "value": 100,
+      "default": 100,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT2",
+      "kind": "number",
+      "label": "バタフライピー：レモン果汁の量",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT3",
+      "kind": "number",
+      "label": "バタフライピー：シュガーシロップ（砂糖と水1：1）の量",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT4",
+      "kind": "number",
+      "label": "バタフライピー：炭酸水の量",
+      "value": 100,
+      "default": 100,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT5",
+      "kind": "number",
+      "label": "バタフライピー：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT1",
+      "kind": "number",
+      "label": "いちご：いちごピューレの量",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT2",
+      "kind": "number",
+      "label": "いちご：バリスタ用オーツミルクの量",
+      "value": 180,
+      "default": 180,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT3",
+      "kind": "number",
+      "label": "いちご：バニラシロップの量",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT4",
+      "kind": "number",
+      "label": "いちご：氷の量",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT1",
+      "kind": "number",
+      "label": "マンゴー：マンゴーピューレの量",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT2",
+      "kind": "number",
+      "label": "マンゴー：オレンジジュースの量",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT3",
+      "kind": "number",
+      "label": "マンゴー：グレナデンシロップの量",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT4",
+      "kind": "number",
+      "label": "マンゴー：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT1",
+      "kind": "number",
+      "label": "ココナッツ：抹茶パウダーの量",
+      "value": 2,
+      "default": 2,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT2",
+      "kind": "number",
+      "label": "ココナッツ：ぬるま湯の量",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT3",
+      "kind": "number",
+      "label": "ココナッツ：ココナッツドリンクの量",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT4",
+      "kind": "number",
+      "label": "ココナッツ：シュガーシロップ（砂糖と水1：1）の量",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT5",
+      "kind": "number",
+      "label": "ココナッツ：氷の量",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "PREPARE_MS",
+      "kind": "number",
+      "label": "ドリンク作成アニメーションの長さ（ミリ秒）",
+      "value": 1600,
+      "default": 1600,
+      "min": 800,
+      "max": 4000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "あなたのモクテル",
+      "default": "あなたのモクテル",
+      "max_length": 80
+    },
+    {
+      "id": "SUBTITLE",
+      "label": "サブタイトル",
+      "value": "質問に答えて、ぴったりのドリンクを見つけよう！",
+      "default": "質問に答えて、ぴったりのドリンクを見つけよう！",
+      "max_length": 82
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始ボタン",
+      "value": "診断スタート",
+      "default": "診断スタート",
+      "max_length": 80
+    },
+    {
+      "id": "BTN_REPLAY",
+      "label": "再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 80
+    },
+    {
+      "id": "BTN_SAVE",
+      "label": "保存ボタン",
+      "value": "レシピを保存",
+      "default": "レシピを保存",
+      "max_length": 80
+    },
+    {
+      "id": "RES_TITLE",
+      "label": "結果の見出し",
+      "value": "あなた専用のレシピ",
+      "default": "あなた専用のレシピ",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_TEXT",
+      "label": "質問1",
+      "value": "晴れた日にぴったりの味は？",
+      "default": "晴れた日にぴったりの味は？",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O1",
+      "label": "質問1 選択肢1",
+      "value": "甘くてフルーティー",
+      "default": "甘くてフルーティー",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O2",
+      "label": "質問1 選択肢2",
+      "value": "キリッと酸っぱい",
+      "default": "キリッと酸っぱい",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O3",
+      "label": "質問1 選択肢3",
+      "value": "ひんやり爽やか",
+      "default": "ひんやり爽やか",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O4",
+      "label": "質問1 選択肢4",
+      "value": "まろやかでジューシー",
+      "default": "まろやかでジューシー",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_TEXT",
+      "label": "質問2",
+      "value": "今日の気分は？",
+      "default": "今日の気分は？",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O1",
+      "label": "質問2 選択肢1",
+      "value": "元気いっぱい！",
+      "default": "元気いっぱい！",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O2",
+      "label": "質問2 選択肢2",
+      "value": "のんびりしたい",
+      "default": "のんびりしたい",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O3",
+      "label": "質問2 選択肢3",
+      "value": "おしゃべりしたい",
+      "default": "おしゃべりしたい",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O4",
+      "label": "質問2 選択肢4",
+      "value": "アイデアがあふれてる",
+      "default": "アイデアがあふれてる",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_TEXT",
+      "label": "質問3",
+      "value": "好きな季節は？",
+      "default": "好きな季節は？",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O1",
+      "label": "質問3 選択肢1",
+      "value": "終わらない夏",
+      "default": "終わらない夏",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O2",
+      "label": "質問3 選択肢2",
+      "value": "花咲く春",
+      "default": "花咲く春",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O3",
+      "label": "質問3 選択肢3",
+      "value": "心地よい秋",
+      "default": "心地よい秋",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O4",
+      "label": "質問3 選択肢4",
+      "value": "空気の澄んだ冬",
+      "default": "空気の澄んだ冬",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_TEXT",
+      "label": "質問4",
+      "value": "理想のパーティーは？",
+      "default": "理想のパーティーは？",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O1",
+      "label": "質問4 選択肢1",
+      "value": "にぎやかなダンスパーティー",
+      "default": "にぎやかなダンスパーティー",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O2",
+      "label": "質問4 選択肢2",
+      "value": "静かなピクニック",
+      "default": "静かなピクニック",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O3",
+      "label": "質問4 選択肢3",
+      "value": "友だちとディナー",
+      "default": "友だちとディナー",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O4",
+      "label": "質問4 選択肢4",
+      "value": "海辺でたき火",
+      "default": "海辺でたき火",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_TEXT",
+      "label": "質問5",
+      "value": "好きな色を選んでね",
+      "default": "好きな色を選んでね",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O1",
+      "label": "質問5 選択肢1",
+      "value": "明るい黄色",
+      "default": "明るい黄色",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O2",
+      "label": "質問5 選択肢2",
+      "value": "ルビーレッド",
+      "default": "ルビーレッド",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O3",
+      "label": "質問5 選択肢3",
+      "value": "夕焼けオレンジ",
+      "default": "夕焼けオレンジ",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O4",
+      "label": "質問5 選択肢4",
+      "value": "エメラルドグリーン",
+      "default": "エメラルドグリーン",
+      "max_length": 80
+    },
+    {
+      "id": "RES_ING",
+      "label": "材料の見出し",
+      "value": "材料",
+      "default": "材料",
+      "max_length": 80
+    },
+    {
+      "id": "BANNER",
+      "label": "バナー",
+      "value": "あなたらしい一杯を見つけよう",
+      "default": "あなたらしい一杯を見つけよう",
+      "max_length": 80
+    },
+    {
+      "id": "MUTE",
+      "label": "消音",
+      "value": "サウンドをオフ",
+      "default": "サウンドをオフ",
+      "max_length": 80
+    },
+    {
+      "id": "UNMUTE",
+      "label": "消音解除",
+      "value": "サウンドをオン",
+      "default": "サウンドをオン",
+      "max_length": 80
+    },
+    {
+      "id": "PREPARING",
+      "label": "準備中",
+      "value": "ドリンクを作っています",
+      "default": "ドリンクを作っています",
+      "max_length": 80
+    },
+    {
+      "id": "RETRY",
+      "label": "再試行",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 80
+    },
+    {
+      "id": "LOADING",
+      "label": "読み込み中",
+      "value": "お店を準備中…",
+      "default": "お店を準備中…",
+      "max_length": 80
+    },
+    {
+      "id": "ASSET_ERROR",
+      "label": "素材の読み込みエラー",
+      "value": "ドリンクを読み込めませんでした。もう一度お試しください。",
+      "default": "ドリンクを読み込めませんでした。もう一度お試しください。",
+      "max_length": 86
+    },
+    {
+      "id": "CONFIG_WARNING",
+      "label": "設定の注意",
+      "value": "初期のレシピ設定を使用しています。",
+      "default": "初期のレシピ設定を使用しています。",
+      "max_length": 80
+    },
+    {
+      "id": "SAVING",
+      "label": "保存中",
+      "value": "保存中…",
+      "default": "保存中…",
+      "max_length": 80
+    },
+    {
+      "id": "SAVED",
+      "label": "保存しました",
+      "value": "アルバムに保存しました",
+      "default": "アルバムに保存しました",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_FAILED",
+      "label": "保存エラー",
+      "value": "保存できませんでした。もう一度お試しください。",
+      "default": "保存できませんでした。もう一度お試しください。",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_UNAVAILABLE",
+      "label": "保存不可",
+      "value": "保存するにはアプリで開いてください。",
+      "default": "保存するにはアプリで開いてください。",
+      "max_length": 132
+    },
+    {
+      "id": "PREVIEW_CARD",
+      "label": "カードのプレビュー",
+      "value": "カードを見る",
+      "default": "カードを見る",
+      "max_length": 80
+    },
+    {
+      "id": "CLOSE",
+      "label": "閉じる",
+      "value": "閉じる",
+      "default": "閉じる",
+      "max_length": 80
+    },
+    {
+      "id": "CARD_TOO_LONG",
+      "label": "文字数超過",
+      "value": "レシピが長すぎてカードに収まりません。短くしてもう一度お試しください。",
+      "default": "レシピが長すぎてカードに収まりません。短くしてもう一度お試しください。",
+      "max_length": 136
+    },
+    {
+      "id": "D_LEMON_NAME",
+      "label": "レモン：名前",
+      "value": "スパークリングレモネード",
+      "default": "スパークリングレモネード",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_DESC",
+      "label": "レモン：説明",
+      "value": "レモンの酸味とほのかな甘さが弾ける一杯。",
+      "default": "レモンの酸味とほのかな甘さが弾ける一杯。",
+      "max_length": 100
+    },
+    {
+      "id": "D_LEMON_I1",
+      "label": "レモン：材料1",
+      "value": "レモン果汁",
+      "default": "レモン果汁",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT1",
+      "label": "レモン：単位1",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_I2",
+      "label": "レモン：材料2",
+      "value": "シュガーシロップ（砂糖と水1：1）",
+      "default": "シュガーシロップ（砂糖と水1：1）",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT2",
+      "label": "レモン：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_I3",
+      "label": "レモン：材料3",
+      "value": "炭酸水",
+      "default": "炭酸水",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT3",
+      "label": "レモン：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_I4",
+      "label": "レモン：材料4",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT4",
+      "label": "レモン：単位4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_NAME",
+      "label": "ベリー：名前",
+      "value": "ベリーアイスティー",
+      "default": "ベリーアイスティー",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_DESC",
+      "label": "ベリー：説明",
+      "value": "ジューシーなベリーに、ふわっと香るレモン。",
+      "default": "ジューシーなベリーに、ふわっと香るレモン。",
+      "max_length": 82
+    },
+    {
+      "id": "D_BERRY_I1",
+      "label": "ベリー：材料1",
+      "value": "ベリーティー",
+      "default": "ベリーティー",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT1",
+      "label": "ベリー：単位1",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_I2",
+      "label": "ベリー：材料2",
+      "value": "ブラックベリーシロップ",
+      "default": "ブラックベリーシロップ",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT2",
+      "label": "ベリー：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_I3",
+      "label": "ベリー：材料3",
+      "value": "レモン果汁",
+      "default": "レモン果汁",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT3",
+      "label": "ベリー：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_I4",
+      "label": "ベリー：材料4",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT4",
+      "label": "ベリー：単位4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_NAME",
+      "label": "ピーチ：名前",
+      "value": "ピーチソーダ",
+      "default": "ピーチソーダ",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_DESC",
+      "label": "ピーチ：説明",
+      "value": "まろやかな桃と爽やかなレモンのソーダ。",
+      "default": "まろやかな桃と爽やかなレモンのソーダ。",
+      "max_length": 82
+    },
+    {
+      "id": "D_PEACH_I1",
+      "label": "ピーチ：材料1",
+      "value": "ピーチピューレ",
+      "default": "ピーチピューレ",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT1",
+      "label": "ピーチ：単位1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I2",
+      "label": "ピーチ：材料2",
+      "value": "レモン果汁",
+      "default": "レモン果汁",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT2",
+      "label": "ピーチ：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I3",
+      "label": "ピーチ：材料3",
+      "value": "シュガーシロップ（砂糖と水1：1）",
+      "default": "シュガーシロップ（砂糖と水1：1）",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT3",
+      "label": "ピーチ：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I4",
+      "label": "ピーチ：材料4",
+      "value": "炭酸水",
+      "default": "炭酸水",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT4",
+      "label": "ピーチ：単位4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I5",
+      "label": "ピーチ：材料5",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT5",
+      "label": "ピーチ：単位5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_NAME",
+      "label": "ミント：名前",
+      "value": "ミントモクテル",
+      "default": "ミントモクテル",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_DESC",
+      "label": "ミント：説明",
+      "value": "ミントとライムが爽やかに弾ける一杯。",
+      "default": "ミントとライムが爽やかに弾ける一杯。",
+      "max_length": 86
+    },
+    {
+      "id": "D_MINT_I1",
+      "label": "ミント：材料1",
+      "value": "ミントの葉",
+      "default": "ミントの葉",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT1",
+      "label": "ミント：単位1",
+      "value": "枚",
+      "default": "枚",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I2",
+      "label": "ミント：材料2",
+      "value": "ライム果汁",
+      "default": "ライム果汁",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT2",
+      "label": "ミント：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I3",
+      "label": "ミント：材料3",
+      "value": "シュガーシロップ（砂糖と水1：1）",
+      "default": "シュガーシロップ（砂糖と水1：1）",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT3",
+      "label": "ミント：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I4",
+      "label": "ミント：材料4",
+      "value": "炭酸水",
+      "default": "炭酸水",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT4",
+      "label": "ミント：単位4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I5",
+      "label": "ミント：材料5",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT5",
+      "label": "ミント：単位5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_NAME",
+      "label": "バタフライピー：名前",
+      "value": "バタフライピーソーダ",
+      "default": "バタフライピーソーダ",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_DESC",
+      "label": "バタフライピー：説明",
+      "value": "優しい花の香りにレモンの酸味を添えて。",
+      "default": "優しい花の香りにレモンの酸味を添えて。",
+      "max_length": 96
+    },
+    {
+      "id": "D_BUTTERFLY_I1",
+      "label": "バタフライピー：材料1",
+      "value": "バタフライピーティー",
+      "default": "バタフライピーティー",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT1",
+      "label": "バタフライピー：単位1",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I2",
+      "label": "バタフライピー：材料2",
+      "value": "レモン果汁",
+      "default": "レモン果汁",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT2",
+      "label": "バタフライピー：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I3",
+      "label": "バタフライピー：材料3",
+      "value": "シュガーシロップ（砂糖と水1：1）",
+      "default": "シュガーシロップ（砂糖と水1：1）",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT3",
+      "label": "バタフライピー：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I4",
+      "label": "バタフライピー：材料4",
+      "value": "炭酸水",
+      "default": "炭酸水",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT4",
+      "label": "バタフライピー：単位4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I5",
+      "label": "バタフライピー：材料5",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT5",
+      "label": "バタフライピー：単位5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_NAME",
+      "label": "いちご：名前",
+      "value": "いちご雲",
+      "default": "いちご雲",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_DESC",
+      "label": "いちご：説明",
+      "value": "クリーミーないちごと甘いバニラの余韻。",
+      "default": "クリーミーないちごと甘いバニラの余韻。",
+      "max_length": 90
+    },
+    {
+      "id": "D_STRAWBERRY_I1",
+      "label": "いちご：材料1",
+      "value": "いちごピューレ",
+      "default": "いちごピューレ",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT1",
+      "label": "いちご：単位1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_I2",
+      "label": "いちご：材料2",
+      "value": "バリスタ用オーツミルク",
+      "default": "バリスタ用オーツミルク",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT2",
+      "label": "いちご：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_I3",
+      "label": "いちご：材料3",
+      "value": "バニラシロップ",
+      "default": "バニラシロップ",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT3",
+      "label": "いちご：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_I4",
+      "label": "いちご：材料4",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT4",
+      "label": "いちご：単位4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_NAME",
+      "label": "マンゴー：名前",
+      "value": "マンゴーサンライズ",
+      "default": "マンゴーサンライズ",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_DESC",
+      "label": "マンゴー：説明",
+      "value": "マンゴーとオレンジの甘さに、甘酸っぱいシロップをプラス。",
+      "default": "マンゴーとオレンジの甘さに、甘酸っぱいシロップをプラス。",
+      "max_length": 102
+    },
+    {
+      "id": "D_MANGO_I1",
+      "label": "マンゴー：材料1",
+      "value": "マンゴーピューレ",
+      "default": "マンゴーピューレ",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT1",
+      "label": "マンゴー：単位1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_I2",
+      "label": "マンゴー：材料2",
+      "value": "オレンジジュース",
+      "default": "オレンジジュース",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT2",
+      "label": "マンゴー：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_I3",
+      "label": "マンゴー：材料3",
+      "value": "グレナデンシロップ",
+      "default": "グレナデンシロップ",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT3",
+      "label": "マンゴー：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_I4",
+      "label": "マンゴー：材料4",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT4",
+      "label": "マンゴー：単位4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_NAME",
+      "label": "ココナッツ：名前",
+      "value": "ココナッツ抹茶",
+      "default": "ココナッツ抹茶",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_DESC",
+      "label": "ココナッツ：説明",
+      "value": "抹茶の深みとココナッツのまろやかな余韻。",
+      "default": "抹茶の深みとココナッツのまろやかな余韻。",
+      "max_length": 92
+    },
+    {
+      "id": "D_COCONUT_I1",
+      "label": "ココナッツ：材料1",
+      "value": "抹茶パウダー",
+      "default": "抹茶パウダー",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT1",
+      "label": "ココナッツ：単位1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I2",
+      "label": "ココナッツ：材料2",
+      "value": "ぬるま湯",
+      "default": "ぬるま湯",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT2",
+      "label": "ココナッツ：単位2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I3",
+      "label": "ココナッツ：材料3",
+      "value": "ココナッツドリンク",
+      "default": "ココナッツドリンク",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT3",
+      "label": "ココナッツ：単位3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I4",
+      "label": "ココナッツ：材料4",
+      "value": "シュガーシロップ（砂糖と水1：1）",
+      "default": "シュガーシロップ（砂糖と水1：1）",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT4",
+      "label": "ココナッツ：単位4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I5",
+      "label": "ココナッツ：材料5",
+      "value": "氷",
+      "default": "氷",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT5",
+      "label": "ココナッツ：単位5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_LEMON",
+      "label": "スパークリングレモネードの写真",
+      "path": "./assets/drinks/lemon.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BERRY",
+      "label": "ベリーアイスティーの写真",
+      "path": "./assets/drinks/berry.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PEACH",
+      "label": "ピーチソーダの写真",
+      "path": "./assets/drinks/peach.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MINT",
+      "label": "ミントモクテルの写真",
+      "path": "./assets/drinks/mint.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BUTTERFLY",
+      "label": "バタフライピーソーダの写真",
+      "path": "./assets/drinks/butterfly.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_STRAWBERRY",
+      "label": "いちご雲の写真",
+      "path": "./assets/drinks/strawberry.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MANGO",
+      "label": "マンゴーサンライズの写真",
+      "path": "./assets/drinks/mango.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCONUT",
+      "label": "ココナッツ抹茶の写真",
+      "path": "./assets/drinks/coconut.webp",
+      "replaceable": true
+    }
+  ],
+  "presentation": {
+    "cover": "./assets/cover.webp",
+    "cover_role": "website_static_poster",
+    "entry_state": "quiz"
+  }
+}

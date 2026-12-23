@@ -6,14 +6,16 @@
     {
       "path": "assets/bg_main.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A synthwave tower game with a neon environment and technical display typography. Preserve the current luminous palette, tower composition, background art and sharp score hierarchy. Asset requirement: Existing Main Background Fallback artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Main Background Fallback artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "50:89",
       "size_tier": "full",
       "recommended_size": "1600x2848",
       "width": 1600,
       "height": 2848,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A synthwave tower game with a neon environment and technical display typography. Preserve the current luminous palette, tower composition, background art and sharp score hierarchy. Asset requirement: Existing Main Background Fallback artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/exo2/Exo2-Latin.woff",
@@ -37,8 +40,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/audiowide/Audiowide-Regular.woff2",
+    "assets/fonts/exo2/Exo2-Latin.woff"
+  ]
 }

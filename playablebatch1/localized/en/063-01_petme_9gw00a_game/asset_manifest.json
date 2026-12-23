@@ -6,14 +6,16 @@
     {
       "path": "assets/comb.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing comb artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing comb artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "191:658",
       "size_tier": "medium",
       "recommended_size": "382x1316",
       "width": 382,
       "height": 1316,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing comb artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/ui/NunitoSans.woff",
@@ -37,56 +40,69 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/pet_base.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet base artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing pet base artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "67:89",
       "size_tier": "full",
       "recommended_size": "1206x1602",
       "width": 1206,
       "height": 1602,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet base artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/pet_finish.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet finish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing pet finish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "28:37",
       "size_tier": "full",
       "recommended_size": "896x1184",
       "width": 896,
       "height": 1184,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet finish artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/pet_happy.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet happy artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing pet happy artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "28:37",
       "size_tier": "full",
       "recommended_size": "896x1184",
       "width": 896,
       "height": 1184,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet happy artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/pet_resist.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet resist artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing pet resist artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "28:37",
       "size_tier": "full",
       "recommended_size": "896x1184",
       "width": 896,
       "height": 1184,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A photographic pet grooming interaction with smooth changes between animal expressions. Preserve the current animal images, comb, gentle fur particles and bold guide above the animal. Asset requirement: Existing pet resist artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
+    "assets/fonts/ui/NunitoSans.woff"
+  ]
 }

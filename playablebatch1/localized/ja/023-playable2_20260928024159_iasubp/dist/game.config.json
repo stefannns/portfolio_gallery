@@ -3,7 +3,7 @@
     {
       "id": "DROP_COUNT",
       "kind": "number",
-      "label": "Drops Limit",
+      "label": "しずくの上限数",
       "value": 40,
       "default": 40,
       "min": 10,
@@ -13,7 +13,7 @@
     {
       "id": "WIN_THRESHOLD",
       "kind": "number",
-      "label": "Win Threshold",
+      "label": "勝利のしきい値",
       "value": 20,
       "default": 20,
       "min": 1,
@@ -23,7 +23,7 @@
     {
       "id": "DROP_INTERVAL",
       "kind": "number",
-      "label": "Drop Interval",
+      "label": "落下の間隔",
       "value": 150,
       "default": 150,
       "min": 50,
@@ -33,7 +33,7 @@
     {
       "id": "GRAVITY",
       "kind": "number",
-      "label": "Gravity",
+      "label": "重力",
       "value": 1,
       "default": 1,
       "min": 0.5,
@@ -44,35 +44,35 @@
   "texts": [
     {
       "id": "INSTRUCTION",
-      "label": "Instruction",
+      "label": "操作説明",
       "value": "線を描いてソーダを導こう！",
       "default": "線を描いてソーダを導こう！",
       "max_length": 50
     },
     {
       "id": "BTN_RESET",
-      "label": "Reset Button",
+      "label": "リセットボタン",
       "value": "リセット",
       "default": "リセット",
       "max_length": 20
     },
     {
       "id": "BTN_POST",
-      "label": "Post Button",
+      "label": "投稿ボタン",
       "value": "プレイを投稿",
       "default": "プレイを投稿",
       "max_length": 20
     },
     {
       "id": "BTN_REPLAY",
-      "label": "New Level Button",
+      "label": "新しいレベルのボタン",
       "value": "もう一度",
       "default": "もう一度",
       "max_length": 20
     },
     {
       "id": "MSG_WIN",
-      "label": "Win Message",
+      "label": "勝利時のメッセージ",
       "value": "レベルクリア！",
       "default": "レベルクリア！",
       "max_length": 30
@@ -81,7 +81,7 @@
   "images": [
     {
       "id": "GLASS_IMG",
-      "label": "Glass Image",
+      "label": "グラスの画像",
       "path": "./assets/glass-rim-v2.svg",
       "replaceable": true
     }

@@ -1,0 +1,467 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "walk_window",
+      "kind": "number",
+      "label": "振り返る間隔の基準",
+      "value": 2,
+      "default": 2,
+      "min": 1.25,
+      "max": 6,
+      "step": 0.05
+    },
+    {
+      "id": "turn_warning",
+      "label": "振り向く前の警告時間",
+      "kind": "number",
+      "value": 0.85,
+      "default": 0.85,
+      "min": 0.65,
+      "max": 1.6,
+      "step": 0.01
+    },
+    {
+      "id": "look_length",
+      "label": "振り返っている時間",
+      "kind": "number",
+      "value": 1.22,
+      "default": 1.22,
+      "min": 0.85,
+      "max": 2.5,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "line1",
+      "label": "最初の自慢",
+      "value": "今日だけで10億ドル稼いだよ。",
+      "default": "今日だけで10億ドル稼いだよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line2",
+      "label": "2番目の自慢",
+      "value": "スポーツカー買っちゃった。",
+      "default": "スポーツカー買っちゃった。",
+      "max_length": 70
+    },
+    {
+      "id": "line3",
+      "label": "途中で遮られる自慢",
+      "value": "海辺の別荘？どの家？3軒あるよ。",
+      "default": "海辺の別荘？どの家？3軒あるよ。",
+      "max_length": 70
+    },
+    {
+      "id": "aside",
+      "label": "待機中の自慢",
+      "value": "最近、ヨットが狭く感じるな。",
+      "default": "最近、ヨットが狭く感じるな。",
+      "max_length": 70
+    },
+    {
+      "id": "firstHint",
+      "label": "初回の操作ガイド",
+      "value": "50点をめざそう。「！」が出たら投げないで！",
+      "default": "50点をめざそう。「！」が出たら投げないで！",
+      "max_length": 70
+    },
+    {
+      "id": "warning",
+      "label": "振り向く直前の警告",
+      "value": "振り向くぞ…",
+      "default": "振り向くぞ…",
+      "max_length": 70
+    },
+    {
+      "id": "watching",
+      "label": "見られているときのヒント",
+      "value": "じっとして！",
+      "default": "じっとして！",
+      "max_length": 70
+    },
+    {
+      "id": "win",
+      "label": "成功メッセージ",
+      "value": "お宝ゲット！",
+      "default": "お宝ゲット！",
+      "max_length": 70
+    },
+    {
+      "id": "fail",
+      "label": "失敗メッセージ",
+      "value": "バレた！",
+      "default": "バレた！",
+      "max_length": 70
+    },
+    {
+      "id": "replay",
+      "label": "再プレイボタン",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 70
+    },
+    {
+      "id": "retry",
+      "label": "再挑戦ボタン",
+      "value": "再挑戦",
+      "default": "再挑戦",
+      "max_length": 70
+    },
+    {
+      "id": "line5",
+      "label": "自慢話5",
+      "value": "この時計？5万ドルだよ。",
+      "default": "この時計？5万ドルだよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line6",
+      "label": "自慢話6",
+      "value": "ローン？現金で払ったよ。",
+      "default": "ローン？現金で払ったよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line7",
+      "label": "自慢話7",
+      "value": "満室？ここ、僕のホテルだよ。",
+      "default": "満室？ここ、僕のホテルだよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line10",
+      "label": "自慢話10",
+      "value": "チップは千ドル置いてきたよ。",
+      "default": "チップは千ドル置いてきたよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line13",
+      "label": "自慢話13",
+      "value": "あそこ、僕の島なんだ。",
+      "default": "あそこ、僕の島なんだ。",
+      "max_length": 70
+    },
+    {
+      "id": "line15",
+      "label": "自慢話15",
+      "value": "うちの犬の首輪は純金だよ。",
+      "default": "うちの犬の首輪は純金だよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line17",
+      "label": "自慢話17",
+      "value": "今どきエコノミーに乗る人いる？",
+      "default": "今どきエコノミーに乗る人いる？",
+      "max_length": 70
+    },
+    {
+      "id": "line18",
+      "label": "自慢話18",
+      "value": "この靴は安物だよ。3千ドル。",
+      "default": "この靴は安物だよ。3千ドル。",
+      "max_length": 70
+    },
+    {
+      "id": "line22",
+      "label": "自慢話22",
+      "value": "ワインは自分の畑のぶどうで作るよ。",
+      "default": "ワインは自分の畑のぶどうで作るよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line23",
+      "label": "自慢話23",
+      "value": "夕食はたったの5千ドルだった。",
+      "default": "夕食はたったの5千ドルだった。",
+      "max_length": 70
+    },
+    {
+      "id": "line25",
+      "label": "自慢話25",
+      "value": "大きいほうのダイヤが僕のだよ。",
+      "default": "大きいほうのダイヤが僕のだよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line27",
+      "label": "自慢話27",
+      "value": "うちの犬には専属シェフがいるよ。",
+      "default": "うちの犬には専属シェフがいるよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line28",
+      "label": "自慢話28",
+      "value": "チケットは買わないよ。僕のチームだし。",
+      "default": "チケットは買わないよ。僕のチームだし。",
+      "max_length": 70
+    },
+    {
+      "id": "line30",
+      "label": "自慢話30",
+      "value": "昼寝してる間に1万ドル稼いだ。",
+      "default": "昼寝してる間に1万ドル稼いだ。",
+      "max_length": 70
+    },
+    {
+      "id": "line32",
+      "label": "自慢話32",
+      "value": "寝室は12部屋。ひとり暮らしだよ。",
+      "default": "寝室は12部屋。ひとり暮らしだよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line35",
+      "label": "自慢話35",
+      "value": "地下にボウリング場があるんだ。",
+      "default": "地下にボウリング場があるんだ。",
+      "max_length": 70
+    },
+    {
+      "id": "line37",
+      "label": "自慢話37",
+      "value": "ギターに1万5千ドル？買った！",
+      "default": "ギターに1万5千ドル？買った！",
+      "max_length": 70
+    },
+    {
+      "id": "line40",
+      "label": "自慢話40",
+      "value": "絵を100万ドルで買ったよ。",
+      "default": "絵を100万ドルで買ったよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line41",
+      "label": "自慢話41",
+      "value": "クローゼットが最初の家より広いんだ。",
+      "default": "クローゼットが最初の家より広いんだ。",
+      "max_length": 70
+    },
+    {
+      "id": "line45",
+      "label": "自慢話45",
+      "value": "イタリアからシェフを呼んだよ。",
+      "default": "イタリアからシェフを呼んだよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line46",
+      "label": "自慢話46",
+      "value": "会社を数百万ドルで売ったばかり。",
+      "default": "会社を数百万ドルで売ったばかり。",
+      "max_length": 70
+    },
+    {
+      "id": "line50",
+      "label": "自慢話50",
+      "value": "渋滞？ヘリで行くよ。",
+      "default": "渋滞？ヘリで行くよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line53",
+      "label": "自慢話53",
+      "value": "猫のために最上階を買い切ったよ。",
+      "default": "猫のために最上階を買い切ったよ。",
+      "max_length": 70
+    },
+    {
+      "id": "line54",
+      "label": "自慢話54",
+      "value": "新しい時計、最初の車より高かった。",
+      "default": "新しい時計、最初の車より高かった。",
+      "max_length": 70
+    },
+    {
+      "id": "line57",
+      "label": "自慢話57",
+      "value": "一晩だけホテルを貸し切ったよ。",
+      "default": "一晩だけホテルを貸し切ったよ。",
+      "max_length": 70
+    },
+    {
+      "id": "finalAside",
+      "label": "最後の自慢",
+      "value": "2機目の自家用ジェットの値段は…",
+      "default": "2機目の自家用ジェットの値段は…",
+      "max_length": 70
+    }
+  ],
+  "images": [
+    {
+      "id": "cake",
+      "label": "食べかけのケーキ",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    },
+    {
+      "id": "catch",
+      "label": "捕まえる",
+      "path": "./assets/catch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "flinch",
+      "label": "ひるむ",
+      "path": "./assets/flinch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "look",
+      "label": "振り返る",
+      "path": "./assets/look.webp",
+      "replaceable": false
+    },
+    {
+      "id": "paper",
+      "label": "紙",
+      "path": "./assets/paper.png",
+      "replaceable": true
+    },
+    {
+      "id": "peel",
+      "label": "バナナの皮",
+      "path": "./assets/peel.png",
+      "replaceable": true
+    },
+    {
+      "id": "prone",
+      "label": "うつ伏せ",
+      "path": "./assets/prone.webp",
+      "replaceable": false
+    },
+    {
+      "id": "shoulder",
+      "label": "肩",
+      "path": "./assets/shoulder.webp",
+      "replaceable": false
+    },
+    {
+      "id": "star",
+      "label": "星",
+      "path": "./assets/star.png",
+      "replaceable": false
+    },
+    {
+      "id": "stride0",
+      "label": "階段の歩行画像0",
+      "path": "./assets/stride-0.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride1",
+      "label": "階段の歩行画像1",
+      "path": "./assets/stride-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride2",
+      "label": "階段の歩行画像2",
+      "path": "./assets/stride-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride3",
+      "label": "階段の歩行画像3",
+      "path": "./assets/stride-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride4",
+      "label": "階段の歩行画像4",
+      "path": "./assets/stride-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride5",
+      "label": "階段の歩行画像5",
+      "path": "./assets/stride-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride6",
+      "label": "階段の歩行画像6",
+      "path": "./assets/stride-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stride7",
+      "label": "階段の歩行画像7",
+      "path": "./assets/stride-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "stumble",
+      "label": "つまずく",
+      "path": "./assets/stumble.webp",
+      "replaceable": false
+    },
+    {
+      "id": "pose0",
+      "path": "assets/pose0.webp",
+      "label": "階段のポーズ1",
+      "replaceable": false
+    },
+    {
+      "id": "pose1",
+      "path": "assets/pose1.webp",
+      "label": "階段のポーズ2",
+      "replaceable": false
+    },
+    {
+      "id": "pose2",
+      "path": "assets/pose2.webp",
+      "label": "階段のポーズ3",
+      "replaceable": false
+    },
+    {
+      "id": "pose3",
+      "path": "assets/pose3.webp",
+      "label": "階段のポーズ4",
+      "replaceable": false
+    },
+    {
+      "id": "bottle",
+      "path": "./assets/bottle.png",
+      "label": "ペットボトル",
+      "replaceable": true
+    },
+    {
+      "id": "eggshell",
+      "path": "./assets/eggshell.png",
+      "label": "卵の殻",
+      "replaceable": true
+    },
+    {
+      "id": "slime",
+      "path": "./assets/slime.png",
+      "label": "緑のスライム",
+      "replaceable": true
+    },
+    {
+      "id": "chocolate",
+      "path": "./assets/chocolate.png",
+      "label": "変な形のチョコ",
+      "replaceable": true
+    },
+    {
+      "id": "angry",
+      "path": "./assets/angry.webp",
+      "label": "怒る表情",
+      "replaceable": false
+    }
+  ]
+}

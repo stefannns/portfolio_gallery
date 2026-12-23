@@ -13,7 +13,8 @@
       "recommended_size": "512x512",
       "width": 512,
       "height": 512,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/flash.mp3",
@@ -25,7 +26,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/fonts/DynaPuff-SemiBold.woff2",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Bold.woff2",
@@ -49,7 +52,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Regular.woff2",
@@ -61,7 +65,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/frame.webp",
@@ -73,7 +78,8 @@
       "recommended_size": "719x1024",
       "width": 719,
       "height": 1024,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_00.webp",
@@ -85,7 +91,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_01.webp",
@@ -97,7 +104,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_02.webp",
@@ -109,7 +117,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_03.webp",
@@ -121,7 +130,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_04.webp",
@@ -133,7 +143,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_05.webp",
@@ -145,7 +156,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_06.webp",
@@ -157,7 +169,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_07.webp",
@@ -169,7 +182,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_08.webp",
@@ -181,7 +195,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_09.webp",
@@ -193,7 +208,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_10.webp",
@@ -205,7 +221,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_11.webp",
@@ -217,7 +234,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_12.webp",
@@ -229,7 +247,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_13.webp",
@@ -241,7 +260,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_14.webp",
@@ -253,7 +273,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_15.webp",
@@ -265,7 +286,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_16.webp",
@@ -277,7 +299,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_17.webp",
@@ -289,7 +312,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_18.webp",
@@ -301,7 +325,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_19.webp",
@@ -313,7 +338,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_20.webp",
@@ -325,7 +351,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_21.webp",
@@ -337,7 +364,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_22.webp",
@@ -349,7 +377,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_23.webp",
@@ -361,7 +390,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_24.webp",
@@ -373,7 +403,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_25.webp",
@@ -385,7 +416,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_26.webp",
@@ -397,7 +429,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fx_flash_27.webp",
@@ -409,7 +442,8 @@
       "recommended_size": "540x960",
       "width": 540,
       "height": 960,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_original.webp",
@@ -421,7 +455,8 @@
       "recommended_size": "780x1387",
       "width": 780,
       "height": 1387,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_shave_bald.webp",
@@ -433,7 +468,8 @@
       "recommended_size": "900x1599",
       "width": 900,
       "height": 1599,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_shave_beard.webp",
@@ -445,7 +481,8 @@
       "recommended_size": "900x1601",
       "width": 900,
       "height": 1601,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_shave_brows.webp",
@@ -457,7 +494,8 @@
       "recommended_size": "900x1601",
       "width": 900,
       "height": 1601,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/shave.mp3",
@@ -469,7 +507,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/switch.webp",
@@ -481,7 +520,14 @@
       "recommended_size": "256x256",
       "width": 256,
       "height": 256,
-      "ok": true
+      "ok": true,
+      "type": "image"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/DynaPuff-SemiBold.woff2",
+    "assets/fonts/Poppins-Bold.woff2",
+    "assets/fonts/Poppins-Regular.woff2"
   ]
 }

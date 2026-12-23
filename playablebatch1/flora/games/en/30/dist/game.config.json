@@ -1,0 +1,354 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "SPIN_DURATION_MS",
+      "kind": "number",
+      "label": "Spin Duration Ms",
+      "value": 4200,
+      "default": 4200,
+      "min": 1000,
+      "max": 8000,
+      "step": 100
+    },
+    {
+      "id": "EXTRA_TURNS",
+      "kind": "number",
+      "label": "Extra Turns",
+      "value": 5,
+      "default": 5,
+      "min": 3,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "SOUND_ENABLED",
+      "kind": "boolean",
+      "label": "Sound enabled",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "DEFAULT_SELECTION",
+      "label": "Default Selection",
+      "value": "movie,theme,shopping,picnic,market,coffee",
+      "default": "movie,theme,shopping,picnic,market,coffee",
+      "max_length": 65
+    },
+    {
+      "id": "UI_TEXT_1",
+      "label": "UI Text 1",
+      "value": "Weekend Wheel",
+      "default": "Weekend Wheel",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_2",
+      "label": "UI Text 2",
+      "value": "Weekend Wheel",
+      "default": "Weekend Wheel",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_3",
+      "label": "UI Text 3",
+      "value": "Art Show",
+      "default": "Art Show",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_4",
+      "label": "UI Text 4",
+      "value": "Coffee",
+      "default": "Coffee",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_5",
+      "label": "UI Text 5",
+      "value": "Movie",
+      "default": "Movie",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_6",
+      "label": "UI Text 6",
+      "value": "Theme Park",
+      "default": "Theme Park",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_7",
+      "label": "UI Text 7",
+      "value": "Camping",
+      "default": "Camping",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_8",
+      "label": "UI Text 8",
+      "value": "Shopping",
+      "default": "Shopping",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_9",
+      "label": "UI Text 9",
+      "value": "Spin the Wheel",
+      "default": "Spin the Wheel",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_10",
+      "label": "UI Text 10",
+      "value": "Edit Options",
+      "default": "Edit Options",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_11",
+      "label": "UI Text 11",
+      "value": "Weekend Wheel",
+      "default": "Weekend Wheel",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_12",
+      "label": "UI Text 12",
+      "value": "Spin Again",
+      "default": "Spin Again",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_13",
+      "label": "UI Text 13",
+      "value": "Planning your weekend…",
+      "default": "Planning your weekend…",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_14",
+      "label": "UI Text 14",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_15",
+      "label": "UI Text 15",
+      "value": "EDIT OPTIONS",
+      "default": "EDIT OPTIONS",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_16",
+      "label": "UI Text 16",
+      "value": "Pick 2–10 things to do this weekend.",
+      "default": "Pick 2–10 things to do this weekend.",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_17",
+      "label": "UI Text 17",
+      "value": "RESET",
+      "default": "RESET",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_18",
+      "label": "UI Text 18",
+      "value": "SAVE OPTIONS",
+      "default": "SAVE OPTIONS",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_001",
+      "label": "ART EXHIBITION",
+      "value": "ART SHOW",
+      "default": "ART SHOW",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_002",
+      "label": "COFFEE",
+      "value": "COFFEE",
+      "default": "COFFEE",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_003",
+      "label": "MOVIE",
+      "value": "MOVIE",
+      "default": "MOVIE",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_004",
+      "label": "THEME PARK",
+      "value": "THEME PARK",
+      "default": "THEME PARK",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_005",
+      "label": "CAMPING",
+      "value": "CAMPING",
+      "default": "CAMPING",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_006",
+      "label": "SHOPPING",
+      "value": "SHOPPING",
+      "default": "SHOPPING",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_007",
+      "label": "MUSEUM",
+      "value": "MUSEUM",
+      "default": "MUSEUM",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_008",
+      "label": "BRUNCH",
+      "value": "BRUNCH",
+      "default": "BRUNCH",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_009",
+      "label": "PICNIC",
+      "value": "PICNIC",
+      "default": "PICNIC",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_010",
+      "label": "FLEA MARKET",
+      "value": "FLEA MARKET",
+      "default": "FLEA MARKET",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_CENTER_POINTER_SVG",
+      "label": "center pointer",
+      "path": "./assets/center-pointer.svg",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_R33_MARKET_WEBP",
+      "label": "r33 market",
+      "path": "./assets/r33-market.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_R33_MUSEUM_WEBP",
+      "label": "r33 museum",
+      "path": "./assets/r33-museum.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_R33_PICNIC_WEBP",
+      "label": "r33 picnic",
+      "path": "./assets/r33-picnic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_R35_SHOPPING_WEBP",
+      "label": "r35 shopping",
+      "path": "./assets/r35-shopping.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_ART_PNG",
+      "label": "result art",
+      "path": "./assets/result-art.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_BRUNCH_PNG",
+      "label": "result brunch",
+      "path": "./assets/result-brunch.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_CAMPING_PNG",
+      "label": "result camping",
+      "path": "./assets/result-camping.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_COFFEE_PNG",
+      "label": "result coffee",
+      "path": "./assets/result-coffee.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_MOVIE_PNG",
+      "label": "result movie",
+      "path": "./assets/result-movie.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_THEME_PNG",
+      "label": "result theme",
+      "path": "./assets/result-theme.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_ART_PNG",
+      "label": "wheel art",
+      "path": "./assets/wheel-art.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_BRUNCH_PNG",
+      "label": "wheel brunch",
+      "path": "./assets/wheel-brunch.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_CAMPING_PNG",
+      "label": "wheel camping",
+      "path": "./assets/wheel-camping.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_COFFEE_PNG",
+      "label": "wheel coffee",
+      "path": "./assets/wheel-coffee.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_MOVIE_PNG",
+      "label": "wheel movie",
+      "path": "./assets/wheel-movie.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_TEXTURE_SVG",
+      "label": "wheel texture",
+      "path": "./assets/wheel-texture.svg",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_WHEEL_THEME_PNG",
+      "label": "wheel theme",
+      "path": "./assets/wheel-theme.png",
+      "replaceable": true
+    }
+  ]
+}

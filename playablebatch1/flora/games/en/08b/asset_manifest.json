@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "game_id": "08b",
+  "locale": "en",
+  "style_anchor": "A clear hearing-frequency test with ear illustrations and a personal result card.",
+  "font_profile": {
+    "bundled_files": [
+      "Fredoka.ttf",
+      "SpecialElite-Regular.ttf",
+      "SpecialElite-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/ear-backplate.webp",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: ear backplate.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 301646,
+      "sha256": "da72ad53670a81c6921539cad9f8f3e4a907a8932b881c8e8e11525e0b8018b9",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/ear-collage.webp",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: ear collage.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 477134,
+      "sha256": "a3bcb4c3ec86cb20074aa75ee34b57ce1b7e2e4e249c191d85315ba84a87a681",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/ear.svg",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: ear.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 495,
+      "sha256": "43e95fcbf10d9ff9b503a899c934b11056e70bfb9c32d17e9992d68bf2e00a97",
+      "width": 80.0,
+      "height": 100.0,
+      "aspect_ratio": "80:100"
+    },
+    {
+      "path": "assets/fax-paper-strip.webp",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: fax paper strip.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 330906,
+      "sha256": "728a0e9a3e91fafcc9ed696f0612f5b27e289a86732b7fd33eb539fd822bb5be",
+      "width": 2172,
+      "height": 724,
+      "aspect_ratio": "2172:724"
+    },
+    {
+      "path": "assets/fonts/Fredoka.ttf",
+      "kind": "font",
+      "description": "Provided font used by How Old Are My Ears?: Fredoka.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "path": "assets/fonts/OFL-Fredoka.txt",
+      "kind": "license",
+      "description": "Provided license used by How Old Are My Ears?: OFL Fredoka.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 4387,
+      "sha256": "9bbd4f5f107895d5a213579b73821fadd05105241cf4360e86050199fcfd6034"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-LICENSE.txt",
+      "kind": "license",
+      "description": "Provided license used by How Old Are My Ears?: SpecialElite LICENSE.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by How Old Are My Ears?: SpecialElite Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 151068,
+      "sha256": "14780ea85064dcb150c23c9a87e2b870439c38668b6d8f1dad5c6db701ab9520"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-Regular.woff2",
+      "kind": "font",
+      "description": "Provided font used by How Old Are My Ears?: SpecialElite Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 63952,
+      "sha256": "da7abe08f597a50cd4093c9b86c911d2b74d3710779fc2d063c0722c5b8ef5c1"
+    },
+    {
+      "path": "assets/img_user_avatar_default_3x.png",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: img user avatar default 3x.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 3884,
+      "sha256": "608acd85b73b47fd66d80686c6b1b606c1dba1486567734e09a6f87bda650dad",
+      "width": 288,
+      "height": 288,
+      "aspect_ratio": "288:288"
+    },
+    {
+      "path": "assets/paper-grain.svg",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: paper grain.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 497,
+      "sha256": "d9eae22ba1783e1150638e42217c81d88da8573846ab33d824ce4d57555397d6",
+      "width": 280.0,
+      "height": 280.0,
+      "aspect_ratio": "280:280"
+    },
+    {
+      "path": "assets/print-screen.svg",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: print screen.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 287,
+      "sha256": "f2178dd7ebb73cd15c278e6cfbabf815163258fc89e5d7be4394c0103d695cac",
+      "width": 6.0,
+      "height": 6.0,
+      "aspect_ratio": "6:6"
+    },
+    {
+      "path": "assets/title-print-collage.webp",
+      "kind": "image",
+      "description": "Provided image used by How Old Are My Ears?: title print collage.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01"
+      },
+      "bytes": 666512,
+      "sha256": "327224c8868ada4054d6dfd1d3b2121e2b34e614c8a752bc3c735c0e167ff437",
+      "width": 2058,
+      "height": 764,
+      "aspect_ratio": "2058:764"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "4875ea23b9bf16596a3ddf5a4c8db6c0b6f894874c9abf3c1e6c34d11f3baf01",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "game_id": "25",
+  "locale": "en",
+  "style_anchor": "Warm ivory paper, muted pastel furniture with clear grounded perspective, irregular charcoal outlines and Gaegu handwritten lettering. A calm room-arranging puzzle with a four-slot furniture shelf and continuous scrolling for more items. A fine divider separates icon-only Rotate; a small icon-only Walk sits above. Both actions hide during natural walking. Hand-drawn confetti accompanies completion; the centred caption shifts left to reveal Next on its right. The final completion message and Play Again form one centred group.",
+  "font_profile": {
+    "bundled_files": [
+      "Gaegu-Regular.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/gaegu/Gaegu-Regular.ttf",
+      "kind": "font",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6cf3ecf7b2f939f6fc4b485d6a8a9fa36a70ddc0ff304399a0c9d93ee9d374d5",
+        "original_label": "preserved_original"
+      },
+      "bytes": 3165816,
+      "sha256": "aa52c98336f7c62e2896fc8b12b56a75d5b476d88a2f104b0980f4f7ce0adfc3"
+    },
+    {
+      "path": "assets/ink-grain.svg",
+      "kind": "image",
+      "description": "Very subtle repeating monochrome paper grain.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6cf3ecf7b2f939f6fc4b485d6a8a9fa36a70ddc0ff304399a0c9d93ee9d374d5",
+        "original_label": "procedural_svg",
+        "original_creation_prompt": "No image-generation prompt: deterministic SVG feTurbulence paper grain, seed 19, frequency 0.78, three octaves."
+      },
+      "bytes": 392,
+      "sha256": "806128373ef1e858d246bca1dd691e6f51109bd88cdaaa468f3e5adde8af452d",
+      "width": 160.0,
+      "height": 160.0,
+      "aspect_ratio": "160:160"
+    },
+    {
+      "path": "assets/sfx_step.mp3",
+      "kind": "audio",
+      "description": "Single consistent B cartoon footstep for both feet; unchanged sample bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6cf3ecf7b2f939f6fc4b485d6a8a9fa36a70ddc0ff304399a0c9d93ee9d374d5",
+        "original_label": "licensed_audio_edit",
+        "original_creation_prompt": "No generation: selected B foley, restore original rate from 1.25x audition; filter/crop/fade/level preserved."
+      },
+      "bytes": 3804,
+      "sha256": "775eaa792d2795d083069daa9bcf28e057c57b45a9dda99779ea7833ea0ce703"
+    },
+    {
+      "path": "assets/user-placeholder.svg",
+      "kind": "image",
+      "description": "System fallback only; not a user profile photo.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "6cf3ecf7b2f939f6fc4b485d6a8a9fa36a70ddc0ff304399a0c9d93ee9d374d5",
+        "original_label": "procedural_svg",
+        "original_creation_prompt": "No generated image: neutral gray head-and-shoulders silhouette, used only when current-user avatar is unavailable or the actual image fails."
+      },
+      "bytes": 256,
+      "sha256": "3d322477dedd24300b08153ee9ce5028e3aacd86c8672048f78fe3a8c533266a",
+      "width": 88.0,
+      "height": 88.0,
+      "aspect_ratio": "88:88"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "6cf3ecf7b2f939f6fc4b485d6a8a9fa36a70ddc0ff304399a0c9d93ee9d374d5",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

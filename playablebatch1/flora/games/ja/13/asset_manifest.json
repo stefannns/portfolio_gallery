@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "game_id": "13",
+  "locale": "ja",
+  "style_anchor": "A light dessert shuffle game with illustrated sweets and clear selectable cups.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「スイーツシャッフル」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/biscotti.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（biscotti）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 1200,
+      "sha256": "273c35cbca0f5a780ce2215fa5d26d13f5fc310571cc6a9c125ee442345f803d",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    },
+    {
+      "path": "assets/cannolo.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（cannolo）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 1273,
+      "sha256": "da92cc04c0a68026af46b5c472b312b351d83aeb80803f6d18c9a11e26320afa",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    },
+    {
+      "path": "assets/cornetto.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（cornetto）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 1221,
+      "sha256": "74aea7af9ca79f6280357ff52ef88f1a002f90645ecf5d67993440e0799ef74a",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    },
+    {
+      "path": "assets/cover.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（cover）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 962,
+      "sha256": "c03ec070e1e84793ffde487993e7d27ef632f65d3a7fadcdab60634352d9849c",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「スイーツシャッフル」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 60280,
+      "sha256": "cd0685f13b4db55d8c83899d59f4c52d00973b4de37ddf9ce6a371e7ae67efb7"
+    },
+    {
+      "path": "assets/fonts/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「スイーツシャッフル」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/gelato.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（gelato）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 1347,
+      "sha256": "cadf930acee79a0ee9f5e47c397eb298b302bb3e648c78816d0307b3541b4012",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    },
+    {
+      "path": "assets/panna-cotta.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（panna cotta）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 1245,
+      "sha256": "33904235b28612934442c1a1f07881471b2b24696b802beecafc298bc884b444",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    },
+    {
+      "path": "assets/tiramisu.svg",
+      "kind": "image",
+      "description": "「スイーツシャッフル」で使用する素材（tiramisu）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244"
+      },
+      "bytes": 1304,
+      "sha256": "7bb3fa0f6bdb9862daa3fb541f8fa168cb2d97b6979fc55fb8e7207de62b56b4",
+      "width": 160.0,
+      "height": 140.0,
+      "aspect_ratio": "160:140"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "be3d541ff12bd2b46c44083bf9c063f06f6390b362c58546f22d995ef235f244",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

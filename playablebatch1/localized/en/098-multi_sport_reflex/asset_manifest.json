@@ -3,50 +3,96 @@
   "assets": [
     {
       "path": "assets/balls-v2/baseball.webp",
-      "type": "image"
+      "type": "image",
+      "description": "Provided baseball ball artwork.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 256,
+      "height": 256,
+      "ok": true
     },
     {
       "path": "assets/balls-v2/soccer.webp",
-      "type": "image"
+      "type": "image",
+      "description": "Provided soccer ball artwork.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 256,
+      "height": 256,
+      "ok": true
     },
     {
       "path": "assets/balls-v2/tennis.webp",
-      "type": "image"
+      "type": "image",
+      "description": "Provided tennis ball artwork.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 256,
+      "height": 256,
+      "ok": true
     },
     {
       "path": "assets/balls-v2/basketball.webp",
-      "type": "image"
+      "type": "image",
+      "description": "Provided basketball ball artwork.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 256,
+      "height": 256,
+      "ok": true
     },
     {
       "path": "assets/balls-v2/volleyball.webp",
-      "type": "image"
+      "type": "image",
+      "description": "Provided volleyball ball artwork.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 256,
+      "height": 256,
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/DynaPuff-SemiBold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled DynaPuff-SemiBold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     }
   ],
-  "content_locale": "it",
+  "content_locale": "en",
   "localization": {
     "locale": "en",
     "title": "Sports Reflex",
     "source_locale": "it"
-  }
+  },
+  "style_anchor": "A sunny 3D court with a timing ring and a row of matching sports balls.",
+  "font_pack_id": "dynapuff",
+  "font_files": [
+    "assets/ui/DynaPuff-SemiBold.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

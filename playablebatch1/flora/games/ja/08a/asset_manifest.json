@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "game_id": "08a",
+  "locale": "ja",
+  "style_anchor": "A personality quiz with a soft luminous color result and portrait card.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「心の色診断」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/audio/weightless-silence.m4a",
+      "kind": "audio",
+      "description": "「心の色診断」で使用する素材（weightless silence）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 3386083,
+      "sha256": "1c5289ff0d4ae5fd0469e92ee16b933ee1e52c2e8c438f7f6af534edd08243aa"
+    },
+    {
+      "path": "assets/audio/weightless-standby.m4a",
+      "kind": "audio",
+      "description": "「心の色診断」で使用する素材（weightless standby）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 390311,
+      "sha256": "99b37819b1ee38ca1ea2922432883a41a93b0843a7ff7c962a9e381822c7dac8"
+    },
+    {
+      "path": "assets/aura-v10/creative.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（creative）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 26582,
+      "sha256": "362fc2039891541ae1694597077dd77d449d7b401a445d348978dd006900509f",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/healing.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（healing）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 30444,
+      "sha256": "55afe2764668a49dc3b9a4ca7691a700eefe3a5a43b762a297d2b8e5e7793978",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/infinite.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（infinite）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 25758,
+      "sha256": "266dffc41cadcbcd23baffa332578ce999d292fcbdddfb97023b5f357fb96502",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/moonlit.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（moonlit）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 36106,
+      "sha256": "eeaeaf132e931fdfbf5543813396261251d0af6594cb5d95f5bc1bf5a1ec3bc8",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/mystical.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（mystical）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 82064,
+      "sha256": "089108211ceb795648aaa38b7e5bca16833ef09f1864df3194967c4212cd1dc2",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/radiant.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（radiant）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 23996,
+      "sha256": "b4ff762ace019377d39ba2663976c5c8c6bb0a0cc7d7b32cd17c1a905ec17af4",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/vital-soft.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（vital soft）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 21520,
+      "sha256": "f0d4a47a7965dbc1cf883457d3dc78a14df255e80e3f6536025c8262db08368d",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/vital.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（vital）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 24712,
+      "sha256": "673c166bd5f8d59455aa8bc5ad3b593e2f0f8048adc0a910a6a465e5a6d12179",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/aura-v10/warmth.webp",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（warmth）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 29452,
+      "sha256": "7e6e52e8190d658f2be072470cee748d476f969f9cc956597c4b680b0787615a",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「心の色診断」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 246932,
+      "sha256": "3ae8d14170581e0aa988ace6efadc8b1e3e65fc6b77a172323464ef3b14095e3"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "「心の色診断」で使用する素材（Poppins Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「心の色診断」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/img_silhouette_flow-v3.png",
+      "kind": "image",
+      "description": "「心の色診断」で使用する素材（img silhouette flow v3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1"
+      },
+      "bytes": 221271,
+      "sha256": "c0e1e50dcfd55f407bc3f0fb1cf949cb21c06d7e0ae0f1823a974c6cf7431981",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "14d5a9679d160f5fe7e0f7a74749de06217faf9c382516cabec43274aafcb2b1",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

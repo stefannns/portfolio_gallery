@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "game_id": "33-1",
+  "locale": "ja",
+  "style_anchor": "Cut-paper winter street with twelve Christmas sock windows lined in pale cream textured paper.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「クリスマスの魔法」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/approach-trees.webp",
+      "kind": "image",
+      "description": "Independent foreground trees for the opening move",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "code"
+      },
+      "bytes": 35376,
+      "sha256": "5149f4f3e3b4b0f4afa8ba75a6dcdac4ffef630bce05030b641e6fdb1078c5c6",
+      "width": 2400,
+      "height": 1196,
+      "aspect_ratio": "2400:1196"
+    },
+    {
+      "path": "assets/approach.webp",
+      "kind": "image",
+      "description": "Wide paper town for the opening camera move",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "code"
+      },
+      "bytes": 26324,
+      "sha256": "94e5a9b1ca1aa15f7ddfbdc0f8bce2b0bd14a2f9597b7c47fe7fefc2acafdc36",
+      "width": 3600,
+      "height": 1196,
+      "aspect_ratio": "3600:1196"
+    },
+    {
+      "path": "assets/box.webp",
+      "kind": "image",
+      "description": "Original layered paper storefront and street. Interactive flaps use matching image coordinates.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "code"
+      },
+      "bytes": 242400,
+      "sha256": "678f55d38f8c4164f35e8e49fa5c25afe1526abb1deba8181f315a92b1fe0b34",
+      "width": 780,
+      "height": 1196,
+      "aspect_ratio": "780:1196"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「クリスマスの魔法」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 76068,
+      "sha256": "3ff2d55bb23f53326fbc12ac979abea66bb1d72d8d5958382ad7c1b501469b24"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "Poppins-Regular.woff2",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "existing-approved-asset",
+        "original_creation_prompt": "Reused from the user-approved local artwork; no new image generation."
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/house-0.webp",
+      "kind": "image",
+      "description": "「クリスマスの魔法」で使用する素材（house 0）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 10992,
+      "sha256": "32071b4d5c58a26fac34b665eecf0d7f95ccc3060fc3320db349f03e8c5eee21",
+      "width": 252,
+      "height": 663,
+      "aspect_ratio": "252:663"
+    },
+    {
+      "path": "assets/house-1.webp",
+      "kind": "image",
+      "description": "「クリスマスの魔法」で使用する素材（house 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 12464,
+      "sha256": "2ba2e70a39bb4b53e04e6b6fb76f3dd2d8a8110448540b6ef8f0d76647bfc857",
+      "width": 252,
+      "height": 756,
+      "aspect_ratio": "252:756"
+    },
+    {
+      "path": "assets/house-2.webp",
+      "kind": "image",
+      "description": "「クリスマスの魔法」で使用する素材（house 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 10892,
+      "sha256": "1a1c07da68486acfcea412e29c71550fda341495059af986c79ee0ad131d04b9",
+      "width": 192,
+      "height": 570,
+      "aspect_ratio": "192:570"
+    },
+    {
+      "path": "assets/house-3.webp",
+      "kind": "image",
+      "description": "「クリスマスの魔法」で使用する素材（house 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 13926,
+      "sha256": "acf0d1a7c1f036d5ea83fbed50a7265f17888ddd86c1f78d00c798ae654c2eb8",
+      "width": 255,
+      "height": 696,
+      "aspect_ratio": "255:696"
+    },
+    {
+      "path": "assets/house-4.webp",
+      "kind": "image",
+      "description": "「クリスマスの魔法」で使用する素材（house 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 12966,
+      "sha256": "7d277b806c5d4f2315af83147428b4ecb146c1eeeed985b43bdd46505937514a",
+      "width": 279,
+      "height": 792,
+      "aspect_ratio": "279:792"
+    },
+    {
+      "path": "assets/night.webp",
+      "kind": "image",
+      "description": "「クリスマスの魔法」で使用する素材（night）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c"
+      },
+      "bytes": 10838,
+      "sha256": "eb52771954b2314e67b9d0a42329189f2ce6d7bd439cf753199bc75971085b0f",
+      "width": 1600,
+      "height": 1196,
+      "aspect_ratio": "1600:1196"
+    },
+    {
+      "path": "assets/paper-town-waltz.m4a",
+      "kind": "audio",
+      "description": "Original 72 BPM miniature waltz with a 2.15-second camera pickup, felt keys, brushed bells and plucked bass. The first measure carries the pickup tail into a seamless 24-bar loop.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "original-composition"
+      },
+      "bytes": 513593,
+      "sha256": "1e6663ef54da401f7335610d2da66adefafd6f29ceaa335cc49d3bd4bfb81ee0"
+    },
+    {
+      "path": "assets/sfx_paper_pull.wav",
+      "kind": "audio",
+      "description": "Natural continuous paper tear with reduced noise and quieter playback.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "licensed-recording-remix",
+        "original_creation_prompt": "Not AI generated. Restores the natural continuous R17 paper take; stationary noise reduction, gentle low cut and high shelf, downward-only expansion and short fades. No granular rearrangement, upward compression or added noise."
+      },
+      "bytes": 16844,
+      "sha256": "4ed69cfb8bc1191921cc0925e344e7881e085adbbd7d3dd6522f18250027df28"
+    },
+    {
+      "path": "assets/sfx_wind_open_1.wav",
+      "kind": "audio",
+      "description": "User-selected aluminium tube wind chime recorded by stephan. Original stereo and pitch; four distinct short opening gestures with 100 ms soft entries and gradual resonance attenuation, 1.32-1.60 seconds total. Shuffled without adjacent repeats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "edited public-domain field recording"
+      },
+      "bytes": 282808,
+      "sha256": "b8b5ceb8fd10fb7aa0cb25fe0c3139d6f0b5994dd022d54a2fc9c42f543c2f8d"
+    },
+    {
+      "path": "assets/sfx_wind_open_2.wav",
+      "kind": "audio",
+      "description": "User-selected aluminium tube wind chime recorded by stephan. Original stereo and pitch; four distinct short opening gestures with 100 ms soft entries and gradual resonance attenuation, 1.32-1.60 seconds total. Shuffled without adjacent repeats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "edited public-domain field recording"
+      },
+      "bytes": 240472,
+      "sha256": "4e09b9f227e0f48bc64ef904683deec059377f5c2346a384ad3502cf411a3b87"
+    },
+    {
+      "path": "assets/sfx_wind_open_3.wav",
+      "kind": "audio",
+      "description": "User-selected aluminium tube wind chime recorded by stephan. Original stereo and pitch; four distinct short opening gestures with 100 ms soft entries and gradual resonance attenuation, 1.32-1.60 seconds total. Shuffled without adjacent repeats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "edited public-domain field recording"
+      },
+      "bytes": 286336,
+      "sha256": "c975cc969f13dd5a0ae52c2e8635a296e1c600192a759f5bcf79831314fce430"
+    },
+    {
+      "path": "assets/sfx_wind_open_4.wav",
+      "kind": "audio",
+      "description": "User-selected aluminium tube wind chime recorded by stephan. Original stereo and pitch; four distinct short opening gestures with 100 ms soft entries and gradual resonance attenuation, 1.32-1.60 seconds total. Shuffled without adjacent repeats.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "edited public-domain field recording"
+      },
+      "bytes": 236944,
+      "sha256": "672dc6603b54f658770654e48c535adff0507b965c13764abe3210b2ec25704e"
+    },
+    {
+      "path": "assets/sock-cocoa.webp",
+      "kind": "image",
+      "description": "Hot Cocoa Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 153726,
+      "sha256": "b1dd9d2d003934e4276f6687a144ba7efe8f29ead24e96b5ad24e8bcc2ac2d89",
+      "width": 541,
+      "height": 680,
+      "aspect_ratio": "541:680"
+    },
+    {
+      "path": "assets/sock-dachshund.webp",
+      "kind": "image",
+      "description": "Dachshund Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 125318,
+      "sha256": "7f04f033f2dfe9b7cf957e59f8e2da6bbe79f0f7b0520a2e9f63c9fd8315aec4",
+      "width": 538,
+      "height": 690,
+      "aspect_ratio": "538:690"
+    },
+    {
+      "path": "assets/sock-fir.webp",
+      "kind": "image",
+      "description": "Little Fir Forest Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 121720,
+      "sha256": "b4a0014b32ec26c0474601132d7dabd512511cb27d97af1abc32151b4f714aa3",
+      "width": 547,
+      "height": 690,
+      "aspect_ratio": "547:690"
+    },
+    {
+      "path": "assets/sock-frost.webp",
+      "kind": "image",
+      "description": "First Frost Snowflake Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 105140,
+      "sha256": "11096032bcc85a75cb67d2c44637acc70f5f04c511b47a4fbdea5036509b18f8",
+      "width": 596,
+      "height": 690,
+      "aspect_ratio": "596:690"
+    },
+    {
+      "path": "assets/sock-gingerbread.webp",
+      "kind": "image",
+      "description": "Gingerbread Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 112496,
+      "sha256": "59864626ed12221425755b6a1c23aebd199cfd08be15d588f2e2d742a2b8144d",
+      "width": 569,
+      "height": 690,
+      "aspect_ratio": "569:690"
+    },
+    {
+      "path": "assets/sock-lights.webp",
+      "kind": "image",
+      "description": "Christmas Lights Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 132686,
+      "sha256": "0a3aa7571474606763b7ba001fa0c13252471ebc4657416a931900402e5d4676",
+      "width": 536,
+      "height": 680,
+      "aspect_ratio": "536:680"
+    },
+    {
+      "path": "assets/sock-mail.webp",
+      "kind": "image",
+      "description": "Holly Plaid Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 137420,
+      "sha256": "eca32b6749352df3fc58441369fbc314dca59d63559b8c814cdd858647617c40",
+      "width": 539,
+      "height": 680,
+      "aspect_ratio": "539:680"
+    },
+    {
+      "path": "assets/sock-robin.webp",
+      "kind": "image",
+      "description": "Robin Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 139348,
+      "sha256": "e1acdbd520caa891b27adf6608f299d30d6382af544a80ae350007b0df366866",
+      "width": 538,
+      "height": 680,
+      "aspect_ratio": "538:680"
+    },
+    {
+      "path": "assets/sock-skate.webp",
+      "kind": "image",
+      "description": "Penguin Pals Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 146920,
+      "sha256": "2a1af0de0316f9e44162866726f03a3448a242749ab7dae0181e7b55267188d8",
+      "width": 542,
+      "height": 680,
+      "aspect_ratio": "542:680"
+    },
+    {
+      "path": "assets/sock-sledge.webp",
+      "kind": "image",
+      "description": "Red Sled Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 159772,
+      "sha256": "57657dc83d956d1fbc75791df17745ed5e7a2a7400bdcd620eaece063210dd72",
+      "width": 542,
+      "height": 680,
+      "aspect_ratio": "542:680"
+    },
+    {
+      "path": "assets/sock-snowman.webp",
+      "kind": "image",
+      "description": "Striped Snowman Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 97806,
+      "sha256": "376e5b18bc1b10c5cc9c002039f49f6b1301d9b1b4d5b724e3b2efa2bc9a7af0",
+      "width": 498,
+      "height": 690,
+      "aspect_ratio": "498:690"
+    },
+    {
+      "path": "assets/sock-star.webp",
+      "kind": "image",
+      "description": "Snowy Blue Night Socks",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Imported Christmas sock artwork"
+      },
+      "bytes": 144868,
+      "sha256": "8d80e41891279af0f8d226683929a22aada707977093bb506dcee2d9a119c454",
+      "width": 536,
+      "height": 680,
+      "aspect_ratio": "536:680"
+    },
+    {
+      "path": "assets/window-paper-cream.webp",
+      "kind": "image",
+      "description": "Pale cream paper lining shared with Christmas Wishes, with a fixed crop behind each pair of socks.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "existing-approved-asset"
+      },
+      "bytes": 66458,
+      "sha256": "78728331a89a3f19abefdb3bd730a4171f776d38330db045b5c932b2f5a0daea",
+      "width": 1050,
+      "height": 700,
+      "aspect_ratio": "1050:700"
+    },
+    {
+      "path": "assets/xmas-magic-wordmark.svg",
+      "kind": "image",
+      "description": "Individually cut paper letterforms with offset paper edges, cream card, rose and pale mint accents.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+        "original_label": "Original vector lettering"
+      },
+      "bytes": 3159,
+      "sha256": "92096880fb82e725694c58363608d628c1984c03ff550bcc68708a3fe6140455",
+      "width": 359.0,
+      "height": 60.0,
+      "aspect_ratio": "359:60"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "978df3477075dd1ebaf594b25bf7ed4e74187fd8ebe647cd393b9655d86e4a2c",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

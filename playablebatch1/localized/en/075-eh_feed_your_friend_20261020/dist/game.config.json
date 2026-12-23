@@ -44,7 +44,8 @@
       "id": "GUIDE",
       "label": "Opening guide",
       "value": "Tap the plate to feed",
-      "max_length": 64
+      "max_length": 64,
+      "default": "Tap the plate to feed"
     }
   ],
   "images": [

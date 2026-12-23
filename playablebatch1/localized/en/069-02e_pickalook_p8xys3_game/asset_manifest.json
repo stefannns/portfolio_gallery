@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/ui/DMSans.woff",
@@ -25,32 +26,41 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/image_1.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A scratch reveal activity using a concealed image and a removable surface material. Preserve the current image composition, scratch texture, brush behavior and concise guide. Asset requirement: Existing image 1 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing image 1 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1080x1440",
       "width": 1080,
       "height": 1440,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A scratch reveal activity using a concealed image and a removable surface material. Preserve the current image composition, scratch texture, brush behavior and concise guide. Asset requirement: Existing image 1 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/material.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A scratch reveal activity using a concealed image and a removable surface material. Preserve the current image composition, scratch texture, brush behavior and concise guide. Asset requirement: Existing material artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing material artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "56:75",
       "size_tier": "full",
       "recommended_size": "896x1200",
       "width": 896,
       "height": 1200,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A scratch reveal activity using a concealed image and a removable surface material. Preserve the current image composition, scratch texture, brush behavior and concise guide. Asset requirement: Existing material artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2",
+    "assets/fonts/ui/DMSans.woff"
+  ]
 }

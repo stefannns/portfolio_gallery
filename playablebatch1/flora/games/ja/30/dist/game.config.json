@@ -1,0 +1,354 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "SPIN_DURATION_MS",
+      "kind": "number",
+      "label": "回転時間（ミリ秒）",
+      "value": 4200,
+      "default": 4200,
+      "min": 1000,
+      "max": 8000,
+      "step": 100
+    },
+    {
+      "id": "EXTRA_TURNS",
+      "kind": "number",
+      "label": "追加の回転数",
+      "value": 5,
+      "default": 5,
+      "min": 3,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "SOUND_ENABLED",
+      "kind": "boolean",
+      "label": "サウンドを有効にする",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "DEFAULT_SELECTION",
+      "label": "初期の候補",
+      "value": "movie,theme,shopping,picnic,market,coffee",
+      "default": "movie,theme,shopping,picnic,market,coffee",
+      "max_length": 65
+    },
+    {
+      "id": "UI_TEXT_1",
+      "label": "タイトル",
+      "value": "週末ルーレット",
+      "default": "週末ルーレット",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_2",
+      "label": "ルーレットの見出し",
+      "value": "週末ルーレット",
+      "default": "週末ルーレット",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_3",
+      "label": "美術展",
+      "value": "美術展",
+      "default": "美術展",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_4",
+      "label": "カフェ",
+      "value": "カフェ",
+      "default": "カフェ",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_5",
+      "label": "映画",
+      "value": "映画",
+      "default": "映画",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_6",
+      "label": "遊園地",
+      "value": "遊園地",
+      "default": "遊園地",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_7",
+      "label": "キャンプ",
+      "value": "キャンプ",
+      "default": "キャンプ",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_8",
+      "label": "買い物",
+      "value": "買い物",
+      "default": "買い物",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_9",
+      "label": "回すボタン",
+      "value": "回してみる",
+      "default": "回してみる",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_10",
+      "label": "編集ボタン",
+      "value": "候補を編集",
+      "default": "候補を編集",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_11",
+      "label": "結果の見出し",
+      "value": "週末ルーレット",
+      "default": "週末ルーレット",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_12",
+      "label": "もう一度回すボタン",
+      "value": "もう一度回す",
+      "default": "もう一度回す",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_13",
+      "label": "準備中",
+      "value": "週末の候補を準備中…",
+      "default": "週末の候補を準備中…",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_14",
+      "label": "再試行",
+      "value": "再試行",
+      "default": "再試行",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_15",
+      "label": "編集画面の見出し",
+      "value": "候補を編集",
+      "default": "候補を編集",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_16",
+      "label": "候補の選び方",
+      "value": "週末にしたいことを2〜10個選ぼう。",
+      "default": "週末にしたいことを2〜10個選ぼう。",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_17",
+      "label": "リセット",
+      "value": "リセット",
+      "default": "リセット",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_18",
+      "label": "保存",
+      "value": "保存",
+      "default": "保存",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_001",
+      "label": "美術展",
+      "value": "美術展",
+      "default": "美術展",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_002",
+      "label": "カフェ",
+      "value": "カフェ",
+      "default": "カフェ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_003",
+      "label": "映画",
+      "value": "映画",
+      "default": "映画",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_004",
+      "label": "遊園地",
+      "value": "遊園地",
+      "default": "遊園地",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_005",
+      "label": "キャンプ",
+      "value": "キャンプ",
+      "default": "キャンプ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_006",
+      "label": "買い物",
+      "value": "買い物",
+      "default": "買い物",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_007",
+      "label": "博物館",
+      "value": "博物館",
+      "default": "博物館",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_008",
+      "label": "ブランチ",
+      "value": "ブランチ",
+      "default": "ブランチ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_009",
+      "label": "ピクニック",
+      "value": "ピクニック",
+      "default": "ピクニック",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_010",
+      "label": "フリマ",
+      "value": "フリマ",
+      "default": "フリマ",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_CENTER_POINTER_SVG",
+      "label": "中央の矢印",
+      "path": "./assets/center-pointer.svg",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_R33_MARKET_WEBP",
+      "label": "フリマ",
+      "path": "./assets/r33-market.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_R33_MUSEUM_WEBP",
+      "label": "博物館",
+      "path": "./assets/r33-museum.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_R33_PICNIC_WEBP",
+      "label": "ピクニック",
+      "path": "./assets/r33-picnic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_R35_SHOPPING_WEBP",
+      "label": "買い物",
+      "path": "./assets/r35-shopping.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_ART_PNG",
+      "label": "結果・美術展",
+      "path": "./assets/result-art.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_BRUNCH_PNG",
+      "label": "結果・ブランチ",
+      "path": "./assets/result-brunch.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_CAMPING_PNG",
+      "label": "結果・キャンプ",
+      "path": "./assets/result-camping.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_COFFEE_PNG",
+      "label": "結果・カフェ",
+      "path": "./assets/result-coffee.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_MOVIE_PNG",
+      "label": "結果・映画",
+      "path": "./assets/result-movie.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_RESULT_THEME_PNG",
+      "label": "結果・遊園地",
+      "path": "./assets/result-theme.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_ART_PNG",
+      "label": "盤面・美術展",
+      "path": "./assets/wheel-art.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_BRUNCH_PNG",
+      "label": "盤面・ブランチ",
+      "path": "./assets/wheel-brunch.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_CAMPING_PNG",
+      "label": "盤面・キャンプ",
+      "path": "./assets/wheel-camping.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_COFFEE_PNG",
+      "label": "盤面・カフェ",
+      "path": "./assets/wheel-coffee.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_MOVIE_PNG",
+      "label": "盤面・映画",
+      "path": "./assets/wheel-movie.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WHEEL_TEXTURE_SVG",
+      "label": "盤面の質感",
+      "path": "./assets/wheel-texture.svg",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_WHEEL_THEME_PNG",
+      "label": "盤面・遊園地",
+      "path": "./assets/wheel-theme.png",
+      "replaceable": true
+    }
+  ]
+}

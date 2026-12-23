@@ -1,0 +1,371 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 3
+  },
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "FULL",
+      "label": "Charm limit",
+      "value": "Up to 6 charms",
+      "default": "Up to 6 charms",
+      "max_length": 18
+    },
+    {
+      "id": "LOAD_ERROR",
+      "label": "Load Error",
+      "value": "Couldn’t load. Tap to try again.",
+      "default": "Couldn’t load. Tap to try again.",
+      "max_length": 46
+    },
+    {
+      "id": "SAVE_ERROR",
+      "label": "Save Error",
+      "value": "Couldn’t save. Try again.",
+      "default": "Couldn’t save. Try again.",
+      "max_length": 34
+    },
+    {
+      "id": "ALBUM_SAVED",
+      "label": "Album Saved",
+      "value": "Saved to your album.",
+      "default": "Saved to your album.",
+      "max_length": 32
+    },
+    {
+      "id": "ALBUM_ERROR",
+      "label": "Album Error",
+      "value": "Couldn’t save to your album. Try again.",
+      "default": "Couldn’t save to your album. Try again.",
+      "max_length": 47
+    },
+    {
+      "id": "UNDO",
+      "label": "Undo",
+      "value": "Undo",
+      "default": "Undo",
+      "max_length": 7
+    },
+    {
+      "id": "REMOVE",
+      "label": "Remove",
+      "value": "Remove selected charm",
+      "default": "Remove selected charm",
+      "max_length": 31
+    },
+    {
+      "id": "CLEAR",
+      "label": "Clear",
+      "value": "Remove all charms",
+      "default": "Remove all charms",
+      "max_length": 21
+    },
+    {
+      "id": "SAVE",
+      "label": "Save",
+      "value": "Save image",
+      "default": "Save image",
+      "max_length": 14
+    },
+    {
+      "id": "LOAD_COLLECTION",
+      "label": "Load Collection",
+      "value": "Couldn’t load charms",
+      "default": "Couldn’t load charms",
+      "max_length": 31
+    },
+    {
+      "id": "RELOAD",
+      "label": "Reload",
+      "value": "Reload",
+      "default": "Reload",
+      "max_length": 8
+    },
+    {
+      "id": "CHARM_COURAGE",
+      "label": "Courage",
+      "value": "Courage",
+      "default": "Courage",
+      "max_length": 8
+    },
+    {
+      "id": "CHARM_STAR_STRAND",
+      "label": "Crystal star chain",
+      "value": "Crystal star chain",
+      "default": "Crystal star chain",
+      "max_length": 27
+    },
+    {
+      "id": "CHARM_PINK_STAR",
+      "label": "2027 glass star",
+      "value": "2027 glass star",
+      "default": "2027 glass star",
+      "max_length": 20
+    },
+    {
+      "id": "CHARM_PONY",
+      "label": "Starry black pony",
+      "value": "Starry black pony",
+      "default": "Starry black pony",
+      "max_length": 20
+    },
+    {
+      "id": "CHARM_GLOVE",
+      "label": "Pearl pink gloves",
+      "value": "Pearl pink gloves",
+      "default": "Pearl pink gloves",
+      "max_length": 24
+    },
+    {
+      "id": "CHARM_PEGASUS",
+      "label": "Iridescent Pegasus",
+      "value": "Iridescent Pegasus",
+      "default": "Iridescent Pegasus",
+      "max_length": 18
+    },
+    {
+      "id": "CHARM_SD",
+      "label": "Blue memory card",
+      "value": "Blue memory card",
+      "default": "Blue memory card",
+      "max_length": 25
+    },
+    {
+      "id": "CHARM_SANITIZER",
+      "label": "Lilac cat spray case",
+      "value": "Lilac cat spray case",
+      "default": "Lilac cat spray case",
+      "max_length": 32
+    },
+    {
+      "id": "CHARM_LIPSTICK",
+      "label": "Pink lip balm",
+      "value": "Pink lip balm",
+      "default": "Pink lip balm",
+      "max_length": 19
+    },
+    {
+      "id": "CHARM_CAMPUS",
+      "label": "Backstage pass",
+      "value": "Backstage pass",
+      "default": "Backstage pass",
+      "max_length": 21
+    },
+    {
+      "id": "CHARM_COMB",
+      "label": "Pearl hairbrush",
+      "value": "Pearl hairbrush",
+      "default": "Pearl hairbrush",
+      "max_length": 19
+    },
+    {
+      "id": "PREPARING_IMAGE",
+      "label": "Preparing Image",
+      "value": "Preparing image…",
+      "default": "Preparing image…",
+      "max_length": 27
+    },
+    {
+      "id": "DOWNLOAD_STARTED",
+      "label": "Download Started",
+      "value": "Downloading…",
+      "default": "Downloading…",
+      "max_length": 17
+    }
+  ],
+  "images": [
+    {
+      "id": "RING",
+      "label": "Ring",
+      "path": "./assets/ring.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CANDY_COURAGE",
+      "label": "Candy Courage",
+      "path": "./assets/candy-courage.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CRYSTAL_STAR_STRAND",
+      "label": "Crystal Star Strand",
+      "path": "./assets/crystal-star-strand.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GLASS_PINK_STAR",
+      "label": "Glass Pink Star",
+      "path": "./assets/glass-pink-star.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DECOR_BLACK_PONY",
+      "label": "Decor Black Pony",
+      "path": "./assets/decor-black-pony.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GLASS_GLOVE",
+      "label": "Glass Glove",
+      "path": "./assets/glass-glove.webp",
+      "replaceable": true
+    },
+    {
+      "id": "KPOP_PEGASUS",
+      "label": "Kpop Pegasus",
+      "path": "./assets/kpop-pegasus.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CANDY_SD",
+      "label": "Candy Sd",
+      "path": "./assets/candy-sd.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FUR_SANITIZER",
+      "label": "Fur Sanitizer",
+      "path": "./assets/fur-sanitizer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "REFINED_LIPSTICK",
+      "label": "Refined Lipstick",
+      "path": "./assets/refined-lipstick.webp",
+      "replaceable": true
+    },
+    {
+      "id": "LIQUID_CAMPUS",
+      "label": "Liquid Campus",
+      "path": "./assets/liquid-campus.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HANDLE_COMB",
+      "label": "Handle Comb",
+      "path": "./assets/handle-comb.webp",
+      "replaceable": true
+    },
+    {
+      "id": "HARDWARE_JUMP",
+      "label": "Jump ring",
+      "path": "./assets/hardware-jump.webp",
+      "replaceable": false
+    },
+    {
+      "id": "HARDWARE_CHAIN",
+      "label": "Chain",
+      "path": "./assets/hardware-chain.webp",
+      "replaceable": false
+    },
+    {
+      "id": "HARDWARE_PINK",
+      "label": "Pink hardware",
+      "path": "./assets/hardware-pink.webp",
+      "replaceable": false
+    },
+    {
+      "id": "HARDWARE_CLASP",
+      "label": "Clasp",
+      "path": "./assets/hardware-clasp.webp",
+      "replaceable": false
+    }
+  ],
+  "sounds": [
+    {
+      "id": "pickup",
+      "path": "./assets/sfx_pickup.wav",
+      "gain": 0.2
+    },
+    {
+      "id": "pickup_2",
+      "path": "./assets/sfx_pickup_2.wav",
+      "gain": 0.2
+    },
+    {
+      "id": "pickup_3",
+      "path": "./assets/sfx_pickup_3.wav",
+      "gain": 0.2
+    },
+    {
+      "id": "attach",
+      "path": "./assets/sfx_attach.wav",
+      "gain": 0.3
+    },
+    {
+      "id": "attach_2",
+      "path": "./assets/sfx_attach_2.wav",
+      "gain": 0.3
+    },
+    {
+      "id": "attach_3",
+      "path": "./assets/sfx_attach_3.wav",
+      "gain": 0.3
+    },
+    {
+      "id": "soft_attach",
+      "path": "./assets/sfx_soft_attach.wav",
+      "gain": 0.244444
+    },
+    {
+      "id": "soft_attach_2",
+      "path": "./assets/sfx_soft_attach_2.wav",
+      "gain": 0.244444
+    },
+    {
+      "id": "soft_attach_3",
+      "path": "./assets/sfx_soft_attach_3.wav",
+      "gain": 0.244444
+    },
+    {
+      "id": "rattle_a",
+      "path": "./assets/sfx_rattle_a.wav",
+      "gain": 0.144444
+    },
+    {
+      "id": "rattle_a_2",
+      "path": "./assets/sfx_rattle_a_2.wav",
+      "gain": 0.144444
+    },
+    {
+      "id": "rattle_a_3",
+      "path": "./assets/sfx_rattle_a_3.wav",
+      "gain": 0.144444
+    },
+    {
+      "id": "rattle_b",
+      "path": "./assets/sfx_rattle_b.wav",
+      "gain": 0.144444
+    },
+    {
+      "id": "rattle_b_2",
+      "path": "./assets/sfx_rattle_b_2.wav",
+      "gain": 0.144444
+    },
+    {
+      "id": "rattle_b_3",
+      "path": "./assets/sfx_rattle_b_3.wav",
+      "gain": 0.144444
+    },
+    {
+      "id": "release",
+      "path": "./assets/sfx_release.wav",
+      "gain": 0.233333
+    },
+    {
+      "id": "release_2",
+      "path": "./assets/sfx_release_2.wav",
+      "gain": 0.233333
+    },
+    {
+      "id": "release_3",
+      "path": "./assets/sfx_release_3.wav",
+      "gain": 0.233333
+    }
+  ]
+}

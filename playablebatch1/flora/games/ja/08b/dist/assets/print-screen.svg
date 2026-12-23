@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6" height="6" viewBox="0 0 6 6">
+  <!-- One ink screen for every scene, paper surface and saved card. -->
+  <g fill="#563f78" fill-opacity=".18">
+    <circle cx="1.5" cy="1.5" r=".72"/>
+    <circle cx="4.5" cy="4.5" r=".72"/>
+  </g>
+</svg>

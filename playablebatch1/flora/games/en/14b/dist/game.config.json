@@ -1,0 +1,321 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "WARNING",
+      "kind": "number",
+      "label": "Turn warning: how long the ! stays up (ms)",
+      "value": 1000,
+      "default": 1000,
+      "min": 850,
+      "max": 1700,
+      "step": 50
+    },
+    {
+      "id": "REACTION",
+      "kind": "number",
+      "label": "Reaction time after the ! before a punch is seen (ms)",
+      "value": 180,
+      "default": 180,
+      "min": 150,
+      "max": 600,
+      "step": 10
+    },
+    {
+      "id": "PACE",
+      "kind": "number",
+      "label": "Safe window multiplier",
+      "value": 1,
+      "default": 1,
+      "min": 0.8,
+      "max": 1.4,
+      "step": 0.1
+    },
+    {
+      "id": "MEETING",
+      "kind": "number",
+      "label": "Meeting length (s)",
+      "value": 22,
+      "default": 22,
+      "min": 14,
+      "max": 40,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "This Could’ve Been an Email",
+      "default": "This Could’ve Been an Email",
+      "max_length": 64
+    },
+    {
+      "id": "FIRST",
+      "label": "First",
+      "value": "Hold to punch.",
+      "default": "Hold to punch.",
+      "max_length": 64
+    },
+    {
+      "id": "HOW",
+      "label": "How",
+      "value": "Let go when the boss looks.",
+      "default": "Let go when the boss looks.",
+      "max_length": 64
+    },
+    {
+      "id": "CAUGHT",
+      "label": "Caught",
+      "value": "Caught.",
+      "default": "Caught.",
+      "max_length": 64
+    },
+    {
+      "id": "CAUGHT_DETAIL",
+      "label": "Caught Detail",
+      "value": "The boss saw everything.",
+      "default": "The boss saw everything.",
+      "max_length": 64
+    },
+    {
+      "id": "TIMEUP",
+      "label": "Time Up",
+      "value": "Meeting over.",
+      "default": "Meeting over.",
+      "max_length": 64
+    },
+    {
+      "id": "TIMEUP_DETAIL",
+      "label": "Time Up Detail",
+      "value": "The laptop survived.",
+      "default": "The laptop survived.",
+      "max_length": 64
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "Laptop destroyed.",
+      "default": "Laptop destroyed.",
+      "max_length": 64
+    },
+    {
+      "id": "WIN_DETAIL",
+      "label": "Win Detail",
+      "value": "Meeting cancelled.",
+      "default": "Meeting cancelled.",
+      "max_length": 64
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 64
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 64
+    },
+    {
+      "id": "PUNCH",
+      "label": "Punch",
+      "value": "PUNCH",
+      "default": "PUNCH",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_A",
+      "label": "Slide A",
+      "value": "Synergy²",
+      "default": "Synergy²",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_B",
+      "label": "Slide B",
+      "value": "Peak alignment",
+      "default": "Peak alignment",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_C",
+      "label": "Slide C",
+      "value": "Hypergrowth",
+      "default": "Hypergrowth",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_D",
+      "label": "Slide D",
+      "value": "Circle back",
+      "default": "Circle back",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_E",
+      "label": "Slide E",
+      "value": "Low-hanging fruit",
+      "default": "Low-hanging fruit",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_F",
+      "label": "Slide F",
+      "value": "Move the needle",
+      "default": "Move the needle",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_G",
+      "label": "Slide G",
+      "value": "Deep dive",
+      "default": "Deep dive",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_H",
+      "label": "Slide H",
+      "value": "Paradigm shift",
+      "default": "Paradigm shift",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_I",
+      "label": "Slide I",
+      "value": "10× everything",
+      "default": "10× everything",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_J",
+      "label": "Slide J",
+      "value": "Key takeaways",
+      "default": "Key takeaways",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_K",
+      "label": "Slide K",
+      "value": "One last thing",
+      "default": "One last thing",
+      "max_length": 64
+    },
+    {
+      "id": "LAST",
+      "label": "Last",
+      "value": "Any questions?",
+      "default": "Any questions?",
+      "max_length": 64
+    },
+    {
+      "id": "NOSIGNAL",
+      "label": "No Signal",
+      "value": "No signal",
+      "default": "No signal",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "ROOM",
+      "label": "Room",
+      "path": "./assets/meeting-room.webp",
+      "replaceable": true
+    },
+    {
+      "id": "LECTERN",
+      "label": "Lectern",
+      "path": "./assets/lectern.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CART",
+      "label": "Cart",
+      "path": "./assets/cart.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_INNOCENT",
+      "label": "Cat Innocent",
+      "path": "./assets/cat-innocent.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_WINDUP",
+      "label": "Cat Windup",
+      "path": "./assets/cat-windup.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_PUNCH",
+      "label": "Cat Punch",
+      "path": "./assets/cat-punch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_CAUGHT",
+      "label": "Cat Caught",
+      "path": "./assets/cat-caught.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_EVIL",
+      "label": "Cat Evil",
+      "path": "./assets/cat-evil.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_DEFEATED",
+      "label": "Cat Defeated",
+      "path": "./assets/cat-defeated.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_POINT",
+      "label": "Boss Point",
+      "path": "./assets/boss-point.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_TALK",
+      "label": "Boss Talk",
+      "path": "./assets/boss-talk.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_GLANCE",
+      "label": "Boss Glance",
+      "path": "./assets/boss-glance.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_WATCH",
+      "label": "Boss Watch",
+      "path": "./assets/boss-watch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_FURIOUS",
+      "label": "Boss Furious",
+      "path": "./assets/boss-furious.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_HAPPY",
+      "label": "Boss Happy",
+      "path": "./assets/boss-happy.webp",
+      "replaceable": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "スイーツシャッフル",
+      "default": "スイーツシャッフル",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "JavaScriptを有効にしてください。",
+      "value": "JavaScriptを有効にしてください。",
+      "default": "JavaScriptを有効にしてください。",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "お菓子の位置",
+      "value": "お菓子の位置",
+      "default": "お菓子の位置",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "ステージの進み具合",
+      "value": "ステージの進み具合",
+      "default": "ステージの進み具合",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "音を出す",
+      "value": "音を出す",
+      "default": "音を出す",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

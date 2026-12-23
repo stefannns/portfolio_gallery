@@ -13,7 +13,8 @@
       "recommended_size": "200x200",
       "width": 200,
       "height": 200,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/bg_goal.webp",
@@ -25,7 +26,8 @@
       "recommended_size": "1x117",
       "width": 1,
       "height": 117,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/char_cop_l.webp",
@@ -37,7 +39,8 @@
       "recommended_size": "1x61",
       "width": 1,
       "height": 61,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/char_cop_r.webp",
@@ -49,7 +52,8 @@
       "recommended_size": "415x1237",
       "width": 415,
       "height": 1237,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/char_player.webp",
@@ -61,7 +65,8 @@
       "recommended_size": "410x798",
       "width": 410,
       "height": 798,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -73,7 +78,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -85,7 +91,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/silkscreen/Silkscreen-Regular.ttf",
@@ -97,7 +104,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/goal-escape-pixel.svg",
@@ -109,7 +117,8 @@
       "recommended_size": "48x48",
       "width": 48,
       "height": 48,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/goal-escape-v4.svg",
@@ -121,7 +130,8 @@
       "recommended_size": "240x240",
       "width": 240,
       "height": 240,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/goal-finish-v3.svg",
@@ -133,7 +143,8 @@
       "recommended_size": "240x240",
       "width": 240,
       "height": 240,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/player-overhead-v2.webp",
@@ -145,7 +156,8 @@
       "recommended_size": "256x512",
       "width": 256,
       "height": 512,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/player-pixel.svg",
@@ -157,7 +169,8 @@
       "recommended_size": "20x40",
       "width": 20,
       "height": 40,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/police-overhead-v2.webp",
@@ -169,7 +182,8 @@
       "recommended_size": "256x512",
       "width": 256,
       "height": 512,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/police-pixel.svg",
@@ -181,7 +195,8 @@
       "recommended_size": "20x40",
       "width": 20,
       "height": 40,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/police-sedan-pixel.svg",
@@ -193,7 +208,8 @@
       "recommended_size": "32x64",
       "width": 32,
       "height": 64,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -207,8 +223,15 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2",
+    "assets/fonts/silkscreen/Silkscreen-Regular.ttf"
+  ]
 }

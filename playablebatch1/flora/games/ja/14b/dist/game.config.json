@@ -1,0 +1,321 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "WARNING",
+      "kind": "number",
+      "label": "警告マークの表示時間（ミリ秒）",
+      "value": 1000,
+      "default": 1000,
+      "min": 850,
+      "max": 1700,
+      "step": 50
+    },
+    {
+      "id": "REACTION",
+      "kind": "number",
+      "label": "警告後にパンチをやめるまでの猶予（ミリ秒）",
+      "value": 180,
+      "default": 180,
+      "min": 150,
+      "max": 600,
+      "step": 10
+    },
+    {
+      "id": "PACE",
+      "kind": "number",
+      "label": "安全時間の倍率",
+      "value": 1,
+      "default": 1,
+      "min": 0.8,
+      "max": 1.4,
+      "step": 0.1
+    },
+    {
+      "id": "MEETING",
+      "kind": "number",
+      "label": "会議の長さ（秒）",
+      "value": 22,
+      "default": 22,
+      "min": 14,
+      "max": 40,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "メールで済む会議",
+      "default": "メールで済む会議",
+      "max_length": 64
+    },
+    {
+      "id": "FIRST",
+      "label": "最初の操作",
+      "value": "長押しでパンチ！",
+      "default": "長押しでパンチ！",
+      "max_length": 64
+    },
+    {
+      "id": "HOW",
+      "label": "遊び方",
+      "value": "上司が見たら指を離そう",
+      "default": "上司が見たら指を離そう",
+      "max_length": 64
+    },
+    {
+      "id": "CAUGHT",
+      "label": "発覚",
+      "value": "バレた！",
+      "default": "バレた！",
+      "max_length": 64
+    },
+    {
+      "id": "CAUGHT_DETAIL",
+      "label": "発覚時の説明",
+      "value": "上司に全部見られた。",
+      "default": "上司に全部見られた。",
+      "max_length": 64
+    },
+    {
+      "id": "TIMEUP",
+      "label": "時間切れ",
+      "value": "会議終了",
+      "default": "会議終了",
+      "max_length": 64
+    },
+    {
+      "id": "TIMEUP_DETAIL",
+      "label": "時間切れの説明",
+      "value": "パソコンは無事だった。",
+      "default": "パソコンは無事だった。",
+      "max_length": 64
+    },
+    {
+      "id": "WIN",
+      "label": "成功",
+      "value": "パソコンを破壊！",
+      "default": "パソコンを破壊！",
+      "max_length": 64
+    },
+    {
+      "id": "WIN_DETAIL",
+      "label": "成功時の説明",
+      "value": "会議は中止になった。",
+      "default": "会議は中止になった。",
+      "max_length": 64
+    },
+    {
+      "id": "RETRY",
+      "label": "再挑戦",
+      "value": "再挑戦",
+      "default": "再挑戦",
+      "max_length": 64
+    },
+    {
+      "id": "REPLAY",
+      "label": "再プレイ",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 64
+    },
+    {
+      "id": "PUNCH",
+      "label": "パンチ",
+      "value": "パンチ",
+      "default": "パンチ",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_A",
+      "label": "スライドA",
+      "value": "相乗効果の二乗",
+      "default": "相乗効果の二乗",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_B",
+      "label": "スライドB",
+      "value": "認識の完全一致",
+      "default": "認識の完全一致",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_C",
+      "label": "スライドC",
+      "value": "超成長戦略",
+      "default": "超成長戦略",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_D",
+      "label": "スライドD",
+      "value": "また改めて",
+      "default": "また改めて",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_E",
+      "label": "スライドE",
+      "value": "すぐ出せる成果",
+      "default": "すぐ出せる成果",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_F",
+      "label": "スライドF",
+      "value": "成果につなげる",
+      "default": "成果につなげる",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_G",
+      "label": "スライドG",
+      "value": "徹底的に深掘り",
+      "default": "徹底的に深掘り",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_H",
+      "label": "スライドH",
+      "value": "パラダイムシフト",
+      "default": "パラダイムシフト",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_I",
+      "label": "スライドI",
+      "value": "すべてを10倍に",
+      "default": "すべてを10倍に",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_J",
+      "label": "スライドJ",
+      "value": "本日のまとめ",
+      "default": "本日のまとめ",
+      "max_length": 64
+    },
+    {
+      "id": "SLIDE_K",
+      "label": "スライドK",
+      "value": "最後にもう一点",
+      "default": "最後にもう一点",
+      "max_length": 64
+    },
+    {
+      "id": "LAST",
+      "label": "最後の一言",
+      "value": "ご質問は？",
+      "default": "ご質問は？",
+      "max_length": 64
+    },
+    {
+      "id": "NOSIGNAL",
+      "label": "信号なし",
+      "value": "信号なし",
+      "default": "信号なし",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "ROOM",
+      "label": "会議室",
+      "path": "./assets/meeting-room.webp",
+      "replaceable": true
+    },
+    {
+      "id": "LECTERN",
+      "label": "演台",
+      "path": "./assets/lectern.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CART",
+      "label": "台車",
+      "path": "./assets/cart.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_INNOCENT",
+      "label": "猫・知らんぷり",
+      "path": "./assets/cat-innocent.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_WINDUP",
+      "label": "猫・構え",
+      "path": "./assets/cat-windup.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_PUNCH",
+      "label": "猫・パンチ",
+      "path": "./assets/cat-punch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_CAUGHT",
+      "label": "猫・発覚",
+      "path": "./assets/cat-caught.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_EVIL",
+      "label": "猫・悪だくみ",
+      "path": "./assets/cat-evil.webp",
+      "replaceable": false
+    },
+    {
+      "id": "CAT_DEFEATED",
+      "label": "猫・敗北",
+      "path": "./assets/cat-defeated.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_POINT",
+      "label": "上司・指さし",
+      "path": "./assets/boss-point.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_TALK",
+      "label": "上司・発言",
+      "path": "./assets/boss-talk.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_GLANCE",
+      "label": "上司・ちら見",
+      "path": "./assets/boss-glance.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_WATCH",
+      "label": "上司・監視",
+      "path": "./assets/boss-watch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_FURIOUS",
+      "label": "上司・激怒",
+      "path": "./assets/boss-furious.webp",
+      "replaceable": false
+    },
+    {
+      "id": "BOSS_HAPPY",
+      "label": "上司・笑顔",
+      "path": "./assets/boss-happy.webp",
+      "replaceable": false
+    }
+  ]
+}

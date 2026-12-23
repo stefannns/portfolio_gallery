@@ -1,0 +1,189 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "ピザポップ！",
+      "default": "ピザポップ！",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "トマトソース",
+      "value": "トマトソース",
+      "default": "トマトソース",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "ピザポップ！のキッチン",
+      "value": "ピザポップ！のキッチン",
+      "default": "ピザポップ！のキッチン",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "具材を選び、生地をタップするかドラッグしよう。",
+      "value": "具材を選び、生地をタップするかドラッグしよう。",
+      "default": "具材を選び、生地をタップするかドラッグしよう。",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "ピザの操作",
+      "value": "ピザの操作",
+      "default": "ピザの操作",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "タイトルに戻る",
+      "value": "タイトルに戻る",
+      "default": "タイトルに戻る",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "直前の操作を取り消す",
+      "value": "直前の操作を取り消す",
+      "default": "直前の操作を取り消す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "具材をすべて取り除く",
+      "value": "具材をすべて取り除く",
+      "default": "具材をすべて取り除く",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "12種類から具材を選ぶ",
+      "value": "12種類から具材を選ぶ",
+      "default": "12種類から具材を選ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "12種類の具材。左右にスワイプ",
+      "value": "12種類の具材。左右にスワイプ",
+      "default": "12種類の具材。左右にスワイプ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "トマトソース（生地に塗る）",
+      "value": "トマトソース（生地に塗る）",
+      "default": "トマトソース（生地に塗る）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "モッツァレラ（長押しで散らす）",
+      "value": "モッツァレラ（長押しで散らす）",
+      "default": "モッツァレラ（長押しで散らす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "マッシュルーム（のせる・動かす）",
+      "value": "マッシュルーム（のせる・動かす）",
+      "default": "マッシュルーム（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "ペパロニ（のせる・動かす）",
+      "value": "ペパロニ（のせる・動かす）",
+      "default": "ペパロニ（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "バジル（のせる・動かす）",
+      "value": "バジル（のせる・動かす）",
+      "default": "バジル（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "オリーブ（のせる・動かす）",
+      "value": "オリーブ（のせる・動かす）",
+      "default": "オリーブ（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "トマト（のせる・動かす）",
+      "value": "トマト（のせる・動かす）",
+      "default": "トマト（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "玉ねぎ（のせる・動かす）",
+      "value": "玉ねぎ（のせる・動かす）",
+      "default": "玉ねぎ（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_18",
+      "label": "ピーマン（のせる・動かす）",
+      "value": "ピーマン（のせる・動かす）",
+      "default": "ピーマン（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_19",
+      "label": "コーン（長押しで散らす）",
+      "value": "コーン（長押しで散らす）",
+      "default": "コーン（長押しで散らす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_20",
+      "label": "エビ（のせる・動かす）",
+      "value": "エビ（のせる・動かす）",
+      "default": "エビ（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_21",
+      "label": "パイナップル（のせる・動かす）",
+      "value": "パイナップル（のせる・動かす）",
+      "default": "パイナップル（のせる・動かす）",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_22",
+      "label": "焼いています",
+      "value": "焼いています",
+      "default": "焼いています",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_23",
+      "label": "焼き上がりまで",
+      "value": "焼き上がりまで",
+      "default": "焼き上がりまで",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_24",
+      "label": "もう1枚作る",
+      "value": "もう1枚作る",
+      "default": "もう1枚作る",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

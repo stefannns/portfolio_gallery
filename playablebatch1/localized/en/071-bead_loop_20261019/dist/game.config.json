@@ -14,7 +14,8 @@
     {
       "id": "CAT_TEXTURE",
       "label": "Cat bead texture",
-      "path": "assets/textures/tabby-face.jpg"
+      "path": "assets/textures/tabby-face.jpg",
+      "replaceable": true
     }
   ],
   "playable": {

@@ -13,7 +13,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/bad_1.webp",
@@ -25,7 +26,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/Poppins-Bold.woff2",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Regular.woff2",
@@ -49,7 +52,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/good_0.webp",
@@ -61,7 +65,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/good_1.webp",
@@ -73,7 +78,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/good_2.webp",
@@ -85,7 +91,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/good_3.webp",
@@ -97,7 +104,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/good_4.webp",
@@ -109,7 +117,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/good_5.webp",
@@ -121,7 +130,8 @@
       "recommended_size": "360x360",
       "width": 360,
       "height": 360,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_full.webp",
@@ -133,7 +143,8 @@
       "recommended_size": "900x1599",
       "width": 900,
       "height": 1599,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_normal.webp",
@@ -145,7 +156,8 @@
       "recommended_size": "720x1280",
       "width": 720,
       "height": 1280,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_smile.webp",
@@ -157,7 +169,8 @@
       "recommended_size": "900x1599",
       "width": 900,
       "height": 1599,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/photo_yell.webp",
@@ -169,7 +182,8 @@
       "recommended_size": "900x1599",
       "width": 900,
       "height": 1599,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/plate.webp",
@@ -181,7 +195,13 @@
       "recommended_size": "540x540",
       "width": 540,
       "height": 540,
-      "ok": true
+      "ok": true,
+      "type": "image"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/Poppins-Bold.woff2",
+    "assets/fonts/Poppins-Regular.woff2"
   ]
 }

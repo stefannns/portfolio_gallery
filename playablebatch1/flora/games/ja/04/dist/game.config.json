@@ -1,0 +1,176 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "絵文字メーカー",
+      "default": "絵文字メーカー",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_0",
+      "label": "カテゴリ 1",
+      "value": "目",
+      "default": "目",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_1",
+      "label": "カテゴリ 2",
+      "value": "口",
+      "default": "口",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_2",
+      "label": "カテゴリ 3",
+      "value": "髪",
+      "default": "髪",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_3",
+      "label": "カテゴリ 4",
+      "value": "手",
+      "default": "手",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "PART_0",
+      "label": "ピンクの目",
+      "path": "./assets/part-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_1",
+      "label": "ちぐはぐな目",
+      "path": "./assets/part-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_2",
+      "label": "白目",
+      "path": "./assets/part-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_3",
+      "label": "にっこり目",
+      "path": "./assets/part-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_4",
+      "label": "まつげ",
+      "path": "./assets/part-4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_5",
+      "label": "つやつやリップ",
+      "path": "./assets/part-5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_6",
+      "label": "無表情",
+      "path": "./assets/part-6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_7",
+      "label": "ほほ笑み",
+      "path": "./assets/part-7.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_8",
+      "label": "ニヤリ",
+      "path": "./assets/part-8.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_9",
+      "label": "キス",
+      "path": "./assets/part-9.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_10",
+      "label": "アルミ帽子",
+      "path": "./assets/part-10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_11",
+      "label": "横分け",
+      "path": "./assets/part-11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_12",
+      "label": "ざく切り前髪",
+      "path": "./assets/part-12.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_13",
+      "label": "ピンクのリボン",
+      "path": "./assets/part-13.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_14",
+      "label": "キスマーク",
+      "path": "./assets/part-14.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_15",
+      "label": "指さし",
+      "path": "./assets/part-15.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_16",
+      "label": "呼びかける手",
+      "path": "./assets/part-16.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_17",
+      "label": "手の甲",
+      "path": "./assets/part-17.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_18",
+      "label": "ピース",
+      "path": "./assets/part-18.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_19",
+      "label": "ネイル",
+      "path": "./assets/part-19.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_20",
+      "label": "顔",
+      "path": "./assets/face.webp",
+      "replaceable": true
+    }
+  ]
+}

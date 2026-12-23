@@ -1,0 +1,119 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "英単語クロスワード",
+      "default": "英単語クロスワード",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "クロスワードの手札",
+      "value": "クロスワードの手札",
+      "default": "クロスワードの手札",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "完成！",
+      "value": "完成！",
+      "default": "完成！",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "次の問題",
+      "value": "次の問題",
+      "default": "次の問題",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "ヒント",
+      "value": "ヒント",
+      "default": "ヒント",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "手札",
+      "value": "手札",
+      "default": "手札",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "この問題をやり直す？",
+      "value": "この問題をやり直す？",
+      "default": "この問題をやり直す？",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "この問題をやり直す",
+      "value": "この問題をやり直す",
+      "default": "この問題をやり直す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "あと少し！",
+      "value": "あと少し！",
+      "default": "あと少し！",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "問題1 / 3",
+      "value": "問題1 / 3",
+      "default": "問題1 / 3",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "文字を置くマス",
+      "value": "文字を置くマス",
+      "default": "文字を置くマス",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "続ける",
+      "value": "続ける",
+      "default": "続ける",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "パズルの盤面",
+      "value": "パズルの盤面",
+      "default": "パズルの盤面",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "やり直す",
+      "value": "やり直す",
+      "default": "やり直す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "残り3回",
+      "value": "残り3回",
+      "default": "残り3回",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

@@ -1,0 +1,176 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Emoji Maker",
+      "default": "Emoji Maker",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_0",
+      "label": "Category 1",
+      "value": "Eyes",
+      "default": "Eyes",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_1",
+      "label": "Category 2",
+      "value": "Mouth",
+      "default": "Mouth",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_2",
+      "label": "Category 3",
+      "value": "Hair",
+      "default": "Hair",
+      "max_length": 40
+    },
+    {
+      "id": "CATEGORY_3",
+      "label": "Category 4",
+      "value": "Hands",
+      "default": "Hands",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": [
+    {
+      "id": "PART_0",
+      "label": "Pink Peepers",
+      "path": "./assets/part-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_1",
+      "label": "Wonky Eyes",
+      "path": "./assets/part-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_2",
+      "label": "Eye Roll",
+      "path": "./assets/part-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_3",
+      "label": "Happy Eyes",
+      "path": "./assets/part-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_4",
+      "label": "Lashes",
+      "path": "./assets/part-4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_5",
+      "label": "Glossy Lips",
+      "path": "./assets/part-5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_6",
+      "label": "Deadpan",
+      "path": "./assets/part-6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_7",
+      "label": "Little Smile",
+      "path": "./assets/part-7.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_8",
+      "label": "Side Smirk",
+      "path": "./assets/part-8.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_9",
+      "label": "Kiss",
+      "path": "./assets/part-9.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_10",
+      "label": "Foil Hat",
+      "path": "./assets/part-10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_11",
+      "label": "Side Sweep",
+      "path": "./assets/part-11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_12",
+      "label": "Choppy Fringe",
+      "path": "./assets/part-12.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_13",
+      "label": "Pink Bow",
+      "path": "./assets/part-13.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_14",
+      "label": "Kiss Marks",
+      "path": "./assets/part-14.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_15",
+      "label": "You Gesture",
+      "path": "./assets/part-15.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_16",
+      "label": "Calling Hands",
+      "path": "./assets/part-16.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_17",
+      "label": "Open Hand Back",
+      "path": "./assets/part-17.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_18",
+      "label": "V Fingers",
+      "path": "./assets/part-18.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_19",
+      "label": "Fancy Nails",
+      "path": "./assets/part-19.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PART_20",
+      "label": "Face",
+      "path": "./assets/face.webp",
+      "replaceable": true
+    }
+  ]
+}

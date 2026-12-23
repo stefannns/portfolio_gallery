@@ -165,7 +165,7 @@ function mountPlayableMarkup(target, markup) {
 document.documentElement.lang = 'ja';
 import * as THREE from 'three';
 // Readable pre-compilation source. Game styles, markup and helpers are contained in this file.
-(() => {
+(async()=>{
 "use strict";
 // Shared authoring helpers are inlined into each editable App.jsx at build time.
 const root = document.getElementById('root');
@@ -216,7 +216,22 @@ async function configure(onChange=()=>{}){
 
 addStyle(`body{background:#26180f;color:#ffedce}.cabin{position:relative;width:100%;height:100%;touch-action:none;overflow:hidden;background:#24170e url('./assets/christmas-panorama.webp') center/cover}.cabin canvas{display:block;width:100%;height:100%}.cabin .guide{top:33%;font-size:18px;font-weight:500;color:#fff0d8;text-shadow:0 2px 8px #000,0 1px 3px #000;background:#2012083b;border-radius:30px;padding:9px 6px}.cabin .sensor{background:#302116ae;border-color:#f7d9a866;color:#f9e5c8;bottom:26px}.recenter{position:absolute;right:25px;top:27px;width:40px;height:40px;border:1px solid #eadac252;background:#2b21184d;border-radius:50%;color:#fff4dd;font-size:25px;display:grid;place-items:center}.load-error{position:absolute;top:46%;left:30px;right:30px;text-align:center;text-shadow:0 1px 4px #000;font-size:15px}.load-error:empty{display:none}.music-credit{position:absolute;z-index:12;left:25px;bottom:26px;max-width:min(310px,calc(100% - 50px));font:12px/1.5 Arial,sans-serif;color:#fff4df}.music-credit summary{cursor:pointer;list-style:none;width:44px;min-height:44px;display:grid;place-items:center;font-size:24px;text-shadow:0 1px 4px #000}.music-credit summary::-webkit-details-marker{display:none}.music-credit[open]{padding:8px 12px;background:#21190fe8;border-radius:12px}.music-credit p{margin:0 0 6px}.music-credit a{color:inherit;text-decoration:underline}`);
 mountPlayableMarkup(root, `<div class="cabin"><div class="scene" style="width:100%;height:100%"></div><div class="guide">スマホを動かして見回そう</div><button class="recenter" aria-label="視点を中央に戻す">⌖</button><button class="sensor">傾き操作をオン</button><div class="load-error" role="status"></div><details class="music-credit"><summary aria-label="音楽クレジット">♫</summary><p>“We Wish You a Merry Christmas” — Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100369" target="_blank" rel="noopener noreferrer">incompetech.com</a>). <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>. Audio normalizzato e compresso.</p></details></div>`);
-const container=root.querySelector('.scene'),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(87,1,.1,80),renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});
+// A host switching graphics backends at launch may invalidate the first
+// context. Check it before compiling programs or creating render targets.
+const gameCanvas=document.createElement('canvas');
+const gl=gameCanvas.getContext('webgl2',{antialias:true,alpha:true,powerPreference:'low-power'});
+if(!gl)throw new Error('WebGL 2 unavailable');
+gameCanvas.addEventListener('webglcontextlost',event=>{
+  event.preventDefault();
+  delete gameCanvas.dataset.rendered;
+});
+await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+if(gl.isContextLost()){
+  await new Promise(resolve=>gameCanvas.addEventListener('webglcontextrestored',resolve,{once:true}));
+}
+if(disposed)return;
+
+const container=root.querySelector('.scene'),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(87,1,.1,80),renderer=new THREE.WebGLRenderer({canvas:gameCanvas,context:gl,antialias:true,alpha:true,powerPreference:'low-power'});
 renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));renderer.outputColorSpace=THREE.SRGBColorSpace;container.append(renderer.domElement);renderer.domElement.setAttribute('aria-label',"クリスマスの部屋を見回す");
 const geometry=new THREE.SphereGeometry(30,64,40),material=new THREE.MeshBasicMaterial({side:THREE.BackSide,color:0xffffff}),sphere=new THREE.Mesh(geometry,material);scene.add(sphere);
 const texture=new THREE.TextureLoader().load('./assets/christmas-panorama.webp',()=>{root.dataset.loaded='true';root.querySelector('.cabin').style.backgroundImage='none';},undefined,()=>root.querySelector('.load-error').textContent="部屋を読み込めません。再読み込みしてください。");texture.colorSpace=THREE.SRGBColorSpace;texture.minFilter=THREE.LinearFilter;texture.wrapS=THREE.RepeatWrapping;material.map=texture;
@@ -273,7 +288,7 @@ listen(renderer.domElement,'pointermove',e=>{if(!dragging)return;yaw-=(e.clientX
 for(const ev of ['pointerup','pointercancel','lostpointercapture'])listen(renderer.domElement,ev,()=>{dragging=false;lastPointer=null;});
 listen(root.querySelector('.recenter'),'click',()=>{unlockAudio();yaw=0;pitch=0;gyroPrevious=null;motion.recenter();});
 listen(window,'keydown',e=>{if(e.key.startsWith('Arrow')){e.preventDefault();unlockAudio();if(e.key==='ArrowLeft')yaw+=.14;if(e.key==='ArrowRight')yaw-=.14;if(e.key==='ArrowUp')pitch=clamp(pitch+.12,-1.15,1.15);if(e.key==='ArrowDown')pitch=clamp(pitch-.12,-1.15,1.15);hideGuide();}});
-runLoop(dt=>{smoothYaw+=(yaw-smoothYaw)*(1-Math.exp(-15*dt));smoothPitch+=(pitch-smoothPitch)*(1-Math.exp(-15*dt));const a=smoothYaw+Math.PI/2;camera.lookAt(Math.sin(a)*Math.cos(smoothPitch)*10,Math.sin(smoothPitch)*10,-Math.cos(a)*Math.cos(smoothPitch)*10);renderer.render(scene,camera);root.dataset.view=String(Math.round(smoothYaw*100));});
+runLoop(dt=>{smoothYaw+=(yaw-smoothYaw)*(1-Math.exp(-15*dt));smoothPitch+=(pitch-smoothPitch)*(1-Math.exp(-15*dt));const a=smoothYaw+Math.PI/2;camera.lookAt(Math.sin(a)*Math.cos(smoothPitch)*10,Math.sin(smoothPitch)*10,-Math.cos(a)*Math.cos(smoothPitch)*10);renderer.render(scene,camera);if(!gl.isContextLost()&&!gameCanvas.dataset.rendered&&renderer.info.render.calls>0&&gl.getError()===gl.NO_ERROR)gameCanvas.dataset.rendered='true';root.dataset.view=String(Math.round(smoothYaw*100));});
 
 
 

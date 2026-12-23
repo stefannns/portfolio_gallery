@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "game_id": "10a",
+  "locale": "ja",
+  "style_anchor": "A blank canvas with a provided meme prompt and drawing tools.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "SpecialElite.a776fcb4ceb8.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「描き足しミーム」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/compiled/base-approval.1518ff1b6691.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base approval.1518ff1b6691）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 2364,
+      "sha256": "1518ff1b6691692487c3ac152b24a9dbe28747b8481b5af2f78d0ab8dd0b543e",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-cage.60e36d802ebc.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base cage.60e36d802ebc）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 2688,
+      "sha256": "60e36d802ebc50bf1a039a8ba839e53536116192d5064d93a2c3a29a3ff60714",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-cat.33a70b030afa.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base cat.33a70b030afa）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 1938,
+      "sha256": "33a70b030afad1c1bf2f3db8b972cb02f193877262e0d8e8b1f370dd133fd3b5",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-duck.adb98eab754b.png",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base duck.adb98eab754b）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 29100,
+      "sha256": "adb98eab754b86d97a2ea420b66d44ca7a4948e30d55549b305b192a53deda83",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-head.ec7e7816d76a.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base head.ec7e7816d76a）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 3422,
+      "sha256": "ec7e7816d76abbb97b89e9b467b9c165d383578d2436f4ed3a8c1cd05ba2ecd3",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-legs.b3ffd934ce45.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base legs.b3ffd934ce45）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 3502,
+      "sha256": "b3ffd934ce45f1fe2c3d79acee9649ad864ee4361f1d248d1a13d018bf77f7ab",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-lift.c5f2691a3106.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base lift.c5f2691a3106）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 2588,
+      "sha256": "c5f2691a310633876b31dcecabd704f1b23eeb2c9b562a313968bf9401d68bce",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-mirror.822c3da1443d.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base mirror.822c3da1443d）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 8322,
+      "sha256": "822c3da1443d3803d5e9f47ea2f1cfa90b3882bccfed82307ee96dd8fc0f5591",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-raised.2cbc2634440a.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base raised.2cbc2634440a）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 4006,
+      "sha256": "2cbc2634440aad6b52eea1030307466b52b3c29ac0e8391ec6845b09ab24fd9c",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-rooster.f545f5ffa384.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base rooster.f545f5ffa384）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 1110,
+      "sha256": "f545f5ffa384fa6fc647f08b8dc7ac2643bc8d007d1bfb6a717784689b11ec54",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-snail.097140978de3.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base snail.097140978de3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 1764,
+      "sha256": "097140978de3b70d4c2e90858731ff2f20d6963f5a6959a79bbafc2c398932c9",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-tin.3960d71a8f54.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base tin.3960d71a8f54）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 3008,
+      "sha256": "3960d71a8f545c9c02003c3438809d6b72212ebde18e196047e120ea7c6e91b8",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/base-wings.9bcdd177a6a5.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（base wings.9bcdd177a6a5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 848,
+      "sha256": "9bcdd177a6a58363ac29c9f5454aa950daa9b86159168be2fc954456a9e0b7fe",
+      "width": 1000,
+      "height": 1000,
+      "aspect_ratio": "1000:1000"
+    },
+    {
+      "path": "assets/compiled/grid-bald.cd5e53797634.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（grid bald.cd5e53797634）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 1201636,
+      "sha256": "388cc1eb805f17359e7a0dd859d97d03d4702ae0e54ac43a816b1f0e219c1c7b",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/compiled/grid-bases.b629cdac77ff.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（grid bases.b629cdac77ff）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 1314316,
+      "sha256": "6092f0159719149dcfaedfd82d7e281fddae60c1ce66b03e36578060b2657d0f",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/compiled/print-grain.a51fc5e01be1.webp",
+      "kind": "image",
+      "description": "「描き足しミーム」で使用する素材（print grain.a51fc5e01be1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 2072600,
+      "sha256": "27d00d7b09c7ef85a065fca623b27decf1647cfa46bae699e75cc217b0cedaa8",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「描き足しミーム」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 104116,
+      "sha256": "84dcb5fa8851a319d94a3965df93ffff21a625f83bfbfaf11b82dfcad6eb2e91"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-LICENSE.txt",
+      "kind": "license",
+      "description": "「描き足しミーム」で使用する素材（SpecialElite LICENSE）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/fonts/SpecialElite.a776fcb4ceb8.ttf",
+      "kind": "font",
+      "description": "「描き足しミーム」で使用する素材（SpecialElite.a776fcb4ceb8）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a"
+      },
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "e1a62edad2df572ef40bfca2060a873d1fb21cc2957d4c03c9508c5bd48bfe3a",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

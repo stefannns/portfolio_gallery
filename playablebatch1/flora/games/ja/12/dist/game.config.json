@@ -1,0 +1,49 @@
+{
+  "config_version": "3.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "TIME_LIMIT",
+      "kind": "number",
+      "label": "制限時間（秒）",
+      "value": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "id": "MATCH_DURATION",
+      "kind": "number",
+      "label": "色が一致し続ける時間（ミリ秒）",
+      "value": 380,
+      "min": 350,
+      "max": 1200,
+      "step": 1,
+      "default": 380
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "value": "色さがし",
+      "label": "Game Title",
+      "default": "色さがし",
+      "max_length": 4
+    },
+    {
+      "id": "BTN_RETRY",
+      "value": "もう一度",
+      "label": "Btn Retry",
+      "default": "もう一度",
+      "max_length": 4
+    }
+  ],
+  "images": []
+}

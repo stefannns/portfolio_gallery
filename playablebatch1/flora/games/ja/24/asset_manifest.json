@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "game_id": "24",
+  "locale": "ja",
+  "style_anchor": "A bright pizza-themed popping challenge with bold toppings and satisfying piece motion.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf",
+      "DynaPuff-SemiBold.woff2",
+      "Poppins-Regular.woff2",
+      "flora-jp.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "「ピザポップ！」で使用する素材（AmaticSC Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/DynaPuff-SemiBold.woff2",
+      "kind": "font",
+      "description": "「ピザポップ！」で使用する素材（DynaPuff SemiBold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3"
+      },
+      "bytes": 37464,
+      "sha256": "487694c955a01a6b9e0985b4839ebe6f5406770db551ea163799ee02deb7d3a4"
+    },
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「ピザポップ！」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「ピザポップ！」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「ピザポップ！」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 97808,
+      "sha256": "dd24c743081e1ccc1b868a60900011ce288d2c8c4ddc081120b27b290d404ee6"
+    },
+    {
+      "path": "assets/pizza-pop-painted.svg",
+      "kind": "image",
+      "description": "「ピザポップ！」で使用する素材（pizza pop painted）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3"
+      },
+      "bytes": 2663,
+      "sha256": "9bddfd7fc1fd8a54eefabe8a2bd16cca73810ef2a6522c8f86a5443ed710aa3d",
+      "width": 750.0,
+      "height": 145.0,
+      "aspect_ratio": "750:145"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "23618d02fc23d12f6519aa6f1570eeb13bf92171c148a3b6023ab987770a8ec3",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

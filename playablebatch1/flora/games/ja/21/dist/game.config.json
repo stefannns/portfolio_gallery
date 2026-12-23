@@ -1,0 +1,111 @@
+{
+  "tweaks": [
+    {
+      "id": "BOARD_COLS",
+      "kind": "number",
+      "label": "列数",
+      "value": 8,
+      "default": 8,
+      "min": 5,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "BOARD_ROWS",
+      "kind": "number",
+      "label": "行数",
+      "value": 8,
+      "default": 8,
+      "min": 5,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "MINES_COUNT",
+      "kind": "number",
+      "label": "地雷の数",
+      "value": 10,
+      "default": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "LONG_PRESS_MS",
+      "kind": "number",
+      "label": "長押し時間（ミリ秒）",
+      "value": 400,
+      "default": 400,
+      "min": 200,
+      "max": 1000,
+      "step": 50
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲーム名",
+      "value": "写真でマインスイーパー",
+      "default": "写真でマインスイーパー",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "再プレイボタン",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_WIN",
+      "label": "成功メッセージ",
+      "value": "写真が完成！",
+      "default": "写真が完成！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_LOSE",
+      "label": "失敗メッセージ",
+      "value": "ドカン！",
+      "default": "ドカン！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_TIME",
+      "label": "時間表示",
+      "value": "タイム",
+      "default": "タイム",
+      "max_length": 10
+    },
+    {
+      "id": "TOGGLE_FLAG",
+      "label": "旗モード",
+      "value": "旗を立てる",
+      "default": "旗を立てる",
+      "max_length": 15
+    },
+    {
+      "id": "TOGGLE_REVEAL",
+      "label": "開くモード",
+      "value": "開く",
+      "default": "開く",
+      "max_length": 15
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_PHOTO",
+      "label": "背景写真",
+      "path": "./assets/cat-photo.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "game_id": "36",
+  "locale": "en",
+  "style_anchor": "Handmade workshop poster: pale butter-yellow paper (#f1e3b3), cream-white pencil grid (#fffbed) with one coherent outward pillow-like bulge, vermilion wonky pressure-varied brush lettering with alternating letter tilt, scale and baselines (#e53713), caramel clay dough and bright yellow buttons. Soft upper-left light, matte tactile surface. Title lettering, icon-only brush controls and grid are original editable SVG geometry in App.jsx. Preferred short quiet tactile Foley with four distinct variations each for press, stretch and release; no background music; no tonal sweeps in gesture feedback.",
+  "font_profile": {
+    "bundled_files": [
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "Poppins Regular from the verified platform font pack.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "font_library"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/sfx_release.mp3",
+      "kind": "audio",
+      "description": "Very short rounded soft release, no sharp transient or tonal beep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Very short rounded soft release, no sharp transient or tonal beep."
+      },
+      "bytes": 2194,
+      "sha256": "e72b50a7dc7630ea2fdbef5171d8a9da193b839e973d2065c08480869c97dcb7"
+    },
+    {
+      "path": "assets/sfx_release_2.mp3",
+      "kind": "audio",
+      "description": "Tactile release_2 variation: 0.09 s; early pressure envelope, 265 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile release_2 variation: 0.09 s; early pressure envelope, 265 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 1881,
+      "sha256": "0608eba91d18ab3b4b0ff585992b7d4481516b37a9cfe8f175d2dddd959d9bfb"
+    },
+    {
+      "path": "assets/sfx_release_3.mp3",
+      "kind": "audio",
+      "description": "Tactile release_3 variation: 0.135 s; late pressure envelope, 385 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile release_3 variation: 0.135 s; late pressure envelope, 385 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 2508,
+      "sha256": "8c6db3a6811265e8ef243c6f985a55cd904d5addd43b090a434f6936dbd4e570"
+    },
+    {
+      "path": "assets/sfx_release_4.mp3",
+      "kind": "audio",
+      "description": "Tactile release_4 variation: 0.12 s; fold pressure envelope, 300 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile release_4 variation: 0.12 s; fold pressure envelope, 300 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 2194,
+      "sha256": "777883ece1fc1a73174d426285159e02ff313644265153a264b815c69628d1e3"
+    },
+    {
+      "path": "assets/sfx_squish.mp3",
+      "kind": "audio",
+      "description": "Soft short unpitched dough press, filtered low-mid noise with a velvet grain; no oscillator.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Soft short unpitched dough press, filtered low-mid noise with a velvet grain; no oscillator."
+      },
+      "bytes": 2821,
+      "sha256": "53ad81b686fd9a703de89bf7fd64969ffcdb52c76cefa25492c70eea00fed2cd"
+    },
+    {
+      "path": "assets/sfx_squish_2.mp3",
+      "kind": "audio",
+      "description": "Tactile squish_2 variation: 0.15 s; early pressure envelope, 185 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile squish_2 variation: 0.15 s; early pressure envelope, 185 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 2508,
+      "sha256": "f938ce77db78a313844f70c2faa832ef87b725d7f40c1e44b51986407258a6b0"
+    },
+    {
+      "path": "assets/sfx_squish_3.mp3",
+      "kind": "audio",
+      "description": "Tactile squish_3 variation: 0.215 s; fold pressure envelope, 265 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile squish_3 variation: 0.215 s; fold pressure envelope, 265 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 3448,
+      "sha256": "d9205b729675df411ece88932928d677ca9e1f2dd243da166195a8f9eb229258"
+    },
+    {
+      "path": "assets/sfx_squish_4.mp3",
+      "kind": "audio",
+      "description": "Tactile squish_4 variation: 0.185 s; late pressure envelope, 215 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile squish_4 variation: 0.185 s; late pressure envelope, 215 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 3135,
+      "sha256": "912320f25169897d114233749464c29fab89884cd610e73d147eacf9cf85f1ea"
+    },
+    {
+      "path": "assets/sfx_stretch.mp3",
+      "kind": "audio",
+      "description": "Low-volume short cloth/foam friction texture, one cue per drag; no pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Low-volume short cloth/foam friction texture, one cue per drag; no pitch sweep."
+      },
+      "bytes": 3448,
+      "sha256": "b6beb8f0e57941e7422d7b43d825923c4b8dba9b7c12601c851964914bcae8b2"
+    },
+    {
+      "path": "assets/sfx_stretch_2.mp3",
+      "kind": "audio",
+      "description": "Tactile stretch_2 variation: 0.205 s; early pressure envelope, 300 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile stretch_2 variation: 0.205 s; early pressure envelope, 300 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 3135,
+      "sha256": "9f59286fcfb19e3484b3d5430dfad8d80c87660fdcacce50448145e4fa25e268"
+    },
+    {
+      "path": "assets/sfx_stretch_3.mp3",
+      "kind": "audio",
+      "description": "Tactile stretch_3 variation: 0.26 s; fold pressure envelope, 460 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile stretch_3 variation: 0.26 s; fold pressure envelope, 460 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 3762,
+      "sha256": "7dc538e4e1005394045255836c4853257a9654bf9fd7d9a3d32e6d0e4a1543d6"
+    },
+    {
+      "path": "assets/sfx_stretch_4.mp3",
+      "kind": "audio",
+      "description": "Tactile stretch_4 variation: 0.245 s; late pressure envelope, 340 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Tactile stretch_4 variation: 0.245 s; late pressure envelope, 340 Hz broad noise body, independent soft grain. Same sound family as the retained original; no oscillator or pitch sweep."
+      },
+      "bytes": 3762,
+      "sha256": "e09840bf2a625a578e87a8da0d6618b01358e1f4178ece23f558cf8efdcd8e27"
+    },
+    {
+      "path": "assets/sfx_win.mp3",
+      "kind": "audio",
+      "description": "Two quiet soft felt pops, no melody or sustained chime.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+        "original_label": "procedural_audio",
+        "original_creation_prompt": "Two quiet soft felt pops, no melody or sustained chime."
+      },
+      "bytes": 3762,
+      "sha256": "f434a1e2ed259e1fcbedf055b1aa13f96a073156b26639c7cc0ee794d63a0373"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "f052814c5306082ac3bba00c438a5e558491294a937c01b14e65adc64cc1ca34",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

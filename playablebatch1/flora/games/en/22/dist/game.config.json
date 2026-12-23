@@ -1,0 +1,228 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Guess the Football Star",
+      "default": "Guess the Football Star",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_RULES",
+      "label": "Rules",
+      "value": "Reveal tiles to identify the player. Use fewer tiles to earn more points!",
+      "default": "Reveal tiles to identify the player. Use fewer tiles to earn more points!",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start button",
+      "value": "START",
+      "default": "START",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_REPLAY",
+      "label": "Replay button",
+      "value": "PLAY AGAIN",
+      "default": "PLAY AGAIN",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_ROUND",
+      "label": "Round label",
+      "value": "Round",
+      "default": "Round",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "Score label",
+      "value": "TOTAL SCORE",
+      "default": "TOTAL SCORE",
+      "max_length": 25
+    },
+    {
+      "id": "TXT_MIN_REVEALED",
+      "label": "Fewest tiles record",
+      "value": "Fewest tiles revealed",
+      "default": "Fewest tiles revealed",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_VICTORY",
+      "label": "Win message",
+      "value": "CHAMPION!",
+      "default": "CHAMPION!",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_GAMEOVER",
+      "label": "Game over message",
+      "value": "GAME OVER",
+      "default": "GAME OVER",
+      "max_length": 20
+    },
+    {
+      "id": "P1_NAME",
+      "label": "Player 1 name",
+      "value": "Lionel Messi",
+      "default": "Lionel Messi",
+      "max_length": 30
+    },
+    {
+      "id": "P1_W1",
+      "label": "Player 1 distractor 1",
+      "value": "Paulo Dybala",
+      "default": "Paulo Dybala",
+      "max_length": 30
+    },
+    {
+      "id": "P1_W2",
+      "label": "Player 1 distractor 2",
+      "value": "Ángel Di María",
+      "default": "Ángel Di María",
+      "max_length": 30
+    },
+    {
+      "id": "P2_NAME",
+      "label": "Player 2 name",
+      "value": "Cristiano Ronaldo",
+      "default": "Cristiano Ronaldo",
+      "max_length": 30
+    },
+    {
+      "id": "P2_W1",
+      "label": "Player 2 distractor 1",
+      "value": "Bruno Fernandes",
+      "default": "Bruno Fernandes",
+      "max_length": 30
+    },
+    {
+      "id": "P2_W2",
+      "label": "Player 2 distractor 2",
+      "value": "João Félix",
+      "default": "João Félix",
+      "max_length": 30
+    },
+    {
+      "id": "P3_NAME",
+      "label": "Player 3 name",
+      "value": "Kylian Mbappé",
+      "default": "Kylian Mbappé",
+      "max_length": 30
+    },
+    {
+      "id": "P3_W1",
+      "label": "Player 3 distractor 1",
+      "value": "Antoine Griezmann",
+      "default": "Antoine Griezmann",
+      "max_length": 30
+    },
+    {
+      "id": "P3_W2",
+      "label": "Player 3 distractor 2",
+      "value": "Olivier Giroud",
+      "default": "Olivier Giroud",
+      "max_length": 30
+    },
+    {
+      "id": "P4_NAME",
+      "label": "Player 4 name",
+      "value": "Neymar Jr",
+      "default": "Neymar Jr",
+      "max_length": 30
+    },
+    {
+      "id": "P4_W1",
+      "label": "Player 4 distractor 1",
+      "value": "Vinícius Júnior",
+      "default": "Vinícius Júnior",
+      "max_length": 30
+    },
+    {
+      "id": "P4_W2",
+      "label": "Player 4 distractor 2",
+      "value": "Richarlison",
+      "default": "Richarlison",
+      "max_length": 30
+    },
+    {
+      "id": "P5_NAME",
+      "label": "Player 5 name",
+      "value": "Luka Modrić",
+      "default": "Luka Modrić",
+      "max_length": 30
+    },
+    {
+      "id": "P5_W1",
+      "label": "Player 5 distractor 1",
+      "value": "Mateo Kovačić",
+      "default": "Mateo Kovačić",
+      "max_length": 30
+    },
+    {
+      "id": "P5_W2",
+      "label": "Player 5 distractor 2",
+      "value": "Ivan Perišić",
+      "default": "Ivan Perišić",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_P1",
+      "label": "Player 1 photo",
+      "path": "./assets/portrait-original-1-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-1-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-1-1280.webp"
+    },
+    {
+      "id": "IMG_P2",
+      "label": "Player 2 photo",
+      "path": "./assets/portrait-original-2-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-2-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-2-1280.webp"
+    },
+    {
+      "id": "IMG_P3",
+      "label": "Player 3 photo",
+      "path": "./assets/portrait-original-3-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-3-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-3-1280.webp"
+    },
+    {
+      "id": "IMG_P4",
+      "label": "Player 4 photo",
+      "path": "./assets/portrait-original-4-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-4-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-4-1280.webp"
+    },
+    {
+      "id": "IMG_P5",
+      "label": "Player 5 photo",
+      "path": "./assets/portrait-original-5-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-5-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-5-1280.webp"
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

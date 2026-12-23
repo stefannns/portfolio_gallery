@@ -1,0 +1,122 @@
+{
+  "tweaks": [
+    {
+      "id": "FREQ_START",
+      "kind": "number",
+      "label": "Starting frequency (Hz)",
+      "value": 500,
+      "default": 500,
+      "min": 100,
+      "max": 1000,
+      "step": 100
+    },
+    {
+      "id": "FREQ_END",
+      "kind": "number",
+      "label": "Ending frequency (Hz)",
+      "value": 20000,
+      "default": 16000,
+      "min": 10000,
+      "max": 20000,
+      "step": 500
+    },
+    {
+      "id": "SWEEP_DURATION",
+      "kind": "number",
+      "label": "Test duration (s)",
+      "value": 30,
+      "default": 15,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "How old are my ears",
+      "default": "How old are my ears",
+      "max_length": 30
+    },
+    {
+      "id": "START_WARNING",
+      "label": "Before you start",
+      "value": "Keep the volume low and comfortable. Headphones may help you hear the tones.",
+      "default": "Keep the volume low and comfortable. Headphones may help you hear the tones.",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start button",
+      "value": "Start",
+      "default": "Start",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_STOP",
+      "label": "Stop button",
+      "value": "I can’t hear it anymore",
+      "default": "I can’t hear it anymore",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_PREFIX",
+      "label": "Result heading",
+      "value": "Recorded frequency:",
+      "default": "Recorded frequency:",
+      "max_length": 40
+    },
+    {
+      "id": "RES_YOUNG",
+      "label": "High range (>14 kHz)",
+      "value": "High-frequency explorer",
+      "default": "High-frequency explorer",
+      "max_length": 50
+    },
+    {
+      "id": "RES_MID",
+      "label": "Mid range (10–14 kHz)",
+      "value": "Mid-frequency explorer",
+      "default": "Mid-frequency explorer",
+      "max_length": 50
+    },
+    {
+      "id": "RES_OLD",
+      "label": "Low range (<10 kHz)",
+      "value": "Low-frequency explorer",
+      "default": "Low-frequency explorer",
+      "max_length": 50
+    },
+    {
+      "id": "DISCLAIMER",
+      "label": "Disclaimer",
+      "value": "For fun only. This is not a hearing test or an age estimate.",
+      "default": "For fun only. This is not a hearing test or an age estimate.",
+      "max_length": 100
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Replay button",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_EAR",
+      "label": "Ear illustration",
+      "path": "./assets/ear-collage.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "4.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

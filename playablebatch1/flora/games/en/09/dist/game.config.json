@@ -1,0 +1,1384 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "D_LEMON_AMOUNT1",
+      "kind": "number",
+      "label": "Lemon / Lemon juice",
+      "value": 30,
+      "default": 30,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_LEMON_AMOUNT2",
+      "kind": "number",
+      "label": "Lemon / 1:1 sugar syrup",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_LEMON_AMOUNT3",
+      "kind": "number",
+      "label": "Lemon / Sparkling water",
+      "value": 180,
+      "default": 180,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_LEMON_AMOUNT4",
+      "kind": "number",
+      "label": "Lemon / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT1",
+      "kind": "number",
+      "label": "Berry / Berry tea",
+      "value": 180,
+      "default": 180,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT2",
+      "kind": "number",
+      "label": "Berry / Blackberry syrup",
+      "value": 15,
+      "default": 15,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT3",
+      "kind": "number",
+      "label": "Berry / Lemon juice",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BERRY_AMOUNT4",
+      "kind": "number",
+      "label": "Berry / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT1",
+      "kind": "number",
+      "label": "Peach / Peach puree",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT2",
+      "kind": "number",
+      "label": "Peach / Lemon juice",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT3",
+      "kind": "number",
+      "label": "Peach / 1:1 sugar syrup",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT4",
+      "kind": "number",
+      "label": "Peach / Sparkling water",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_PEACH_AMOUNT5",
+      "kind": "number",
+      "label": "Peach / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT1",
+      "kind": "number",
+      "label": "Mint / Mint leaves",
+      "value": 8,
+      "default": 8,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT2",
+      "kind": "number",
+      "label": "Mint / Lime juice",
+      "value": 25,
+      "default": 25,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT3",
+      "kind": "number",
+      "label": "Mint / 1:1 sugar syrup",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT4",
+      "kind": "number",
+      "label": "Mint / Sparkling water",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MINT_AMOUNT5",
+      "kind": "number",
+      "label": "Mint / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT1",
+      "kind": "number",
+      "label": "Butterfly / Butterfly pea tea",
+      "value": 100,
+      "default": 100,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT2",
+      "kind": "number",
+      "label": "Butterfly / Lemon juice",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT3",
+      "kind": "number",
+      "label": "Butterfly / 1:1 sugar syrup",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT4",
+      "kind": "number",
+      "label": "Butterfly / Sparkling water",
+      "value": 100,
+      "default": 100,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_BUTTERFLY_AMOUNT5",
+      "kind": "number",
+      "label": "Butterfly / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT1",
+      "kind": "number",
+      "label": "Strawberry / Strawberry puree",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT2",
+      "kind": "number",
+      "label": "Strawberry / Barista oat milk",
+      "value": 180,
+      "default": 180,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT3",
+      "kind": "number",
+      "label": "Strawberry / Vanilla syrup",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_STRAWBERRY_AMOUNT4",
+      "kind": "number",
+      "label": "Strawberry / Ice cubes",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT1",
+      "kind": "number",
+      "label": "Mango / Mango puree",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT2",
+      "kind": "number",
+      "label": "Mango / Orange juice",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT3",
+      "kind": "number",
+      "label": "Mango / Grenadine syrup",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_MANGO_AMOUNT4",
+      "kind": "number",
+      "label": "Mango / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT1",
+      "kind": "number",
+      "label": "Coconut / Matcha powder",
+      "value": 2,
+      "default": 2,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT2",
+      "kind": "number",
+      "label": "Coconut / Warm water",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT3",
+      "kind": "number",
+      "label": "Coconut / Coconut drink",
+      "value": 150,
+      "default": 150,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT4",
+      "kind": "number",
+      "label": "Coconut / 1:1 sugar syrup",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "D_COCONUT_AMOUNT5",
+      "kind": "number",
+      "label": "Coconut / Ice cubes",
+      "value": 80,
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "PREPARE_MS",
+      "kind": "number",
+      "label": "Preparation animation duration (ms)",
+      "value": 1600,
+      "default": 1600,
+      "min": 800,
+      "max": 4000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Your Mocktail",
+      "default": "Your Mocktail",
+      "max_length": 80
+    },
+    {
+      "id": "SUBTITLE",
+      "label": "Subtitle",
+      "value": "Take the quiz to find your perfect drink!",
+      "default": "Take the quiz to find your perfect drink!",
+      "max_length": 82
+    },
+    {
+      "id": "BTN_START",
+      "label": "Button Start",
+      "value": "Find My Drink",
+      "default": "Find My Drink",
+      "max_length": 80
+    },
+    {
+      "id": "BTN_REPLAY",
+      "label": "Button Replay",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 80
+    },
+    {
+      "id": "BTN_SAVE",
+      "label": "Button Save",
+      "value": "Save Recipe",
+      "default": "Save Recipe",
+      "max_length": 80
+    },
+    {
+      "id": "RES_TITLE",
+      "label": "Result heading",
+      "value": "Your signature recipe!",
+      "default": "Your signature recipe!",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_TEXT",
+      "label": "Question 1",
+      "value": "What flavor suits a sunny day?",
+      "default": "What flavor suits a sunny day?",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O1",
+      "label": "Question 1 option 1",
+      "value": "Sweet and fruity",
+      "default": "Sweet and fruity",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O2",
+      "label": "Question 1 option 2",
+      "value": "Sharp and tangy",
+      "default": "Sharp and tangy",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O3",
+      "label": "Question 1 option 3",
+      "value": "Cool and refreshing",
+      "default": "Cool and refreshing",
+      "max_length": 80
+    },
+    {
+      "id": "Q1_O4",
+      "label": "Question 1 option 4",
+      "value": "Smooth and juicy",
+      "default": "Smooth and juicy",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_TEXT",
+      "label": "Question 2",
+      "value": "How are you feeling today?",
+      "default": "How are you feeling today?",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O1",
+      "label": "Question 2 option 1",
+      "value": "Full of energy!",
+      "default": "Full of energy!",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O2",
+      "label": "Question 2 option 2",
+      "value": "Super relaxed",
+      "default": "Super relaxed",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O3",
+      "label": "Question 2 option 3",
+      "value": "Ready to chat",
+      "default": "Ready to chat",
+      "max_length": 80
+    },
+    {
+      "id": "Q2_O4",
+      "label": "Question 2 option 4",
+      "value": "Inspired and creative",
+      "default": "Inspired and creative",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_TEXT",
+      "label": "Question 3",
+      "value": "Your favorite season?",
+      "default": "Your favorite season?",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O1",
+      "label": "Question 3 option 1",
+      "value": "Endless summer",
+      "default": "Endless summer",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O2",
+      "label": "Question 3 option 2",
+      "value": "Spring in bloom",
+      "default": "Spring in bloom",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O3",
+      "label": "Question 3 option 3",
+      "value": "Cozy autumn",
+      "default": "Cozy autumn",
+      "max_length": 80
+    },
+    {
+      "id": "Q3_O4",
+      "label": "Question 3 option 4",
+      "value": "Crisp winter",
+      "default": "Crisp winter",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_TEXT",
+      "label": "Question 4",
+      "value": "Your ideal party?",
+      "default": "Your ideal party?",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O1",
+      "label": "Question 4 option 1",
+      "value": "A lively dance party",
+      "default": "A lively dance party",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O2",
+      "label": "Question 4 option 2",
+      "value": "A quiet picnic",
+      "default": "A quiet picnic",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O3",
+      "label": "Question 4 option 3",
+      "value": "Dinner with friends",
+      "default": "Dinner with friends",
+      "max_length": 80
+    },
+    {
+      "id": "Q4_O4",
+      "label": "Question 4 option 4",
+      "value": "A beach bonfire",
+      "default": "A beach bonfire",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_TEXT",
+      "label": "Question 5",
+      "value": "Choose a color:",
+      "default": "Choose a color:",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O1",
+      "label": "Question 5 option 1",
+      "value": "Bright yellow",
+      "default": "Bright yellow",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O2",
+      "label": "Question 5 option 2",
+      "value": "Ruby red",
+      "default": "Ruby red",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O3",
+      "label": "Question 5 option 3",
+      "value": "Sunset orange",
+      "default": "Sunset orange",
+      "max_length": 80
+    },
+    {
+      "id": "Q5_O4",
+      "label": "Question 5 option 4",
+      "value": "Emerald green",
+      "default": "Emerald green",
+      "max_length": 80
+    },
+    {
+      "id": "RES_ING",
+      "label": "Ingredients heading",
+      "value": "Ingredients",
+      "default": "Ingredients",
+      "max_length": 80
+    },
+    {
+      "id": "BANNER",
+      "label": "Banner",
+      "value": "Find your signature drink",
+      "default": "Find your signature drink",
+      "max_length": 80
+    },
+    {
+      "id": "MUTE",
+      "label": "Mute",
+      "value": "Mute sound",
+      "default": "Mute sound",
+      "max_length": 80
+    },
+    {
+      "id": "UNMUTE",
+      "label": "Unmute",
+      "value": "Enable sound",
+      "default": "Enable sound",
+      "max_length": 80
+    },
+    {
+      "id": "PREPARING",
+      "label": "Preparing",
+      "value": "Preparing your drink",
+      "default": "Preparing your drink",
+      "max_length": 80
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 80
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Opening the cart…",
+      "default": "Opening the cart…",
+      "max_length": 80
+    },
+    {
+      "id": "ASSET_ERROR",
+      "label": "Asset Error",
+      "value": "The drinks couldn’t load. Please try again.",
+      "default": "The drinks couldn’t load. Please try again.",
+      "max_length": 86
+    },
+    {
+      "id": "CONFIG_WARNING",
+      "label": "Config Warning",
+      "value": "Using the original recipe settings.",
+      "default": "Using the original recipe settings.",
+      "max_length": 80
+    },
+    {
+      "id": "SAVING",
+      "label": "Saving",
+      "value": "Saving…",
+      "default": "Saving…",
+      "max_length": 80
+    },
+    {
+      "id": "SAVED",
+      "label": "Saved",
+      "value": "Saved to your album",
+      "default": "Saved to your album",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_FAILED",
+      "label": "Save Failed",
+      "value": "Couldn’t save. Please try again.",
+      "default": "Couldn’t save. Please try again.",
+      "max_length": 80
+    },
+    {
+      "id": "SAVE_UNAVAILABLE",
+      "label": "Save Unavailable",
+      "value": "Open in the app to save.",
+      "default": "Open in the app to save.",
+      "max_length": 132
+    },
+    {
+      "id": "PREVIEW_CARD",
+      "label": "Preview Card",
+      "value": "View Card",
+      "default": "View Card",
+      "max_length": 80
+    },
+    {
+      "id": "CLOSE",
+      "label": "Close",
+      "value": "Close",
+      "default": "Close",
+      "max_length": 80
+    },
+    {
+      "id": "CARD_TOO_LONG",
+      "label": "Card Too Long",
+      "value": "This recipe text is too long for the card. Shorten it and try again.",
+      "default": "This recipe text is too long for the card. Shorten it and try again.",
+      "max_length": 136
+    },
+    {
+      "id": "D_LEMON_NAME",
+      "label": "Lemon name",
+      "value": "Sparkling Lemonade",
+      "default": "Sparkling Lemonade",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_DESC",
+      "label": "Lemon description",
+      "value": "Bright citrus, light sweetness and lively bubbles.",
+      "default": "Bright citrus, light sweetness and lively bubbles.",
+      "max_length": 100
+    },
+    {
+      "id": "D_LEMON_I1",
+      "label": "Lemon ingredient 1",
+      "value": "Lemon juice",
+      "default": "Lemon juice",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT1",
+      "label": "Lemon unit 1",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_I2",
+      "label": "Lemon ingredient 2",
+      "value": "1:1 sugar syrup",
+      "default": "1:1 sugar syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT2",
+      "label": "Lemon unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_I3",
+      "label": "Lemon ingredient 3",
+      "value": "Sparkling water",
+      "default": "Sparkling water",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT3",
+      "label": "Lemon unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_I4",
+      "label": "Lemon ingredient 4",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_LEMON_UNIT4",
+      "label": "Lemon unit 4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_NAME",
+      "label": "Berry name",
+      "value": "Berry Iced Tea",
+      "default": "Berry Iced Tea",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_DESC",
+      "label": "Berry description",
+      "value": "Juicy berries with a gentle lemon finish.",
+      "default": "Juicy berries with a gentle lemon finish.",
+      "max_length": 82
+    },
+    {
+      "id": "D_BERRY_I1",
+      "label": "Berry ingredient 1",
+      "value": "Berry tea",
+      "default": "Berry tea",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT1",
+      "label": "Berry unit 1",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_I2",
+      "label": "Berry ingredient 2",
+      "value": "Blackberry syrup",
+      "default": "Blackberry syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT2",
+      "label": "Berry unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_I3",
+      "label": "Berry ingredient 3",
+      "value": "Lemon juice",
+      "default": "Lemon juice",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT3",
+      "label": "Berry unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_I4",
+      "label": "Berry ingredient 4",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_BERRY_UNIT4",
+      "label": "Berry unit 4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_NAME",
+      "label": "Peach name",
+      "value": "Peach Soda",
+      "default": "Peach Soda",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_DESC",
+      "label": "Peach description",
+      "value": "Soft peach, fresh lemon and a crisp fizz.",
+      "default": "Soft peach, fresh lemon and a crisp fizz.",
+      "max_length": 82
+    },
+    {
+      "id": "D_PEACH_I1",
+      "label": "Peach ingredient 1",
+      "value": "Peach puree",
+      "default": "Peach puree",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT1",
+      "label": "Peach unit 1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I2",
+      "label": "Peach ingredient 2",
+      "value": "Lemon juice",
+      "default": "Lemon juice",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT2",
+      "label": "Peach unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I3",
+      "label": "Peach ingredient 3",
+      "value": "1:1 sugar syrup",
+      "default": "1:1 sugar syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT3",
+      "label": "Peach unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I4",
+      "label": "Peach ingredient 4",
+      "value": "Sparkling water",
+      "default": "Sparkling water",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT4",
+      "label": "Peach unit 4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_I5",
+      "label": "Peach ingredient 5",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_PEACH_UNIT5",
+      "label": "Peach unit 5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_NAME",
+      "label": "Mint name",
+      "value": "Mint Mocktail",
+      "default": "Mint Mocktail",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_DESC",
+      "label": "Mint description",
+      "value": "Cool mint, bright lime and a clean sparkle.",
+      "default": "Cool mint, bright lime and a clean sparkle.",
+      "max_length": 86
+    },
+    {
+      "id": "D_MINT_I1",
+      "label": "Mint ingredient 1",
+      "value": "Mint leaves",
+      "default": "Mint leaves",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT1",
+      "label": "Mint unit 1",
+      "value": "leaves",
+      "default": "leaves",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I2",
+      "label": "Mint ingredient 2",
+      "value": "Lime juice",
+      "default": "Lime juice",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT2",
+      "label": "Mint unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I3",
+      "label": "Mint ingredient 3",
+      "value": "1:1 sugar syrup",
+      "default": "1:1 sugar syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT3",
+      "label": "Mint unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I4",
+      "label": "Mint ingredient 4",
+      "value": "Sparkling water",
+      "default": "Sparkling water",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT4",
+      "label": "Mint unit 4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_I5",
+      "label": "Mint ingredient 5",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_MINT_UNIT5",
+      "label": "Mint unit 5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_NAME",
+      "label": "Butterfly name",
+      "value": "Butterfly Fizz",
+      "default": "Butterfly Fizz",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_DESC",
+      "label": "Butterfly description",
+      "value": "Delicate floral tea with a sparkling lemon lift.",
+      "default": "Delicate floral tea with a sparkling lemon lift.",
+      "max_length": 96
+    },
+    {
+      "id": "D_BUTTERFLY_I1",
+      "label": "Butterfly ingredient 1",
+      "value": "Butterfly pea tea",
+      "default": "Butterfly pea tea",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT1",
+      "label": "Butterfly unit 1",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I2",
+      "label": "Butterfly ingredient 2",
+      "value": "Lemon juice",
+      "default": "Lemon juice",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT2",
+      "label": "Butterfly unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I3",
+      "label": "Butterfly ingredient 3",
+      "value": "1:1 sugar syrup",
+      "default": "1:1 sugar syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT3",
+      "label": "Butterfly unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I4",
+      "label": "Butterfly ingredient 4",
+      "value": "Sparkling water",
+      "default": "Sparkling water",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT4",
+      "label": "Butterfly unit 4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_I5",
+      "label": "Butterfly ingredient 5",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_BUTTERFLY_UNIT5",
+      "label": "Butterfly unit 5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_NAME",
+      "label": "Strawberry name",
+      "value": "Strawberry Cloud",
+      "default": "Strawberry Cloud",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_DESC",
+      "label": "Strawberry description",
+      "value": "Creamy strawberry with a soft vanilla finish.",
+      "default": "Creamy strawberry with a soft vanilla finish.",
+      "max_length": 90
+    },
+    {
+      "id": "D_STRAWBERRY_I1",
+      "label": "Strawberry ingredient 1",
+      "value": "Strawberry puree",
+      "default": "Strawberry puree",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT1",
+      "label": "Strawberry unit 1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_I2",
+      "label": "Strawberry ingredient 2",
+      "value": "Barista oat milk",
+      "default": "Barista oat milk",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT2",
+      "label": "Strawberry unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_I3",
+      "label": "Strawberry ingredient 3",
+      "value": "Vanilla syrup",
+      "default": "Vanilla syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT3",
+      "label": "Strawberry unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_I4",
+      "label": "Strawberry ingredient 4",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_STRAWBERRY_UNIT4",
+      "label": "Strawberry unit 4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_NAME",
+      "label": "Mango name",
+      "value": "Mango Sunrise",
+      "default": "Mango Sunrise",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_DESC",
+      "label": "Mango description",
+      "value": "Tropical mango, sweet orange and a tart red finish.",
+      "default": "Tropical mango, sweet orange and a tart red finish.",
+      "max_length": 102
+    },
+    {
+      "id": "D_MANGO_I1",
+      "label": "Mango ingredient 1",
+      "value": "Mango puree",
+      "default": "Mango puree",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT1",
+      "label": "Mango unit 1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_I2",
+      "label": "Mango ingredient 2",
+      "value": "Orange juice",
+      "default": "Orange juice",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT2",
+      "label": "Mango unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_I3",
+      "label": "Mango ingredient 3",
+      "value": "Grenadine syrup",
+      "default": "Grenadine syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT3",
+      "label": "Mango unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_I4",
+      "label": "Mango ingredient 4",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_MANGO_UNIT4",
+      "label": "Mango unit 4",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_NAME",
+      "label": "Coconut name",
+      "value": "Coconut Matcha",
+      "default": "Coconut Matcha",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_DESC",
+      "label": "Coconut description",
+      "value": "Earthy green tea with a creamy coconut finish.",
+      "default": "Earthy green tea with a creamy coconut finish.",
+      "max_length": 92
+    },
+    {
+      "id": "D_COCONUT_I1",
+      "label": "Coconut ingredient 1",
+      "value": "Matcha powder",
+      "default": "Matcha powder",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT1",
+      "label": "Coconut unit 1",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I2",
+      "label": "Coconut ingredient 2",
+      "value": "Warm water",
+      "default": "Warm water",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT2",
+      "label": "Coconut unit 2",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I3",
+      "label": "Coconut ingredient 3",
+      "value": "Coconut drink",
+      "default": "Coconut drink",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT3",
+      "label": "Coconut unit 3",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I4",
+      "label": "Coconut ingredient 4",
+      "value": "1:1 sugar syrup",
+      "default": "1:1 sugar syrup",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT4",
+      "label": "Coconut unit 4",
+      "value": "ml",
+      "default": "ml",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_I5",
+      "label": "Coconut ingredient 5",
+      "value": "Ice cubes",
+      "default": "Ice cubes",
+      "max_length": 80
+    },
+    {
+      "id": "D_COCONUT_UNIT5",
+      "label": "Coconut unit 5",
+      "value": "g",
+      "default": "g",
+      "max_length": 80
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_LEMON",
+      "label": "Sparkling Lemonade — drink photo",
+      "path": "./assets/drinks/lemon.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BERRY",
+      "label": "Berry Iced Tea — drink photo",
+      "path": "./assets/drinks/berry.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PEACH",
+      "label": "Peach Soda — drink photo",
+      "path": "./assets/drinks/peach.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MINT",
+      "label": "Mint Mocktail — drink photo",
+      "path": "./assets/drinks/mint.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BUTTERFLY",
+      "label": "Butterfly Fizz — drink photo",
+      "path": "./assets/drinks/butterfly.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_STRAWBERRY",
+      "label": "Strawberry Cloud — drink photo",
+      "path": "./assets/drinks/strawberry.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MANGO",
+      "label": "Mango Sunrise — drink photo",
+      "path": "./assets/drinks/mango.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCONUT",
+      "label": "Coconut Matcha — drink photo",
+      "path": "./assets/drinks/coconut.webp",
+      "replaceable": true
+    }
+  ],
+  "presentation": {
+    "cover": "./assets/cover.webp",
+    "cover_role": "website_static_poster",
+    "entry_state": "quiz"
+  }
+}

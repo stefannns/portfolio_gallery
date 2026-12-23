@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "game_id": "07",
+  "locale": "en",
+  "style_anchor": "A magical sorting-hat scene and an illustrated personal house result card.",
+  "font_profile": {
+    "bundled_files": [
+      "Alegreya-Variable.woff2",
+      "Cinzel-Variable.woff2",
+      "IMFellEnglish-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/Alegreya-OFL.txt",
+      "kind": "license",
+      "description": "Provided license used by The Sorting Hat: Alegreya OFL.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 4395,
+      "sha256": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68"
+    },
+    {
+      "path": "assets/fonts/Alegreya-Variable.woff2",
+      "kind": "font",
+      "description": "Provided font used by The Sorting Hat: Alegreya Variable.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 161544,
+      "sha256": "c47075a8f9c6579b8085e74658cacbfae4b38ce86150dd097180d2cc73071ea9"
+    },
+    {
+      "path": "assets/fonts/Cinzel-OFL.txt",
+      "kind": "license",
+      "description": "Provided license used by The Sorting Hat: Cinzel OFL.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 4383,
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+    },
+    {
+      "path": "assets/fonts/Cinzel-Variable.woff2",
+      "kind": "font",
+      "description": "Provided font used by The Sorting Hat: Cinzel Variable.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 47900,
+      "sha256": "b8c8392114a20663ad52cbe7d8803f9b3d757a3d5127a175e6344478651e0ee4"
+    },
+    {
+      "path": "assets/fonts/IMFellEnglish-OFL.txt",
+      "kind": "license",
+      "description": "Provided license used by The Sorting Hat: IMFellEnglish OFL.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+    },
+    {
+      "path": "assets/fonts/IMFellEnglish-Regular.woff2",
+      "kind": "font",
+      "description": "Provided font used by The Sorting Hat: IMFellEnglish Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 93772,
+      "sha256": "c3c0cb13ead2f463983967683e257f811bc138814aa90bb1a3a8c6df4a07ad13"
+    },
+    {
+      "path": "assets/gryffindor.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: gryffindor.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 291614,
+      "sha256": "771762220fc409af9ccf588b07cebb3f12589c6c79062047f351fed0f1750a90",
+      "width": 441,
+      "height": 953,
+      "aspect_ratio": "441:953"
+    },
+    {
+      "path": "assets/hat.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: hat.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 289892,
+      "sha256": "8b9bc508095143e9e3f3a1a4babde4e3f7a64ac7975ef8507205a4f72927437d",
+      "width": 808,
+      "height": 602,
+      "aspect_ratio": "808:602"
+    },
+    {
+      "path": "assets/hufflepuff.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: hufflepuff.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 318932,
+      "sha256": "5339b97157d7628335685d9a128d4e4b74b2c771f3b247c0260e23b4a36c5aa2",
+      "width": 523,
+      "height": 1176,
+      "aspect_ratio": "523:1176"
+    },
+    {
+      "path": "assets/ravenclaw.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: ravenclaw.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 337742,
+      "sha256": "492f1078ed5744aedbc00abf44c1e0c41485f7ee11a220d73c0af09084f2f6b0",
+      "width": 568,
+      "height": 1214,
+      "aspect_ratio": "568:1214"
+    },
+    {
+      "path": "assets/slytherin.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: slytherin.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 333466,
+      "sha256": "4bf8453743c7e0b50162fa5c9391c7522c4ac8653eb96b0486c98dfef0df9a48",
+      "width": 556,
+      "height": 1190,
+      "aspect_ratio": "556:1190"
+    },
+    {
+      "path": "assets/title-lettering-v3.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: title lettering v3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 159628,
+      "sha256": "d82ac058a943b3551e7382e1b7c468e456baa86a6cdb0e599dd030844efdfbe4",
+      "width": 852,
+      "height": 284,
+      "aspect_ratio": "852:284"
+    },
+    {
+      "path": "assets/tower-room-empty.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: tower room empty.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 127910,
+      "sha256": "a79c6deab90d7a891dac3dc022febcc7f4b6f6a048caa2004e6904c66e0f1e3e",
+      "width": 1024,
+      "height": 1536,
+      "aspect_ratio": "1024:1536"
+    },
+    {
+      "path": "assets/tower-room-wide-empty.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: tower room wide empty.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 140738,
+      "sha256": "58e1269dc7c1497c2cb83497addb6d8e6e5c9db526b5ee9ca94977d30828c88b",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/tower-room-wide-study.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: tower room wide study.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 145280,
+      "sha256": "6e97a744800138766587eefab654194b13b20be86b2798c436b60ef3a51f1f95",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/tower-room.webp",
+      "kind": "image",
+      "description": "Provided image used by The Sorting Hat: tower room.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3"
+      },
+      "bytes": 139080,
+      "sha256": "fe9f5e3ed70c41d632097558afedb1dbdaa112c64c47688b4db82734224d6b6a",
+      "width": 1024,
+      "height": 1536,
+      "aspect_ratio": "1024:1536"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "802f843b0a02d121a8f1b97954473904e971d7cf3d707001b79c26de17da60f3",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

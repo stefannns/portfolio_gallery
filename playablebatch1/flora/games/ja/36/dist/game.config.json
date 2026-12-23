@@ -1,0 +1,164 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "BRUSH_RADIUS",
+      "kind": "number",
+      "label": "ブラシの半径",
+      "value": 43,
+      "default": 43,
+      "min": 30,
+      "max": 58,
+      "step": 1
+    },
+    {
+      "id": "SOFTNESS",
+      "kind": "number",
+      "label": "柔らかさ",
+      "value": 0.94,
+      "default": 0.94,
+      "min": 0.45,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "REBOUND",
+      "kind": "number",
+      "label": "弾力",
+      "value": 0.035,
+      "default": 0.035,
+      "min": 0,
+      "max": 0.12,
+      "step": 0.005
+    },
+    {
+      "id": "COCOA",
+      "kind": "boolean",
+      "label": "ココア",
+      "value": false,
+      "default": false
+    },
+    {
+      "id": "SOUND",
+      "kind": "boolean",
+      "label": "サウンド",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "ジンジャーブレッド",
+      "default": "ジンジャーブレッド",
+      "max_length": 100
+    },
+    {
+      "id": "HINT",
+      "label": "ヒント",
+      "value": "端を長押ししてドラッグしよう。",
+      "default": "端を長押ししてドラッグしよう。",
+      "max_length": 100
+    },
+    {
+      "id": "UNDO",
+      "label": "元に戻す",
+      "value": "元に戻す",
+      "default": "元に戻す",
+      "max_length": 100
+    },
+    {
+      "id": "RESET",
+      "label": "消去",
+      "value": "消す",
+      "default": "消す",
+      "max_length": 100
+    },
+    {
+      "id": "DONE",
+      "label": "完成",
+      "value": "完成",
+      "default": "完成",
+      "max_length": 100
+    },
+    {
+      "id": "RESULT",
+      "label": "結果",
+      "value": "世界にひとつの作品！",
+      "default": "世界にひとつの作品！",
+      "max_length": 100
+    },
+    {
+      "id": "CONTINUE",
+      "label": "続ける",
+      "value": "続きを作る",
+      "default": "続きを作る",
+      "max_length": 100
+    },
+    {
+      "id": "NEW",
+      "label": "新規作成",
+      "value": "最初から",
+      "default": "最初から",
+      "max_length": 100
+    },
+    {
+      "id": "CANVAS_LABEL",
+      "label": "キャンバスの説明",
+      "value": "柔らかな生地を長押しして、ドラッグで形を作ろう。",
+      "default": "柔らかな生地を長押しして、ドラッグで形を作ろう。",
+      "max_length": 144
+    },
+    {
+      "id": "LOADING",
+      "label": "読み込み中",
+      "value": "準備中…",
+      "default": "準備中…",
+      "max_length": 100
+    },
+    {
+      "id": "ERROR",
+      "label": "エラー",
+      "value": "生地を読み込めませんでした。ゲームを開き直してください。",
+      "default": "生地を読み込めませんでした。ゲームを開き直してください。",
+      "max_length": 159
+    },
+    {
+      "id": "DOWNLOAD",
+      "label": "ダウンロード",
+      "value": "作品を保存",
+      "default": "作品を保存",
+      "max_length": 100
+    },
+    {
+      "id": "SAVE_ERROR",
+      "label": "保存エラー",
+      "value": "保存できませんでした。もう一度お試しください。",
+      "default": "保存できませんでした。もう一度お試しください。",
+      "max_length": 100
+    },
+    {
+      "id": "SAVED",
+      "label": "保存完了",
+      "value": "写真に保存しました",
+      "default": "写真に保存しました",
+      "max_length": 100
+    },
+    {
+      "id": "DOWNLOADING",
+      "label": "ダウンロード中",
+      "value": "ダウンロードを開始しました",
+      "default": "ダウンロードを開始しました",
+      "max_length": 100
+    }
+  ],
+  "images": []
+}

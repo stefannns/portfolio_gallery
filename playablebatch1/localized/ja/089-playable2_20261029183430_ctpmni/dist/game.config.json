@@ -3,7 +3,7 @@
     {
       "id": "BASE_HEALTH",
       "kind": "number",
-      "label": "Starting health",
+      "label": "初期体力",
       "value": 1000000,
       "default": 1000000,
       "min": 1000,
@@ -13,7 +13,7 @@
     {
       "id": "HEALTH_MULTIPLIER",
       "kind": "number",
-      "label": "Health multiplier",
+      "label": "体力の倍率",
       "value": 4,
       "default": 4,
       "min": 1,
@@ -23,7 +23,7 @@
     {
       "id": "LEVEL_REWARD",
       "kind": "number",
-      "label": "Level reward",
+      "label": "レベルの報酬",
       "value": 1000,
       "default": 1000,
       "min": 1,
@@ -33,7 +33,7 @@
     {
       "id": "AUTO_COST",
       "kind": "number",
-      "label": "Auto upgrade cost",
+      "label": "自動攻撃の強化費用",
       "value": 10000,
       "default": 10000,
       "min": 1,
@@ -43,7 +43,7 @@
     {
       "id": "ADMIN_DAMAGE",
       "kind": "number",
-      "label": "Admin hammer damage",
+      "label": "管理者ハンマーのダメージ",
       "value": 15000000,
       "default": 15000000,
       "min": 1,
@@ -53,7 +53,7 @@
     {
       "id": "AUTO_INTERVAL",
       "kind": "number",
-      "label": "Auto attack interval",
+      "label": "自動攻撃の間隔",
       "value": 760,
       "default": 760,
       "min": 300,
@@ -64,119 +64,119 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "Game title",
+      "label": "ゲームタイトル",
       "value": "棒人間クリッカー",
       "default": "棒人間クリッカー",
       "max_length": 28
     },
     {
       "id": "GUIDE",
-      "label": "First-use guide",
+      "label": "初回の操作案内",
       "value": "タップで攻撃、強化しよう",
       "default": "タップで攻撃、強化しよう",
       "max_length": 32
     },
     {
       "id": "HEALTH_LABEL",
-      "label": "Health label",
+      "label": "体力のラベル",
       "value": "HP",
       "default": "HP",
       "max_length": 8
     },
     {
       "id": "LEVEL_LABEL",
-      "label": "Level label",
+      "label": "レベルのラベル",
       "value": "レベル",
       "default": "レベル",
       "max_length": 8
     },
     {
       "id": "COINS_LABEL",
-      "label": "Coins label",
+      "label": "コインのラベル",
       "value": "コイン",
       "default": "コイン",
       "max_length": 8
     },
     {
       "id": "STORE_LABEL",
-      "label": "Store label",
+      "label": "ショップのラベル",
       "value": "武器庫",
       "default": "武器庫",
       "max_length": 12
     },
     {
       "id": "EQUIPPED",
-      "label": "Equipped status",
+      "label": "装備中の表示",
       "value": "装備中",
       "default": "装備中",
       "max_length": 12
     },
     {
       "id": "OWNED",
-      "label": "Owned status",
+      "label": "所有済みの表示",
       "value": "購入済み",
       "default": "購入済み",
       "max_length": 12
     },
     {
       "id": "UNAFFORDABLE",
-      "label": "Unaffordable status",
+      "label": "購入できない状態の表示",
       "value": "未解放",
       "default": "未解放",
       "max_length": 12
     },
     {
       "id": "FREE",
-      "label": "Free price",
+      "label": "無料の表示",
       "value": "無料",
       "default": "無料",
       "max_length": 8
     },
     {
       "id": "AUTO_NAME",
-      "label": "Auto upgrade name",
+      "label": "自動攻撃の強化名",
       "value": "自動",
       "default": "自動",
       "max_length": 8
     },
     {
       "id": "AUTO_ON",
-      "label": "Auto enabled",
+      "label": "自動攻撃オンの表示",
       "value": "オン",
       "default": "オン",
       "max_length": 8
     },
     {
       "id": "AUTO_OFF",
-      "label": "Auto disabled",
+      "label": "自動攻撃オフの表示",
       "value": "オフ",
       "default": "オフ",
       "max_length": 8
     },
     {
       "id": "ADMIN_NAME",
-      "label": "Admin tool name",
+      "label": "管理者ツールの名前",
       "value": "最強ハンマー",
       "default": "最強ハンマー",
       "max_length": 18
     },
     {
       "id": "CLEARED",
-      "label": "Level clear feedback",
+      "label": "レベルクリア時の表示",
       "value": "クリア",
       "default": "クリア",
       "max_length": 12
     },
     {
       "id": "REWARD",
-      "label": "Reward suffix",
+      "label": "報酬の接尾辞",
       "value": "ボーナス",
       "default": "ボーナス",
       "max_length": 12
     },
     {
       "id": "NEED_MORE",
-      "label": "Unaffordable feedback",
+      "label": "資金不足時の表示",
       "value": "コインが足りません",
       "default": "コインが足りません",
       "max_length": 20
@@ -307,103 +307,103 @@
   "images": [
     {
       "id": "TOOL_FIST",
-      "label": "FIST artwork",
+      "label": "こぶしの画像",
       "path": "./assets/arsenal/fist-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_BAT",
-      "label": "WOODEN BAT artwork",
+      "label": "木製バットの画像",
       "path": "./assets/arsenal/bat-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_KATANA",
-      "label": "KATANA artwork",
+      "label": "刀の画像",
       "path": "./assets/arsenal/katana-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_SLEDGE",
-      "label": "SLEDGEHAMMER artwork",
+      "label": "大ハンマーの画像",
       "path": "./assets/arsenal/sledge-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_LASER",
-      "label": "LASER SWORD artwork",
+      "label": "レーザーソードの画像",
       "path": "./assets/arsenal/laser-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_CHAINSAW",
-      "label": "CHAINSAW artwork",
+      "label": "チェーンソーの画像",
       "path": "./assets/arsenal/chainsaw-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_ROCKET",
-      "label": "ROCKET artwork",
+      "label": "ロケットの画像",
       "path": "./assets/arsenal/rocket-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_AXE",
-      "label": "FIRE AXE artwork",
+      "label": "消防斧の画像",
       "path": "./assets/arsenal/axe-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_BOMB",
-      "label": "BOMB artwork",
+      "label": "爆弾の画像",
       "path": "./assets/arsenal/bomb-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_UFO",
-      "label": "UFO BLASTER artwork",
+      "label": "宇宙船ブラスターの画像",
       "path": "./assets/arsenal/ufo-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_COMET",
-      "label": "COMET artwork",
+      "label": "彗星の画像",
       "path": "./assets/arsenal/comet-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_ATOMIC",
-      "label": "ATOMIC BOMB artwork",
+      "label": "原子爆弾の画像",
       "path": "./assets/arsenal/atomic-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_PLASMA",
-      "label": "PLASMA CANNON artwork",
+      "label": "プラズマ砲の画像",
       "path": "./assets/arsenal/plasma-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_BLACKHOLE",
-      "label": "BLACK HOLE artwork",
+      "label": "ブラックホールの画像",
       "path": "./assets/arsenal/blackhole-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_GALAXY",
-      "label": "GALAXY artwork",
+      "label": "銀河の画像",
       "path": "./assets/arsenal/galaxy-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_ADMIN",
-      "label": "Admin hammer artwork",
+      "label": "管理者ハンマーの画像",
       "path": "./assets/arsenal/admin-ink.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_AUTO",
-      "label": "Auto attack artwork",
+      "label": "自動攻撃の画像",
       "path": "./assets/arsenal/auto-ink.webp",
       "replaceable": true
     }

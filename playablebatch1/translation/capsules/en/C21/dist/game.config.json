@@ -1,0 +1,137 @@
+{
+  "config_version": "2.0",
+  "images": [
+    {
+      "id": "IMG_BASE",
+      "label": "Original parrot",
+      "path": "./assets/image_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_1",
+      "label": "Variant 1 • Turn only the large yellow chest patch bright red. Preserve the feather texture and all the blue feathers.",
+      "path": "./assets/var_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_2",
+      "label": "Variant 2 • Turn only the blue feathers on the wing to the viewer’s left vivid emerald green.",
+      "path": "./assets/var_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_3",
+      "label": "Variant 3 • Change only the black beak to bright orange. Preserve its exact shape and texture.",
+      "path": "./assets/var_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_4",
+      "label": "Variant 4 • Add a small but clearly visible bright red bow below the black throat patch, at the top of the yellow chest.",
+      "path": "./assets/var_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_VAR_5",
+      "label": "Variant 5 • Add a bright white stripe down the middle of the large blue wing on the viewer’s left, keeping the feather texture.",
+      "path": "./assets/var_5.webp",
+      "replaceable": true
+    }
+  ],
+  "playable": {
+    "content_locale": "en",
+    "h5_playstyle_type": "general_game",
+    "runtime_target": "h5",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "default": "Level",
+      "id": "TEXT_LEVEL",
+      "label": "Level label",
+      "max_length": 10,
+      "value": "Level"
+    },
+    {
+      "default": "Time",
+      "id": "TEXT_TIME",
+      "label": "Time label",
+      "max_length": 10,
+      "value": "Time"
+    },
+    {
+      "default": "Mistakes",
+      "id": "TEXT_MISTAKES",
+      "label": "Mistakes label",
+      "max_length": 10,
+      "value": "Mistakes"
+    },
+    {
+      "default": "All levels cleared!",
+      "id": "TEXT_COMPLETE",
+      "label": "Level clear message",
+      "max_length": 20,
+      "value": "All levels cleared!"
+    },
+    {
+      "default": "Play again",
+      "id": "TEXT_PLAY_AGAIN",
+      "label": "Replay button",
+      "max_length": 15,
+      "value": "Play again"
+    }
+  ],
+  "tweaks": [
+    {
+      "default": 5,
+      "id": "PENALTY_PER_MISTAKE",
+      "kind": "number",
+      "label": "Time penalty per mistake (s)",
+      "max": 20,
+      "min": 0,
+      "step": 1,
+      "value": 5
+    },
+    {
+      "default": 15,
+      "id": "RANK_S_THRESHOLD",
+      "kind": "number",
+      "label": "Rank S threshold (lower is better)",
+      "max": 50,
+      "min": 5,
+      "step": 1,
+      "value": 15
+    },
+    {
+      "default": 25,
+      "id": "RANK_A_THRESHOLD",
+      "kind": "number",
+      "label": "Rank A threshold",
+      "max": 80,
+      "min": 10,
+      "step": 1,
+      "value": 25
+    },
+    {
+      "default": 40,
+      "id": "RANK_B_THRESHOLD",
+      "kind": "number",
+      "label": "Rank B threshold",
+      "max": 100,
+      "min": 20,
+      "step": 1,
+      "value": 40
+    },
+    {
+      "default": 60,
+      "id": "RANK_C_THRESHOLD",
+      "kind": "number",
+      "label": "Rank C threshold",
+      "max": 150,
+      "min": 30,
+      "step": 1,
+      "value": 60
+    }
+  ]
+}

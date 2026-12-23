@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "game_id": "06",
+  "locale": "ja",
+  "style_anchor": "Bright polished chrome, translucent candy-pink glass, clear rhinestones and white/macaron-lilac fur against a blue-to-white studio gradient. Weighted pendulum motion, occasional small optical star glints, and short recorded keyring contact sounds with natural consecutive collisions.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「キーホルダー工房」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/candy-courage.webp",
+      "kind": "image",
+      "description": "Tall vertically arranged COURAGE lettering in rounded liquid chrome, with a small silver attachment eye above the C. Dark mirrored recesses and bright beveled edges on transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Tall vertically arranged COURAGE lettering in rounded liquid chrome, with a small silver attachment eye above the C. Dark mirrored recesses and bright beveled edges on transparent background."
+      },
+      "bytes": 326998,
+      "sha256": "e4e69ee84a1c21ffb2fdce5d887d851e30c8d003b647bad8903eac2e200fadba",
+      "width": 820,
+      "height": 1918,
+      "aspect_ratio": "820:1918"
+    },
+    {
+      "path": "assets/candy-sd.webp",
+      "kind": "image",
+      "description": "Gray memory card with gold contacts inside a thick translucent ice-blue protective case, beveled corners, a silver side latch and centered silver top attachment eye. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Gray memory card with gold contacts inside a thick translucent ice-blue protective case, beveled corners, a silver side latch and centered silver top attachment eye. Transparent background."
+      },
+      "bytes": 313990,
+      "sha256": "e3dfe73074a2202e589f20db38cb6262667b19737ccc0dcf0ddfe61dafd5b878",
+      "width": 1122,
+      "height": 1402,
+      "aspect_ratio": "1122:1402"
+    },
+    {
+      "path": "assets/crystal-star-strand.webp",
+      "kind": "image",
+      "description": "Slender hanging chain with alternating pastel blue and pink five-point crystal stars, tiny silver beads and faceted clear rhinestones; a silver attachment eye at the top. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Slender hanging chain with alternating pastel blue and pink five-point crystal stars, tiny silver beads and faceted clear rhinestones; a silver attachment eye at the top. Transparent background."
+      },
+      "bytes": 259906,
+      "sha256": "6c41b31db921855a300759029e701aec3c12eeeaafdfd52b4236c6e86f587626",
+      "width": 724,
+      "height": 2172,
+      "aspect_ratio": "724:2172"
+    },
+    {
+      "path": "assets/decor-black-pony.webp",
+      "kind": "image",
+      "description": "Black plush pony facing left with long tousled mane and tail, yellow embroidered stars, glossy black eye and hot-pink hooves. A small metal eye sits on its back. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Black plush pony facing left with long tousled mane and tail, yellow embroidered stars, glossy black eye and hot-pink hooves. A small metal eye sits on its back. Transparent background."
+      },
+      "bytes": 537922,
+      "sha256": "9228de41cec44e800e0228a532ea0b63cdbcb6e0b8e4c2067459108c7150e821",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「キーホルダー工房」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 101948,
+      "sha256": "e6676dd598c17c6c9b88deff71565e93c18bacc4d5b89faae22cb8eea1082052"
+    },
+    {
+      "path": "assets/fur-sanitizer.webp",
+      "kind": "image",
+      "description": "Clear rectangular mist sanitizer bottle inside a long-haired white and macaron-lilac cat sleeve, pointed furry ears, small embroidered face, lilac top strap and silver keyring eye. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Clear rectangular mist sanitizer bottle inside a long-haired white and macaron-lilac cat sleeve, pointed furry ears, small embroidered face, lilac top strap and silver keyring eye. Transparent background."
+      },
+      "bytes": 566678,
+      "sha256": "24f4932e57fff006e771b2df074af0bcb8755158b7b6a629181c2ba7c326e3e3",
+      "width": 1024,
+      "height": 1536,
+      "aspect_ratio": "1024:1536"
+    },
+    {
+      "path": "assets/glass-glove.webp",
+      "kind": "image",
+      "description": "Pair of pearlescent pastel-pink boxing gloves with rounded padded knuckles, stitched cuffs and pink hanging straps joined at a silver eye. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Pair of pearlescent pastel-pink boxing gloves with rounded padded knuckles, stitched cuffs and pink hanging straps joined at a silver eye. Transparent background."
+      },
+      "bytes": 252328,
+      "sha256": "d6f0299621eb9d8731facfd47bf36e0a740c3b465aa519df272042fd220dc36c",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/glass-pink-star.webp",
+      "kind": "image",
+      "description": "Pink translucent puffy 2027 star above a black enamel horseshoe bearing BEST AHEAD, finished with a small hollow rhinestone star. Chrome borders and connected silver loops. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Pink translucent puffy 2027 star above a black enamel horseshoe bearing BEST AHEAD, finished with a small hollow rhinestone star. Chrome borders and connected silver loops. Transparent background."
+      },
+      "bytes": 248558,
+      "sha256": "a64e0f8b9ad6db44b488f0f4ab951b52bd1e43d24dbd8f60208111ccb690b605",
+      "width": 1024,
+      "height": 1536,
+      "aspect_ratio": "1024:1536"
+    },
+    {
+      "path": "assets/handle-comb.webp",
+      "kind": "image",
+      "description": "Slender pearlescent pink-lilac hairbrush with long handle at the top and oval brush head below, reflective diagonal swirls, dark side bristles and a tiny handle-end attachment eye. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Slender pearlescent pink-lilac hairbrush with long handle at the top and oval brush head below, reflective diagonal swirls, dark side bristles and a tiny handle-end attachment eye. Transparent background."
+      },
+      "bytes": 107912,
+      "sha256": "fcdcdfc49bf6adc9d79c35633844228350565f2162a223ed00fe28bf583a2496",
+      "width": 1190,
+      "height": 1322,
+      "aspect_ratio": "1190:1322"
+    },
+    {
+      "path": "assets/hardware-chain.webp",
+      "kind": "image",
+      "description": "Short vertical silver chain of interlocking oval links, with rounded chrome reflections and dark internal edges. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Short vertical silver chain of interlocking oval links, with rounded chrome reflections and dark internal edges. Transparent background."
+      },
+      "bytes": 32302,
+      "sha256": "2f8da97d4b2d5b8d5ed7c2881b45927cf4e72696335eb75a7e446a03e62b79e5",
+      "width": 96,
+      "height": 550,
+      "aspect_ratio": "96:550"
+    },
+    {
+      "path": "assets/hardware-clasp.webp",
+      "kind": "image",
+      "description": "Polished silver swivel lobster clasp with an oval upper eye, central rotating joint, spring lever and lower hook. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Polished silver swivel lobster clasp with an oval upper eye, central rotating joint, spring lever and lower hook. Transparent background."
+      },
+      "bytes": 19858,
+      "sha256": "2e19ac8558f73d2d4549009ca9ea61d99b44bf291a94ccf8ba0d850367e227c2",
+      "width": 128,
+      "height": 320,
+      "aspect_ratio": "128:320"
+    },
+    {
+      "path": "assets/hardware-jump.webp",
+      "kind": "image",
+      "description": "Single oval polished silver jump ring with dimensional rounded chrome profile. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Single oval polished silver jump ring with dimensional rounded chrome profile. Transparent background."
+      },
+      "bytes": 14528,
+      "sha256": "8fee34d12f69309138d3be8d9842ba755128fc4a5bc870aa49687f59aac47cf5",
+      "width": 128,
+      "height": 230,
+      "aspect_ratio": "128:230"
+    },
+    {
+      "path": "assets/hardware-pink.webp",
+      "kind": "image",
+      "description": "Long narrow pink oval loop with glossy lacquered edges and an open transparent center. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Long narrow pink oval loop with glossy lacquered edges and an open transparent center. Transparent background."
+      },
+      "bytes": 30944,
+      "sha256": "bb027d595b6766329266026182682910e44cc9f563fefc65c990ea58c79ec37f",
+      "width": 128,
+      "height": 702,
+      "aspect_ratio": "128:702"
+    },
+    {
+      "path": "assets/kpop-pegasus.webp",
+      "kind": "image",
+      "description": "Glossy translucent candy-pink winged horse facing left, with raised wing, curled tail, chrome-pink edging and an attachment eye at the top. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Glossy translucent candy-pink winged horse facing left, with raised wing, curled tail, chrome-pink edging and an attachment eye at the top. Transparent background."
+      },
+      "bytes": 365850,
+      "sha256": "c6ac61b51c77293b850f0968318213ba67c50e15ce35692472731b88c9232a47",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/liquid-campus.webp",
+      "kind": "image",
+      "description": "Rounded backstage pass with leopard-print furry border, black-and-pink printed ticket and small pink jewel, attached to a hollow silver star clip. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Rounded backstage pass with leopard-print furry border, black-and-pink printed ticket and small pink jewel, attached to a hollow silver star clip. Transparent background."
+      },
+      "bytes": 482746,
+      "sha256": "db3672c2610ad586a3ccb458e6b206632b0f2be0fb3212250dcf80a981d58e36",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/refined-lipstick.webp",
+      "kind": "image",
+      "description": "Long cream and rose-pink lip-balm tube with red lip balm lettering, dark-red ribbed cap at the bottom and a small pierced silver attachment eye at the sealed top. Transparent background.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Long cream and rose-pink lip-balm tube with red lip balm lettering, dark-red ribbed cap at the bottom and a small pierced silver attachment eye at the sealed top. Transparent background."
+      },
+      "bytes": 116780,
+      "sha256": "6fedc3058b9023ad329c61a5897ae420a6b7a0dd58c0ea3e1b28198f15eb2f4c",
+      "width": 887,
+      "height": 1774,
+      "aspect_ratio": "887:1774"
+    },
+    {
+      "path": "assets/ring.webp",
+      "kind": "image",
+      "description": "Polished silver split key ring, nearly circular, with two overlapping chrome bands and a diagonal opening seam at lower right. Transparent background; no painted starburst.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Observed asset description, not the original generation prompt: Polished silver split key ring, nearly circular, with two overlapping chrome bands and a diagonal opening seam at lower right. Transparent background; no painted starburst."
+      },
+      "bytes": 80366,
+      "sha256": "3ed3529202b8f706479a511dca6fe609574064be6b100669ac049f44c9273cf6",
+      "width": 768,
+      "height": 768,
+      "aspect_ratio": "768:768"
+    },
+    {
+      "path": "assets/sfx_attach.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for attach; alternate 1.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 47408,
+      "sha256": "14e7a92abbb463c3df51267ad7bf920c1b101dc3ced54de6b47d61f1c94a5755"
+    },
+    {
+      "path": "assets/sfx_attach_2.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for attach; alternate 2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 35060,
+      "sha256": "429f8b6c06a182553dea70713c46ec74083b941981523330268e9f52663e4dbd"
+    },
+    {
+      "path": "assets/sfx_attach_3.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for attach; alternate 3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 43262,
+      "sha256": "7f2fc19f5d76a876b58b8c64c42055720fdb5c47c6f3508f9bcf6b6b71bb0e9b"
+    },
+    {
+      "path": "assets/sfx_pickup.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for pickup; alternate 1.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 13804,
+      "sha256": "6ea8bca549ccd7b1be77df7645cc65860de6717398bb173ddd86aa0ccc21987d"
+    },
+    {
+      "path": "assets/sfx_pickup_2.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for pickup; alternate 2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 10804,
+      "sha256": "a68d2bfee2effbf9f096d8079918fc0030cb120644c7b5741a4674228722614d"
+    },
+    {
+      "path": "assets/sfx_pickup_3.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for pickup; alternate 3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 10540,
+      "sha256": "bb7069d155b0279195558e6901c420d57a02f3dbf88a6dd2caae5ee9901b23f0"
+    },
+    {
+      "path": "assets/sfx_rattle_a.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for rattle_a; alternate 1.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 21830,
+      "sha256": "30c92771ceeeadb58a911ed40d3dafb56d83b34c04b8528a5ac928e0c7ba4a87"
+    },
+    {
+      "path": "assets/sfx_rattle_a_2.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for rattle_a; alternate 2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 20066,
+      "sha256": "fe4a0be1b8e04877234be74cbfe73a028baf0682324fa8a02c9a632251269630"
+    },
+    {
+      "path": "assets/sfx_rattle_a_3.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for rattle_a; alternate 3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 22712,
+      "sha256": "30b413b965a3382fe4351be2d9a99d5190ad7309b717473befd5b10983d05d24"
+    },
+    {
+      "path": "assets/sfx_rattle_b.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for rattle_b; alternate 1.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 26680,
+      "sha256": "914ef8da75652e3d82f90f20567d4ddc267adcecdc5645c048bfca06bb52e077"
+    },
+    {
+      "path": "assets/sfx_rattle_b_2.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for rattle_b; alternate 2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 23682,
+      "sha256": "02bc7dc7110ac2fb543d286c385441cfafa288a05a2cf3abc31e47aff813a237"
+    },
+    {
+      "path": "assets/sfx_rattle_b_3.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for rattle_b; alternate 3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 20242,
+      "sha256": "56ca1555c6e9fd9fc9b3bd4d0252240dc4eb377c9f731c7c9023f045d57d8c07"
+    },
+    {
+      "path": "assets/sfx_release.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for release; alternate 1.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 37528,
+      "sha256": "da49678c056bd36349ab07aab58329c483e340eec3180802fdfb848457a153ec"
+    },
+    {
+      "path": "assets/sfx_release_2.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for release; alternate 2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 23418,
+      "sha256": "b17f434a19e655829c7b9d6e2fa50d76433a514f911115b4ca2c8060772bd092"
+    },
+    {
+      "path": "assets/sfx_release_3.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for release; alternate 3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 35324,
+      "sha256": "299dc69a30b2ef83512de847161ecbb36e9bd5ef65a3edca8dd96bbc05721689"
+    },
+    {
+      "path": "assets/sfx_soft_attach.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for soft_attach; alternate 1.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 38058,
+      "sha256": "2ce06310d54f82dee24d4f0805dade691a8f9b15e73f4742e3118922e81fbefc"
+    },
+    {
+      "path": "assets/sfx_soft_attach_2.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for soft_attach; alternate 2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 33384,
+      "sha256": "594e0ccc748dc7470f092caebe13fc9cb36aae29873ea3d1ac95e63711fa4e80"
+    },
+    {
+      "path": "assets/sfx_soft_attach_3.wav",
+      "kind": "audio",
+      "description": "Real keyring contact gesture for soft_attach; alternate 3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+        "original_label": "existing_asset",
+        "original_creation_prompt": "Audio edit specification: retain original consecutive key contacts and timing. Reduce stationary microphone noise and low handling rumble, trim silence, soften cut boundaries. No chime layer, synthesis, artificial hit stacking or added reverberation."
+      },
+      "bytes": 36294,
+      "sha256": "a195afb8c19bfb0d464b97e45d876fb7d51173844b4a569c546d44856cb87aa7"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "97517bc0dc59f3901e68a813477a814ff7f96736c613be139cd58714e9aa1b0a",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

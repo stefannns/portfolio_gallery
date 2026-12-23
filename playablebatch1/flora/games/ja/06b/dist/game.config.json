@@ -1,0 +1,98 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "サンダルデコ",
+      "default": "サンダルデコ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "プレイヤー",
+      "value": "プレイヤー",
+      "default": "プレイヤー",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "タップで追加、上にドラッグして配置。横にスワイプしてほかのチャームを見る",
+      "value": "タップで追加、上にドラッグして配置。横にスワイプしてほかのチャームを見る",
+      "default": "タップで追加、上にドラッグして配置。横にスワイプしてほかのチャームを見る",
+      "max_length": 48
+    },
+    {
+      "id": "LABEL_3",
+      "label": "ピンク",
+      "value": "ピンク",
+      "default": "ピンク",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "黄色",
+      "value": "黄色",
+      "default": "黄色",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "サンダルの色",
+      "value": "サンダルの色",
+      "default": "サンダルの色",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "保存",
+      "value": "保存",
+      "default": "保存",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "ランダム",
+      "value": "ランダム",
+      "default": "ランダム",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "チャームをすべて外す",
+      "value": "チャームをすべて外す",
+      "default": "チャームをすべて外す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "プロフィール画像",
+      "value": "プロフィール画像",
+      "default": "プロフィール画像",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "デザインツール",
+      "value": "デザインツール",
+      "default": "デザインツール",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "左右のサンダルにチャームを付けよう。チャームを選んで空いた穴に追加。ドラッグで移動や入れ替えもできます。",
+      "value": "左右のサンダルにチャームを付けよう。チャームを選んで空いた穴に追加。ドラッグで移動や入れ替えもできます。",
+      "default": "左右のサンダルにチャームを付けよう。チャームを選んで空いた穴に追加。ドラッグで移動や入れ替えもできます。",
+      "max_length": 64
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

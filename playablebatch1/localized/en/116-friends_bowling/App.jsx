@@ -69,7 +69,7 @@ import Matter from 'matter-js';
 document.documentElement.lang = 'en';
 
 // Readable editable source: styles, markup and game logic are contained here.
-(()=>{
+(async()=>{
 "use strict";
 // These helpers are inlined into each readable App.jsx; no external game scripts.
 const root = document.getElementById('root');
@@ -148,7 +148,22 @@ rollGuideStyle.textContent=`#root .bowl-roll-guide{top:280px;left:30px;right:30p
 document.head.append(rollGuideStyle);root.dataset.bowlingActive=String(active);
 lifecycle.push(next=>{root.dataset.bowlingActive=String(next);});
 function remindRoll(){if(!hasRolled&&phase!=='result')rollGuide.classList.remove('gone');}
-const scene=new THREE.Scene();scene.background=new THREE.Color('#28231f');scene.fog=new THREE.Fog('#28231f',30,55);const cam=new THREE.PerspectiveCamera(45,390/598,.1,70);cam.position.set(0,6.5,10);cam.lookAt(0,0,-6.5);const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});renderer.setSize(390,598);renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;$('.scene').append(renderer.domElement);
+// A host switching graphics backends at launch may invalidate the first
+// context. Check it before compiling programs or creating render targets.
+const gameCanvas=document.createElement('canvas');
+const gl=gameCanvas.getContext('webgl2',{antialias:true,powerPreference:'low-power'});
+if(!gl)throw new Error('WebGL 2 unavailable');
+gameCanvas.addEventListener('webglcontextlost',event=>{
+  event.preventDefault();
+  delete gameCanvas.dataset.rendered;
+});
+await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+if(gl.isContextLost()){
+  await new Promise(resolve=>gameCanvas.addEventListener('webglcontextrestored',resolve,{once:true}));
+}
+if(disposed)return;
+
+const scene=new THREE.Scene();scene.background=new THREE.Color('#28231f');scene.fog=new THREE.Fog('#28231f',30,55);const cam=new THREE.PerspectiveCamera(45,390/598,.1,70);cam.position.set(0,6.5,10);cam.lookAt(0,0,-6.5);const renderer=new THREE.WebGLRenderer({canvas:gameCanvas,context:gl,antialias:true,powerPreference:'low-power'});renderer.setSize(390,598);renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;$('.scene').append(renderer.domElement);
 scene.add(new THREE.HemisphereLight(0xffe8bf,0x252426,2.1));for(const z of [4,-5,-12]){const l=new THREE.PointLight(0xffe8b8,25,18,2);l.position.set(0,5,z);scene.add(l);}const key=new THREE.DirectionalLight(0xffffff,2);key.position.set(2,7,-8);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-5;key.shadow.camera.right=5;key.shadow.camera.top=8;key.shadow.camera.bottom=-8;scene.add(key);
 const grain=document.createElement('canvas');grain.width=512;grain.height=1024;const gx=grain.getContext('2d');gx.fillStyle='#b68d54';gx.fillRect(0,0,512,1024);for(let x=0;x<512;x+=32){gx.fillStyle=['#caa16a','#b18b56','#bc965f','#d0aa76'][Math.floor(x/32)%4];gx.fillRect(x,0,31,1024);gx.strokeStyle='#83643b38';gx.lineWidth=1;for(let j=0;j<18;j++){const xx=x+rand(0,31);gx.beginPath();gx.moveTo(xx,0);gx.bezierCurveTo(xx+rand(-3,3),300,xx+rand(-3,3),700,xx,1024);gx.stroke();}for(let y=rand(0,150);y<1024;y+=rand(150,300)){gx.fillStyle='#84623e55';gx.fillRect(x,y,31,1);}}const map=new THREE.CanvasTexture(grain);map.colorSpace=THREE.SRGBColorSpace;map.wrapT=THREE.RepeatWrapping;map.repeat.set(1,3);
 function box(w,h,d,x,y,z,mat){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);o.position.set(x,y,z);o.receiveShadow=true;scene.add(o);return o;}
@@ -372,7 +387,7 @@ loop(dt=>{
   if(p.body.position.y<PIT_END+.7)p.mesh.visible=false;
  }
  const disabled=String(!spinAvailable());if(spinBall.getAttribute('aria-disabled')!==disabled)spinBall.setAttribute('aria-disabled',disabled);
- renderer.render(scene,cam);root.dataset.frame=frameIndex+1;
+ renderer.render(scene,cam);if(!gl.isContextLost()&&!gameCanvas.dataset.rendered&&renderer.info.render.calls>0&&gl.getError()===gl.NO_ERROR)gameCanvas.dataset.rendered='true';root.dataset.frame=frameIndex+1;
 });
 cleanups.push(()=>{
  Matter.Events.off(engine);Matter.World.clear(engine.world,false);Matter.Engine.clear(engine);

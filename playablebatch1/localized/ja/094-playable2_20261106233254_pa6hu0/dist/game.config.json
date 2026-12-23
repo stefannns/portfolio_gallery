@@ -3,7 +3,7 @@
     {
       "id": "GRID_SIZE",
       "kind": "number",
-      "label": "Grid size",
+      "label": "グリッドの大きさ",
       "value": 17,
       "default": 17,
       "min": 7,
@@ -13,7 +13,7 @@
     {
       "id": "MAX_HEIGHT",
       "kind": "number",
-      "label": "Maximum height",
+      "label": "高さの上限",
       "value": 4,
       "default": 4,
       "min": 1,
@@ -34,7 +34,7 @@
   "texts": [
     {
       "id": "HINT",
-      "label": "Instruction",
+      "label": "操作説明",
       "value": "ドラッグして島を作ろう",
       "default": "ドラッグして島を作ろう",
       "max_length": 30

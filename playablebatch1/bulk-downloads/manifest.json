@@ -1,0 +1,229 @@
+{
+  "version": "2026-12-23-batch1",
+  "groups": [
+    {
+      "id": "all",
+      "title": "全部作品",
+      "games": 198,
+      "variants": 396,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-All-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-All-EN-JA.zip",
+          "bytes": 440259877,
+          "sha256": "89a05be199aa266eeea4eadb095ff518202deff7c92aba167f28c9b46ce335ab"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-All-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-All-EN.zip",
+          "bytes": 212360440,
+          "sha256": "df214396b7702646f05e86b7e10990e9528eec7807d265f01ca95687335dde13"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-All-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-All-JA.zip",
+          "bytes": 227860837,
+          "sha256": "0cc3ccaeaede2e81200ee3501a41527f290651ea0aac90269d84a7d3c595a0b3"
+        }
+      ]
+    },
+    {
+      "id": "topics",
+      "title": "话题作品",
+      "games": 23,
+      "variants": 46,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-Topics-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Topics-EN-JA.zip",
+          "bytes": 25244958,
+          "sha256": "4b2199829d1a8ee5ccb2b380ea35a8aa02f3d385905b9ceedbede11eeebc05d3"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-Topics-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Topics-EN.zip",
+          "bytes": 11789630,
+          "sha256": "7b2517488ca5453708e0e05d7c00261a14180940d4118361c8bd73c65e005b3a"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-Topics-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Topics-JA.zip",
+          "bytes": 13452116,
+          "sha256": "5b467382592fdf03ae2982a8136cfe6a78ce7367eac3bfcefb244c8adcd64263"
+        }
+      ]
+    },
+    {
+      "id": "published",
+      "title": "已上线作品",
+      "games": 99,
+      "variants": 198,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-Published-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Published-EN-JA.zip",
+          "bytes": 150217173,
+          "sha256": "524610487564c9bc3e6900e883f4085e6d9c923e23bab52427e6c1069f84a12e"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-Published-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Published-EN.zip",
+          "bytes": 72510843,
+          "sha256": "4ea7e14d2cb94ee2f1bd557659274993770c2d1e468b69c2aa70a73dd81d548a"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-Published-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Published-JA.zip",
+          "bytes": 77688886,
+          "sha256": "90009a1b6677de4164ba64663eea8c2c8e8661b9f8c3a946053fdc327a77c430"
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "title": "模板",
+      "games": 8,
+      "variants": 16,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-Templates-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Templates-EN-JA.zip",
+          "bytes": 14983939,
+          "sha256": "3bdd2b4e5a31043230880255ca9e0613fba72d6df9d4facf705bbd6dbfdb87a1"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-Templates-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Templates-EN.zip",
+          "bytes": 7486467,
+          "sha256": "f8839fa6c590a566077f556fbb5e6040cda089c3c84b152aef44622e0b679b07"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-Templates-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Templates-JA.zip",
+          "bytes": 7496078,
+          "sha256": "771500fa0dd973c414eef5ae359db68cf0b16233b51f6bf54aeb3f972a5be6bc"
+        }
+      ]
+    },
+    {
+      "id": "capsules",
+      "title": "胶囊",
+      "games": 22,
+      "variants": 44,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-Capsules-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Capsules-EN-JA.zip",
+          "bytes": 48152673,
+          "sha256": "3f5452b2e1b79d1aa8f8df8c0ee55b753364f2e52480599eb61ec6901a8bc396"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-Capsules-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Capsules-EN.zip",
+          "bytes": 22041294,
+          "sha256": "87d2b295e599134421fd5786d8d918137fab7a0e040385e78688910e44355bb7"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-Capsules-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Capsules-JA.zip",
+          "bytes": 26108509,
+          "sha256": "f8c3f113c65432f4dfda8bf4adb7f0b3405c31cbc4a959a22c1be190a3006a0f"
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "title": "Ink 模板",
+      "games": 1,
+      "variants": 2,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-Ink-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Ink-EN-JA.zip",
+          "bytes": 360906,
+          "sha256": "9195e28fc096c184eedfbc0370b1260ca82fbbe961a0f6f6d2ec25176a19c51c"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-Ink-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Ink-EN.zip",
+          "bytes": 180316,
+          "sha256": "c0ebdeccfbda47d05ef84d87847fa87c41d8c964d4785b3aee0f9064fe368fcd"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-Ink-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Ink-JA.zip",
+          "bytes": 180516,
+          "sha256": "9020e1a478a9508452c8cc10cd45b9457559b3037e80de599c5297ddfe893620"
+        }
+      ]
+    },
+    {
+      "id": "flora",
+      "title": "冷启动-flora",
+      "games": 45,
+      "variants": 90,
+      "archives": [
+        {
+          "language": "en-ja",
+          "label": "英日双语",
+          "filename": "Playable-Flora-EN-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Flora-EN-JA.zip",
+          "bytes": 201406664,
+          "sha256": "dfa67a726db5546fbd8d5f653088b9a3d36148d588d1c277dac96f3c676da962"
+        },
+        {
+          "language": "en",
+          "label": "英文",
+          "filename": "Playable-Flora-EN.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Flora-EN.zip",
+          "bytes": 98403082,
+          "sha256": "ad4e60855dab22c6f82bee4fddc7597f264b55dab316a8eff3e055a2b3de8f2b"
+        },
+        {
+          "language": "ja",
+          "label": "日文",
+          "filename": "Playable-Flora-JA.zip",
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223/Playable-Flora-JA.zip",
+          "bytes": 102990086,
+          "sha256": "a9b30e90e5c1197e3db67eafa123c1fa692cc25e1cf0ea55391106fbe3e93f63"
+        }
+      ]
+    }
+  ]
+}

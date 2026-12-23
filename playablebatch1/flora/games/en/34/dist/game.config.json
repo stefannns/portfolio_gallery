@@ -1,0 +1,485 @@
+{
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "TIME_1",
+      "label": "Course 1 time",
+      "kind": "number",
+      "value": 90,
+      "default": 90,
+      "min": 10,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "TIME_2",
+      "label": "Course 2 time",
+      "kind": "number",
+      "value": 110,
+      "default": 110,
+      "min": 10,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "TIME_3",
+      "label": "Course 3 time",
+      "kind": "number",
+      "value": 240,
+      "default": 240,
+      "min": 10,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "TRIPLES_1",
+      "label": "Course 1 triples",
+      "kind": "number",
+      "value": 3,
+      "default": 3,
+      "min": 2,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "TRIPLES_2",
+      "label": "Course 2 triples",
+      "kind": "number",
+      "value": 10,
+      "default": 10,
+      "min": 4,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "TRIPLES_3",
+      "label": "Course 3 triples",
+      "kind": "number",
+      "value": 50,
+      "default": 50,
+      "min": 10,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "TRAY_CAPACITY",
+      "label": "Tray capacity",
+      "kind": "number",
+      "value": 7,
+      "default": 7,
+      "min": 6,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "SOUND_VOLUME",
+      "label": "Sound volume",
+      "kind": "number",
+      "value": 0.55,
+      "default": 0.55,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "SOUND_ON",
+      "label": "Sound on by default",
+      "kind": "boolean",
+      "value": true,
+      "default": true
+    },
+    {
+      "id": "NEXT_DELAY",
+      "label": "Serving display before next course (seconds)",
+      "kind": "number",
+      "value": 3.6,
+      "default": 3.6,
+      "min": 2,
+      "max": 10,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Pasta Trio",
+      "default": "Pasta Trio",
+      "max_length": 24
+    },
+    {
+      "id": "START",
+      "label": "Start",
+      "value": "Let's Cook",
+      "default": "Let's Cook",
+      "max_length": 24
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Play again",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 24
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Next Course",
+      "default": "Next Course",
+      "max_length": 24
+    },
+    {
+      "id": "RESUME",
+      "label": "Resume",
+      "value": "Keep Cooking",
+      "default": "Keep Cooking",
+      "max_length": 24
+    },
+    {
+      "id": "PAUSE_TITLE",
+      "label": "Pause title",
+      "value": "Take a little break",
+      "default": "Take a little break",
+      "max_length": 38
+    },
+    {
+      "id": "PAUSE_COPY",
+      "label": "Pause copy",
+      "value": "The timer is paused. Ready when you are.",
+      "default": "The timer is paused. Ready when you are.",
+      "max_length": 80
+    },
+    {
+      "id": "TIME_UNIT",
+      "label": "Time unit",
+      "value": "s",
+      "default": "s",
+      "max_length": 24
+    },
+    {
+      "id": "TRAY_LABEL",
+      "label": "Tray label",
+      "value": "Your tray",
+      "default": "Your tray",
+      "max_length": 24
+    },
+    {
+      "id": "TRAY_WARNING",
+      "label": "Tray warning",
+      "value": "Almost full! Match what's in your tray.",
+      "default": "Almost full! Match what's in your tray.",
+      "max_length": 78
+    },
+    {
+      "id": "MATCH_FEEDBACK",
+      "label": "Match feedback",
+      "value": "Perfect match!",
+      "default": "Perfect match!",
+      "max_length": 28
+    },
+    {
+      "id": "WIN_TITLE",
+      "label": "Win title",
+      "value": "Dinner is served!",
+      "default": "Dinner is served!",
+      "max_length": 34
+    },
+    {
+      "id": "WIN_COPY",
+      "label": "Win copy",
+      "value": "Three courses complete. You're the chef of the day!",
+      "default": "Three courses complete. You're the chef of the day!",
+      "max_length": 102
+    },
+    {
+      "id": "STAGE_TITLE",
+      "label": "Stage title",
+      "value": "One plate down!",
+      "default": "One plate down!",
+      "max_length": 30
+    },
+    {
+      "id": "STAGE_COPY",
+      "label": "Stage copy",
+      "value": "More pasta is on the way. Keep matching three!",
+      "default": "More pasta is on the way. Keep matching three!",
+      "max_length": 92
+    },
+    {
+      "id": "FAIL_FULL_TITLE",
+      "label": "Fail full title",
+      "value": "Your tray is full!",
+      "default": "Your tray is full!",
+      "max_length": 36
+    },
+    {
+      "id": "FAIL_FULL_COPY",
+      "label": "Fail full copy",
+      "value": "Try matching the pasta already in your tray.",
+      "default": "Try matching the pasta already in your tray.",
+      "max_length": 88
+    },
+    {
+      "id": "FAIL_TIME_TITLE",
+      "label": "Fail time title",
+      "value": "Time's up!",
+      "default": "Time's up!",
+      "max_length": 24
+    },
+    {
+      "id": "FAIL_TIME_COPY",
+      "label": "Fail time copy",
+      "value": "A fresh plate is waiting. Give it another go.",
+      "default": "A fresh plate is waiting. Give it another go.",
+      "max_length": 90
+    },
+    {
+      "id": "TIME_LEFT",
+      "label": "Time left",
+      "value": "Time left",
+      "default": "Time left",
+      "max_length": 24
+    },
+    {
+      "id": "PAUSE",
+      "label": "Pause",
+      "value": "Pause",
+      "default": "Pause",
+      "max_length": 24
+    },
+    {
+      "id": "BOARD_LABEL",
+      "label": "Board label",
+      "value": "Pasta pile: tap exposed pieces. Match three of a kind to clear them.",
+      "default": "Pasta pile: tap exposed pieces. Match three of a kind to clear them.",
+      "max_length": 136
+    },
+    {
+      "id": "FIRST_HINT",
+      "label": "First hint",
+      "value": "Tap three matching bow ties.",
+      "default": "Tap three matching bow ties.",
+      "max_length": 52
+    },
+    {
+      "id": "LEVEL_1",
+      "label": "Level 1",
+      "value": "Course 1 · A little appetizer",
+      "default": "Course 1 · A little appetizer",
+      "max_length": 58
+    },
+    {
+      "id": "LEVEL_2",
+      "label": "Level 2",
+      "value": "Course 2 · A hearty helping",
+      "default": "Course 2 · A hearty helping",
+      "max_length": 54
+    },
+    {
+      "id": "LEVEL_3",
+      "label": "Level 3",
+      "value": "Course 3 · Chef's challenge",
+      "default": "Course 3 · Chef's challenge",
+      "max_length": 54
+    },
+    {
+      "id": "FARFALLE_NAME",
+      "label": "Farfalle name",
+      "value": "Bow ties",
+      "default": "Bow ties",
+      "max_length": 24
+    },
+    {
+      "id": "RIGATONI_NAME",
+      "label": "Rigatoni name",
+      "value": "Pasta tubes",
+      "default": "Pasta tubes",
+      "max_length": 24
+    },
+    {
+      "id": "SHELL_NAME",
+      "label": "Shell name",
+      "value": "Shells",
+      "default": "Shells",
+      "max_length": 24
+    },
+    {
+      "id": "RAVIOLI_NAME",
+      "label": "Ravioli name",
+      "value": "Ravioli",
+      "default": "Ravioli",
+      "max_length": 24
+    },
+    {
+      "id": "WHEEL_NAME",
+      "label": "Wheel name",
+      "value": "Wheels",
+      "default": "Wheels",
+      "max_length": 24
+    },
+    {
+      "id": "FUSILLI_NAME",
+      "label": "Fusilli name",
+      "value": "Spirals",
+      "default": "Spirals",
+      "max_length": 24
+    },
+    {
+      "id": "MACARONI_NAME",
+      "label": "Macaroni name",
+      "value": "Elbows",
+      "default": "Elbows",
+      "max_length": 24
+    },
+    {
+      "id": "ALL_CLEAR",
+      "label": "All clear",
+      "value": "ALL THREE COURSES",
+      "default": "ALL THREE COURSES",
+      "max_length": 34
+    },
+    {
+      "id": "PAUSED_LABEL",
+      "label": "Paused label",
+      "value": "ON A LITTLE BREAK",
+      "default": "ON A LITTLE BREAK",
+      "max_length": 34
+    },
+    {
+      "id": "TOMATO_NAME",
+      "label": "Tomato name",
+      "value": "Tomato",
+      "default": "Tomato",
+      "max_length": 40
+    },
+    {
+      "id": "MUSHROOM_NAME",
+      "label": "Mushroom name",
+      "value": "Mushroom",
+      "default": "Mushroom",
+      "max_length": 40
+    },
+    {
+      "id": "BASIL_NAME",
+      "label": "Basil name",
+      "value": "Basil",
+      "default": "Basil",
+      "max_length": 40
+    },
+    {
+      "id": "SECRET_NAME",
+      "label": "Secret pizza name",
+      "value": "Secret pizza",
+      "default": "Secret pizza",
+      "max_length": 40
+    },
+    {
+      "id": "SECRET_HINT",
+      "label": "Secret discovery hint",
+      "value": "Secret pizza! Tap to serve.",
+      "default": "Secret pizza! Tap to serve.",
+      "max_length": 90
+    },
+    {
+      "id": "SECRET_FOUND",
+      "label": "Secret discovery title",
+      "value": "You found the secret pizza!",
+      "default": "You found the secret pizza!",
+      "max_length": 90
+    },
+    {
+      "id": "FAIL_HEADING",
+      "label": "Failure heading",
+      "value": "Oops!",
+      "default": "Oops!",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "FARFALLE_IMG",
+      "label": "Bow ties",
+      "path": "./assets/pasta_farfalle.png",
+      "replaceable": true
+    },
+    {
+      "id": "RIGATONI_IMG",
+      "label": "Pasta tubes",
+      "path": "./assets/pasta_rigatoni.png",
+      "replaceable": true
+    },
+    {
+      "id": "SHELL_IMG",
+      "label": "Shells",
+      "path": "./assets/pasta_shell.png",
+      "replaceable": true
+    },
+    {
+      "id": "RAVIOLI_IMG",
+      "label": "Ravioli",
+      "path": "./assets/pasta_ravioli.png",
+      "replaceable": true
+    },
+    {
+      "id": "WHEEL_IMG",
+      "label": "Wheels",
+      "path": "./assets/pasta_wheel.png",
+      "replaceable": true
+    },
+    {
+      "id": "FUSILLI_IMG",
+      "label": "Spirals",
+      "path": "./assets/pasta_fusilli.png",
+      "replaceable": true
+    },
+    {
+      "id": "MACARONI_IMG",
+      "label": "Elbows",
+      "path": "./assets/pasta_macaroni.png",
+      "replaceable": true
+    },
+    {
+      "id": "PLATE_IMG",
+      "label": "Serving plate (keep center empty)",
+      "path": "./assets/serving-plate.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TOMATO_IMG",
+      "label": "Tomato",
+      "path": "./assets/food_tomato.png",
+      "replaceable": true
+    },
+    {
+      "id": "MUSHROOM_IMG",
+      "label": "Mushroom",
+      "path": "./assets/food_mushroom.png",
+      "replaceable": true
+    },
+    {
+      "id": "BASIL_IMG",
+      "label": "Basil",
+      "path": "./assets/food_basil.png",
+      "replaceable": true
+    },
+    {
+      "id": "SECRET_IMG",
+      "label": "Secret pizza",
+      "path": "./assets/food_secret_pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "COVER_IMG",
+      "label": "Static cover — plated pasta",
+      "path": "./assets/cover-pasta-plate.webp",
+      "replaceable": true
+    }
+  ]
+}

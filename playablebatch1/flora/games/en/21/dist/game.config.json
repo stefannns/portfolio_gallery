@@ -1,0 +1,111 @@
+{
+  "tweaks": [
+    {
+      "id": "BOARD_COLS",
+      "kind": "number",
+      "label": "Columns",
+      "value": 8,
+      "default": 8,
+      "min": 5,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "BOARD_ROWS",
+      "kind": "number",
+      "label": "Rows",
+      "value": 8,
+      "default": 8,
+      "min": 5,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "MINES_COUNT",
+      "kind": "number",
+      "label": "Mine count",
+      "value": 10,
+      "default": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "LONG_PRESS_MS",
+      "kind": "number",
+      "label": "Long press duration (ms)",
+      "value": 400,
+      "default": 400,
+      "min": 200,
+      "max": 1000,
+      "step": 50
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Photo Minesweeper",
+      "default": "Photo Minesweeper",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Replay button",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_WIN",
+      "label": "Win message",
+      "value": "Picture complete",
+      "default": "Picture complete",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_LOSE",
+      "label": "Loss message",
+      "value": "Boom!",
+      "default": "Boom!",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_TIME",
+      "label": "Time label",
+      "value": "Time",
+      "default": "Time",
+      "max_length": 10
+    },
+    {
+      "id": "TOGGLE_FLAG",
+      "label": "Flag mode",
+      "value": "Flag",
+      "default": "Flag",
+      "max_length": 15
+    },
+    {
+      "id": "TOGGLE_REVEAL",
+      "label": "Reveal mode",
+      "value": "Reveal",
+      "default": "Reveal",
+      "max_length": 15
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_PHOTO",
+      "label": "Background photo",
+      "path": "./assets/cat-photo.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

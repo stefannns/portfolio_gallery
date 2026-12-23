@@ -102,7 +102,7 @@ function select(r){
   if(current===r){setLink();return;}
   current=r;mode='copy';setLink();
   $('#title').textContent=r.fields[0][2];
-  $('.caption').textContent=r.group==='capsules'?'ZIP 为可运行包，保留原包结构 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV';
+  $('.caption').textContent=r.group==='capsules'?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV';
   $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+sections[r.section]+(r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
   const downloads=$('#downloads');
   downloads.replaceChildren();
@@ -110,9 +110,10 @@ function select(r){
     const link=make('a');
     link.href=group==='ink'?'ink/Magical-Ink-'+lang+'.zip':'packs/Playable-'+r.number+'-'+lang+'.zip';
     link.download=link.href.split('/').pop();
-    link.title=r.fields[0][i+2]+' · '+labels[i]+' ZIP';
+    if(group==='capsules')link.download=link.download.replace('.zip','-source.zip');
+    link.title=r.fields[0][i+2]+' · '+labels[i]+(group==='capsules'?' · 下载完整源码和运行包':' ZIP');
     link.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
-    link.append(i?'下载日语版 ZIP':'下载英文版 ZIP');
+    link.append(group==='capsules'?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP'));
     downloads.append(link);
   });
   renderViews();renderFields();
@@ -240,7 +241,7 @@ function download(){
   setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 }
 async function start(){
-  const res=await fetch('./catalog.json?v=capsules-1');
+  const res=await fetch('./catalog.json?v=capsules-polished-3');
   if(!res.ok)throw Error('Catalog '+res.status);
   data=await res.json();
   $$('[data-group]').forEach(b=>b.onclick=()=>showGroup(b.dataset.group));

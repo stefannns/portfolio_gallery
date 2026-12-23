@@ -1,0 +1,105 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "ごはんルーレット",
+      "default": "ごはんルーレット",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "回してみる",
+      "value": "回してみる",
+      "default": "回してみる",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "消音する",
+      "value": "消音する",
+      "default": "消音する",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "ルーレットに戻る",
+      "value": "ルーレットに戻る",
+      "default": "ルーレットに戻る",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "料理の候補",
+      "value": "料理の候補",
+      "default": "料理の候補",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "メニューを閉じる",
+      "value": "メニューを閉じる",
+      "default": "メニューを閉じる",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "編集する",
+      "value": "編集する",
+      "default": "編集する",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "もう一度回す",
+      "value": "もう一度回す",
+      "default": "もう一度回す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "スタート",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "料理を2〜8品選ぼう。",
+      "value": "料理を2〜8品選ぼう。",
+      "default": "料理を2〜8品選ぼう。",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "選択を解除",
+      "value": "選択を解除",
+      "default": "選択を解除",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "初期設定に戻す",
+      "value": "初期設定に戻す",
+      "default": "初期設定に戻す",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "メニューを保存",
+      "value": "メニューを保存",
+      "default": "メニューを保存",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

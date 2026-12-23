@@ -1,0 +1,105 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "WALK_STEP_MS",
+      "kind": "number",
+      "label": "Walking cell duration (two footfalls, ms)",
+      "value": 280,
+      "default": 280,
+      "min": 280,
+      "max": 700,
+      "step": 10
+    },
+    {
+      "id": "DEMO_SPEED",
+      "kind": "number",
+      "label": "Standby demonstration speed",
+      "value": 1,
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game Title",
+      "value": "ROOM MAKEOVER",
+      "default": "ROOM MAKEOVER",
+      "max_length": 28
+    },
+    {
+      "id": "ROTATE",
+      "label": "Rotate",
+      "value": "Rotate",
+      "default": "Rotate",
+      "max_length": 28
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Next",
+      "default": "Next",
+      "max_length": 28
+    },
+    {
+      "id": "WALK",
+      "label": "Walk",
+      "value": "Check",
+      "default": "Check",
+      "max_length": 12
+    },
+    {
+      "id": "DONE",
+      "label": "Done",
+      "value": "Done",
+      "default": "Done",
+      "max_length": 12
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Play Again",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 28
+    },
+    {
+      "id": "ROOM_COMPLETE",
+      "label": "Room Complete",
+      "value": "Room complete!",
+      "default": "Room complete!",
+      "max_length": 28
+    },
+    {
+      "id": "ALL_COMPLETE",
+      "label": "All Complete",
+      "value": "All rooms complete!",
+      "default": "All rooms complete!",
+      "max_length": 28
+    },
+    {
+      "id": "PLANT_HINT",
+      "label": "Plant Hint",
+      "value": "Place on the floor or table.",
+      "default": "Place on the floor or table.",
+      "max_length": 32
+    }
+  ],
+  "images": [
+    {
+      "id": "INK_GRAIN",
+      "label": "Paper grain",
+      "path": "./assets/ink-grain.svg",
+      "replaceable": true
+    }
+  ]
+}

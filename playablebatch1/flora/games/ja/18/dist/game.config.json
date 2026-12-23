@@ -1,0 +1,185 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_QUESTIONS",
+      "kind": "number",
+      "label": "1回の問題数",
+      "value": 10,
+      "default": 10,
+      "min": 10,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "QUESTION_TIME_SECONDS",
+      "kind": "number",
+      "label": "1問の制限時間（秒）",
+      "value": 10,
+      "default": 10,
+      "min": 10,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "FEEDBACK_DELAY_MS",
+      "kind": "number",
+      "label": "正誤の表示時間（ミリ秒）",
+      "value": 1100,
+      "default": 1100,
+      "min": 500,
+      "max": 3000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "世界の国旗クイズ",
+      "default": "世界の国旗クイズ",
+      "max_length": 30
+    },
+    {
+      "id": "QUESTION_PROMPT",
+      "label": "共通の問題文（空欄で非表示）",
+      "value": "",
+      "default": "",
+      "max_length": 90
+    },
+    {
+      "id": "TXT_START_HINT",
+      "label": "最初の操作ガイド",
+      "value": "答えをタップしてスタート",
+      "default": "答えをタップしてスタート",
+      "max_length": 45
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "スコア表示",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 15
+    },
+    {
+      "id": "MSG_CORRECT",
+      "label": "正解時の表示",
+      "value": "正解！",
+      "default": "正解！",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_INCORRECT",
+      "label": "正答の前の文字",
+      "value": "正解は",
+      "default": "正解は",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_KICKER",
+      "label": "結果の見出し",
+      "value": "結果",
+      "default": "結果",
+      "max_length": 20
+    },
+    {
+      "id": "EVAL_PERFECT",
+      "label": "満点",
+      "value": "国旗博士！",
+      "default": "国旗博士！",
+      "max_length": 24
+    },
+    {
+      "id": "EVAL_GREAT",
+      "label": "合格",
+      "value": "お見事！",
+      "default": "お見事！",
+      "max_length": 24
+    },
+    {
+      "id": "EVAL_GOOD",
+      "label": "低得点",
+      "value": "もっと挑戦しよう！",
+      "default": "もっと挑戦しよう！",
+      "max_length": 24
+    },
+    {
+      "id": "BTN_PLAY_AGAIN",
+      "label": "再プレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_BACKGROUND",
+      "label": "背景色（HEX）",
+      "value": "#f4efe5",
+      "default": "#f4efe5",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_PRIMARY",
+      "label": "カードの色1（HEX）",
+      "value": "#f4d942",
+      "default": "#f4d942",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_SECONDARY",
+      "label": "カードの色2（HEX）",
+      "value": "#61c98a",
+      "default": "#61c98a",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_TERTIARY",
+      "label": "カードの色3（HEX）",
+      "value": "#c38be8",
+      "default": "#c38be8",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_OPTION",
+      "label": "選択肢の色（HEX）",
+      "value": "#fffdf5",
+      "default": "#fffdf5",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_TEXT",
+      "label": "文字色（HEX）",
+      "value": "#171714",
+      "default": "#171714",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_ACCENT",
+      "label": "アクセント色（HEX）",
+      "value": "#3d79cf",
+      "default": "#3d79cf",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CORRECT",
+      "label": "正解の色（HEX）",
+      "value": "#0b6f3c",
+      "default": "#0b6f3c",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_INCORRECT",
+      "label": "不正解の色（HEX）",
+      "value": "#b92f29",
+      "default": "#b92f29",
+      "max_length": 9
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

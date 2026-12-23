@@ -6,182 +6,212 @@
     {
       "path": "assets/age_01.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 01 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 01 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 01 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_03.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 03 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 03 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 03 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_05.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 05 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 05 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 05 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_07.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 07 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 07 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 07 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_10.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 10 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 10 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 10 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_12.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 12 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 12 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 12 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_16.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 16 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 16 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 16 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_22.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 22 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 22 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 22 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_28.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 28 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 28 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 28 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_38.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 38 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 38 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 38 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_47.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 47 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 47 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 47 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_55.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 55 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 55 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 55 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_65_v2.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 65 v2 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 65 v2 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 65 v2 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_75.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 75 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 75 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 75 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/age_85.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 85 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing age 85 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An age transformation presented as a printed photograph in a broad light frame. Preserve the current portrait sequence, photo composition, timeline and guide inside the lower empty frame area. Asset requirement: Existing age 85 artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/ui/DMSans.woff",
@@ -193,8 +223,12 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/ui/DMSans.woff"
+  ]
 }

@@ -1,0 +1,56 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "数字をつなごう",
+      "default": "数字をつなごう",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "隣のマスを数字の順につなごう。逆になぞると戻れます。1をタップして最初から。",
+      "value": "隣のマスを数字の順につなごう。逆になぞると戻れます。1をタップして最初から。",
+      "default": "隣のマスを数字の順につなごう。逆になぞると戻れます。1をタップして最初から。",
+      "max_length": 50
+    },
+    {
+      "id": "LABEL_2",
+      "label": "数字つなぎパズル",
+      "value": "数字つなぎパズル",
+      "default": "数字つなぎパズル",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "JavaScriptを有効にしてください。",
+      "value": "JavaScriptを有効にしてください。",
+      "default": "JavaScriptを有効にしてください。",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "ステージ1 / 3",
+      "value": "ステージ1 / 3",
+      "default": "ステージ1 / 3",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

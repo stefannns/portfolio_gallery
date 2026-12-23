@@ -56,3 +56,9 @@ kitchen-src/public/
 # Editable topic packs include their matching compiled runtime too.
 !/playablebatch1/topic-packages/**/dist/
 !/playablebatch1/topic-packages/**/dist/**
+
+# Verified English/Japanese template and Flora runtimes are deployable assets.
+!/playablebatch1/translation/capsules/**/dist/
+!/playablebatch1/translation/capsules/**/dist/**
+!/playablebatch1/flora/games/**/dist/
+!/playablebatch1/flora/games/**/dist/**

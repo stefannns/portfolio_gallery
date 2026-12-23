@@ -1,0 +1,321 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "占いクッキー",
+      "default": "占いクッキー",
+      "max_length": 22
+    },
+    {
+      "id": "INSTRUCTION",
+      "label": "操作案内",
+      "value": "タップして運勢を見よう",
+      "default": "タップして運勢を見よう",
+      "max_length": 44
+    },
+    {
+      "id": "OPENING",
+      "label": "開封中",
+      "value": "運勢が現れるよ…",
+      "default": "運勢が現れるよ…",
+      "max_length": 26
+    },
+    {
+      "id": "REVEAL_TITLE",
+      "label": "運勢の見出し",
+      "value": "あなたの運勢",
+      "default": "あなたの運勢",
+      "max_length": 16
+    },
+    {
+      "id": "NEXT",
+      "label": "次のクッキー",
+      "value": "もう1つ開ける",
+      "default": "もう1つ開ける",
+      "max_length": 17
+    },
+    {
+      "id": "ALL",
+      "label": "運勢一覧",
+      "value": "すべての運勢",
+      "default": "すべての運勢",
+      "max_length": 21
+    },
+    {
+      "id": "COLLECTION_TITLE",
+      "label": "コレクションの見出し",
+      "value": "運勢コレクション",
+      "default": "運勢コレクション",
+      "max_length": 15
+    },
+    {
+      "id": "FRESH",
+      "label": "新しいクッキー",
+      "value": "新しいクッキー",
+      "default": "新しいクッキー",
+      "max_length": 14
+    },
+    {
+      "id": "BACK",
+      "label": "戻る",
+      "value": "クッキーに戻る",
+      "default": "クッキーに戻る",
+      "max_length": 17
+    },
+    {
+      "id": "EMPTY",
+      "label": "未開封時の案内",
+      "value": "6つの小さな驚きが待っているよ。",
+      "default": "6つの小さな驚きが待っているよ。",
+      "max_length": 45
+    },
+    {
+      "id": "RETURN",
+      "label": "選択画面に戻る",
+      "value": "クッキーを選ぼう",
+      "default": "クッキーを選ぼう",
+      "max_length": 18
+    },
+    {
+      "id": "DONE",
+      "label": "すべて開封",
+      "value": "すべての運勢がそろったよ！",
+      "default": "すべての運勢がそろったよ！",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_BEGIN",
+      "label": "運勢1",
+      "value": "明日はいい日になりそう。",
+      "default": "明日はいい日になりそう。",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_KINDNESS",
+      "label": "運勢2",
+      "value": "優しさはきっと届く。",
+      "default": "優しさはきっと届く。",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_COURAGE",
+      "label": "運勢3",
+      "value": "小さな一歩を踏み出そう。",
+      "default": "小さな一歩を踏み出そう。",
+      "max_length": 23
+    },
+    {
+      "id": "FORTUNE_JOY",
+      "label": "運勢4",
+      "value": "魔法はささやかなことの中に。",
+      "default": "魔法はささやかなことの中に。",
+      "max_length": 33
+    },
+    {
+      "id": "FORTUNE_TRUST",
+      "label": "運勢5",
+      "value": "いいことはゆっくり育つ。",
+      "default": "いいことはゆっくり育つ。",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_POSSIBILITY",
+      "label": "運勢6",
+      "value": "小さな冒険に出かけよう。",
+      "default": "小さな冒険に出かけよう。",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_REST",
+      "label": "運勢7",
+      "value": "ときめく余白を残しておこう。",
+      "default": "ときめく余白を残しておこう。",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_CONNECTION",
+      "label": "運勢8",
+      "value": "あなたがいて喜ぶ人がいる。",
+      "default": "あなたがいて喜ぶ人がいる。",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_CURIOSITY",
+      "label": "運勢9",
+      "value": "気になることを追いかけよう。",
+      "default": "気になることを追いかけよう。",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_ENOUGH",
+      "label": "運勢10",
+      "value": "あなたらしさが誰かの力に。",
+      "default": "あなたらしさが誰かの力に。",
+      "max_length": 38
+    },
+    {
+      "id": "FORTUNE_SURPRISE",
+      "label": "運勢11",
+      "value": "甘いサプライズが待っているよ。",
+      "default": "甘いサプライズが待っているよ。",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_PROGRESS",
+      "label": "運勢12",
+      "value": "小さな一歩も前進だよ。",
+      "default": "小さな一歩も前進だよ。",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_SHAPE",
+      "label": "運勢13",
+      "value": "素敵なことが形になりそう。",
+      "default": "素敵なことが形になりそう。",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_IDEAS",
+      "label": "運勢14",
+      "value": "そのアイデア、聞かせてみよう。",
+      "default": "そのアイデア、聞かせてみよう。",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_SMALL_JOY",
+      "label": "運勢15",
+      "value": "小さな喜びがもうすぐ届く。",
+      "default": "小さな喜びがもうすぐ届く。",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_TODAY",
+      "label": "運勢16",
+      "value": "今日はどんな驚きに出会えるかな。",
+      "default": "今日はどんな驚きに出会えるかな。",
+      "max_length": 29
+    },
+    {
+      "id": "FORTUNE_GLOW",
+      "label": "運勢17",
+      "value": "あなたの優しさは心に残る。",
+      "default": "あなたの優しさは心に残る。",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_OPEN_DOOR",
+      "label": "運勢18",
+      "value": "新しい扉が開きそう。",
+      "default": "新しい扉が開きそう。",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_SPARK",
+      "label": "運勢19",
+      "value": "心がときめく瞬間を信じて。",
+      "default": "心がときめく瞬間を信じて。",
+      "max_length": 27
+    },
+    {
+      "id": "FORTUNE_ROOM_FOR_JOY",
+      "label": "運勢20",
+      "value": "楽しむ時間をとっておこう。",
+      "default": "楽しむ時間をとっておこう。",
+      "max_length": 28
+    },
+    {
+      "id": "FORTUNE_CLOSER",
+      "label": "運勢21",
+      "value": "ゴールは思うより近いよ。",
+      "default": "ゴールは思うより近いよ。",
+      "max_length": 37
+    },
+    {
+      "id": "FORTUNE_LOVELY",
+      "label": "運勢22",
+      "value": "いいことの始まりは、いつも小さな一歩。",
+      "default": "いいことの始まりは、いつも小さな一歩。",
+      "max_length": 34
+    },
+    {
+      "id": "FORTUNE_PACE",
+      "label": "運勢23",
+      "value": "あなたのペースで大丈夫。",
+      "default": "あなたのペースで大丈夫。",
+      "max_length": 26
+    },
+    {
+      "id": "FORTUNE_KIND_WORD",
+      "label": "運勢24",
+      "value": "優しいひと言で一日が変わる。",
+      "default": "優しいひと言で一日が変わる。",
+      "max_length": 45
+    },
+    {
+      "id": "FORTUNE_NEW_PATHS",
+      "label": "運勢25",
+      "value": "新しい道には新しい物語がある。",
+      "default": "新しい道には新しい物語がある。",
+      "max_length": 28
+    },
+    {
+      "id": "FORTUNE_BRAVE_YES",
+      "label": "運勢26",
+      "value": "次は思い切って「いいよ」と言ってみよう。",
+      "default": "次は思い切って「いいよ」と言ってみよう。",
+      "max_length": 34
+    },
+    {
+      "id": "FORTUNE_BLOOMING",
+      "label": "運勢27",
+      "value": "努力が花開きそう。",
+      "default": "努力が花開きそう。",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_ORDINARY_MAGIC",
+      "label": "運勢28",
+      "value": "毎日にちょっとした魔法を。",
+      "default": "毎日にちょっとした魔法を。",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_COMPANY",
+      "label": "運勢29",
+      "value": "気の合う仲間が幸運を運ぶ。",
+      "default": "気の合う仲間が幸運を運ぶ。",
+      "max_length": 33
+    },
+    {
+      "id": "FORTUNE_UNEXPECTED",
+      "label": "運勢30",
+      "value": "寄り道の先に幸せが待っている。",
+      "default": "寄り道の先に幸せが待っている。",
+      "max_length": 33
+    }
+  ],
+  "images": [
+    {
+      "id": "COOKIE",
+      "label": "占いクッキー",
+      "path": "./assets/cookie.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PAPER",
+      "label": "紙のアニメーション（8コマ）",
+      "path": "./assets/paper-uncrumple-atlas.webp",
+      "replaceable": false
+    }
+  ]
+}

@@ -11,21 +11,32 @@
       "path": "assets/playful.woff2",
       "type": "font",
       "source": "provided",
-      "description": "Existing collection DynaPuff SemiBold display font"
+      "description": "Existing collection DynaPuff SemiBold display font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "id": "PAPER_BACKDROP",
@@ -34,12 +45,23 @@
       "width": 256,
       "height": 256,
       "source": "procedural",
-      "description": "Game 107: seamless flat #efd77b print paper with restrained ink dots, fibers and grain; code-native SVG."
+      "description": "Game 107: seamless flat #efd77b print paper with restrained ink dots, fibers and grain; code-native SVG.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     }
   ],
   "localization": {
     "locale": "en",
     "title": "Doodle Booth",
     "source_locale": "it"
-  }
+  },
+  "content_locale": "en",
+  "style_anchor": "Reference recreation; portrait FYP; static live first frame — Doodle Booth",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/playful.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

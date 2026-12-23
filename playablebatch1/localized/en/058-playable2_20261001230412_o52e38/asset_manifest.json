@@ -6,14 +6,16 @@
     {
       "path": "assets/block_surface.svg",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A block stacking timing game with simple geometric surfaces. Preserve the current block colors, readable timing guide, stack proportions and restrained feedback. Asset requirement: Existing Block Surface Texture artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Block Surface Texture artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1:1",
       "size_tier": "medium",
       "recommended_size": "256x256",
       "width": 256,
       "height": 256,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A block stacking timing game with simple geometric surfaces. Preserve the current block colors, readable timing guide, stack proportions and restrained feedback. Asset requirement: Existing Block Surface Texture artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -37,8 +40,13 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2"
+  ]
 }

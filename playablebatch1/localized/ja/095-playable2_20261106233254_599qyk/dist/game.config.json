@@ -3,7 +3,7 @@
     {
       "id": "FLIGHT_MS",
       "kind": "number",
-      "label": "Flight duration (ms)",
+      "label": "飛行時間（ミリ秒）",
       "value": 120,
       "default": 120,
       "min": 80,
@@ -13,7 +13,7 @@
     {
       "id": "PAUSE_MS",
       "kind": "number",
-      "label": "Result pause (ms)",
+      "label": "結果表示の待機時間（ミリ秒）",
       "value": 250,
       "default": 250,
       "min": 150,
@@ -23,7 +23,7 @@
     {
       "id": "REVERSE_INTERVAL_MS",
       "kind": "number",
-      "label": "Direction interval (ms)",
+      "label": "方向変更の間隔（ミリ秒）",
       "value": 3500,
       "default": 3500,
       "min": 1500,
@@ -33,7 +33,7 @@
     {
       "id": "REVERSE_FROM_LEVEL",
       "kind": "number",
-      "label": "First reversing level",
+      "label": "回転方向が反転し始めるレベル",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -43,7 +43,7 @@
     {
       "id": "LEVEL_1_PINS",
       "kind": "number",
-      "label": "Level 1 pins",
+      "label": "レベル1のピン数",
       "value": 6,
       "default": 6,
       "min": 1,
@@ -53,7 +53,7 @@
     {
       "id": "LEVEL_2_PINS",
       "kind": "number",
-      "label": "Level 2 pins",
+      "label": "レベル2のピン数",
       "value": 6,
       "default": 6,
       "min": 1,
@@ -63,7 +63,7 @@
     {
       "id": "LEVEL_3_PINS",
       "kind": "number",
-      "label": "Level 3 pins",
+      "label": "レベル3のピン数",
       "value": 6,
       "default": 6,
       "min": 1,
@@ -73,7 +73,7 @@
     {
       "id": "LEVEL_4_PINS",
       "kind": "number",
-      "label": "Level 4 pins",
+      "label": "レベル4のピン数",
       "value": 6,
       "default": 6,
       "min": 1,
@@ -83,7 +83,7 @@
     {
       "id": "LEVEL_5_PINS",
       "kind": "number",
-      "label": "Level 5 pins",
+      "label": "レベル5のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -93,7 +93,7 @@
     {
       "id": "LEVEL_6_PINS",
       "kind": "number",
-      "label": "Level 6 pins",
+      "label": "レベル6のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -103,7 +103,7 @@
     {
       "id": "LEVEL_7_PINS",
       "kind": "number",
-      "label": "Level 7 pins",
+      "label": "レベル7のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -113,7 +113,7 @@
     {
       "id": "LEVEL_8_PINS",
       "kind": "number",
-      "label": "Level 8 pins",
+      "label": "レベル8のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -123,7 +123,7 @@
     {
       "id": "LEVEL_9_PINS",
       "kind": "number",
-      "label": "Level 9 pins",
+      "label": "レベル9のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -133,7 +133,7 @@
     {
       "id": "LEVEL_10_PINS",
       "kind": "number",
-      "label": "Level 10 pins",
+      "label": "レベル10のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -143,7 +143,7 @@
     {
       "id": "LEVEL_11_PINS",
       "kind": "number",
-      "label": "Level 11 pins",
+      "label": "レベル11のピン数",
       "value": 7,
       "default": 7,
       "min": 1,
@@ -153,7 +153,7 @@
     {
       "id": "LEVEL_12_PINS",
       "kind": "number",
-      "label": "Level 12 pins",
+      "label": "レベル12のピン数",
       "value": 8,
       "default": 8,
       "min": 1,
@@ -163,7 +163,7 @@
     {
       "id": "LEVEL_13_PINS",
       "kind": "number",
-      "label": "Level 13 pins",
+      "label": "レベル13のピン数",
       "value": 8,
       "default": 8,
       "min": 1,
@@ -173,7 +173,7 @@
     {
       "id": "LEVEL_14_PINS",
       "kind": "number",
-      "label": "Level 14 pins",
+      "label": "レベル14のピン数",
       "value": 8,
       "default": 8,
       "min": 1,
@@ -183,7 +183,7 @@
     {
       "id": "LEVEL_15_PINS",
       "kind": "number",
-      "label": "Level 15 pins",
+      "label": "レベル15のピン数",
       "value": 8,
       "default": 8,
       "min": 1,
@@ -193,7 +193,7 @@
     {
       "id": "LEVEL_1_SPEED",
       "kind": "number",
-      "label": "Level 1 speed (degrees/s)",
+      "label": "レベル1の回転速度（度／秒）",
       "value": 84,
       "default": 84,
       "min": 10,
@@ -203,7 +203,7 @@
     {
       "id": "LEVEL_2_SPEED",
       "kind": "number",
-      "label": "Level 2 speed (degrees/s)",
+      "label": "レベル2の回転速度（度／秒）",
       "value": 88,
       "default": 88,
       "min": 10,
@@ -213,7 +213,7 @@
     {
       "id": "LEVEL_3_SPEED",
       "kind": "number",
-      "label": "Level 3 speed (degrees/s)",
+      "label": "レベル3の回転速度（度／秒）",
       "value": 92,
       "default": 92,
       "min": 10,
@@ -223,7 +223,7 @@
     {
       "id": "LEVEL_4_SPEED",
       "kind": "number",
-      "label": "Level 4 speed (degrees/s)",
+      "label": "レベル4の回転速度（度／秒）",
       "value": 96,
       "default": 96,
       "min": 10,
@@ -233,7 +233,7 @@
     {
       "id": "LEVEL_5_SPEED",
       "kind": "number",
-      "label": "Level 5 speed (degrees/s)",
+      "label": "レベル5の回転速度（度／秒）",
       "value": 101,
       "default": 101,
       "min": 10,
@@ -243,7 +243,7 @@
     {
       "id": "LEVEL_6_SPEED",
       "kind": "number",
-      "label": "Level 6 speed (degrees/s)",
+      "label": "レベル6の回転速度（度／秒）",
       "value": 106,
       "default": 106,
       "min": 10,
@@ -253,7 +253,7 @@
     {
       "id": "LEVEL_7_SPEED",
       "kind": "number",
-      "label": "Level 7 speed (degrees/s)",
+      "label": "レベル7の回転速度（度／秒）",
       "value": 111,
       "default": 111,
       "min": 10,
@@ -263,7 +263,7 @@
     {
       "id": "LEVEL_8_SPEED",
       "kind": "number",
-      "label": "Level 8 speed (degrees/s)",
+      "label": "レベル8の回転速度（度／秒）",
       "value": 116,
       "default": 116,
       "min": 10,
@@ -273,7 +273,7 @@
     {
       "id": "LEVEL_9_SPEED",
       "kind": "number",
-      "label": "Level 9 speed (degrees/s)",
+      "label": "レベル9の回転速度（度／秒）",
       "value": 121,
       "default": 121,
       "min": 10,
@@ -283,7 +283,7 @@
     {
       "id": "LEVEL_10_SPEED",
       "kind": "number",
-      "label": "Level 10 speed (degrees/s)",
+      "label": "レベル10の回転速度（度／秒）",
       "value": 126,
       "default": 126,
       "min": 10,
@@ -293,7 +293,7 @@
     {
       "id": "LEVEL_11_SPEED",
       "kind": "number",
-      "label": "Level 11 speed (degrees/s)",
+      "label": "レベル11の回転速度（度／秒）",
       "value": 131,
       "default": 131,
       "min": 10,
@@ -303,7 +303,7 @@
     {
       "id": "LEVEL_12_SPEED",
       "kind": "number",
-      "label": "Level 12 speed (degrees/s)",
+      "label": "レベル12の回転速度（度／秒）",
       "value": 136,
       "default": 136,
       "min": 10,
@@ -313,7 +313,7 @@
     {
       "id": "LEVEL_13_SPEED",
       "kind": "number",
-      "label": "Level 13 speed (degrees/s)",
+      "label": "レベル13の回転速度（度／秒）",
       "value": 141,
       "default": 141,
       "min": 10,
@@ -323,7 +323,7 @@
     {
       "id": "LEVEL_14_SPEED",
       "kind": "number",
-      "label": "Level 14 speed (degrees/s)",
+      "label": "レベル14の回転速度（度／秒）",
       "value": 146,
       "default": 146,
       "min": 10,
@@ -333,7 +333,7 @@
     {
       "id": "LEVEL_15_SPEED",
       "kind": "number",
-      "label": "Level 15 speed (degrees/s)",
+      "label": "レベル15の回転速度（度／秒）",
       "value": 150,
       "default": 150,
       "min": 10,
@@ -344,14 +344,14 @@
   "texts": [
     {
       "id": "GUIDE",
-      "label": "Instruction",
+      "label": "操作説明",
       "value": "タップしてピンを刺そう",
       "default": "タップしてピンを刺そう",
       "max_length": 40
     },
     {
       "id": "LEVELS",
-      "label": "Level picker",
+      "label": "レベル選択",
       "value": "レベル",
       "default": "レベル",
       "max_length": 20

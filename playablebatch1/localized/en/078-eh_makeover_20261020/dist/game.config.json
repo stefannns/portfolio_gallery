@@ -34,7 +34,8 @@
       "id": "GUIDE",
       "label": "Opening guide",
       "value": "Drag to brush",
-      "max_length": 64
+      "max_length": 64,
+      "default": "Drag to brush"
     }
   ],
   "images": [

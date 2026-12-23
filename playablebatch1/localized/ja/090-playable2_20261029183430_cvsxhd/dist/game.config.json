@@ -3,7 +3,7 @@
     {
       "id": "MATCH_POINTS",
       "kind": "number",
-      "label": "Points to win",
+      "label": "勝利に必要な得点",
       "value": 5,
       "default": 5,
       "min": 1,
@@ -13,7 +13,7 @@
     {
       "id": "BALL_SPEED",
       "kind": "number",
-      "label": "Ball speed",
+      "label": "ボールの速さ",
       "value": 0.38,
       "default": 0.38,
       "min": 0.2,
@@ -23,7 +23,7 @@
     {
       "id": "AI_SPEED",
       "kind": "number",
-      "label": "Opponent reaction speed",
+      "label": "相手の反応速度",
       "value": 0.24,
       "default": 0.24,
       "min": 0.1,
@@ -33,7 +33,7 @@
     {
       "id": "PADDLE_WIDTH",
       "kind": "number",
-      "label": "Paddle width",
+      "label": "パドルの幅",
       "value": 86,
       "default": 86,
       "min": 64,
@@ -43,7 +43,7 @@
     {
       "id": "BALL_SIZE",
       "kind": "number",
-      "label": "Ball size",
+      "label": "ボールの大きさ",
       "value": 16,
       "default": 16,
       "min": 12,
@@ -53,7 +53,7 @@
     {
       "id": "SCORE_PAUSE_MS",
       "kind": "number",
-      "label": "Point reset pause",
+      "label": "得点後のリセット待機時間",
       "value": 650,
       "default": 650,
       "min": 300,
@@ -63,7 +63,7 @@
     {
       "id": "AI_MISS_CHANCE",
       "kind": "number",
-      "label": "Opponent misjudgement chance",
+      "label": "相手の判断ミスの確率",
       "value": 0.22,
       "default": 0.22,
       "min": 0,
@@ -73,7 +73,7 @@
     {
       "id": "AI_REACTION_MS",
       "kind": "number",
-      "label": "Opponent reaction delay (ms)",
+      "label": "相手の反応の遅れ（ミリ秒）",
       "value": 140,
       "default": 140,
       "min": 50,
@@ -83,7 +83,7 @@
     {
       "id": "BALL_ACCEL_PER_SECOND",
       "kind": "number",
-      "label": "Ball speed increase per active second",
+      "label": "プレイ中の毎秒のボール加速量",
       "value": 0.012,
       "default": 0.012,
       "min": 0,
@@ -93,7 +93,7 @@
     {
       "id": "BALL_ACCEL_PER_HIT",
       "kind": "number",
-      "label": "Ball speed increase per return",
+      "label": "返球ごとのボール加速量",
       "value": 0.025,
       "default": 0.025,
       "min": 0,
@@ -103,7 +103,7 @@
     {
       "id": "BALL_MAX_MULTIPLIER",
       "kind": "number",
-      "label": "Maximum ball speed multiplier",
+      "label": "ボールの速度倍率の上限",
       "value": 2.1,
       "default": 2.1,
       "min": 1,
@@ -114,35 +114,35 @@
   "texts": [
     {
       "id": "GUIDE_TEXT",
-      "label": "Play guide",
+      "label": "遊び方の案内",
       "value": "ドラッグしてコンピューターと対戦",
       "default": "ドラッグしてコンピューターと対戦",
       "max_length": 32
     },
     {
       "id": "YOU_WIN",
-      "label": "Red player result",
+      "label": "赤プレイヤーの結果",
       "value": "あなたの勝ち！",
       "default": "あなたの勝ち！",
       "max_length": 20
     },
     {
       "id": "YOU_LOSE",
-      "label": "Blue player result",
+      "label": "青プレイヤーの結果",
       "value": "コンピューターの勝ち",
       "default": "コンピューターの勝ち",
       "max_length": 20
     },
     {
       "id": "FINAL_SCORE",
-      "label": "Final score label",
+      "label": "最終スコアのラベル",
       "value": "最終スコア",
       "default": "最終スコア",
       "max_length": 20
     },
     {
       "id": "PLAY_AGAIN",
-      "label": "Replay button",
+      "label": "再プレイボタン",
       "value": "もう一度",
       "default": "もう一度",
       "max_length": 20

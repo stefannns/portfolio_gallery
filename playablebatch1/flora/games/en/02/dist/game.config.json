@@ -1,0 +1,88 @@
+{
+  "tweaks": [
+    {
+      "id": "DEFAULT_BPM",
+      "kind": "number",
+      "label": "Default tempo (BPM)",
+      "value": 120,
+      "default": 120,
+      "min": 80,
+      "max": 160,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Symphony Sketchpad",
+      "default": "Symphony Sketchpad",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start button",
+      "value": "Start",
+      "default": "Start",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_PLAY",
+      "label": "Play button",
+      "value": "Play",
+      "default": "Play",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_PAUSE",
+      "label": "Pause button",
+      "value": "Pause",
+      "default": "Pause",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_UNDO",
+      "label": "Undo button",
+      "value": "Undo",
+      "default": "Undo",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_CLEAR",
+      "label": "Clear button",
+      "value": "Clear",
+      "default": "Clear",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_SAVE",
+      "label": "Save button",
+      "value": "Save",
+      "default": "Save",
+      "max_length": 15
+    },
+    {
+      "id": "LBL_BPM",
+      "label": "Tempo label",
+      "value": "BPM",
+      "default": "BPM",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_EMPTY",
+      "label": "Empty canvas message",
+      "value": "Draw something first!",
+      "default": "Draw something first!",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

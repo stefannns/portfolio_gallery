@@ -6,14 +6,16 @@
     {
       "path": "assets/bg_cartoon_canonical_v5.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-by-number activity with a nearly full-width artwork and one compact row of colors. Preserve the existing line art, numbered regions, color assignments and simple completion text. Asset requirement: Existing Generated Color-by-Number Artwork artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Generated Color-by-Number Artwork artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "561:701",
       "size_tier": "full",
       "recommended_size": "1122x1402",
       "width": 1122,
       "height": 1402,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-by-number activity with a nearly full-width artwork and one compact row of colors. Preserve the existing line art, numbered regions, color assignments and simple completion text. Asset requirement: Existing Generated Color-by-Number Artwork artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/bangers/Bangers-Regular.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/ui/NunitoSans.woff",
@@ -37,20 +40,27 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/source_original.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-by-number activity with a nearly full-width artwork and one compact row of colors. Preserve the existing line art, numbered regions, color assignments and simple completion text. Asset requirement: Existing Original Input Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Original Input Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "4:5",
       "size_tier": "medium",
       "recommended_size": "1024x1280",
       "width": 1024,
       "height": 1280,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-by-number activity with a nearly full-width artwork and one compact row of colors. Preserve the existing line art, numbered regions, color assignments and simple completion text. Asset requirement: Existing Original Input Image artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2",
+    "assets/fonts/ui/NunitoSans.woff"
+  ]
 }

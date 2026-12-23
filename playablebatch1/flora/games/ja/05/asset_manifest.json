@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "game_id": "05",
+  "locale": "ja",
+  "style_anchor": "ASCII particle patterns that respond to drawing and camera colors.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「文字の万華鏡」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "86f05ffded79bfd894600f38a2c23ebbb329f5108980dd82dbe8f2034d380359"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「文字の万華鏡」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "86f05ffded79bfd894600f38a2c23ebbb329f5108980dd82dbe8f2034d380359",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 43916,
+      "sha256": "699a2058c9770fa8bee11cca89b98a8ec9c202d1a0518960789da2d13b2a1872"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "86f05ffded79bfd894600f38a2c23ebbb329f5108980dd82dbe8f2034d380359",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

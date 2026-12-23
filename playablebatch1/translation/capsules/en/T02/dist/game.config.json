@@ -1,0 +1,59 @@
+{
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "APP_TITLE",
+      "label": "[Copy] Game title",
+      "value": "Squishy Simulator",
+      "default": "Squishy Simulator",
+      "max_length": 20
+    },
+    {
+      "id": "PLAY_HINT",
+      "label": "[Copy] Interaction instruction",
+      "value": "Hold to squeeze · Drag the background to rotate",
+      "default": "Hold to squeeze · Drag the background to rotate",
+      "max_length": 52
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "DEFAULT_SHAPE",
+      "kind": "number",
+      "label": "[Gameplay] Default shape (0:Ball, 1:Ice pop, 2:Bear, 3:Heart)",
+      "value": 0,
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "id": "DEFAULT_SHELL",
+      "kind": "number",
+      "label": "[Visual] Default shell (0:Vanilla, 1:Rose, 2:Mint, 3:Chocolate)",
+      "value": 3,
+      "default": 3,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "id": "DEFAULT_FEEL",
+      "kind": "number",
+      "label": "[Gameplay] Default feel (0:Crispy, 1:Jelly, 2:Cardboard, 3:Slow-rise)",
+      "value": 0,
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    }
+  ],
+  "images": [],
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 2
+  }
+}

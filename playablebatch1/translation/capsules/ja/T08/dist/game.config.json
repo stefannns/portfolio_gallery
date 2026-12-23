@@ -1,0 +1,127 @@
+{
+  "tweaks": [
+    {
+      "id": "GRAVITY",
+      "kind": "number",
+      "label": "重力",
+      "value": 1.7,
+      "default": 1.7,
+      "min": 0.5,
+      "max": 3.0,
+      "step": 0.1
+    }
+  ],
+  "texts": [],
+  "images": [
+    {
+      "id": "CHAR_DEFAULT",
+      "label": "ピンボールのキャラクター",
+      "path": "./assets/character_pixel_default.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BG_MAIN",
+      "label": "背景",
+      "path": "./assets/update_background_v15.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_LIFE_HEART",
+      "label": "残機を示すハートのドット絵",
+      "path": "./assets/life_heart_pixel_v23.png",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_FIST_LEFT",
+      "label": "左のこぶし",
+      "path": "./assets/update_hand_v7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_FIST_RIGHT",
+      "label": "右のこぶし",
+      "path": "./assets/update_hand_v7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_SCORE_UI",
+      "label": "スコア表示",
+      "path": "./assets/update_score_visible_v11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_BALLS_UI",
+      "label": "残りボール表示",
+      "path": "./assets/update_life_visible_v11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMPACT_PLUS_30",
+      "label": "ゲーム +30のヒット表示",
+      "path": "./assets/impact_plus_30_v7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMPACT_MINUS_30",
+      "label": "目覚まし -30のヒット表示",
+      "path": "./assets/impact_minus_30_v7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMPACT_PLUS_50",
+      "label": "コーヒー +50のヒット表示",
+      "path": "./assets/impact_plus_50_v7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMPACT_MINUS_50",
+      "label": "プロジェクト -50のヒット表示",
+      "path": "./assets/impact_minus_50_v7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMPACT_BOOM",
+      "label": "ごみ箱の爆発表示",
+      "path": "./assets/update_boom_v6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_PROJECTS",
+      "label": "プロジェクト",
+      "path": "./assets/update_project_v6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_GAMES",
+      "label": "ゲーム",
+      "path": "./assets/update_games_v6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_COFFEE",
+      "label": "コーヒー",
+      "path": "./assets/update_coffee_v6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_ALARM",
+      "label": "目覚まし時計",
+      "path": "./assets/update_alarm_v6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_RECYCLE",
+      "label": "ごみ箱",
+      "path": "./assets/update_recycle_v6.webp",
+      "replaceable": false
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

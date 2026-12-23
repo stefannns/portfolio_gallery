@@ -65,6 +65,25 @@ function mountPlayableMarkup(target, markup) {
 }
 
 document.documentElement.lang = 'en';
+
+async function loadPlayableConfig() {
+  let timer;
+  try {
+    const timeout = new Promise(resolve => {timer = setTimeout(() => resolve(null), 2400);});
+    const read = fetch('./game.config.json').then(response => response.ok ? response.json() : null);
+    const config = await Promise.race([read, timeout]);
+    return Array.isArray(config?.texts) ? config.texts : [];
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+loadPlayableConfig().then(entries => {
+  const copy = Object.fromEntries(entries.filter(entry => typeof entry?.value === 'string').map(entry => [entry.id,entry.value]));
+  const text = (id, fallback) => copy[id] ?? fallback;
+  const escapeCopy = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+  document.title = text("TITLE", "Neon Dash");
 (() => {
   'use strict';
   const root = document.getElementById('root');
@@ -90,7 +109,7 @@ document.documentElement.lang = 'en';
     @media(max-height:520px){.hud{top:20px}.levels{top:79px}.levels button{height:34px;width:34px}}
   `;
   document.head.append(style);
-  mountPlayableMarkup(root, `<div class="dash"><canvas aria-label="Neon Dash playfield"></canvas><div class="hud"><div class="stats"><span class="best">BEST 0%</span><span class="progress-label">0%</span></div><div class="track"><div class="fill"></div></div></div><div class="levels" aria-label="Choose level"></div><div class="guide">Tap to jump</div><div class="result hidden"><div class="card"><h1>Try again</h1><p>0%</p><button>Try again</button></div></div></div>`);
+  mountPlayableMarkup(root, `<div class="dash"><canvas aria-label="${escapeCopy(text("AREA", "Neon Dash playfield"))}"></canvas><div class="hud"><div class="stats"><span class="best">${escapeCopy(text("BEST_START", "BEST 0%"))}</span><span class="progress-label">0%</span></div><div class="track"><div class="fill"></div></div></div><div class="levels" aria-label="${escapeCopy(text("CHOOSE", "Choose level"))}"></div><div class="guide">${escapeCopy(text("GUIDE", "Tap to jump"))}</div><div class="result hidden"><div class="card"><h1>${escapeCopy(text("RETRY", "Try again"))}</h1><p>0%</p><button>${escapeCopy(text("RETRY", "Try again"))}</button></div></div></div>`);
   const game = root.querySelector('.dash'), canvas = root.querySelector('canvas'), ctx = canvas.getContext('2d');
   const progressEl = root.querySelector('.progress-label'), bestEl = root.querySelector('.best'), fill = root.querySelector('.fill');
   const guide = root.querySelector('.guide'), levelsEl = root.querySelector('.levels'), result = root.querySelector('.result');
@@ -188,8 +207,8 @@ document.documentElement.lang = 'en';
   }
   function persist(){try{localStorage.setItem(key,JSON.stringify(saved))}catch(_){}}
   function progress(){return Math.min(100,Math.floor(offset/length*100))}
-  function hud(){const p=progress();if(p!==lastHud){progressEl.textContent=p+'%';fill.style.width=p+'%';lastHud=p;}bestEl.textContent="BEST "+(saved.best[level]||0)+'%';game.dataset.progress=String(p);game.dataset.phase=phase;}
-  function levels(){mountPlayableMarkup(levelsEl, courses.map((_,i)=>`<button aria-label="Level ${i+1}${i>=saved.unlocked?" locked":''}" ${i>=saved.unlocked?'disabled':''} class="${i===level?'selected':''}" data-level="${i}">${i<saved.unlocked?i+1:'<span class="lock" aria-hidden="true"></span>'}</button>`).join(''))}
+  function hud(){const p=progress();if(p!==lastHud){progressEl.textContent=p+'%';fill.style.width=p+'%';lastHud=p;}bestEl.textContent=text("BEST", "BEST ")+(saved.best[level]||0)+'%';game.dataset.progress=String(p);game.dataset.phase=phase;}
+  function levels(){mountPlayableMarkup(levelsEl, courses.map((_,i)=>`<button aria-label="Level ${i+1}${i>=saved.unlocked?escapeCopy(text("LOCKED", " locked")):''}" ${i>=saved.unlocked?'disabled':''} class="${i===level?'selected':''}" data-level="${i}">${i<saved.unlocked?i+1:'<span class="lock" aria-hidden="true"></span>'}</button>`).join(''))}
   function makeLevel(){
     const course=courses[level];
     obstacles=[];speed=course.speed;length=course.length;
@@ -214,7 +233,7 @@ document.documentElement.lang = 'en';
     saved.best[level]=Math.max(saved.best[level]||0,won?100:progress());if(won)saved.unlocked=Math.max(saved.unlocked,Math.min(courses.length,level+2));persist();hud();levels();sound(won?'win':'crash');
     if(!won){shake=.2;burst(cube.x+cube.size/2,ground+y-cube.size/2,'#75f2ff',28)}
   }
-  function showResult(){result.classList.remove('hidden');result.querySelector('h1').textContent=phase==='complete'?"Level complete":"Try again";result.querySelector('p').textContent=phase==='complete'?'100%':progress()+'%';result.querySelector('button').textContent=phase==='complete'&&level<courses.length-1?"Next level":"Try again";}
+  function showResult(){result.classList.remove('hidden');result.querySelector('h1').textContent=phase==='complete'?text("CLEAR", "Level complete"):text("RETRY", "Try again");result.querySelector('p').textContent=phase==='complete'?'100%':progress()+'%';result.querySelector('button').textContent=phase==='complete'&&level<courses.length-1?text("NEXT", "Next level"):text("RETRY", "Try again");}
   function resize(){const r=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);canvas.width=Math.max(1,Math.round(r.width*d));canvas.height=Math.max(1,Math.round(r.height*d));H=W*(r.height/Math.max(1,r.width));ground=H*.76;ctx.setTransform(canvas.width/W,0,0,canvas.height/H,0,0);draw()}
   // A slightly inset player box and triangular spike test make visible contact fair.
   function hitsSpike(ob){
@@ -323,3 +342,5 @@ document.documentElement.lang = 'en';
   uiStyle.textContent="\n@font-face{font-family:UIBody;src:url('./assets/ui/Poppins-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}\n@font-face{font-family:UIBody;src:url('./assets/ui/Poppins-Bold.woff2') format('woff2');font-weight:600 900;font-style:normal;font-display:swap}\nhtml,body,#root{font-family:UIBody,system-ui,sans-serif;-webkit-text-size-adjust:100%}\nbutton{font-family:UIBody,system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.3;min-height:44px}\nbutton:focus-visible{outline:3px solid currentColor;outline-offset:4px}\nbutton:disabled{opacity:.55}\n[hidden]{display:none!important}\n.guide{font-size:18px;line-height:1.4;text-wrap:balance}\n.hud{top:30px;left:30px;right:30px;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}\n.hud.center{justify-content:center}\n.bottom{bottom:50px;left:30px;right:30px;gap:10px}\n.bottom .capability{min-height:44px;padding:10px 14px;font-size:14px;line-height:1.25;white-space:normal}\n.status{font-size:13px;line-height:1.4;bottom:108px;text-wrap:balance}\n.pill{font-size:16px;line-height:1.3;min-height:44px;padding:11px 22px}\n.modal{padding:30px 30px 50px}\n.result{max-height:100%;overflow-y:auto;padding:28px 22px}\n.result h2{font-family:Playful,UIBody,sans-serif;font-size:24px;line-height:1.25;text-wrap:balance;overflow-wrap:anywhere}\n.result p{font-size:15px;line-height:1.6;overflow-wrap:anywhere}\n.result .value{line-height:1.2;overflow-wrap:anywhere}\n.smallcaps{font-size:12px;letter-spacing:1.4px;line-height:1.4}\n\n@font-face{font-family:UIArcade;src:url('./assets/ui/Audiowide-Regular.woff2') format('woff2');font-display:swap}\nhtml,body,#root,button{font-family:UIArcade,UIBody,sans-serif}\n.stats{font-family:UIBody,system-ui,sans-serif;font-size:14px;line-height:1.3;letter-spacing:.5px;align-items:center;color:#bec9dd}\n.progress-label{font-family:UIArcade,UIBody,sans-serif;font-size:28px}\n.levels{top:105px;left:30px;right:30px;display:flex;justify-content:center;gap:16px}.levels button{width:44px;height:44px;min-height:44px}\n.guide{font:400 18px/1.4 UIArcade,UIBody,sans-serif}\n.card h1{font:400 24px/1.3 UIArcade,UIBody,sans-serif;letter-spacing:0}\n.card p{font-family:UIArcade,UIBody,sans-serif;font-size:44px}\n.card button{font:700 16px/1.3 UIBody,system-ui,sans-serif;min-height:48px}\n";
   document.head.append(uiStyle);
 })();
+
+});

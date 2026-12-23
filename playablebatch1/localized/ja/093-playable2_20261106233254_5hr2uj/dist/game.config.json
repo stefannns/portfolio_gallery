@@ -3,7 +3,7 @@
     {
       "id": "MAX_HEALTH",
       "kind": "number",
-      "label": "Health",
+      "label": "体力",
       "value": 100,
       "default": 100,
       "min": 20,
@@ -13,7 +13,7 @@
     {
       "id": "MAX_STAMINA",
       "kind": "number",
-      "label": "Stamina",
+      "label": "スタミナ",
       "value": 100,
       "default": 100,
       "min": 40,
@@ -23,7 +23,7 @@
     {
       "id": "PLAYER_DAMAGE",
       "kind": "number",
-      "label": "Player damage",
+      "label": "プレイヤーのダメージ",
       "value": 25,
       "default": 25,
       "min": 5,
@@ -33,7 +33,7 @@
     {
       "id": "AI_DAMAGE",
       "kind": "number",
-      "label": "Opponent damage",
+      "label": "相手のダメージ",
       "value": 34,
       "default": 34,
       "min": 5,
@@ -43,7 +43,7 @@
     {
       "id": "ATTACK_RANGE",
       "kind": "number",
-      "label": "Attack range",
+      "label": "攻撃範囲",
       "value": 1.75,
       "default": 1.75,
       "min": 1,
@@ -53,7 +53,7 @@
     {
       "id": "MOVE_SPEED",
       "kind": "number",
-      "label": "Movement speed",
+      "label": "移動速度",
       "value": 2.8,
       "default": 2.8,
       "min": 1,
@@ -64,14 +64,14 @@
   "texts": [
     {
       "id": "DRAW_HINT",
-      "label": "Drawing hint",
+      "label": "描き方のヒント",
       "value": "ファイターを描こう",
       "default": "ファイターを描こう",
       "max_length": 30
     },
     {
       "id": "BATTLE_HINT",
-      "label": "Battle hint",
+      "label": "バトルのヒント",
       "value": "移動、ガード、攻撃",
       "default": "移動、ガード、攻撃",
       "max_length": 30
@@ -113,28 +113,28 @@
     },
     {
       "id": "WIN",
-      "label": "Win",
+      "label": "勝利",
       "value": "あなたの勝ち",
       "default": "あなたの勝ち",
       "max_length": 25
     },
     {
       "id": "LOSE",
-      "label": "Lose",
+      "label": "敗北",
       "value": "ノックアウト",
       "default": "ノックアウト",
       "max_length": 25
     },
     {
       "id": "REPLAY",
-      "label": "Replay",
+      "label": "もう一度",
       "value": "もう一度",
       "default": "もう一度",
       "max_length": 20
     },
     {
       "id": "EDIT",
-      "label": "Edit",
+      "label": "編集",
       "value": "描き直す",
       "default": "描き直す",
       "max_length": 20

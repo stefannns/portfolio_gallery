@@ -1,0 +1,650 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "SOUND_ENABLED",
+      "kind": "boolean",
+      "label": "サウンドを有効にする",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "PET_NAME",
+      "label": "猫の名前",
+      "value": "名前",
+      "default": "名前",
+      "max_length": 64
+    },
+    {
+      "id": "SAVE_SUCCESS",
+      "label": "保存完了",
+      "value": "写真に保存しました。",
+      "default": "写真に保存しました。",
+      "max_length": 64
+    },
+    {
+      "id": "SAVE_ERROR",
+      "label": "保存エラー",
+      "value": "保存できませんでした。もう一度お試しください。",
+      "default": "保存できませんでした。もう一度お試しください。",
+      "max_length": 64
+    },
+    {
+      "id": "SAVE_UNAVAILABLE",
+      "label": "保存不可",
+      "value": "アプリ内で画像を保存できます。",
+      "default": "アプリ内で画像を保存できます。",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_1",
+      "label": "保存ボタン",
+      "value": "コーデを保存",
+      "default": "コーデを保存",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_2",
+      "label": "読み込みエラー",
+      "value": "一部のアイテムを読み込めませんでした。",
+      "default": "一部のアイテムを読み込めませんでした。",
+      "max_length": 64
+    },
+    {
+      "id": "UI_TEXT_3",
+      "label": "再試行ボタン",
+      "value": "再試行",
+      "default": "再試行",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_001",
+      "label": "デニムジャケット",
+      "value": "デニムジャケット",
+      "default": "デニムジャケット",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_002",
+      "label": "レインコート",
+      "value": "レインコート",
+      "default": "レインコート",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_003",
+      "label": "お祝いケープ",
+      "value": "お祝いケープ",
+      "default": "お祝いケープ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_004",
+      "label": "クリスマスのフード",
+      "value": "クリスマスのフード",
+      "default": "クリスマスのフード",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_005",
+      "label": "みつばちコスチューム",
+      "value": "みつばちコスチューム",
+      "default": "みつばちコスチューム",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_006",
+      "label": "ツリー帽子",
+      "value": "ツリー帽子",
+      "default": "ツリー帽子",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_007",
+      "label": "うさ耳",
+      "value": "うさ耳",
+      "default": "うさ耳",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_008",
+      "label": "トナカイの角",
+      "value": "トナカイの角",
+      "default": "トナカイの角",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_009",
+      "label": "魔女の帽子",
+      "value": "魔女の帽子",
+      "default": "魔女の帽子",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_010",
+      "label": "宇宙人メガネ",
+      "value": "宇宙人メガネ",
+      "default": "宇宙人メガネ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_011",
+      "label": "かぼちゃメガネ",
+      "value": "かぼちゃメガネ",
+      "default": "かぼちゃメガネ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_012",
+      "label": "おばけシーツ",
+      "value": "おばけシーツ",
+      "default": "おばけシーツ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_013",
+      "label": "紙袋",
+      "value": "紙袋",
+      "default": "紙袋",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_014",
+      "label": "アルミホイル帽子",
+      "value": "アルミホイル帽子",
+      "default": "アルミホイル帽子",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_015",
+      "label": "さりげなくおしゃれ。",
+      "value": "さりげなくおしゃれ。",
+      "default": "さりげなくおしゃれ。",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_016",
+      "label": "デニムの日曜日",
+      "value": "デニムの日曜日",
+      "default": "デニムの日曜日",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_017",
+      "label": "雨の日も準備万端。",
+      "value": "雨の日も準備万端。",
+      "default": "雨の日も準備万端。",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_018",
+      "label": "小さな太陽",
+      "value": "小さな太陽",
+      "default": "小さな太陽",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_019",
+      "label": "お祝いの季節だね。",
+      "value": "お祝いの季節だね。",
+      "default": "お祝いの季節だね。",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_020",
+      "label": "ぬくぬくパーティー",
+      "value": "ぬくぬくパーティー",
+      "default": "ぬくぬくパーティー",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_021",
+      "label": "はちみつみたいに甘いね。",
+      "value": "はちみつみたいに甘いね。",
+      "default": "はちみつみたいに甘いね。",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_022",
+      "label": "小さなみつばち",
+      "value": "小さなみつばち",
+      "default": "小さなみつばち",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_023",
+      "label": "ふわふわでかわいい。",
+      "value": "ふわふわでかわいい。",
+      "default": "ふわふわでかわいい。",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_024",
+      "label": "うさぎ日和",
+      "value": "うさぎ日和",
+      "default": "うさぎ日和",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_025",
+      "label": "魔法をひとさじ。",
+      "value": "魔法をひとさじ。",
+      "default": "魔法をひとさじ。",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_026",
+      "label": "かぼちゃパーティー",
+      "value": "かぼちゃパーティー",
+      "default": "かぼちゃパーティー",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_027",
+      "label": "宇宙人の日",
+      "value": "宇宙人の日",
+      "default": "宇宙人の日",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_028",
+      "label": "小さなクリスマス帽",
+      "value": "小さなクリスマス帽",
+      "default": "小さなクリスマス帽",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_029",
+      "label": "トナカイの日",
+      "value": "トナカイの日",
+      "default": "トナカイの日",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_030",
+      "label": "紙で遊ぼう",
+      "value": "紙で遊ぼう",
+      "default": "紙で遊ぼう",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_031",
+      "label": "小さなおばけ",
+      "value": "小さなおばけ",
+      "default": "小さなおばけ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_032",
+      "label": "アメリカンショートヘア",
+      "value": "アメリカンショートヘア",
+      "default": "アメリカンショートヘア",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_033",
+      "label": "サバトラ",
+      "value": "サバトラ",
+      "default": "サバトラ",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_034",
+      "label": "三毛猫",
+      "value": "三毛猫",
+      "default": "三毛猫",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_035",
+      "label": "シャム猫",
+      "value": "シャム猫",
+      "default": "シャム猫",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_036",
+      "label": "茶白猫",
+      "value": "茶白猫",
+      "default": "茶白猫",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_037",
+      "label": "黒猫",
+      "value": "黒猫",
+      "default": "黒猫",
+      "max_length": 64
+    },
+    {
+      "id": "LABEL_038",
+      "label": "白黒猫",
+      "value": "白黒猫",
+      "default": "白黒猫",
+      "max_length": 64
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_AI_REFERENCE_BLACK_AI_WEBP",
+      "label": "黒猫の参考画像",
+      "path": "./assets/ai-reference/black-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_CALICO_AI_WEBP",
+      "label": "三毛猫の参考画像",
+      "path": "./assets/ai-reference/calico-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_COW_AI_WEBP",
+      "label": "白黒猫の参考画像",
+      "path": "./assets/ai-reference/cow-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_SHORTHAIR_CLASSIC_R6_WEBP",
+      "label": "アメリカンショートヘアの参考画像",
+      "path": "./assets/ai-reference/shorthair-classic-r6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_SIAMESE_AI_WEBP",
+      "label": "シャム猫の参考画像",
+      "path": "./assets/ai-reference/siamese-ai.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AI_REFERENCE_TABBY_MACKEREL_R6_WEBP",
+      "label": "サバトラの参考画像",
+      "path": "./assets/ai-reference/tabby-mackerel-r6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ALIEN_REPAIR_V11_WEBP",
+      "label": "宇宙人メガネ",
+      "path": "./assets/alien-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ANTLERS_REPAIR_V11_WEBP",
+      "label": "トナカイの角",
+      "path": "./assets/antlers-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BEE_FITTED_V10_WEBP",
+      "label": "みつばちの衣装",
+      "path": "./assets/bee-fitted-v10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BUNNY_EARS_V12_WEBP",
+      "label": "うさ耳",
+      "path": "./assets/bunny-ears-v12.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_BLACK_WEBP",
+      "label": "毛色見本・黒",
+      "path": "./assets/cache/coat-swatch-black.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_CALICO_WEBP",
+      "label": "毛色見本・三毛",
+      "path": "./assets/cache/coat-swatch-calico.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_COW_WEBP",
+      "label": "毛色見本・白黒",
+      "path": "./assets/cache/coat-swatch-cow.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_ORIGINAL_WEBP",
+      "label": "毛色見本・元の色",
+      "path": "./assets/cache/coat-swatch-original.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_SHORTHAIR_WEBP",
+      "label": "毛色見本・短毛",
+      "path": "./assets/cache/coat-swatch-shorthair.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_SIAMESE_WEBP",
+      "label": "毛色見本・シャム",
+      "path": "./assets/cache/coat-swatch-siamese.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_COAT_SWATCH_TABBY_WEBP",
+      "label": "毛色見本・サバトラ",
+      "path": "./assets/cache/coat-swatch-tabby.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_ALIEN_WEBP",
+      "label": "見本・宇宙人",
+      "path": "./assets/cache/thumb-alien.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_ANTLERS_WEBP",
+      "label": "見本・トナカイ",
+      "path": "./assets/cache/thumb-antlers.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_BEE_WEBP",
+      "label": "見本・みつばち",
+      "path": "./assets/cache/thumb-bee.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_BUNNY_WEBP",
+      "label": "見本・うさぎ",
+      "path": "./assets/cache/thumb-bunny.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_CHRISTMAS_WEBP",
+      "label": "見本・クリスマス",
+      "path": "./assets/cache/thumb-christmas.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_DENIM_WEBP",
+      "label": "見本・デニム",
+      "path": "./assets/cache/thumb-denim.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_HOLIDAY_WEBP",
+      "label": "見本・お祝い",
+      "path": "./assets/cache/thumb-holiday.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_PAPER_WEBP",
+      "label": "見本・紙袋",
+      "path": "./assets/cache/thumb-paper.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_PUMPKIN_WEBP",
+      "label": "見本・かぼちゃ",
+      "path": "./assets/cache/thumb-pumpkin.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_RAINCOAT_WEBP",
+      "label": "見本・レインコート",
+      "path": "./assets/cache/thumb-raincoat.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_SHEET_WEBP",
+      "label": "見本・おばけ",
+      "path": "./assets/cache/thumb-sheet.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_TREE_WEBP",
+      "label": "見本・ツリー",
+      "path": "./assets/cache/thumb-tree.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CACHE_THUMB_WITCH_WEBP",
+      "label": "見本・魔女",
+      "path": "./assets/cache/thumb-witch.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_CHRISTMAS_HOOD_V13_WEBP",
+      "label": "クリスマスのフード",
+      "path": "./assets/christmas-hood-v13.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_APPROVED_WEBP",
+      "label": "ココの標準画像",
+      "path": "./assets/coco-approved.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_FACE_CLOSED_V12_WEBP",
+      "label": "目を閉じたココ",
+      "path": "./assets/coco-face-closed-v12.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_FITTED_DENIM_WEBP",
+      "label": "デニム姿のココ",
+      "path": "./assets/coco-fitted-denim.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_FITTED_RAINCOAT_V4_WEBP",
+      "label": "レインコート姿のココ",
+      "path": "./assets/coco-fitted-raincoat-v4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_COCO_LEFT_WINK_V14_WEBP",
+      "label": "左目でウインクするココ",
+      "path": "./assets/coco-left-wink-v14.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_DENIM_REPAIR_V11_WEBP",
+      "label": "デニムの補正画像",
+      "path": "./assets/denim-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_FOIL_HAT_ORIGINAL_WEBP",
+      "label": "アルミホイル帽子",
+      "path": "./assets/foil-hat-original.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_HOLIDAY_REPAIR_V11_WEBP",
+      "label": "お祝い服の補正画像",
+      "path": "./assets/holiday-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_IVORY_RUG_R1_WEBP",
+      "label": "アイボリーのラグ",
+      "path": "./assets/ivory-rug-r1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MATERIAL_BARE_WEBP",
+      "label": "素材・素の猫",
+      "path": "./assets/material-bare.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_BEE_WEBP",
+      "label": "素材・みつばち",
+      "path": "./assets/material-bee.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_CHRISTMAS_WEBP",
+      "label": "素材・クリスマス",
+      "path": "./assets/material-christmas.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_DENIM_WEBP",
+      "label": "素材・デニム",
+      "path": "./assets/material-denim.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_HOLIDAY_WEBP",
+      "label": "素材・お祝い",
+      "path": "./assets/material-holiday.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_MATERIAL_RAINCOAT_WEBP",
+      "label": "素材・レインコート",
+      "path": "./assets/material-raincoat.webp",
+      "replaceable": false
+    },
+    {
+      "id": "IMG_ORANGE_AI_TRANSPARENT_Q92_WEBP",
+      "label": "茶白猫の透過画像",
+      "path": "./assets/orange-ai-transparent-q92.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PAPER_OVERLAY_R10_WEBP",
+      "label": "紙袋の重ね画像",
+      "path": "./assets/paper-overlay-r10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_PUMPKIN_REPAIR_V11_WEBP",
+      "label": "かぼちゃの補正画像",
+      "path": "./assets/pumpkin-repair-v11.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_SHEET_OVERLAY_R9_WEBP",
+      "label": "おばけシーツの重ね画像",
+      "path": "./assets/sheet-overlay-r9.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_TREE_RIM_V10_WEBP",
+      "label": "ツリー帽子の縁",
+      "path": "./assets/tree-rim-v10.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_WITCH_HAT_V10_WEBP",
+      "label": "魔女の帽子",
+      "path": "./assets/witch_hat-v10.webp",
+      "replaceable": true
+    }
+  ]
+}

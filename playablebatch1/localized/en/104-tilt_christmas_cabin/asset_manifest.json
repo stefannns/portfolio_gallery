@@ -14,21 +14,30 @@
       "height": 887,
       "source": "generated",
       "generator": "built-in ImageGen",
-      "description": "Equirectangular 360 Christmas log cabin interior"
+      "description": "Equirectangular 360 Christmas log cabin interior",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "id": "christmas-music",
@@ -40,12 +49,24 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100369",
       "attribution": "We Wish You a Merry Christmas — Kevin MacLeod (incompetech.com)",
-      "changes": "Loudness normalization, short fade-in, mono MP3 compression"
+      "changes": "Loudness normalization, short fade-in, mono MP3 compression",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     }
   ],
   "localization": {
     "locale": "en",
     "title": "Christmas Cabin",
     "source_locale": "it"
-  }
+  },
+  "content_locale": "en",
+  "style_anchor": "Source-reference recreation; portrait FYP 390x598 baseline — Christmas Cabin",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

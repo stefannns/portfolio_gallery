@@ -11,20 +11,32 @@
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     }
   ],
-  "content_locale": "it",
+  "content_locale": "en",
   "localization": {
     "locale": "en",
     "title": "Magic 8 Ball",
     "source_locale": "it"
-  }
+  },
+  "style_anchor": "Source-reference recreation; portrait FYP 390x598 baseline — Magic 8 Ball",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

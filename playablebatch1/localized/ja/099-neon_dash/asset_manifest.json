@@ -6,21 +6,30 @@
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Audiowide-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Audiowide-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -34,7 +43,8 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
   "content_locale": "ja",
@@ -42,5 +52,13 @@
     "locale": "ja",
     "title": "ネオンダッシュ",
     "source_locale": "it"
-  }
+  },
+  "style_anchor": "暗い背景にネオンの障害物が浮かぶアーケード画面。走るキューブと進行状況の表示。",
+  "font_pack_id": "audiowide",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/ui/Audiowide-Regular.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "game_id": "35",
+  "locale": "ja",
+  "style_anchor": "Original continuous thin-ink animal polyominoes on a blush and pale-pink checkerboard woven rug, with one colour square per playable grid cell and a gently irregular soft bound edge with shallow thickness, framed by honey-apricot wooden floorboards with staggered joins and very faint grain. A separate flat pale-wheat straw mat with softly visible vertical fibers and a gently uneven natural cut edge holds waiting animals. Strict top-down view, delicate hand-drawn warm brown controls, Amatic SC Bold handwriting. Animals, fur colours, rendering, gameplay geometry and minimal layout unchanged. Surface details stay behind the visible 8 by 8 grid and never intercept input. Frameless completion with an original inline party popper; contextual guidance floats without layout shift. Gameplay reference container is 390 by 520. Four evenly spaced hand-ink controls with no sound toggle; original game sounds preserved. Website cover is an independent static 3:4 image at package root, separate from the game runtime. The playable opens directly into gameplay.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「ぴったりお昼寝パズル」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/animals_fitted.png",
+      "kind": "image",
+      "description": "Original eight-animal atlas; continuous full-cell bodies, fixed 4 by 2 sheet layout. Geometry-aware cell cuts for L and S animals.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Built-in image_gen; transparent original atlas. Geometry guide + user reference.\n\nEdit image 1 into an ORIGINAL production sprite atlas for a cozy animal tessellation puzzle. Image 1 is the exact layout and OCCUPANCY MASK. Image 2 is ONLY a reference for dense cell-filling animal anatomy and fine ink line quality; do not copy its characters, fur patterns, exact faces, UI or composition. Preserve the 4-column, 2-row layout of image 1 and the relative positions/aspects of its 8 colored silhouettes. Replace every colored polygon with ONE continuous living animal whose body ALMOST ENTIRELY FILLS that exact polygon. This is the highest priority. At least 92-95 percent of each colored footprint must remain filled by opaque animal fur. Small corner rounds and tiny ear notches are fine, but do not narrow the torso, arch the belly up, leave space above a back, taper the limbs, or create thin legs. NO stickers floating inside polygon tiles: the polygon's continuous silhouette IS the animal body; no separate panel underneath it.\nThe animals have elastic chunky bodies compressed neatly into straight-edged polyomino footprints. Their backs, sides and bellies follow the outer grid-aligned edges almost to the edge, like cats snugly filling a box. Head is a full end cell continuous with the same-width torso, not a larger separate round head. Ears are tiny points with a shallow notch between them INSIDE the head cell. Feet are little scallops of the outer boundary, not protruding standing legs. Tail curls are drawn on the fur or tucked into an end cell; never an external loop with large transparent space.\nImage 1 positions:\ntop left = charcoal 4-by-1 long cat, face at LEFT, subtle warm ivory muzzle and small paws near bottom edge; entire long body fills four units;\ntop second = cinnamon 3-by-1 dachshund, face at LEFT, floppy ears lying against head, very full barrel body filling three units, very short tucked feet;\ntop third = ochre tabby 2-by-1 cat, face LEFT, belly and back nearly straight horizontal;\ntop fourth = ivory 2-by-1 dachshund with tiny chestnut patches, face LEFT, same full-width chunky body;\nbottom first = pale cream 2-by-2 L cat: fill upper-left, lower-left, lower-right; head upper-left, body bends right into lower-right; top-right quarter remains completely transparent;\nbottom second = lavender-grey 2-by-3 tall L cat: head upper-left, torso down all three left cells, rump at bottom-right; upper-right two cells completely transparent;\nbottom third = ivory and charcoal patched 2-by-2 square curled cat: fill the full square footprint as one comfortably compressed cat, head upper-left, belly occupies all lower area, no donut hole;\nbottom last = warm caramel 3-by-2 S/zigzag cat: head upper-right, filled cells top-middle, top-right, bottom-left, bottom-middle; upper-left and lower-right cells completely transparent. Do not reverse the S.\nStyle: fine near-black hand-ink outline, slight natural hand wobble, mostly FLAT warm opaque color, tiny dot/dash eyes and tiny understated mouth, simple whiskers. Sparse original tabby stripes or irregular patches. Very faint paper-gouache texture, not fuzzy grain. Small paws and charming slightly deadpan expressions. Keep shape legibility at mobile scale. No soft 3D rendering, no glossy toy, no emoji, no big chibi head, no cute dog standing on skinny legs, no fur tufts breaking the grid footprint, no heavy brown rounded-rectangle stroke, no white sticker border, no shadow, no glow. Genuinely transparent background. No labels, no gridlines, no text, no UI, no watermarks, no extra animals. Keep EXACTLY the eight large silhouettes, packed to their masks.\n"
+      },
+      "bytes": 1274451,
+      "sha256": "1cefbe692226ec8cc8106d662c9ffd479e0998f53addfc14d1715b2556142697",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/floor_wood.webp",
+      "kind": "image",
+      "description": "Original flat painted peach-oak floorboards with staggered joins; very faint grain and low contrast.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Edit this wood floor texture into a MUCH QUIETER, flatter original 2D game background. Preserve its orthographic top-down portrait framing, parallel vertical boards and staggered end joins.\nThe current texture has far too much sharp grain, fiber noise, golden-yellow saturation and contrast. Remove at least 95 percent of the fine wood grain and pencil scribble. Remove prominent knots entirely. Each board should be a broad nearly flat matte color, with only one or two extremely faint long curved woodgrain hints on a few boards.\nChange the overall palette from bright yellow-gold to soft warm peach / honey oak: pale apricot #edc295, warm biscuit #e7b887, light peach #f1cea5. Keep neighboring planks within a narrow color range. Plank seams are delicate peach-brown and low contrast, with no bright white bevels and no dramatic relief. Warm broad soft daylight near the upper left, no hard light shapes or cast shadows.\nArt direction: flat simplified storybook illustration, quiet large color areas, softly painted edges, subtle uniform color. It should remain visibly a wooden floor because of the board arrangement, NOT because of dense surface detail. No photorealistic texture, no scratchiness, no grit, no heavy 3D shading, no new objects, no animals, no rugs, no UI, no text, no logos, no border. Full image is uninterrupted clean wooden floor."
+      },
+      "bytes": 7318,
+      "sha256": "d04f7c06844084cab026ba2d7aff05eb14e339a104c9a0bdac4c70cc7da74f28",
+      "width": 768,
+      "height": 1152,
+      "aspect_ratio": "768:1152"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「ぴったりお昼寝パズル」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 81540,
+      "sha256": "7a74cad43a4ece4ca9af05447cafc77a9274fd002ffc30a4e4cd1852f9d06663"
+    },
+    {
+      "path": "assets/fonts/amatic/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Amatic SC Bold, matching the approved English Food Wheel; locally bundled with its SIL Open Font License.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "local_open_font"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/sfx_cushion_place.mp3",
+      "kind": "audio",
+      "description": "Original low cushion plop for a valid placement.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "original_procedural_audio"
+      },
+      "bytes": 4702,
+      "sha256": "cf2050416ee83978cd1fd754eeba5d2033f21364b94af103a5ece84939006ddc"
+    },
+    {
+      "path": "assets/sfx_felt_tap.mp3",
+      "kind": "audio",
+      "description": "Original soft felt tap for selecting an animal and buttons.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "original_procedural_audio"
+      },
+      "bytes": 3135,
+      "sha256": "3c54be835ea279ccdda1bf623fb09cc112452038e04f546bdaf67edd1cf0725a"
+    },
+    {
+      "path": "assets/sfx_sleep_win.mp3",
+      "kind": "audio",
+      "description": "Original warm celesta cadence for all animals falling asleep.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "original_procedural_audio"
+      },
+      "bytes": 12852,
+      "sha256": "fabbcb053d56e06bede093779c984515f6a5402f1513ea42c3bf4bd9ee0632c7"
+    },
+    {
+      "path": "assets/sfx_wood_turn.mp3",
+      "kind": "audio",
+      "description": "Original rounded wooden tick pair for a successful 90 degree turn.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "original_procedural_audio"
+      },
+      "bytes": 4075,
+      "sha256": "327d9668b0b7931d63524ce48307a43cd32b235c8a9deeb62d315609ba7ab483"
+    },
+    {
+      "path": "assets/tray_straw.webp",
+      "kind": "image",
+      "description": "Original flat pale straw-paper base. Source-native SVG adds restrained vertical fibers and an uneven natural cut edge. No wicker or raised weave.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+        "original_label": "image_gen",
+        "original_creation_prompt": "Use case: stylized-concept. Create an ORIGINAL production material texture, a flat softly illustrated pale straw mat surface for a minimal hand-drawn game. Wide 3:1 canvas, strict straight-down view, full-bleed surface only.\nThe surface is FLAT and smooth, like a thin sheet made of pressed straw fibers. Overall a quiet light wheat beige #dfc993, very gently lighter at the upper edge. Only faint soft vertical strands and wide hazy bands, all running straight down. Their contrast is extremely low, barely 4-6 percent darker or lighter than the base. A few irregular hairline fibers are allowed, but the image should read as mostly uninterrupted pale beige at mobile size.\nA soft painted game illustration: large calm color areas, finely blended edges, very subtle paper grain. NOT a macro photograph. No tactile thickness, no raised threads, no basket weave or wicker, no lattice, no horizontal reeds, no rope, no knots, no 3D shading, no shine. No visible ribbed corrugation or repetitive hard ruled lines. Think simple 2D straw-paper surface, pale cream and tan, matching delicate flat hand-inked cats.\nFull image from edge to edge is the same material; no outer border, no separate mat object, no background, no props, no hands, no cats, no letters or words, no UI, no logos, no watermark."
+      },
+      "bytes": 4528,
+      "sha256": "a3088495e109be41fdf49c9d2f847870a54544f650997a0a8012f1fe2d50b698",
+      "width": 1080,
+      "height": 360,
+      "aspect_ratio": "1080:360"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "d71ff4c0f0c72fc73ff2afa46481693bff4e66c1a198ebade2b29e3861da91e0",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

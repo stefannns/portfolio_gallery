@@ -3,7 +3,7 @@
     {
       "id": "INITIAL_PAPER_LENGTH",
       "kind": "number",
-      "label": "Initial paper length",
+      "label": "紙の初期の長さ",
       "value": 156,
       "default": 156,
       "min": 100,
@@ -13,7 +13,7 @@
     {
       "id": "MAX_PAPER_LENGTH",
       "kind": "number",
-      "label": "Visible paper length",
+      "label": "見えている紙の長さ",
       "value": 304,
       "default": 304,
       "min": 220,
@@ -23,7 +23,7 @@
     {
       "id": "RECYCLE_LENGTH",
       "kind": "number",
-      "label": "Recycle length",
+      "label": "紙を再利用する長さ",
       "value": 118,
       "default": 118,
       "min": 70,
@@ -33,7 +33,7 @@
     {
       "id": "PULL_THRESHOLD",
       "kind": "number",
-      "label": "Pull release threshold",
+      "label": "引っ張り解除のしきい値",
       "value": 28,
       "default": 28,
       "min": 12,
@@ -43,7 +43,7 @@
     {
       "id": "PAPER_WIDTH",
       "kind": "number",
-      "label": "Paper width",
+      "label": "紙の幅",
       "value": 72,
       "default": 72,
       "min": 54,
@@ -53,7 +53,7 @@
     {
       "id": "PHASE_PER_PIXEL",
       "kind": "number",
-      "label": "Roll texture motion",
+      "label": "ロールの模様の動き",
       "value": 0.9,
       "default": 0.9,
       "min": 0.4,
@@ -64,14 +64,14 @@
   "texts": [
     {
       "id": "HINT_TEXT",
-      "label": "Interaction hint",
+      "label": "操作のヒント",
       "value": "下に引いて紙をほどこう",
       "default": "下に引いて紙をほどこう",
       "max_length": 30
     },
     {
       "id": "RESET_LABEL",
-      "label": "Reset accessibility label",
+      "label": "リセットの読み上げラベル",
       "value": "リセット",
       "default": "リセット",
       "max_length": 12

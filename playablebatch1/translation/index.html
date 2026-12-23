@@ -7,18 +7,24 @@
 <base href="/playablebatch1/translation/">
 <title>翻译工作台 · Playable lab</title>
 <link rel="stylesheet" href="./style.css?v=interactive-2">
-<script defer src="./app.js?v=capsules-1"></script>
+<link rel="stylesheet" href="/playablebatch1/bulk-downloads/bulk.css?v=1">
+<script defer src="/playablebatch1/bulk-downloads/bulk.js?v=1"></script>
+<script defer src="./app.js?v=batch1-20261223"></script>
 </head>
 <body>
 <header>
-  <div class="brand"><a href="/playablebatch1/" title="返回 Playable lab"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>Playable lab</a><span>/</span><h1>翻译工作台</h1></div>
+  <div class="brand"><a href="/playablebatch1/" title="返回 Playable lab" aria-label="返回 Playable lab"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>Playable lab</a><span>/</span><h1>翻译工作台</h1></div>
   <nav aria-label="翻译项目">
     <button data-group="topics">话题作品 <small>23</small></button>
     <button data-group="published">已上线作品 <small>99</small></button>
     <button data-group="ink">Ink 模板</button>
     <button data-group="capsules">胶囊与模板 <small>30</small></button>
+    <a href="/playablebatch1/flora/" style="font-size:13px;color:inherit;text-decoration:none;padding:10px 8px;white-space:nowrap">冷启动-flora ↗</a>
   </nav>
-  <button id="export" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>导出 CSV</button>
+  <div class="header-actions">
+    <button id="bulk-download" type="button" aria-haspopup="dialog" aria-controls="bulk-dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M5 13H3v7h18v-7h-2"/></svg>批量下载</button>
+    <button id="export" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3H5v18h14V9zm0 0v6h6M9 13h6m-6 4h6"/></svg>导出 CSV</button>
+  </div>
 </header>
 <div id="notice" role="status">正在加载翻译清单…</div>
 <main hidden>

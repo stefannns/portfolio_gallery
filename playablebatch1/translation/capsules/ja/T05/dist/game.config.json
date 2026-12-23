@@ -1,0 +1,222 @@
+{
+  "tweaks": [
+    {
+      "id": "QUESTION_COUNT",
+      "kind": "number",
+      "label": "問題数",
+      "value": 6,
+      "default": 6,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "id": "SCORE_MULTIPLIER",
+      "kind": "number",
+      "label": "スコア倍率",
+      "value": 1,
+      "default": 1,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "QUIZ_TITLE",
+      "label": "クイズタイトル",
+      "value": "あなたの隠れた天職は？",
+      "default": "あなたの隠れた天職は？",
+      "max_length": 26
+    },
+    {
+      "id": "RESULT_EYEBROW",
+      "label": "結果の見出し",
+      "value": "あなたの隠れた天職",
+      "default": "あなたの隠れた天職",
+      "max_length": 20
+    },
+    {
+      "id": "QUESTION_REALISTIC",
+      "label": "質問1",
+      "value": "部品が27個もある棚、自分で組み立てたい？",
+      "default": "部品が27個もある棚、自分で組み立てたい？",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_INVESTIGATIVE",
+      "label": "質問2",
+      "value": "ふと思いついた仮説、ちょっと実験して確かめたい？",
+      "default": "ふと思いついた仮説、ちょっと実験して確かめたい？",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_ARTISTIC",
+      "label": "質問3",
+      "value": "このメニュー、すごく地味。デザインし直したい？",
+      "default": "このメニュー、すごく地味。デザインし直したい？",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_SOCIAL",
+      "label": "質問4",
+      "value": "誰かの学びを、その人のペースに合わせて手伝うのは楽しそう？",
+      "default": "誰かの学びを、その人のペースに合わせて手伝うのは楽しそう？",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_ENTERPRISING",
+      "label": "質問5",
+      "value": "いいアイデアが浮かんだら、みんなを説得してみたい？",
+      "default": "いいアイデアが浮かんだら、みんなを説得してみたい？",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_CONVENTIONAL",
+      "label": "質問6",
+      "value": "ごちゃごちゃのフォルダ。整理するとスッキリする？",
+      "default": "ごちゃごちゃのフォルダ。整理するとスッキリする？",
+      "max_length": 72
+    },
+    {
+      "id": "OPTION_HARD_PASS",
+      "label": "選択肢：絶対イヤ",
+      "value": "絶対イヤ",
+      "default": "絶対イヤ",
+      "max_length": 20
+    },
+    {
+      "id": "OPTION_MAYBE",
+      "label": "選択肢：どちらとも言えない",
+      "value": "どちらとも言えない",
+      "default": "どちらとも言えない",
+      "max_length": 20
+    },
+    {
+      "id": "OPTION_SOUNDS_FUN",
+      "label": "選択肢：楽しそう",
+      "value": "楽しそう",
+      "default": "楽しそう",
+      "max_length": 20
+    },
+    {
+      "id": "OPTION_ABSOLUTELY",
+      "label": "選択肢：ぜひやりたい",
+      "value": "ぜひやりたい",
+      "default": "ぜひやりたい",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "RESULT_CASHIER",
+      "label": "上の空のレジ係の写真",
+      "path": "./assets/results/cashier.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_REPAIR",
+      "label": "修理の達人の写真",
+      "path": "./assets/results/repair.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_TRAFFIC",
+      "label": "交通整理のボスの写真",
+      "path": "./assets/results/traffic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_ARTIST",
+      "label": "肖像画家の写真",
+      "path": "./assets/results/artist.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_PUNK",
+      "label": "暴れん坊パンクロッカーの写真",
+      "path": "./assets/results/punk.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_MOVIE_STAR",
+      "label": "レッドカーペットの主役の写真",
+      "path": "./assets/results/movie-star.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_CHEF",
+      "label": "てんてこ舞いのシェフの写真",
+      "path": "./assets/results/chef.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_LAWYER",
+      "label": "異議あり弁護士の写真",
+      "path": "./assets/results/lawyer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_DJ",
+      "label": "無表情なDJの写真",
+      "path": "./assets/results/dj.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_FLIGHT",
+      "label": "時差ボケの客室乗務員の写真",
+      "path": "./assets/results/flight.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_FIREFIGHTER",
+      "label": "消防署のヒーローの写真",
+      "path": "./assets/results/firefighter.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_FASHION",
+      "label": "ファッション審査員の写真",
+      "path": "./assets/results/fashion.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_ANCHOR",
+      "label": "真顔のニュースキャスターの写真",
+      "path": "./assets/results/anchor.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_BOXER",
+      "label": "小さなヘビー級の写真",
+      "path": "./assets/results/boxer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_DOCTOR",
+      "label": "夜勤ドクターの写真",
+      "path": "./assets/results/doctor.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DEFAULT_USER_AVATAR",
+      "label": "既定のユーザーアバター（取得失敗時）",
+      "path": "./assets/img_user_avatar_default_3x.webp",
+      "replaceable": false
+    },
+    {
+      "id": "TIKTOK_PLAYABLE_WATERMARK",
+      "label": "TikTok Playableウォーターマーク",
+      "path": "./assets/tiktok-playable-watermark.svg",
+      "replaceable": false
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

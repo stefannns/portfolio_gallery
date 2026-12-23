@@ -1,0 +1,87 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "AUTO_ADVANCE_MS",
+      "kind": "number",
+      "label": "正解の表示時間",
+      "value": 1450,
+      "default": 1450,
+      "min": 500,
+      "max": 10000,
+      "step": 50
+    },
+    {
+      "id": "REPLAY_FONT_SIZE",
+      "kind": "number",
+      "label": "再プレイボタンの文字サイズ",
+      "value": 20,
+      "default": 20,
+      "min": 17,
+      "max": 24,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲーム名",
+      "value": "この絵の人はだれ？",
+      "default": "この絵の人はだれ？",
+      "max_length": 32
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "クリア後の再プレイボタン",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 24
+    },
+    {
+      "id": "TRY_AGAIN",
+      "label": "失敗後の再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "PORTRAITS",
+      "label": "肖像画",
+      "path": "./assets/portraits.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PORTRAITS_A",
+      "label": "追加の肖像画 A",
+      "path": "./assets/portraits-extra-a.jpg",
+      "replaceable": true
+    },
+    {
+      "id": "PORTRAITS_B",
+      "label": "追加の肖像画 B",
+      "path": "./assets/portraits-extra-b.jpg",
+      "replaceable": true
+    },
+    {
+      "id": "TEAPOT_PORTRAIT",
+      "label": "ティーポットと扇子の人物",
+      "path": "./assets/teapot-fan-distinct.jpg",
+      "replaceable": true
+    },
+    {
+      "id": "CLUE_DIVIDER",
+      "label": "ヒントの区切り線",
+      "path": "./assets/clue-divider.svg",
+      "replaceable": true
+    }
+  ]
+}

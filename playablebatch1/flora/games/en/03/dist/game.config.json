@@ -1,0 +1,90 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "My Photo Stamps",
+      "default": "My Photo Stamps",
+      "max_length": 25
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start",
+      "value": "Start",
+      "default": "Start",
+      "max_length": 15
+    },
+    {
+      "id": "TEXT_COLLECTION",
+      "label": "Collection title",
+      "value": "My Collection",
+      "default": "My Collection",
+      "max_length": 25
+    },
+    {
+      "id": "TEXT_EMPTY",
+      "label": "Empty collection message",
+      "value": "No stamps yet. Create your first one!",
+      "default": "No stamps yet. Create your first one!",
+      "max_length": 50
+    },
+    {
+      "id": "BTN_CREATE",
+      "label": "Create stamp",
+      "value": "Create Stamp",
+      "default": "Create Stamp",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_SAVE",
+      "label": "Save",
+      "value": "Save",
+      "default": "Save",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_DELETE",
+      "label": "Delete",
+      "value": "Delete",
+      "default": "Delete",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_BACK",
+      "label": "Back",
+      "value": "Back",
+      "default": "Back",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_CHOOSE_PHOTO",
+      "label": "Choose photo",
+      "value": "Choose Photo",
+      "default": "Choose Photo",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "SAMPLE_PHOTO",
+      "label": "Window photograph",
+      "path": "./assets/user-sample-coast.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SAMPLE_PHOTO_2",
+      "label": "Coastal photograph",
+      "path": "./assets/user-sample-coast.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "image_expression",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

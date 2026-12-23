@@ -1,0 +1,49 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Connect the Numbers",
+      "default": "Connect the Numbers",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Connect the Numbers number path puzzle",
+      "value": "Connect the Numbers number path puzzle",
+      "default": "Connect the Numbers number path puzzle",
+      "max_length": 50
+    },
+    {
+      "id": "LABEL_2",
+      "label": "This puzzle needs JavaScript to play.",
+      "value": "This puzzle needs JavaScript to play.",
+      "default": "This puzzle needs JavaScript to play.",
+      "max_length": 49
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Level 1 of 3",
+      "value": "Level 1 of 3",
+      "default": "Level 1 of 3",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Play Again",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

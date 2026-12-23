@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "game_id": "06b",
+  "locale": "en",
+  "style_anchor": "A pair of colorful clogs decorated with small collectible charms.",
+  "font_profile": {
+    "bundled_files": [],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/charms-figma-r12.webp",
+      "kind": "image",
+      "description": "Provided image used by Charm My Clogs: charms figma r12.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "bdaa8abeb43a979206682ad430e2fafdf0c0f94ac55c0b6c3753a9ab1a423a5f"
+      },
+      "bytes": 649012,
+      "sha256": "07d986d3a83c0fca68b63dacbbf83030ac3b0a899a2289715915765eab7a2f23",
+      "width": 1408,
+      "height": 1408,
+      "aspect_ratio": "1408:1408"
+    },
+    {
+      "path": "assets/charms-selected.webp",
+      "kind": "image",
+      "description": "Provided image used by Charm My Clogs: charms selected.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "bdaa8abeb43a979206682ad430e2fafdf0c0f94ac55c0b6c3753a9ab1a423a5f"
+      },
+      "bytes": 402038,
+      "sha256": "403312e40fa5057b11d490e411ebafddebcf97d5684dc4f3fd6fb22073fa3416",
+      "width": 704,
+      "height": 704,
+      "aspect_ratio": "704:704"
+    },
+    {
+      "path": "assets/img_user_avatar_default_3x.png",
+      "kind": "image",
+      "description": "Provided image used by Charm My Clogs: img user avatar default 3x.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "bdaa8abeb43a979206682ad430e2fafdf0c0f94ac55c0b6c3753a9ab1a423a5f"
+      },
+      "bytes": 3884,
+      "sha256": "608acd85b73b47fd66d80686c6b1b606c1dba1486567734e09a6f87bda650dad",
+      "width": 288,
+      "height": 288,
+      "aspect_ratio": "288:288"
+    },
+    {
+      "path": "assets/shoes-edge.webp",
+      "kind": "image",
+      "description": "Provided image used by Charm My Clogs: shoes edge.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "bdaa8abeb43a979206682ad430e2fafdf0c0f94ac55c0b6c3753a9ab1a423a5f"
+      },
+      "bytes": 976708,
+      "sha256": "38ce770ec5dbb68b1013e5a4014d4377e8f2f38331800ece96899d28019d25a0",
+      "width": 1289,
+      "height": 1221,
+      "aspect_ratio": "1289:1221"
+    },
+    {
+      "path": "assets/silicone-support.webp",
+      "kind": "image",
+      "description": "Provided image used by Charm My Clogs: silicone support.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "bdaa8abeb43a979206682ad430e2fafdf0c0f94ac55c0b6c3753a9ab1a423a5f"
+      },
+      "bytes": 493814,
+      "sha256": "51ffea14b45b1d3d9ad92c90e4ee6fc67d45df389d5681f730860dd54fb3aa34",
+      "width": 1286,
+      "height": 1223,
+      "aspect_ratio": "1286:1223"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "bdaa8abeb43a979206682ad430e2fafdf0c0f94ac55c0b6c3753a9ab1a423a5f",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

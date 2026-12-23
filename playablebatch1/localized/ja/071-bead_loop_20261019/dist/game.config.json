@@ -14,7 +14,8 @@
     {
       "id": "CAT_TEXTURE",
       "label": "猫ビーズの模様",
-      "path": "assets/textures/tabby-face.jpg"
+      "path": "assets/textures/tabby-face.jpg",
+      "replaceable": true
     }
   ],
   "playable": {

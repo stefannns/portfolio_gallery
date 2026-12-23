@@ -1,0 +1,228 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲーム名",
+      "value": "このサッカー選手はだれ？",
+      "default": "このサッカー選手はだれ？",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_RULES",
+      "label": "ルール",
+      "value": "パネルを開いて選手を当てよう。開く枚数が少ないほど高得点！",
+      "default": "パネルを開いて選手を当てよう。開く枚数が少ないほど高得点！",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始ボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_REPLAY",
+      "label": "再プレイボタン",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 15
+    },
+    {
+      "id": "TXT_ROUND",
+      "label": "ラウンド表示",
+      "value": "ラウンド",
+      "default": "ラウンド",
+      "max_length": 10
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "得点表示",
+      "value": "合計スコア",
+      "default": "合計スコア",
+      "max_length": 25
+    },
+    {
+      "id": "TXT_MIN_REVEALED",
+      "label": "最少パネル記録",
+      "value": "開いた最少枚数",
+      "default": "開いた最少枚数",
+      "max_length": 30
+    },
+    {
+      "id": "TXT_VICTORY",
+      "label": "勝利メッセージ",
+      "value": "チャンピオン！",
+      "default": "チャンピオン！",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_GAMEOVER",
+      "label": "終了メッセージ",
+      "value": "ゲームオーバー",
+      "default": "ゲームオーバー",
+      "max_length": 20
+    },
+    {
+      "id": "P1_NAME",
+      "label": "選手1の名前",
+      "value": "リオネル・メッシ",
+      "default": "リオネル・メッシ",
+      "max_length": 30
+    },
+    {
+      "id": "P1_W1",
+      "label": "選手1の誤答1",
+      "value": "パウロ・ディバラ",
+      "default": "パウロ・ディバラ",
+      "max_length": 30
+    },
+    {
+      "id": "P1_W2",
+      "label": "選手1の誤答2",
+      "value": "アンヘル・ディ・マリア",
+      "default": "アンヘル・ディ・マリア",
+      "max_length": 30
+    },
+    {
+      "id": "P2_NAME",
+      "label": "選手2の名前",
+      "value": "クリスティアーノ・ロナウド",
+      "default": "クリスティアーノ・ロナウド",
+      "max_length": 30
+    },
+    {
+      "id": "P2_W1",
+      "label": "選手2の誤答1",
+      "value": "ブルーノ・フェルナンデス",
+      "default": "ブルーノ・フェルナンデス",
+      "max_length": 30
+    },
+    {
+      "id": "P2_W2",
+      "label": "選手2の誤答2",
+      "value": "ジョアン・フェリックス",
+      "default": "ジョアン・フェリックス",
+      "max_length": 30
+    },
+    {
+      "id": "P3_NAME",
+      "label": "選手3の名前",
+      "value": "キリアン・エムバペ",
+      "default": "キリアン・エムバペ",
+      "max_length": 30
+    },
+    {
+      "id": "P3_W1",
+      "label": "選手3の誤答1",
+      "value": "アントワーヌ・グリーズマン",
+      "default": "アントワーヌ・グリーズマン",
+      "max_length": 30
+    },
+    {
+      "id": "P3_W2",
+      "label": "選手3の誤答2",
+      "value": "オリヴィエ・ジルー",
+      "default": "オリヴィエ・ジルー",
+      "max_length": 30
+    },
+    {
+      "id": "P4_NAME",
+      "label": "選手4の名前",
+      "value": "ネイマール",
+      "default": "ネイマール",
+      "max_length": 30
+    },
+    {
+      "id": "P4_W1",
+      "label": "選手4の誤答1",
+      "value": "ヴィニシウス・ジュニオール",
+      "default": "ヴィニシウス・ジュニオール",
+      "max_length": 30
+    },
+    {
+      "id": "P4_W2",
+      "label": "選手4の誤答2",
+      "value": "リシャルリソン",
+      "default": "リシャルリソン",
+      "max_length": 30
+    },
+    {
+      "id": "P5_NAME",
+      "label": "選手5の名前",
+      "value": "ルカ・モドリッチ",
+      "default": "ルカ・モドリッチ",
+      "max_length": 30
+    },
+    {
+      "id": "P5_W1",
+      "label": "選手5の誤答1",
+      "value": "マテオ・コヴァチッチ",
+      "default": "マテオ・コヴァチッチ",
+      "max_length": 30
+    },
+    {
+      "id": "P5_W2",
+      "label": "選手5の誤答2",
+      "value": "イヴァン・ペリシッチ",
+      "default": "イヴァン・ペリシッチ",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_P1",
+      "label": "選手1の写真",
+      "path": "./assets/portrait-original-1-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-1-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-1-1280.webp"
+    },
+    {
+      "id": "IMG_P2",
+      "label": "選手2の写真",
+      "path": "./assets/portrait-original-2-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-2-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-2-1280.webp"
+    },
+    {
+      "id": "IMG_P3",
+      "label": "選手3の写真",
+      "path": "./assets/portrait-original-3-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-3-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-3-1280.webp"
+    },
+    {
+      "id": "IMG_P4",
+      "label": "選手4の写真",
+      "path": "./assets/portrait-original-4-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-4-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-4-1280.webp"
+    },
+    {
+      "id": "IMG_P5",
+      "label": "選手5の写真",
+      "path": "./assets/portrait-original-5-1280.webp",
+      "replaceable": true,
+      "compact_path": "./assets/portrait-original-5-1280.webp",
+      "compact_width": 1280,
+      "compact_source": "./assets/portrait-original-5-1280.webp"
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Guardian Animal",
+      "default": "Guardian Animal",
+      "max_length": 20
+    },
+    {
+      "id": "INTRO_DESC",
+      "label": "Intro Description",
+      "value": "Discover Your",
+      "default": "Discover Your",
+      "max_length": 200
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start Button",
+      "value": "Tap to Start",
+      "default": "Tap to Start",
+      "max_length": 15
+    },
+    {
+      "id": "LOADING_1",
+      "label": "Loading Text 1",
+      "value": "",
+      "default": "",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_2",
+      "label": "Loading Text 2",
+      "value": "",
+      "default": "",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_3",
+      "label": "Loading Text 3",
+      "value": "",
+      "default": "",
+      "max_length": 40
+    },
+    {
+      "id": "RES_SUBTITLE",
+      "label": "Result Subtitle",
+      "value": "Your Guardian Animal",
+      "default": "Your Guardian Animal",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RETAKE",
+      "label": "Retake Button",
+      "value": "Start Over",
+      "default": "Start Over",
+      "max_length": 20
+    },
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Guardian Animal",
+      "default": "Guardian Animal",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_SILHOUETTE",
+      "label": "Cover emblem (managed with the cover module)",
+      "path": "./assets/cover-pangolin-v3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "RESULT_LION",
+      "label": "lion result badge",
+      "path": "./assets/result-lion.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_UNICORN",
+      "label": "unicorn result badge",
+      "path": "./assets/result-unicorn.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_OWL",
+      "label": "owl result badge",
+      "path": "./assets/result-owl.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_WOLF",
+      "label": "wolf result badge",
+      "path": "./assets/result-wolf.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_SNAKE",
+      "label": "snake result badge",
+      "path": "./assets/result-snake.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_DEER",
+      "label": "deer result badge",
+      "path": "./assets/result-deer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_RAVEN",
+      "label": "raven result badge",
+      "path": "./assets/result-raven.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_PANGOLIN",
+      "label": "pangolin result badge",
+      "path": "./assets/result-pangolin-v2.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

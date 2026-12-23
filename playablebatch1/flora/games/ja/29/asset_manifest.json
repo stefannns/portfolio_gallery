@@ -1,0 +1,1044 @@
+{
+  "schema_version": 1,
+  "game_id": "29",
+  "locale": "ja",
+  "style_anchor": "A crayon-textured kitten dress-up scene with layered costumes and a soft rug.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "candidate-E.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「子猫の着せ替え」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/ai-reference/black-ai.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 93174,
+      "sha256": "784a08710f17e6471bb1f2f217b7b8b138cc4d39a872fa5d9cb2005828c5fd5e",
+      "width": 1145,
+      "height": 1373,
+      "aspect_ratio": "1145:1373"
+    },
+    {
+      "path": "assets/ai-reference/calico-ai.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 86940,
+      "sha256": "afa2533fd50e687625fee0693eb4cd9486852c89664d20800321c76301bdcd20",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/ai-reference/cow-ai.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 85600,
+      "sha256": "87ed157cab984be4a693d27b9eca15e011489b20eb2098fa9e3dafea6e15a31f",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/ai-reference/shorthair-classic-r6.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 118324,
+      "sha256": "5109b24e646b004913db9740f5bacb3080eea0ab931779ed41c868f16f659624",
+      "width": 1144,
+      "height": 1375,
+      "aspect_ratio": "1144:1375"
+    },
+    {
+      "path": "assets/ai-reference/siamese-ai.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 76386,
+      "sha256": "5f3159cb49e8eaadf870e60662be095b01e18346d3243c1ea3382421bdb8ab90",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/ai-reference/tabby-mackerel-r6.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 128748,
+      "sha256": "fa99109f87a673bb14afc824c808bb85528b298f07617d70d8f097229fc86c93",
+      "width": 1145,
+      "height": 1373,
+      "aspect_ratio": "1145:1373"
+    },
+    {
+      "path": "assets/alien-repair-v11.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 109360,
+      "sha256": "ceb0418e6d3daaf42d43da9186f94e15db9ac82e27b7e293e55947746a21c017",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/antlers-repair-v11.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 312186,
+      "sha256": "285338274a8d2a5434e50b0d806fc98990024ed8ac1a9bf75995b002172e09cd",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/audio/meow-answer.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 6773,
+      "sha256": "335b6729400e662b71ecb517ece10609ea6d645168615e38057367c1c5811f38"
+    },
+    {
+      "path": "assets/audio/meow-black.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 6568,
+      "sha256": "76d2b6d86fc689734eba68cd2b5b424fd7ec5ac8fad8e957992c543455d292d5"
+    },
+    {
+      "path": "assets/audio/meow-cow.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 7948,
+      "sha256": "002b242ae5a9fee572488e7554cb539f7e6e3eef6b6b6cdd8e36fe4be66683a3"
+    },
+    {
+      "path": "assets/audio/meow-siamese.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 6099,
+      "sha256": "32d86664d92b19c6436890fc7c45ff50af537487ebfac5b676ea1bd5f614ffa5"
+    },
+    {
+      "path": "assets/audio/meow-small.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 7097,
+      "sha256": "e90d4872cb0f983f53cb9f54ef0bd839172e398499943b60affa4c7410522add"
+    },
+    {
+      "path": "assets/audio/meow-tabby.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 6847,
+      "sha256": "eb6fadde46e7871a6940cb060d2e1126f485b005c6971f40d7f4031f8c06b6cd"
+    },
+    {
+      "path": "assets/audio/meow.m4a",
+      "kind": "audio",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 9716,
+      "sha256": "4ed3e0a763a558714cf9f322fb18eb34d3a5c8cf3b8d8996a952840bf46089fb"
+    },
+    {
+      "path": "assets/bee-fitted-v10.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 184622,
+      "sha256": "615a11bebdd43deb9cc3ca7e5b9ca7159b454c417b8253e09ef996ea030bd013",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/bunny-ears-v12.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 254620,
+      "sha256": "5b041423e7f06e128d8602c352b17523953dcb12c268be0db5f71b3a1a2c8ce8",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/cache/coat-swatch-black.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 1412,
+      "sha256": "8ba70da5424aaba66f4c5ccb4edda41353639538b6a1c4fe9f3f9041bc34a612",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/coat-swatch-calico.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 4030,
+      "sha256": "a183b3a4e7c4f27910139b6d124a7e0fa7f3e8d688c862d06c6463cc6d77160a",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/coat-swatch-cow.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 2320,
+      "sha256": "3ab3befc1d9eeeab5e3ddfd2d35dacbc1e8507666eb85dce3590237da012fe99",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/coat-swatch-original.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 2950,
+      "sha256": "87eb9ab73dc182210f4d4e3d78ce94d6cd4faf4173c140dad325946a45ce06c6",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/coat-swatch-shorthair.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 4826,
+      "sha256": "aecc62b6c88a70ecc09219f1f8c2e8e38f5305617cc3d2717b44d772e36f5c2a",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/coat-swatch-siamese.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 2918,
+      "sha256": "d01a556b5b18478904bdb6636b8a67f09e131a3fca5ea2be8fff602358eed7da",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/coat-swatch-tabby.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 5200,
+      "sha256": "c4bc67b9c723aded284e35a279a9416af25ddf373d011d30fe065398b3e9d5e3",
+      "width": 144,
+      "height": 144,
+      "aspect_ratio": "144:144"
+    },
+    {
+      "path": "assets/cache/thumb-alien.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 5016,
+      "sha256": "da345e1160715ae33128f9b2386b4800f0607ef7a6907bab0e5ab93539e1af9b",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-antlers.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 7108,
+      "sha256": "f316764b2f6579129edc22d0b5b4629d4e9067300588a8c2480ff18156ddc3c0",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-bee.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 10476,
+      "sha256": "b9795af3c33d831fddf806c658a80ef61b6ea2f13786b388ed0e47ea3cd443d3",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-bunny.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 5488,
+      "sha256": "184a2a9bd131d1057e954af8615426e89f467b776b93c0787c74862e45049af7",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-christmas.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 5838,
+      "sha256": "ba77bd07ba97869639b266e180a6c58d241dd0f3ba1745399995be04813f57ec",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-denim.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 7222,
+      "sha256": "7d7a6609bb43eea0220973620081c5ee4dd39a4467572085a5168ad4edbc576b",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-holiday.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 6974,
+      "sha256": "eb9ed20e77b5c7dbdde0eeab36c259e5035691aa839e8300ab2c6db5bdef4e6c",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-paper.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 6782,
+      "sha256": "de8109ef49e0ba892550ad6c48db2ca1bdd8c05145c25c3480ee725ca305f5ac",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-pumpkin.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 5978,
+      "sha256": "28998b5ebf378034913fafdf73ffd8783d1f7852ec66829a85955a8bd5ed8b0c",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-raincoat.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 8700,
+      "sha256": "5d85695c2678f04158e375b00292373fcc69c6c017d377986165aa62e9014b4c",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-sheet.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 4552,
+      "sha256": "adc1dc1421e95d03f1449807793c19ff8a9eb5bb381c651bcaac082d43404d6d",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-tree.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 10582,
+      "sha256": "7d20c9b833df7d6036cdae71c2fb3323aafa9a39b29e5308cd48d5025bc5db3f",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/cache/thumb-witch.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 5272,
+      "sha256": "e7505d8d4898b781dd18e9b782efea5cb3cf3358d5059d5717c6102f607696c4",
+      "width": 174,
+      "height": 174,
+      "aspect_ratio": "174:174"
+    },
+    {
+      "path": "assets/christmas-hood-v13.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 166504,
+      "sha256": "680604366db223316ca65c0219feeff718c05bb220d669ca14fa3846c6f2bebd",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/coco-approved.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 137978,
+      "sha256": "4d5c4469a0bb48acf410ec39235f7c22ac56a3bd776df78fa93d01a3c841c0fc",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/coco-face-closed-v12.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 115416,
+      "sha256": "d017784c36adff4c8724fcbcbac7f69659c770acde93e1d522b740c1066a577f",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/coco-fitted-denim.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 179510,
+      "sha256": "438bd72c2a7862f5d2a1f897a62755de4b3c14563c13ab857f203999003ed9bc",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/coco-fitted-raincoat-v4.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 113694,
+      "sha256": "cfac2d45912b9587a63fffd341c04f98d0dd1feaae1585481973dc167de4c2af",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/coco-left-wink-v14.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 120164,
+      "sha256": "d4598f1618a68791cd2f40f210849e1d668f2e17b13fe1864001d407b1e2245b",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/denim-repair-v11.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 181216,
+      "sha256": "1975e0c3f45f7d02e1d441e5e06ad9958951d27779ad7746f564416e8058e10f",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「子猫の着せ替え」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 129704,
+      "sha256": "de3b3b9bbfbfceccb4addca4817ff0c036c6e4e0c3da60d6a33af387a8f123b2"
+    },
+    {
+      "path": "assets/foil-hat-original.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 225970,
+      "sha256": "c3acf099b3f93bee3d6571ef51a1fb12a351ff8548c3e13beb868c101de32625",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/fonts/candidate-E.woff2",
+      "kind": "font",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 20228,
+      "sha256": "88bf3f771e34339302a7a3c1e9a7f129e5ca0618dada4433d4719dadc96efa82"
+    },
+    {
+      "path": "assets/holiday-repair-v11.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 146954,
+      "sha256": "ff9182f37649f1fc766d883ee79f03b160e6c5dd0578dd3a2638bcc9f462e1ea",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/ivory-rug-r1.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 240110,
+      "sha256": "cdb1687aa2a20b659a97771bb4d8dcf17e72cabd61e92b845886e5b33acb7850",
+      "width": 1983,
+      "height": 793,
+      "aspect_ratio": "1983:793"
+    },
+    {
+      "path": "assets/material-bare.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 21364,
+      "sha256": "7ab631e1a9756a8fdae1f1b2edf176ae861746b5dba4942414010400a8b75e70",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/material-bee.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 127658,
+      "sha256": "aacaafc0d1d6496b4ea28e77b020d5ab05b4f9f80ea127f55d8b93e15666aed9",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/material-christmas.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 26652,
+      "sha256": "432092ee6918e22b44aaa3fd060027ae896f30172af290ad15bd2c69ff2c0621",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/material-denim.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 24112,
+      "sha256": "96c6f466caaa0db0e1330a10f7f99c691820cf6c0d8c54dc9567cbb5dae0f1d8",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/material-holiday.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 28452,
+      "sha256": "ef399c80fa6c65e492a2a86beace29b1a3125e9e4336d22797a10f9103572b54",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/material-raincoat.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 31008,
+      "sha256": "e802f3b186dfc4635aaa23bce956f98694d773b47bdc0d17a654ac02308f07bb",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/orange-ai-transparent-q92.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 238172,
+      "sha256": "3dab54d532c5f4cfe3bd985c86eaa4edba75203d0715e30a3358cf6ad0d86cfc",
+      "width": 1083,
+      "height": 1453,
+      "aspect_ratio": "1083:1453"
+    },
+    {
+      "path": "assets/paper-overlay-r10.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 65686,
+      "sha256": "10ecea8edc6794decd8d0d5984480da73dfd3121d016dee7170cf808ea7c51e3",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/pumpkin-repair-v11.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 114488,
+      "sha256": "ca75906c1bf8dd464b35cfcc2082f6d41a717cb246ea5f28fbcda2ff83cb0906",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/sheet-overlay-r9.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 60876,
+      "sha256": "47a79610920d7f2bd9b327a205f0f5bbfabaa0727f7365f9c2b1976ad1199670",
+      "width": 1145,
+      "height": 1374,
+      "aspect_ratio": "1145:1374"
+    },
+    {
+      "path": "assets/tree-rim-v10.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 222948,
+      "sha256": "4ed2686a3cbb8aa8139c9d2507502423e4753e7c2b4159b1e533a1ba04cf9704",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/witch_hat-v10.webp",
+      "kind": "image",
+      "description": "Original approved baseline asset, unchanged bytes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+        "original_label": "preserved_original"
+      },
+      "bytes": 181650,
+      "sha256": "8668deb4c9d5ae50857982655640b2f2c2b6c6488a02c137fb0e9fad8d884ea0",
+      "width": 1374,
+      "height": 1145,
+      "aspect_ratio": "1374:1145"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "3ab1d22839bac4442aca6a04084489d534344551ba0cac4060a7b9324b66105a",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

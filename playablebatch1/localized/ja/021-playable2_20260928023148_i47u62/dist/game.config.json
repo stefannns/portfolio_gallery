@@ -3,7 +3,7 @@
     {
       "id": "ENEMY_SPAWN_INTERVAL",
       "kind": "number",
-      "label": "Enemy Spawn Interval",
+      "label": "敵の出現間隔",
       "value": 1500,
       "default": 1500,
       "min": 500,
@@ -13,7 +13,7 @@
     {
       "id": "MAX_ENEMIES",
       "kind": "number",
-      "label": "Max Enemies",
+      "label": "敵の最大数",
       "value": 40,
       "default": 40,
       "min": 10,
@@ -23,7 +23,7 @@
     {
       "id": "PLAYER_SPEED",
       "kind": "number",
-      "label": "Player Speed",
+      "label": "プレイヤーの速さ",
       "value": 0.15,
       "default": 0.15,
       "min": 0.05,
@@ -34,35 +34,35 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "Game Title",
+      "label": "ゲームタイトル",
       "value": "アーミーコマンダー",
       "default": "アーミーコマンダー",
       "max_length": 30
     },
     {
       "id": "TXT_VICTORY",
-      "label": "Victory Text",
+      "label": "勝利時の文言",
       "value": "勝利",
       "default": "勝利",
       "max_length": 20
     },
     {
       "id": "TXT_TRY_AGAIN",
-      "label": "Try Again Button",
+      "label": "再挑戦ボタン",
       "value": "もう一度",
       "default": "もう一度",
       "max_length": 20
     },
     {
       "id": "TXT_POST",
-      "label": "Post Button",
+      "label": "投稿ボタン",
       "value": "プレイを投稿",
       "default": "プレイを投稿",
       "max_length": 20
     },
     {
       "id": "TXT_ALL_CLEARED",
-      "label": "Victory Subtext",
+      "label": "勝利時の補足文",
       "value": "敵を全滅させた！",
       "default": "敵を全滅させた！",
       "max_length": 50
@@ -71,7 +71,7 @@
   "images": [
     {
       "id": "UI_DEFEAT_PANEL",
-      "label": "Defeat Panel",
+      "label": "敗北パネル",
       "path": "./assets/ui_defeat_panel.png",
       "replaceable": true
     }

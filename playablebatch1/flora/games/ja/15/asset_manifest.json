@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "game_id": "15",
+  "locale": "ja",
+  "style_anchor": "An illustrated pancake kitchen with pouring, toppings and a finished food result.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「パンケーキキッチン」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/audio/fail.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（fail）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 59564,
+      "sha256": "e3d38aa2f969f1460f6728a12f25aa6483d1a5a53e07a5510c41467dc41fc81e"
+    },
+    {
+      "path": "assets/audio/flip.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（flip）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 22444,
+      "sha256": "469a9be2d5918be4859755a769ee438947c7ca74e917ef795fa64b94f54a9229"
+    },
+    {
+      "path": "assets/audio/land.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（land）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 67244,
+      "sha256": "d13797aa1303d76cf296aa33deb6408652a0b3d9155f1541ae395aba0d1fbcd6"
+    },
+    {
+      "path": "assets/audio/plate.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（plate）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 300844,
+      "sha256": "fc8349d8193f307a5329925ff80393b71a6d2792153b7bb29a68e50e87982e58"
+    },
+    {
+      "path": "assets/audio/pour.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（pour）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 409644,
+      "sha256": "0661fcd233f859b1b1db66938cf0524be117a3d66a9d8afe278109748d4bf87c"
+    },
+    {
+      "path": "assets/audio/pourEnd.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（pourEnd）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 53804,
+      "sha256": "80955c2197516db437b8100cd63c3bd1c7af57586276d7c34e6f0aa82c173191"
+    },
+    {
+      "path": "assets/audio/ready.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（ready）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 105004,
+      "sha256": "9fba51b28b2d157bcf031191cffa915c784770d994247c06c6aa40bff669256a"
+    },
+    {
+      "path": "assets/audio/sizzle.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（sizzle）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 681004,
+      "sha256": "6a7e08c4e882c1be0a8740e29df90b2bccd74f94c20dcd408b141fe8e6709e13"
+    },
+    {
+      "path": "assets/audio/spread.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（spread）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 519724,
+      "sha256": "0539a428fb6b19f85d78e4b03d8b251984c516d9c79af14f108cbb09451fb4d0"
+    },
+    {
+      "path": "assets/audio/success.wav",
+      "kind": "audio",
+      "description": "「パンケーキキッチン」で使用する素材（success）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 115244,
+      "sha256": "f2181770fba4e478c1cd52cb39a1a2d9685630686b5863db069b41521edd3fd0"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「パンケーキキッチン」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 72048,
+      "sha256": "4edd0aa4620a142ba68264850d57214b29d07db3516de5cb24b90790f79114af"
+    },
+    {
+      "path": "assets/fonts/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "「パンケーキキッチン」で使用する素材（Poppins Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「パンケーキキッチン」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/img_bag.svg",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（img bag）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 3568,
+      "sha256": "7c2d34d7ff8d245ad6f04fb46e0a16aef6f07dc21b6d1a360a3996d0d7641259",
+      "width": 100.0,
+      "height": 160.0,
+      "aspect_ratio": "100:160"
+    },
+    {
+      "path": "assets/perfectcook/BG_01.webp",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（BG 01）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 300158,
+      "sha256": "d2d647c7e21d8fcf6bfe137158488461bb0e814799fd78b5aef092ece87ee8a8",
+      "width": 720,
+      "height": 1330,
+      "aspect_ratio": "720:1330"
+    },
+    {
+      "path": "assets/perfectcook/BG_02.png",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（BG 02）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 162189,
+      "sha256": "74f1a92efb8511eefee120524704c9fe9a41774dd4e985519bc1a1bc028ba46f",
+      "width": 533,
+      "height": 582,
+      "aspect_ratio": "533:582"
+    },
+    {
+      "path": "assets/perfectcook/Button_CookAgain.png",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（Button CookAgain）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 5748,
+      "sha256": "69cb6b7213b5398c7b44578d704e4486543d9265002e5268c65f8c0dd63f656b",
+      "width": 296,
+      "height": 101,
+      "aspect_ratio": "296:101"
+    },
+    {
+      "path": "assets/perfectcook/Pan.png",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（Pan）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 259721,
+      "sha256": "42ffbde55821153f28b032ccf5515aa97b160001ba1adbf6eec47b7a08ceff1b",
+      "width": 696,
+      "height": 1067,
+      "aspect_ratio": "696:1067"
+    },
+    {
+      "path": "assets/perfectcook/Text_Perfect.png",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（Text Perfect）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 38676,
+      "sha256": "46eb6d434b7384c7cd5545d44b4a2a282fd9a9576d55e1780fd62e9ba99a2368",
+      "width": 547,
+      "height": 149,
+      "aspect_ratio": "547:149"
+    },
+    {
+      "path": "assets/perfectcook/Time_box.png",
+      "kind": "image",
+      "description": "「パンケーキキッチン」で使用する素材（Time box）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30"
+      },
+      "bytes": 2969,
+      "sha256": "46d71f6e877ebcbaaeeb2ab87bf27f634a6cc4206fe589b251ef88aa99888ed7",
+      "width": 276,
+      "height": 101,
+      "aspect_ratio": "276:101"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "3b2d475b5d4571316fea435c0b0c9792ead99e29a8a2e8b3699986e3c6693e30",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

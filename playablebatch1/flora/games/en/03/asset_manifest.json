@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "game_id": "03",
+  "locale": "en",
+  "style_anchor": "Photographic postage stamps with decorative frames and a personal card layout.",
+  "font_profile": {
+    "bundled_files": [
+      "BodoniModa-600-PLAYABLE-WW2C5WHB.woff2",
+      "Poppins-Bold-GVGKEBAU.woff2",
+      "Poppins-Regular-UQ55KEKU.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/BodoniModa-600-PLAYABLE-WW2C5WHB.woff2",
+      "kind": "font",
+      "description": "Provided font used by My Photo Stamps: BodoniModa 600 PLAYABLE WW2C5WHB.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 1488,
+      "sha256": "077771545197712a08ccf239be288439539928af1df600262ee373e38a044db7"
+    },
+    {
+      "path": "assets/Poppins-Bold-GVGKEBAU.woff2",
+      "kind": "font",
+      "description": "Provided font used by My Photo Stamps: Poppins Bold GVGKEBAU.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/Poppins-Regular-UQ55KEKU.woff2",
+      "kind": "font",
+      "description": "Provided font used by My Photo Stamps: Poppins Regular UQ55KEKU.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/approved-cover-r46/record-player-crayon-neutral-v2.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: record player crayon neutral v2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 496474,
+      "sha256": "5a783312cdee1142ff45bcc9efd79e6dca27f0919235b643a2689587c1976b40",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/designed-stamps/botanic-post-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: botanic post thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 77846,
+      "sha256": "b08a9aed6ed6c8598c3fa64e050c938667e6e4f2cccdd02c18876858edbbf592",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/designed-stamps/botanic-post.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: botanic post.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 156452,
+      "sha256": "2708ce32e03cc9666270af96528696ce596987a466f24a1f0ccd8eb2671d0e1e",
+      "width": 960,
+      "height": 960,
+      "aspect_ratio": "960:960"
+    },
+    {
+      "path": "assets/designed-stamps/tidal-post-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: tidal post thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 55848,
+      "sha256": "3d4006ae75e94227ccb918758a22d120215e0c295890caddc4b906ce80162483",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/designed-stamps/tidal-post.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: tidal post.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 92912,
+      "sha256": "bcf176de4073eca64304bf77fdaf43a1a3fdebae7d4c40bc698c6d6a39f36269",
+      "width": 960,
+      "height": 960,
+      "aspect_ratio": "960:960"
+    },
+    {
+      "path": "assets/editorial-stamps/city-notes.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: city notes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 51288,
+      "sha256": "0b21bf563c6fb849d3e07fce4a7af73fac9bcb14dc29095fd95f5a6f81a55eca",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/editorial-stamps/day-trip.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: day trip.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 35016,
+      "sha256": "fdf19cbdd5c38ca1ccb8bd95b0989a09bb0b6d2e4d9d28cdd10716b7272b7d2e",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/editorial-stamps/in-bloom.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: in bloom.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 46080,
+      "sha256": "62de93d07ed8de06e307485630f5250e56c6fec956ca52201cdeee01ab98cfbc",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/editorial-stamps/sea-you.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: sea you.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 48822,
+      "sha256": "f9c72a40eee0bdd6a59816d28f10e6e26d175475f5adc493dac77206038ded0b",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/editorial-stamps/slow-morning.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: slow morning.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 32082,
+      "sha256": "79764db86c0e4607618e5abd0e2b55871b54071e20ceb8eed6ab35b2f91fe87a",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/editorial-stamps/stay-cool.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: stay cool.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 32354,
+      "sha256": "1ebec161ce7ca9aeac4b03c61502bd4d1e9fa3741dad9bf4790b067d69276023",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/fonts/bodoni/OFL.txt",
+      "kind": "license",
+      "description": "Provided license used by My Photo Stamps: OFL.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 4399,
+      "sha256": "86279342767d5f3e6b07b49dd591f196dcb0ec9ec8b9ea339c09221e61863d46"
+    },
+    {
+      "path": "assets/generated-paris/au-petit-jour-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: au petit jour thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 42968,
+      "sha256": "c870d0d0e6b9880d2599561e5d3eba582073391b66bf2d4ea8ce3ddd155f8f33",
+      "width": 384,
+      "height": 384,
+      "aspect_ratio": "384:384"
+    },
+    {
+      "path": "assets/generated-paris/au-petit-jour.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: au petit jour.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 116964,
+      "sha256": "96e7dc84f517aed028493d7697f1f6ed3ce50918314f4cd1b00b835d1377ba68",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/img_user_avatar_default_3x.png",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: img user avatar default 3x.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 3884,
+      "sha256": "608acd85b73b47fd66d80686c6b1b606c1dba1486567734e09a6f87bda650dad",
+      "width": 288,
+      "height": 288,
+      "aspect_ratio": "288:288"
+    },
+    {
+      "path": "assets/photo-stamps/cherry-glass-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: cherry glass thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 44340,
+      "sha256": "9e7008be617bc9fe48fe0be1b6dda362e12299f9fc4fbd11cc4d99e1171855c0",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/photo-stamps/cherry-glass.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: cherry glass.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 88334,
+      "sha256": "0319ffc1d9b17d830a898496db100764c4361a40a776f46222ef691e7fdc0d80",
+      "width": 960,
+      "height": 960,
+      "aspect_ratio": "960:960"
+    },
+    {
+      "path": "assets/photo-stamps/silver-espresso-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: silver espresso thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 78876,
+      "sha256": "3ce209e9ed05544de57d4bebf9862142c7f8ea6f7f7b5e8d6aa77639c7a1bf4d",
+      "width": 640,
+      "height": 640,
+      "aspect_ratio": "640:640"
+    },
+    {
+      "path": "assets/photo-stamps/silver-espresso.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: silver espresso.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 159260,
+      "sha256": "25b0a3d29d9aea72d800057d2ffa1734d02dcb0c99b842a92e3933bf8271fe1b",
+      "width": 960,
+      "height": 960,
+      "aspect_ratio": "960:960"
+    },
+    {
+      "path": "assets/qa-camera.png",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: qa camera.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 8119,
+      "sha256": "3bb7559dc31fe4f53fd6f17a1c35adae7550a98174679647459f93dc9d427a46",
+      "width": 960,
+      "height": 1200,
+      "aspect_ratio": "960:1200"
+    },
+    {
+      "path": "assets/shared-machine-r4.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: shared machine r4.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 110176,
+      "sha256": "b9cfe33e6b5dc1762d5966cc4fea08c6db5ab9db91369dbeed583b6ff6764e41",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/user-sample-coast.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: user sample coast.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 1250824,
+      "sha256": "a3daaafa867086e046d65926551f00e871832190e2f6ffaaaf6de8b5d8a94dab",
+      "width": 1648,
+      "height": 2944,
+      "aspect_ratio": "1648:2944"
+    },
+    {
+      "path": "assets/user-stamps/flower-mug-large.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: flower mug large.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 38100,
+      "sha256": "2fb3a4f2321be4300886a19994fc17e6841728954a9f433285b98a69740b0e2f",
+      "width": 960,
+      "height": 1282,
+      "aspect_ratio": "960:1282"
+    },
+    {
+      "path": "assets/user-stamps/flower-mug-thumb.jpg",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: flower mug thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 13082,
+      "sha256": "9c6c6a597040ed70c4ca47e296b3deda9980074dd31afb2db5abf20906cc8c83",
+      "width": 320,
+      "height": 427,
+      "aspect_ratio": "320:427"
+    },
+    {
+      "path": "assets/user-stamps/green-popsicle-large.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: green popsicle large.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 53620,
+      "sha256": "4bdf7b873236abfcbb2ca07f12b5b778d954e9bf4a5602a04dca0439b0065b5a",
+      "width": 960,
+      "height": 1282,
+      "aspect_ratio": "960:1282"
+    },
+    {
+      "path": "assets/user-stamps/green-popsicle-thumb.jpg",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: green popsicle thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 13669,
+      "sha256": "1d9a86958ce3444aa38af3ad0b8dda6af9c951cc40e1dc2b38ac11f689f9275c",
+      "width": 320,
+      "height": 427,
+      "aspect_ratio": "320:427"
+    },
+    {
+      "path": "assets/user-stamps/painted-tulips-large.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: painted tulips large.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 450414,
+      "sha256": "eae65c7c9eb035cd60e72ecce24e5c17f1a9ab1e64897563af5f0f48bbb47451",
+      "width": 960,
+      "height": 1282,
+      "aspect_ratio": "960:1282"
+    },
+    {
+      "path": "assets/user-stamps/painted-tulips-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: painted tulips thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 74092,
+      "sha256": "4e8d49aeae4b4053be82bbf4bfa61c8e3b032126e04e327b3a372e2e1cbfd5fb",
+      "width": 320,
+      "height": 427,
+      "aspect_ratio": "320:427"
+    },
+    {
+      "path": "assets/user-stamps/red-building-large.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: red building large.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 282200,
+      "sha256": "d9b94658e293c0cb875024303a959d7fef14ab847ba337e3d6a3adf370dfd22d",
+      "width": 960,
+      "height": 1282,
+      "aspect_ratio": "960:1282"
+    },
+    {
+      "path": "assets/user-stamps/red-building-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: red building thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 33490,
+      "sha256": "9bb65164da518f1bb4cae0427cbe9dd6b3b94ec90a6aa7ddca359410b807008c",
+      "width": 320,
+      "height": 427,
+      "aspect_ratio": "320:427"
+    },
+    {
+      "path": "assets/user-stamps/teal-waves-large.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: teal waves large.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 372170,
+      "sha256": "99a98413bc0aa244482463eab0861b19dbde8075e10b00c99064ec428aedb6ad",
+      "width": 960,
+      "height": 1282,
+      "aspect_ratio": "960:1282"
+    },
+    {
+      "path": "assets/user-stamps/teal-waves-thumb.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: teal waves thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 54038,
+      "sha256": "d43fb2f44021ff85f3e0b46cf2d003f9cbb5b6137174a95f01992fe1df3959b9",
+      "width": 320,
+      "height": 427,
+      "aspect_ratio": "320:427"
+    },
+    {
+      "path": "assets/user-stamps/train-window-large.webp",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: train window large.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 123868,
+      "sha256": "114148815a2b01fd4bb8fb9a90f296dc84fac2a4a15ed85a5ee945256de88666",
+      "width": 960,
+      "height": 1282,
+      "aspect_ratio": "960:1282"
+    },
+    {
+      "path": "assets/user-stamps/train-window-thumb.jpg",
+      "kind": "image",
+      "description": "Provided image used by My Photo Stamps: train window thumb.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10"
+      },
+      "bytes": 35338,
+      "sha256": "adbee0c8c2aa7ab28dc0c4f24df1109dd6ea3de710c3745df578ab718f4070a6",
+      "width": 320,
+      "height": 427,
+      "aspect_ratio": "320:427"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "4fdc1cbab672226699c9c3ba47aae36e9b9966d18430138fbcbff2d1a2df4a10",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

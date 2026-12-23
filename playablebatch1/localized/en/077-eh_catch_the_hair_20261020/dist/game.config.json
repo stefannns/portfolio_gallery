@@ -34,7 +34,8 @@
       "id": "GUIDE",
       "label": "Opening guide",
       "value": "Tap to catch the hair",
-      "max_length": 64
+      "max_length": 64,
+      "default": "Tap to catch the hair"
     }
   ],
   "images": [

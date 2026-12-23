@@ -6,50 +6,58 @@
     {
       "path": "assets/bg_a.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with clothing item A worn; match the person, framing and lighting of the other outfit states.",
+      "produced_prompt": "",
       "description": "The approved outdoor selfie with clothing item A worn; match the person, framing and lighting of the other outfit states.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with clothing item A worn; match the person, framing and lighting of the other outfit states.",
+      "type": "image"
     },
     {
       "path": "assets/bg_ab.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with both clothing items worn; match the base photo framing and person.",
+      "produced_prompt": "",
       "description": "The approved outdoor selfie with both clothing items worn; match the base photo framing and person.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with both clothing items worn; match the base photo framing and person.",
+      "type": "image"
     },
     {
       "path": "assets/bg_b.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with clothing item B worn; match the person, framing and lighting of the other outfit states.",
+      "produced_prompt": "",
       "description": "The approved outdoor selfie with clothing item B worn; match the person, framing and lighting of the other outfit states.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved outdoor selfie with clothing item B worn; match the person, framing and lighting of the other outfit states.",
+      "type": "image"
     },
     {
       "path": "assets/bg_base.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved base outdoor selfie without either selectable clothing item; retain the current person and background framing.",
+      "produced_prompt": "",
       "description": "The approved base outdoor selfie without either selectable clothing item; retain the current person and background framing.",
       "aspect_ratio": "3:4",
       "size_tier": "full",
       "recommended_size": "1086x1448",
       "width": 1086,
       "height": 1448,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: The approved base outdoor selfie without either selectable clothing item; retain the current person and background framing.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/ui/DMSans.woff",
@@ -61,31 +69,36 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/item_a.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: Existing item a artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing item a artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1:1",
       "size_tier": "small",
       "recommended_size": "1254x1254",
       "width": 1254,
       "height": 1254,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: Existing item a artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/item_b.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: Existing item b artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing item b artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1:1",
       "size_tier": "small",
       "recommended_size": "1254x1254",
       "width": 1254,
       "height": 1254,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A casual outdoor selfie fashion toy with a consistent person across outfit states. Preserve the original approved photo framing, scarf and jacket variants, floating clothing cutouts and guide clear of the face. Asset requirement: Existing item b artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -99,8 +112,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/fonts/ui/DMSans.woff"
+  ]
 }

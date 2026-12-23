@@ -13,19 +13,22 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/icon_mask.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A deliberately coarse pixel-art underwater descent. Preserve the small blocky diver and fish silhouettes, depth-based darkening, vertical depth scale and compact time-and-depth result. Asset requirement: Existing Snorkel Mask Icon artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Snorkel Mask Icon artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "1304:2829",
       "size_tier": "small",
       "recommended_size": "1304x2829",
       "width": 1304,
       "height": 2829,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A deliberately coarse pixel-art underwater descent. Preserve the small blocky diver and fish silhouettes, depth-based darkening, vertical depth scale and compact time-and-depth result. Asset requirement: Existing Snorkel Mask Icon artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -39,8 +42,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

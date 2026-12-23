@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "game_id": "09",
+  "locale": "en",
+  "style_anchor": "Cream paper, pale blue hand-drawn stripes, navy handwritten text and a slightly tilted receipt. Minimal unfilled coffee-counter line art on quiz screens; photorealistic Korean cafe drinks on result receipts.",
+  "font_profile": {
+    "bundled_files": [
+      "NanumPenScript-Latin.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/answer.wav",
+      "kind": "audio",
+      "description": "Answer feedback sound.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_audio"
+      },
+      "bytes": 13004,
+      "sha256": "f312d51eed3380c0af15c0b89519b66cb1535e8c108057c77964e3f6b8190fb9"
+    },
+    {
+      "path": "assets/complete.wav",
+      "kind": "audio",
+      "description": "Completion feedback sound.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_audio"
+      },
+      "bytes": 20684,
+      "sha256": "79b64b66cdb77c2e41d08fe4e23b049e5e5d81242494b73ea7aa32104ae5d9e0"
+    },
+    {
+      "path": "assets/cover.webp",
+      "kind": "image",
+      "description": "Static website poster only. Not loaded by the game.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "composited_approved_artwork"
+      },
+      "bytes": 143800,
+      "sha256": "2b04c819d683a73c711f6efa8743e25a9efab504eec45d10a92509a66e47c64d",
+      "width": 1170,
+      "height": 1794,
+      "aspect_ratio": "1170:1794"
+    },
+    {
+      "path": "assets/drinks/berry.webp",
+      "kind": "image",
+      "description": "Approved photorealistic berry drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 91530,
+      "sha256": "96a0bdb53bf4b193e6564fc6dd746b4a35b6ecc5155680980fcc4b9abb47239f",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/butterfly.webp",
+      "kind": "image",
+      "description": "Approved photorealistic butterfly drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 79312,
+      "sha256": "5e55c89244fd30f5696b49d38b5ab89dcc0d16efc19963c10a268b368359f486",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/coconut.webp",
+      "kind": "image",
+      "description": "Approved photorealistic coconut drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 62524,
+      "sha256": "3412c082e3b188741a2da111e9c9c46dcca0bbd5d5ca0a175b1420b18bb38808",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/lemon.webp",
+      "kind": "image",
+      "description": "Approved photorealistic lemon drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 94094,
+      "sha256": "f21a2c9f411740889c199549a7e36c5851b1ff530afc11cdb78ef12fea77176b",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/mango.webp",
+      "kind": "image",
+      "description": "Approved photorealistic mango drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 73402,
+      "sha256": "17cd4cca82eb8082ad347d22d60e711005a76390424ddb0fd1986c41e376c69b",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/mint.webp",
+      "kind": "image",
+      "description": "Approved photorealistic mint drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 99454,
+      "sha256": "ca0b5df83ca393daac40dfd7a33d867cc447213cdf62c393aef5cd3a200a6667",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/peach.webp",
+      "kind": "image",
+      "description": "Approved photorealistic peach drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 89178,
+      "sha256": "e3381b77fd242648b9850c1e52f35ea686744809fb54a2f431763ec181ba5eee",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/drinks/strawberry.webp",
+      "kind": "image",
+      "description": "Approved photorealistic strawberry drink cutout; transparent WebP. Original generation prompt is not part of this package.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "existing_approved_asset"
+      },
+      "bytes": 76214,
+      "sha256": "374eab6087baeeae9352a3ab79146115f849d763cef12e0d77b18202a59a79e3",
+      "width": 512,
+      "height": 768,
+      "aspect_ratio": "512:768"
+    },
+    {
+      "path": "assets/fonts/NanumPenScript-Latin.woff2",
+      "kind": "font",
+      "description": "Nanum Pen Script Latin subset, SIL Open Font License.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+        "original_label": "bundled_licensed_font"
+      },
+      "bytes": 11936,
+      "sha256": "9ac2103519f0b7b2f7a1872905356faa57177970ef85a2ea1805546ad5247e0b"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "a5366596bc7c0629b21985f525caa5136fc4abd5838941424d3ebb9f25238b48",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

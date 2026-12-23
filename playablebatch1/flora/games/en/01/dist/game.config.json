@@ -1,0 +1,253 @@
+{
+  "tweaks": [
+    {
+      "id": "GAME_DURATION",
+      "kind": "number",
+      "label": "Round duration (seconds)",
+      "value": 20,
+      "default": 20,
+      "min": 10,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Raw RMS microphone threshold",
+      "value": 0.012,
+      "default": 0.012,
+      "min": 0.005,
+      "max": 0.08,
+      "step": 0.001
+    },
+    {
+      "id": "COOLDOWN",
+      "kind": "number",
+      "label": "Scoring interval (milliseconds)",
+      "value": 200,
+      "default": 200,
+      "min": 50,
+      "max": 500,
+      "step": 50
+    },
+    {
+      "id": "LVL_1_THRESH",
+      "kind": "number",
+      "label": "Angry score threshold",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "LVL_2_THRESH",
+      "kind": "number",
+      "label": "Furious score threshold",
+      "value": 30,
+      "default": 30,
+      "min": 10,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game Title",
+      "value": "Rage Release",
+      "default": "Rage Release",
+      "max_length": 32
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Replay button",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 32
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "Score",
+      "value": "Cleared:",
+      "default": "Cleared:",
+      "max_length": 60
+    },
+    {
+      "id": "LVL_1",
+      "label": "Level 1",
+      "value": "Calm",
+      "default": "Calm",
+      "max_length": 32
+    },
+    {
+      "id": "LVL_2",
+      "label": "Level 2",
+      "value": "Angry",
+      "default": "Angry",
+      "max_length": 32
+    },
+    {
+      "id": "LVL_3",
+      "label": "Level 3",
+      "value": "Furious",
+      "default": "Furious",
+      "max_length": 32
+    },
+    {
+      "id": "TXT_RATING",
+      "label": "Rating",
+      "value": "Your rage level:",
+      "default": "Your rage level:",
+      "max_length": 60
+    },
+    {
+      "id": "TXT_YOUR_TURN",
+      "label": "Turn prompt",
+      "value": "Your turn",
+      "default": "Your turn",
+      "max_length": 60
+    },
+    {
+      "id": "BTN_RETRY",
+      "label": "Retry button",
+      "value": "Retry",
+      "default": "Retry",
+      "max_length": 32
+    },
+    {
+      "id": "BTN_RESUME",
+      "label": "Resume button",
+      "value": "Resume",
+      "default": "Resume",
+      "max_length": 32
+    },
+    {
+      "id": "BTN_FALLBACK",
+      "label": "Fallback control",
+      "value": "Hold to shout",
+      "default": "Hold to shout",
+      "max_length": 32
+    },
+    {
+      "id": "TXT_MIC_UNAVAILABLE",
+      "label": "Microphone unavailable",
+      "value": "Microphone unavailable",
+      "default": "Microphone unavailable",
+      "max_length": 60
+    },
+    {
+      "id": "TXT_MIC_PAUSED",
+      "label": "Microphone paused",
+      "value": "Microphone paused",
+      "default": "Microphone paused",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_WAIT_MIC",
+      "label": "Wait for microphone",
+      "value": "Waiting for microphone",
+      "default": "Waiting for microphone",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_OFF_MIC",
+      "label": "Turn off microphone",
+      "value": "Turn off microphone",
+      "default": "Turn off microphone",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_RETRY_MIC",
+      "label": "Retry microphone",
+      "value": "Retry microphone",
+      "default": "Retry microphone",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_RESUME_MIC",
+      "label": "Resume microphone",
+      "value": "Resume microphone",
+      "default": "Resume microphone",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_USE_MIC",
+      "label": "Use microphone",
+      "value": "Use microphone",
+      "default": "Use microphone",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_DEMO_VOLUME",
+      "label": "Demo volume",
+      "value": "Demonstration: live volume paused",
+      "default": "Demonstration: live volume paused",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_MIC_VOLUME",
+      "label": "Microphone volume",
+      "value": "Microphone volume",
+      "default": "Microphone volume",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_MIC_INACTIVE",
+      "label": "Inactive microphone",
+      "value": "Microphone inactive",
+      "default": "Microphone inactive",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_START",
+      "label": "Start game",
+      "value": "Start game",
+      "default": "Start game",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_SCENE",
+      "label": "Shout scene",
+      "value": "Shout scene",
+      "default": "Shout scene",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_RESTING",
+      "label": "Character at rest",
+      "value": "Character resting",
+      "default": "Character resting",
+      "max_length": 60
+    },
+    {
+      "id": "ARIA_SHOUTING",
+      "label": "Character shouting",
+      "value": "Character shouting",
+      "default": "Character shouting",
+      "max_length": 60
+    }
+  ],
+  "images": [
+    {
+      "id": "CHAR_FACE",
+      "label": "Quiet character — left half of two-state sheet",
+      "path": "./assets/frizz-two-states.png",
+      "replaceable": true
+    },
+    {
+      "id": "CHAR_SHOUT",
+      "label": "Shouting character — right half of two-state sheet",
+      "path": "./assets/frizz-simple-shout.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 2
+  }
+}

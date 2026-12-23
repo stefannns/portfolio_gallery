@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -25,32 +26,41 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/motion/reveal.svg",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A snake game inside a large yellow handheld console. Preserve the physical device illustration, LCD-style game screen, visible directional controls and guide beneath the score. Asset requirement: Existing Stone Tablet artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Stone Tablet artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "130:231",
       "size_tier": "medium",
       "recommended_size": "390x693",
       "width": 390,
       "height": 693,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A snake game inside a large yellow handheld console. Preserve the physical device illustration, LCD-style game screen, visible directional controls and guide beneath the score. Asset requirement: Existing Stone Tablet artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/yellow-handheld-20261021.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A snake game inside a large yellow handheld console. Preserve the physical device illustration, LCD-style game screen, visible directional controls and guide beneath the score. Asset requirement: Existing Realistic Console Frame artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Realistic Console Frame artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "2:3",
       "size_tier": "large",
       "recommended_size": "780x1170",
       "width": 780,
       "height": 1170,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A snake game inside a large yellow handheld console. Preserve the physical device illustration, LCD-style game screen, visible directional controls and guide beneath the score. Asset requirement: Existing Realistic Console Frame artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2"
+  ]
 }

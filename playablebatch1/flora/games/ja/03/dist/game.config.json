@@ -1,0 +1,90 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "わたしの写真切手",
+      "default": "わたしの写真切手",
+      "max_length": 25
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 15
+    },
+    {
+      "id": "TEXT_COLLECTION",
+      "label": "コレクション名",
+      "value": "マイコレクション",
+      "default": "マイコレクション",
+      "max_length": 25
+    },
+    {
+      "id": "TEXT_EMPTY",
+      "label": "空のときのメッセージ",
+      "value": "まだ切手がありません。最初の1枚を作ろう！",
+      "default": "まだ切手がありません。最初の1枚を作ろう！",
+      "max_length": 50
+    },
+    {
+      "id": "BTN_CREATE",
+      "label": "切手を作る",
+      "value": "切手を作る",
+      "default": "切手を作る",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_SAVE",
+      "label": "保存",
+      "value": "保存",
+      "default": "保存",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_DELETE",
+      "label": "削除",
+      "value": "削除",
+      "default": "削除",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_BACK",
+      "label": "戻る",
+      "value": "戻る",
+      "default": "戻る",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_CHOOSE_PHOTO",
+      "label": "写真を選ぶ",
+      "value": "写真を選ぶ",
+      "default": "写真を選ぶ",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "SAMPLE_PHOTO",
+      "label": "窓の写真",
+      "path": "./assets/user-sample-coast.webp",
+      "replaceable": true
+    },
+    {
+      "id": "SAMPLE_PHOTO_2",
+      "label": "海辺の写真",
+      "path": "./assets/user-sample-coast.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "image_expression",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

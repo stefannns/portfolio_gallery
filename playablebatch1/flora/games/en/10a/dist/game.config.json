@@ -1,0 +1,147 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Draw Your Own Meme",
+      "default": "Draw Your Own Meme",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Draw Your\nOwn Meme",
+      "value": "Draw Your\nOwn Meme",
+      "default": "Draw Your\nOwn Meme",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Please enable JavaScript to draw.",
+      "value": "Please enable JavaScript to draw.",
+      "default": "Please enable JavaScript to draw.",
+      "max_length": 45
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Draw Your Own Meme drawing studio",
+      "value": "Draw Your Own Meme drawing studio",
+      "default": "Draw Your Own Meme drawing studio",
+      "max_length": 45
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Close page picker",
+      "value": "Close page picker",
+      "default": "Close page picker",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Mixing the ink…",
+      "value": "Mixing the ink…",
+      "default": "Mixing the ink…",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Drawing Gallery",
+      "value": "Drawing Gallery",
+      "default": "Drawing Gallery",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Drawing tools",
+      "value": "Drawing tools",
+      "default": "Drawing tools",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Clear drawing",
+      "value": "Clear drawing",
+      "default": "Clear drawing",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Tap to Play",
+      "value": "Tap to Play",
+      "default": "Tap to Play",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Pick a base",
+      "value": "Pick a base",
+      "default": "Pick a base",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Continue",
+      "value": "Continue",
+      "default": "Continue",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Eraser",
+      "value": "Eraser",
+      "default": "Eraser",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "Save",
+      "value": "Save",
+      "default": "Save",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "Done",
+      "value": "Done",
+      "default": "Done",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "Undo",
+      "value": "Undo",
+      "default": "Undo",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "Redo",
+      "value": "Redo",
+      "default": "Redo",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "New",
+      "value": "New",
+      "default": "New",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_18",
+      "label": "Pen",
+      "value": "Pen",
+      "default": "Pen",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

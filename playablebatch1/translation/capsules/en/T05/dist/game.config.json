@@ -1,0 +1,222 @@
+{
+  "tweaks": [
+    {
+      "id": "QUESTION_COUNT",
+      "kind": "number",
+      "label": "Total Questions",
+      "value": 6,
+      "default": 6,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "id": "SCORE_MULTIPLIER",
+      "kind": "number",
+      "label": "Score Multiplier",
+      "value": 1,
+      "default": 1,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "QUIZ_TITLE",
+      "label": "Quiz Title",
+      "value": "What’s Your Secret Career?",
+      "default": "What’s Your Secret Career?",
+      "max_length": 26
+    },
+    {
+      "id": "RESULT_EYEBROW",
+      "label": "Result Heading",
+      "value": "Your Secret Career",
+      "default": "Your Secret Career",
+      "max_length": 20
+    },
+    {
+      "id": "QUESTION_REALISTIC",
+      "label": "Question 1",
+      "value": "A shelf arrives in 27 pieces. Want to build it yourself?",
+      "default": "A shelf arrives in 27 pieces. Want to build it yourself?",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_INVESTIGATIVE",
+      "label": "Question 2",
+      "value": "You have a theory. Would you run a tiny experiment to prove it?",
+      "default": "You have a theory. Would you run a tiny experiment to prove it?",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_ARTISTIC",
+      "label": "Question 3",
+      "value": "This menu looks painfully boring. Would you redesign it?",
+      "default": "This menu looks painfully boring. Would you redesign it?",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_SOCIAL",
+      "label": "Question 4",
+      "value": "Someone is learning slowly. Would you enjoy helping at their pace?",
+      "default": "Someone is learning slowly. Would you enjoy helping at their pace?",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_ENTERPRISING",
+      "label": "Question 5",
+      "value": "You love an idea. Would you pitch it until everyone sees the vision?",
+      "default": "You love an idea. Would you pitch it until everyone sees the vision?",
+      "max_length": 72
+    },
+    {
+      "id": "QUESTION_CONVENTIONAL",
+      "label": "Question 6",
+      "value": "A folder is pure chaos. Would organizing it feel weirdly satisfying?",
+      "default": "A folder is pure chaos. Would organizing it feel weirdly satisfying?",
+      "max_length": 72
+    },
+    {
+      "id": "OPTION_HARD_PASS",
+      "label": "Option: Hard Pass",
+      "value": "Hard pass",
+      "default": "Hard pass",
+      "max_length": 20
+    },
+    {
+      "id": "OPTION_MAYBE",
+      "label": "Option: Maybe",
+      "value": "Maybe",
+      "default": "Maybe",
+      "max_length": 20
+    },
+    {
+      "id": "OPTION_SOUNDS_FUN",
+      "label": "Option: Sounds Fun",
+      "value": "Sounds fun",
+      "default": "Sounds fun",
+      "max_length": 20
+    },
+    {
+      "id": "OPTION_ABSOLUTELY",
+      "label": "Option: Absolutely",
+      "value": "Absolutely",
+      "default": "Absolutely",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "RESULT_CASHIER",
+      "label": "Checked-Out Cashier Photo",
+      "path": "./assets/results/cashier.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_REPAIR",
+      "label": "Fix-It Specialist Photo",
+      "path": "./assets/results/repair.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_TRAFFIC",
+      "label": "Traffic Boss Photo",
+      "path": "./assets/results/traffic.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_ARTIST",
+      "label": "Portrait Artist Photo",
+      "path": "./assets/results/artist.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_PUNK",
+      "label": "Punk Rock Menace Photo",
+      "path": "./assets/results/punk.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_MOVIE_STAR",
+      "label": "Red Carpet Royalty Photo",
+      "path": "./assets/results/movie-star.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_CHEF",
+      "label": "Panicked Chef Photo",
+      "path": "./assets/results/chef.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_LAWYER",
+      "label": "Objection Lawyer Photo",
+      "path": "./assets/results/lawyer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_DJ",
+      "label": "Emotionally Offline DJ Photo",
+      "path": "./assets/results/dj.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_FLIGHT",
+      "label": "Jet-Lagged Attendant Photo",
+      "path": "./assets/results/flight.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_FIREFIGHTER",
+      "label": "Firehouse Hero Photo",
+      "path": "./assets/results/firefighter.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_FASHION",
+      "label": "Fashion Judge Photo",
+      "path": "./assets/results/fashion.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_ANCHOR",
+      "label": "Deadpan News Anchor Photo",
+      "path": "./assets/results/anchor.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_BOXER",
+      "label": "Pocket Heavyweight Photo",
+      "path": "./assets/results/boxer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_DOCTOR",
+      "label": "Night-Shift Doctor Photo",
+      "path": "./assets/results/doctor.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DEFAULT_USER_AVATAR",
+      "label": "Default User Avatar (Runtime Fallback)",
+      "path": "./assets/img_user_avatar_default_3x.webp",
+      "replaceable": false
+    },
+    {
+      "id": "TIKTOK_PLAYABLE_WATERMARK",
+      "label": "TikTok Playable Watermark",
+      "path": "./assets/tiktok-playable-watermark.svg",
+      "replaceable": false
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

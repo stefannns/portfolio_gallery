@@ -1,0 +1,485 @@
+{
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "TIME_1",
+      "label": "1皿目の制限時間",
+      "kind": "number",
+      "value": 90,
+      "default": 90,
+      "min": 10,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "TIME_2",
+      "label": "2皿目の制限時間",
+      "kind": "number",
+      "value": 110,
+      "default": 110,
+      "min": 10,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "TIME_3",
+      "label": "3皿目の制限時間",
+      "kind": "number",
+      "value": 240,
+      "default": 240,
+      "min": 10,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "TRIPLES_1",
+      "label": "1皿目の組数",
+      "kind": "number",
+      "value": 3,
+      "default": 3,
+      "min": 2,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "TRIPLES_2",
+      "label": "2皿目の組数",
+      "kind": "number",
+      "value": 10,
+      "default": 10,
+      "min": 4,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "TRIPLES_3",
+      "label": "3皿目の組数",
+      "kind": "number",
+      "value": 50,
+      "default": 50,
+      "min": 10,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "TRAY_CAPACITY",
+      "label": "トレイの容量",
+      "kind": "number",
+      "value": 7,
+      "default": 7,
+      "min": 6,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "SOUND_VOLUME",
+      "label": "音量",
+      "kind": "number",
+      "value": 0.55,
+      "default": 0.55,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "SOUND_ON",
+      "label": "初期状態で音を出す",
+      "kind": "boolean",
+      "value": true,
+      "default": true
+    },
+    {
+      "id": "NEXT_DELAY",
+      "label": "次の皿までの表示時間（秒）",
+      "kind": "number",
+      "value": 3.6,
+      "default": 3.6,
+      "min": 2,
+      "max": 10,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "パスタトリオ",
+      "default": "パスタトリオ",
+      "max_length": 24
+    },
+    {
+      "id": "START",
+      "label": "開始",
+      "value": "料理開始",
+      "default": "料理開始",
+      "max_length": 24
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "再挑戦",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 24
+    },
+    {
+      "id": "NEXT",
+      "label": "次へ",
+      "value": "次の一皿へ",
+      "default": "次の一皿へ",
+      "max_length": 24
+    },
+    {
+      "id": "RESUME",
+      "label": "再開",
+      "value": "続ける",
+      "default": "続ける",
+      "max_length": 24
+    },
+    {
+      "id": "PAUSE_TITLE",
+      "label": "一時停止の見出し",
+      "value": "ちょっとひと休み",
+      "default": "ちょっとひと休み",
+      "max_length": 38
+    },
+    {
+      "id": "PAUSE_COPY",
+      "label": "一時停止時の案内",
+      "value": "タイマーを止めました。準備ができたら再開しよう。",
+      "default": "タイマーを止めました。準備ができたら再開しよう。",
+      "max_length": 80
+    },
+    {
+      "id": "TIME_UNIT",
+      "label": "時間の単位",
+      "value": "秒",
+      "default": "秒",
+      "max_length": 24
+    },
+    {
+      "id": "TRAY_LABEL",
+      "label": "トレイ名",
+      "value": "トレイ",
+      "default": "トレイ",
+      "max_length": 24
+    },
+    {
+      "id": "TRAY_WARNING",
+      "label": "満杯直前の警告",
+      "value": "もうすぐ満杯！トレイのパスタをそろえよう。",
+      "default": "もうすぐ満杯！トレイのパスタをそろえよう。",
+      "max_length": 78
+    },
+    {
+      "id": "MATCH_FEEDBACK",
+      "label": "そろったときの表示",
+      "value": "3つそろった！",
+      "default": "3つそろった！",
+      "max_length": 28
+    },
+    {
+      "id": "WIN_TITLE",
+      "label": "全皿クリアの見出し",
+      "value": "できあがり！",
+      "default": "できあがり！",
+      "max_length": 34
+    },
+    {
+      "id": "WIN_COPY",
+      "label": "全皿クリアの案内",
+      "value": "全3皿クリア！今日のシェフはあなた！",
+      "default": "全3皿クリア！今日のシェフはあなた！",
+      "max_length": 102
+    },
+    {
+      "id": "STAGE_TITLE",
+      "label": "一皿クリアの見出し",
+      "value": "一皿完成！",
+      "default": "一皿完成！",
+      "max_length": 30
+    },
+    {
+      "id": "STAGE_COPY",
+      "label": "一皿クリアの案内",
+      "value": "次のパスタが来るよ。3つずつそろえよう！",
+      "default": "次のパスタが来るよ。3つずつそろえよう！",
+      "max_length": 92
+    },
+    {
+      "id": "FAIL_FULL_TITLE",
+      "label": "満杯時の見出し",
+      "value": "トレイがいっぱい！",
+      "default": "トレイがいっぱい！",
+      "max_length": 36
+    },
+    {
+      "id": "FAIL_FULL_COPY",
+      "label": "満杯時の案内",
+      "value": "トレイにあるパスタと同じものを選んでみよう。",
+      "default": "トレイにあるパスタと同じものを選んでみよう。",
+      "max_length": 88
+    },
+    {
+      "id": "FAIL_TIME_TITLE",
+      "label": "時間切れの見出し",
+      "value": "時間切れ！",
+      "default": "時間切れ！",
+      "max_length": 24
+    },
+    {
+      "id": "FAIL_TIME_COPY",
+      "label": "時間切れの案内",
+      "value": "新しい一皿でもう一度挑戦しよう。",
+      "default": "新しい一皿でもう一度挑戦しよう。",
+      "max_length": 90
+    },
+    {
+      "id": "TIME_LEFT",
+      "label": "残り時間",
+      "value": "残り時間",
+      "default": "残り時間",
+      "max_length": 24
+    },
+    {
+      "id": "PAUSE",
+      "label": "一時停止",
+      "value": "一時停止",
+      "default": "一時停止",
+      "max_length": 24
+    },
+    {
+      "id": "BOARD_LABEL",
+      "label": "盤面の説明",
+      "value": "上に出ているパスタをタップ。同じ種類を3つそろえると消えるよ。",
+      "default": "上に出ているパスタをタップ。同じ種類を3つそろえると消えるよ。",
+      "max_length": 136
+    },
+    {
+      "id": "FIRST_HINT",
+      "label": "最初のヒント",
+      "value": "リボン型のパスタを3つタップ。",
+      "default": "リボン型のパスタを3つタップ。",
+      "max_length": 52
+    },
+    {
+      "id": "LEVEL_1",
+      "label": "1皿目",
+      "value": "1皿目・前菜",
+      "default": "1皿目・前菜",
+      "max_length": 58
+    },
+    {
+      "id": "LEVEL_2",
+      "label": "2皿目",
+      "value": "2皿目・たっぷりパスタ",
+      "default": "2皿目・たっぷりパスタ",
+      "max_length": 54
+    },
+    {
+      "id": "LEVEL_3",
+      "label": "3皿目",
+      "value": "3皿目・シェフの挑戦",
+      "default": "3皿目・シェフの挑戦",
+      "max_length": 54
+    },
+    {
+      "id": "FARFALLE_NAME",
+      "label": "リボンの名前",
+      "value": "リボン",
+      "default": "リボン",
+      "max_length": 24
+    },
+    {
+      "id": "RIGATONI_NAME",
+      "label": "筒型の名前",
+      "value": "筒型",
+      "default": "筒型",
+      "max_length": 24
+    },
+    {
+      "id": "SHELL_NAME",
+      "label": "貝がらの名前",
+      "value": "貝がら",
+      "default": "貝がら",
+      "max_length": 24
+    },
+    {
+      "id": "RAVIOLI_NAME",
+      "label": "ラビオリの名前",
+      "value": "ラビオリ",
+      "default": "ラビオリ",
+      "max_length": 24
+    },
+    {
+      "id": "WHEEL_NAME",
+      "label": "車輪の名前",
+      "value": "車輪",
+      "default": "車輪",
+      "max_length": 24
+    },
+    {
+      "id": "FUSILLI_NAME",
+      "label": "らせんの名前",
+      "value": "らせん",
+      "default": "らせん",
+      "max_length": 24
+    },
+    {
+      "id": "MACARONI_NAME",
+      "label": "マカロニの名前",
+      "value": "マカロニ",
+      "default": "マカロニ",
+      "max_length": 24
+    },
+    {
+      "id": "ALL_CLEAR",
+      "label": "全皿クリア",
+      "value": "全3皿クリア",
+      "default": "全3皿クリア",
+      "max_length": 34
+    },
+    {
+      "id": "PAUSED_LABEL",
+      "label": "休憩中",
+      "value": "休憩中",
+      "default": "休憩中",
+      "max_length": 34
+    },
+    {
+      "id": "TOMATO_NAME",
+      "label": "トマトの名前",
+      "value": "トマト",
+      "default": "トマト",
+      "max_length": 40
+    },
+    {
+      "id": "MUSHROOM_NAME",
+      "label": "マッシュルームの名前",
+      "value": "マッシュルーム",
+      "default": "マッシュルーム",
+      "max_length": 40
+    },
+    {
+      "id": "BASIL_NAME",
+      "label": "バジルの名前",
+      "value": "バジル",
+      "default": "バジル",
+      "max_length": 40
+    },
+    {
+      "id": "SECRET_NAME",
+      "label": "隠しピザの名前",
+      "value": "隠しピザ",
+      "default": "隠しピザ",
+      "max_length": 40
+    },
+    {
+      "id": "SECRET_HINT",
+      "label": "発見時の案内",
+      "value": "隠しピザ！タップで出そう。",
+      "default": "隠しピザ！タップで出そう。",
+      "max_length": 90
+    },
+    {
+      "id": "SECRET_FOUND",
+      "label": "発見時の見出し",
+      "value": "隠しピザを見つけた！",
+      "default": "隠しピザを見つけた！",
+      "max_length": 90
+    },
+    {
+      "id": "FAIL_HEADING",
+      "label": "失敗時の見出し",
+      "value": "おっと！",
+      "default": "おっと！",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "FARFALLE_IMG",
+      "label": "リボン",
+      "path": "./assets/pasta_farfalle.png",
+      "replaceable": true
+    },
+    {
+      "id": "RIGATONI_IMG",
+      "label": "筒型",
+      "path": "./assets/pasta_rigatoni.png",
+      "replaceable": true
+    },
+    {
+      "id": "SHELL_IMG",
+      "label": "貝がら",
+      "path": "./assets/pasta_shell.png",
+      "replaceable": true
+    },
+    {
+      "id": "RAVIOLI_IMG",
+      "label": "ラビオリ",
+      "path": "./assets/pasta_ravioli.png",
+      "replaceable": true
+    },
+    {
+      "id": "WHEEL_IMG",
+      "label": "車輪",
+      "path": "./assets/pasta_wheel.png",
+      "replaceable": true
+    },
+    {
+      "id": "FUSILLI_IMG",
+      "label": "らせん",
+      "path": "./assets/pasta_fusilli.png",
+      "replaceable": true
+    },
+    {
+      "id": "MACARONI_IMG",
+      "label": "マカロニ",
+      "path": "./assets/pasta_macaroni.png",
+      "replaceable": true
+    },
+    {
+      "id": "PLATE_IMG",
+      "label": "盛り付け皿（中央は空ける）",
+      "path": "./assets/serving-plate.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TOMATO_IMG",
+      "label": "トマト",
+      "path": "./assets/food_tomato.png",
+      "replaceable": true
+    },
+    {
+      "id": "MUSHROOM_IMG",
+      "label": "マッシュルーム",
+      "path": "./assets/food_mushroom.png",
+      "replaceable": true
+    },
+    {
+      "id": "BASIL_IMG",
+      "label": "バジル",
+      "path": "./assets/food_basil.png",
+      "replaceable": true
+    },
+    {
+      "id": "SECRET_IMG",
+      "label": "隠しピザ",
+      "path": "./assets/food_secret_pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "COVER_IMG",
+      "label": "表紙・盛り付けたパスタ",
+      "path": "./assets/cover-pasta-plate.webp",
+      "replaceable": true
+    }
+  ]
+}

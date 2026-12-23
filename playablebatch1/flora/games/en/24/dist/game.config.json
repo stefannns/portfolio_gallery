@@ -1,0 +1,189 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Pizza Pop!",
+      "default": "Pizza Pop!",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Tomato Sauce",
+      "value": "Tomato Sauce",
+      "default": "Tomato Sauce",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Pizza Pop! Kitchen",
+      "value": "Pizza Pop! Kitchen",
+      "default": "Pizza Pop! Kitchen",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Choose a topping, then tap or drag on the dough.",
+      "value": "Choose a topping, then tap or drag on the dough.",
+      "default": "Choose a topping, then tap or drag on the dough.",
+      "max_length": 60
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Pizza actions",
+      "value": "Pizza actions",
+      "default": "Pizza actions",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Back to title",
+      "value": "Back to title",
+      "default": "Back to title",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Undo last action",
+      "value": "Undo last action",
+      "default": "Undo last action",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Clear pizza",
+      "value": "Clear pizza",
+      "default": "Clear pizza",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Choose from twelve toppings",
+      "value": "Choose from twelve toppings",
+      "default": "Choose from twelve toppings",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Twelve ingredients, swipe horizontally",
+      "value": "Twelve ingredients, swipe horizontally",
+      "default": "Twelve ingredients, swipe horizontally",
+      "max_length": 50
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Tomato sauce: spread on dough",
+      "value": "Tomato sauce: spread on dough",
+      "default": "Tomato sauce: spread on dough",
+      "max_length": 41
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Mozzarella: hold to sprinkle",
+      "value": "Mozzarella: hold to sprinkle",
+      "default": "Mozzarella: hold to sprinkle",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Mushroom: place or move",
+      "value": "Mushroom: place or move",
+      "default": "Mushroom: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "Pepperoni: place or move",
+      "value": "Pepperoni: place or move",
+      "default": "Pepperoni: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "Basil: place or move",
+      "value": "Basil: place or move",
+      "default": "Basil: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "Olives: place or move",
+      "value": "Olives: place or move",
+      "default": "Olives: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "Tomato: place or move",
+      "value": "Tomato: place or move",
+      "default": "Tomato: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "Onion: place or move",
+      "value": "Onion: place or move",
+      "default": "Onion: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_18",
+      "label": "Pepper: place or move",
+      "value": "Pepper: place or move",
+      "default": "Pepper: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_19",
+      "label": "Corn: hold to sprinkle",
+      "value": "Corn: hold to sprinkle",
+      "default": "Corn: hold to sprinkle",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_20",
+      "label": "Shrimp: place or move",
+      "value": "Shrimp: place or move",
+      "default": "Shrimp: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_21",
+      "label": "Pineapple: place or move",
+      "value": "Pineapple: place or move",
+      "default": "Pineapple: place or move",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_22",
+      "label": "Baking",
+      "value": "Baking",
+      "default": "Baking",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_23",
+      "label": "Baking progress",
+      "value": "Baking progress",
+      "default": "Baking progress",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_24",
+      "label": "Make another pizza",
+      "value": "Make another pizza",
+      "default": "Make another pizza",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

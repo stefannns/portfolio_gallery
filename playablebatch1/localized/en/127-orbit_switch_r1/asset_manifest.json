@@ -8,12 +8,19 @@
       "type": "font",
       "produced_by": "provided_asset",
       "description": "Locally bundled DynaPuff SemiBold; SIL OFL notice in App.jsx source comments.",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     }
   ],
   "localization": {
     "locale": "en",
     "title": "Orbit Switch",
     "source_locale": "it"
-  }
+  },
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/DynaPuff-SemiBold.woff2"
+  ]
 }

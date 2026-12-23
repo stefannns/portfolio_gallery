@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "game_id": "19",
+  "locale": "en",
+  "style_anchor": "A compact illustrated hot-dog kitchen with orders, ingredients and cooking controls.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/apricot-bun-r22.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: apricot bun r22.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 96244,
+      "sha256": "a20177f8f619d58fff29cdf3a2f3157b3163784baa8d982be526bbf8cfc03a41",
+      "width": 944,
+      "height": 418,
+      "aspect_ratio": "944:418"
+    },
+    {
+      "path": "assets/blue-green-checks-r22.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: blue green checks r22.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 74166,
+      "sha256": "30ab24bb960fb3c052ca91b4a62864b0d26b2858e1c1345e74601c16a9b3c2c9",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/color-separated-sprites-r14.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: color separated sprites r14.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 249334,
+      "sha256": "d3cd3706448071e393654fc276fa905c310dbadbf81a670b035acac82378107b",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/coral-mustard-bottle-r14.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: coral mustard bottle r14.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 124286,
+      "sha256": "40e33536ee4945cc94a8c19a2a29d1c18e480252890137eff4997cf2475f93f5",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/crops-r11.json",
+      "kind": "resource",
+      "description": "Provided resource used by Little Hot Dog: crops r11.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 709,
+      "sha256": "e2dfc7548b273c2dea8a8f8992fc800ac00b1026a748214c1da3d38f5b298063"
+    },
+    {
+      "path": "assets/fonts/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Provided font used by Little Hot Dog: AmaticSC Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/orange-cheddar-r21.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: orange cheddar r21.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 74878,
+      "sha256": "1f78adf205dd6ba1d8028822e82ff7337ebcf25d2c701d719bb67d457db4f7da",
+      "width": 1000,
+      "height": 608,
+      "aspect_ratio": "1000:608"
+    },
+    {
+      "path": "assets/red-panel-tray-r21.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: red panel tray r21.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 16718,
+      "sha256": "60aa8457007447f1ea5b81d53e9ccdbb76daa65baa718a603609856aedd4c0ba",
+      "width": 478,
+      "height": 159,
+      "aspect_ratio": "478:159"
+    },
+    {
+      "path": "assets/soft-painted-sprites-r11.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: soft painted sprites r11.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 264844,
+      "sha256": "a96ef65fa9ec7180dfbde04fc28eca1c24c1fbdc486e6ef7ded5e857d7c7f803",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/yellow-background-r20.webp",
+      "kind": "image",
+      "description": "Provided image used by Little Hot Dog: yellow background r20.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69"
+      },
+      "bytes": 70446,
+      "sha256": "385f62f450308902318da4e755003c44ce7137f37619ac3bb259ed28d77a215f",
+      "width": 941,
+      "height": 1672,
+      "aspect_ratio": "941:1672"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "e71785b2d9804e9f6f289066f00223d3c5e3e0c46dd16d70d869cfdd79d13f69",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Minecart Adventure",
+      "default": "Minecart Adventure",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Loading Minecart Adventure",
+      "value": "Loading Minecart Adventure",
+      "default": "Loading Minecart Adventure",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Minecart Adventure game",
+      "value": "Minecart Adventure game",
+      "default": "Minecart Adventure game",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Ride statistics",
+      "value": "Ride statistics",
+      "default": "Ride statistics",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "3 lives remaining",
+      "value": "3 lives remaining",
+      "default": "3 lives remaining",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Start game",
+      "value": "Start game",
+      "default": "Start game",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Start",
+      "value": "Start",
+      "default": "Start",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Game paused",
+      "value": "Game paused",
+      "default": "Game paused",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Enable sound",
+      "value": "Enable sound",
+      "default": "Enable sound",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Loading…",
+      "value": "Loading…",
+      "default": "Loading…",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Retry",
+      "value": "Retry",
+      "default": "Retry",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Tap to jump",
+      "value": "Tap to jump",
+      "default": "Tap to jump",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Drag left or right",
+      "value": "Drag left or right",
+      "default": "Drag left or right",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "Ride paused",
+      "value": "Ride paused",
+      "default": "Ride paused",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "Continue",
+      "value": "Continue",
+      "default": "Continue",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "Restart",
+      "value": "Restart",
+      "default": "Restart",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "Ride over",
+      "value": "Ride over",
+      "default": "Ride over",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "Play Again",
+      "value": "Play Again",
+      "default": "Play Again",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

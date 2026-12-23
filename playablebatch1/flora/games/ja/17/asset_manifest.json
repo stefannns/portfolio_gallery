@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "game_id": "17",
+  "locale": "ja",
+  "style_anchor": "A three-dimensional photo puzzle with image fragments and a clear completed picture.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「3D写真パズル」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/editorial-capybara.webp",
+      "kind": "image",
+      "description": "「3D写真パズル」で使用する素材（editorial capybara）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 1654668,
+      "sha256": "84193e12ad5eb5de400c4549bf557adc82b2ba78621a34f66546c2cccf711cc9",
+      "width": 1122,
+      "height": 1402,
+      "aspect_ratio": "1122:1402"
+    },
+    {
+      "path": "assets/editorial-cat.webp",
+      "kind": "image",
+      "description": "「3D写真パズル」で使用する素材（editorial cat）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 625156,
+      "sha256": "55b4a8b76b0030fa209bd6a506c9abcdcea034a058ca3a993c692779a898cc78",
+      "width": 1122,
+      "height": 1402,
+      "aspect_ratio": "1122:1402"
+    },
+    {
+      "path": "assets/editorial-pigeon.webp",
+      "kind": "image",
+      "description": "「3D写真パズル」で使用する素材（editorial pigeon）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 1404430,
+      "sha256": "dcab1012323a249e1a187d2b5876b750974e997c2ecdaf52fb8a3f256bba595c",
+      "width": 1122,
+      "height": 1402,
+      "aspect_ratio": "1122:1402"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「3D写真パズル」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 58508,
+      "sha256": "327d7f0af82298abae7a714f345e89436173deb0d560b44e868e4ea181cb5e20"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "「3D写真パズル」で使用する素材（Poppins Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「3D写真パズル」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/standby-title.svg",
+      "kind": "image",
+      "description": "「3D写真パズル」で使用する素材（standby title）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990"
+      },
+      "bytes": 2215,
+      "sha256": "9942faab7cf95615f6c23d0a3af9fa57c1d11f4ddb483845462a76435c18a6a4",
+      "width": 35.0,
+      "height": 16.0,
+      "aspect_ratio": "35:16"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "2b3b810b73613541ddf39af19234e175046be65fe4f0cfb1ffe81cf30f4ef990",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

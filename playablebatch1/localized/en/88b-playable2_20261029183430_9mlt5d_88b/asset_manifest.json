@@ -13,7 +13,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -25,7 +26,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/yellow-paper-dots-v3.svg",
@@ -49,7 +52,14 @@
       "recommended_size": "400x650",
       "width": 400,
       "height": 650,
-      "ok": true
+      "ok": true,
+      "type": "image"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2"
   ]
 }

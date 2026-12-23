@@ -13,67 +13,78 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/tube_black.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Black paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "produced_prompt": "",
       "description": "Black paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
       "aspect_ratio": "512:1739",
       "size_tier": "small",
       "recommended_size": "512x1739",
       "width": 512,
       "height": 1739,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Black paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "type": "image"
     },
     {
       "path": "assets/tube_blue.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Blue paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "produced_prompt": "",
       "description": "Blue paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
       "aspect_ratio": "256:797",
       "size_tier": "small",
       "recommended_size": "512x1594",
       "width": 512,
       "height": 1594,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Blue paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "type": "image"
     },
     {
       "path": "assets/tube_red.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Red paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "produced_prompt": "",
       "description": "Red paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
       "aspect_ratio": "449:1761",
       "size_tier": "small",
       "recommended_size": "449x1761",
       "width": 449,
       "height": 1761,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Red paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "type": "image"
     },
     {
       "path": "assets/tube_white.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: White paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "produced_prompt": "",
       "description": "White paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
       "aspect_ratio": "453:1948",
       "size_tier": "small",
       "recommended_size": "453x1948",
       "width": 453,
       "height": 1948,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: White paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "type": "image"
     },
     {
       "path": "assets/tube_yellow.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Yellow paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "produced_prompt": "",
       "description": "Yellow paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
       "aspect_ratio": "744:1367",
       "size_tier": "small",
       "recommended_size": "744x1367",
       "width": 744,
       "height": 1367,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A paint mixing toy using colored paint tubes and a central mixing bowl. Keep the playful rounded lettering, distinguishable paint colors and current material illustrations. Asset requirement: Yellow paint tube illustration used as a draggable pigment source. Preserve its outline and transparent edge.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -87,8 +98,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

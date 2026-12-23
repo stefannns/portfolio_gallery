@@ -1,0 +1,146 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "tap_open_duration",
+      "label": "Tap opening animation duration in milliseconds",
+      "kind": "number",
+      "value": 420,
+      "default": 420,
+      "min": 250,
+      "max": 650,
+      "step": 10
+    },
+    {
+      "id": "sound_enabled",
+      "label": "Sound enabled",
+      "kind": "boolean",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "boxTitle",
+      "label": "Storefront title",
+      "value": "Christmas Magic",
+      "default": "Christmas Magic",
+      "max_length": 15
+    },
+    {
+      "id": "openHint",
+      "label": "First door hint",
+      "value": "Tap any numbered door",
+      "default": "Tap any numbered door",
+      "max_length": 21
+    },
+    {
+      "id": "newBox",
+      "label": "Play again",
+      "value": "Open Another Box",
+      "default": "Open Another Box",
+      "max_length": 16
+    },
+    {
+      "id": "collected",
+      "label": "Screen reader progress",
+      "value": "surprises collected",
+      "default": "surprises collected",
+      "max_length": 19
+    },
+    {
+      "id": "loading",
+      "label": "Loading message",
+      "value": "…",
+      "default": "…",
+      "max_length": 1
+    }
+  ],
+  "images": [
+    {
+      "id": "box",
+      "label": "box",
+      "path": "./assets/box.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-frost",
+      "label": "First Frost Snowflake Socks",
+      "path": "./assets/sock-frost.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-robin",
+      "label": "Robin Socks",
+      "path": "./assets/sock-robin.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-fir",
+      "label": "Little Fir Forest Socks",
+      "path": "./assets/sock-fir.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-snowman",
+      "label": "Striped Snowman Socks",
+      "path": "./assets/sock-snowman.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-skate",
+      "label": "Penguin Pals Socks",
+      "path": "./assets/sock-skate.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-sledge",
+      "label": "Red Sled Socks",
+      "path": "./assets/sock-sledge.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-dachshund",
+      "label": "Dachshund Socks",
+      "path": "./assets/sock-dachshund.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-cocoa",
+      "label": "Hot Cocoa Socks",
+      "path": "./assets/sock-cocoa.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-gingerbread",
+      "label": "Gingerbread Socks",
+      "path": "./assets/sock-gingerbread.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-lights",
+      "label": "Christmas Lights Socks",
+      "path": "./assets/sock-lights.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-mail",
+      "label": "Holly Plaid Socks",
+      "path": "./assets/sock-mail.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-star",
+      "label": "Snowy Blue Night Socks",
+      "path": "./assets/sock-star.webp",
+      "replaceable": true
+    }
+  ]
+}

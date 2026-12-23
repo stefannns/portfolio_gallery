@@ -1,0 +1,729 @@
+{
+  "schema_version": 1,
+  "game_id": "11b",
+  "locale": "ja",
+  "style_anchor": "A puppy photo collection with physics-like drops, playful frames and collectible portraits.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "display.ttf",
+      "text.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「子犬の撮影会」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/dog_checker_1.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog checker 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 42092,
+      "sha256": "ede34fe6f2dbb938e62434500d9752441a88451d569f7a4a0cdd7110c3a38135",
+      "width": 376,
+      "height": 440,
+      "aspect_ratio": "376:440"
+    },
+    {
+      "path": "assets/dog_checker_2.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog checker 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 36096,
+      "sha256": "ec41fc313ce9fd0b27c5796785cf98305e5c00dbb1cc322347e71dbc0d786ca1",
+      "width": 440,
+      "height": 406,
+      "aspect_ratio": "440:406"
+    },
+    {
+      "path": "assets/dog_checker_3.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog checker 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 38340,
+      "sha256": "fad188de0eaac48378f501c4897d02f7ad57a199e6b2fdc235e558db9c4d0764",
+      "width": 349,
+      "height": 440,
+      "aspect_ratio": "349:440"
+    },
+    {
+      "path": "assets/dog_checker_4.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog checker 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 36612,
+      "sha256": "3e38a5edb93a65be8aa4ef27ebcc3c31ae80d08adbf8acdfcc61da293bb6c6a5",
+      "width": 440,
+      "height": 387,
+      "aspect_ratio": "440:387"
+    },
+    {
+      "path": "assets/dog_checker_5.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog checker 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 42040,
+      "sha256": "7cf7e344a54621e9548e82ff23f2e3470f21a4cf51c2156653ce138075255608",
+      "width": 336,
+      "height": 440,
+      "aspect_ratio": "336:440"
+    },
+    {
+      "path": "assets/dog_checker_6.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog checker 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 28116,
+      "sha256": "e3c09257dc855e2b7a2075f94fbc105b4fbcbc01e12f5c73d13dd8d2499fdead",
+      "width": 298,
+      "height": 440,
+      "aspect_ratio": "298:440"
+    },
+    {
+      "path": "assets/dog_diamonds_1.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog diamonds 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 36850,
+      "sha256": "29d0dfccf742d757413c0267ba947a2cabe9aff1b9f7a2544044a8f69518d87b",
+      "width": 440,
+      "height": 381,
+      "aspect_ratio": "440:381"
+    },
+    {
+      "path": "assets/dog_diamonds_2.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog diamonds 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32106,
+      "sha256": "5c3de13a5e68e2a31b015aea6faab7aed1813587668ed07e7b1964e98cd6b56e",
+      "width": 298,
+      "height": 440,
+      "aspect_ratio": "298:440"
+    },
+    {
+      "path": "assets/dog_diamonds_3.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog diamonds 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32502,
+      "sha256": "6c186447de420ab87bf3766cf1e6ca19f8d013be6532d6035e816f0a0fbbc616",
+      "width": 336,
+      "height": 440,
+      "aspect_ratio": "336:440"
+    },
+    {
+      "path": "assets/dog_diamonds_4.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog diamonds 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 34594,
+      "sha256": "accbf297dd149281966388ac9ed39bd245027d763f6e7d867ab7e9e7cc8ce102",
+      "width": 380,
+      "height": 440,
+      "aspect_ratio": "380:440"
+    },
+    {
+      "path": "assets/dog_diamonds_5.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog diamonds 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 37182,
+      "sha256": "3fed2ba319befc87c0a3d40851fcc1bea34ba7f3290a6b42401798f74a3d180b",
+      "width": 419,
+      "height": 440,
+      "aspect_ratio": "419:440"
+    },
+    {
+      "path": "assets/dog_diamonds_6.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog diamonds 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 27022,
+      "sha256": "05fc7a366a225393f25a0004e33594a901c58fdf503552be4e32599ec01b92f6",
+      "width": 287,
+      "height": 440,
+      "aspect_ratio": "287:440"
+    },
+    {
+      "path": "assets/dog_dots_1.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog dots 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 35322,
+      "sha256": "2ae190c25d782b2a7e387731aa35ce505d95664d82bf97922e9f592168024924",
+      "width": 440,
+      "height": 404,
+      "aspect_ratio": "440:404"
+    },
+    {
+      "path": "assets/dog_dots_2.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog dots 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 34074,
+      "sha256": "e5826631ef406f21f98ea51fdf9ef74bfd1c4e81f60c91bca251ce4f7a9dc836",
+      "width": 341,
+      "height": 440,
+      "aspect_ratio": "341:440"
+    },
+    {
+      "path": "assets/dog_dots_3.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog dots 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 31242,
+      "sha256": "4bbeaf84c958277237a56d98ba4b34246732f3089a1733c0c9722ed282dd5515",
+      "width": 339,
+      "height": 440,
+      "aspect_ratio": "339:440"
+    },
+    {
+      "path": "assets/dog_dots_4.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog dots 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 23872,
+      "sha256": "5610be662da24f57108f70aa588433f73f2842fef2ae07f7d4eadf16665c0c9b",
+      "width": 440,
+      "height": 383,
+      "aspect_ratio": "440:383"
+    },
+    {
+      "path": "assets/dog_dots_5.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog dots 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 25354,
+      "sha256": "e17090c7b4a68829a333e881eac351da769b995143c2a0de7c4b88c8a71a0a45",
+      "width": 309,
+      "height": 440,
+      "aspect_ratio": "309:440"
+    },
+    {
+      "path": "assets/dog_dots_6.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog dots 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 38802,
+      "sha256": "817f13a5a1aba2c1ae5c7d812eac691ebf09a0f0f5625572f585b835de1112e5",
+      "width": 440,
+      "height": 397,
+      "aspect_ratio": "440:397"
+    },
+    {
+      "path": "assets/dog_flowers_1.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog flowers 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 36516,
+      "sha256": "4d3d4941e1d2ccd137e1c284d9a2eb74783dc0fd6f3231db56ca4d6eed33e8fc",
+      "width": 268,
+      "height": 440,
+      "aspect_ratio": "268:440"
+    },
+    {
+      "path": "assets/dog_flowers_2.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog flowers 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32380,
+      "sha256": "53e40f756b2bf62dc8e4daccd0fb873727fbfdeab2c31efd0800c40de70b2120",
+      "width": 301,
+      "height": 440,
+      "aspect_ratio": "301:440"
+    },
+    {
+      "path": "assets/dog_flowers_3.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog flowers 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 30564,
+      "sha256": "1faf2afaaff9f8405732583ba43aec1554a976a0e37f671c79d45e79d62b2c97",
+      "width": 366,
+      "height": 440,
+      "aspect_ratio": "366:440"
+    },
+    {
+      "path": "assets/dog_flowers_4.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog flowers 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 31248,
+      "sha256": "a6c860ae2849e1972c661ad8c91d816c01fd963958c0a4d3ec22fbe39f84b70e",
+      "width": 273,
+      "height": 440,
+      "aspect_ratio": "273:440"
+    },
+    {
+      "path": "assets/dog_flowers_5.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog flowers 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 37444,
+      "sha256": "1871a149cfe50022972e76cefd235394e66cbafad6cd78e5c994bdc948573b4e",
+      "width": 440,
+      "height": 357,
+      "aspect_ratio": "440:357"
+    },
+    {
+      "path": "assets/dog_flowers_6.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog flowers 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 41988,
+      "sha256": "dab5b03d5198c5bee5b49688bfb2c1d788d2690cafaeeecb2ff96447d72ab0df",
+      "width": 433,
+      "height": 440,
+      "aspect_ratio": "433:440"
+    },
+    {
+      "path": "assets/dog_stars_1.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stars 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32866,
+      "sha256": "c0a83a83a0fe2cf250367fa5712f7338b4c6faa8f91a5ca66ff87000aeb82823",
+      "width": 287,
+      "height": 440,
+      "aspect_ratio": "287:440"
+    },
+    {
+      "path": "assets/dog_stars_2.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stars 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32772,
+      "sha256": "3d759d2f5ab759bcb8b9fd0bcf093a414856b3606bc5f9395ff97dc9a375dce3",
+      "width": 351,
+      "height": 440,
+      "aspect_ratio": "351:440"
+    },
+    {
+      "path": "assets/dog_stars_3.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stars 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 31862,
+      "sha256": "a7e0eaa0c8006dc9bfb089801ba62256e83be336855377d077504fa9109a5af7",
+      "width": 359,
+      "height": 440,
+      "aspect_ratio": "359:440"
+    },
+    {
+      "path": "assets/dog_stars_4.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stars 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 31716,
+      "sha256": "d73a927fef5c07d2ab69bd17f00ade90a18453621152d71af937943cbaf76255",
+      "width": 341,
+      "height": 440,
+      "aspect_ratio": "341:440"
+    },
+    {
+      "path": "assets/dog_stars_5.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stars 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 38078,
+      "sha256": "528ce832ca92e153451683635c664b6cdb22d0b024c6fa743dae74e1a7e90cba",
+      "width": 291,
+      "height": 440,
+      "aspect_ratio": "291:440"
+    },
+    {
+      "path": "assets/dog_stars_6.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stars 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 30724,
+      "sha256": "f96db849052b2db2056bda666e896db6c0464904abdc103ecadf7a4bedc05e08",
+      "width": 423,
+      "height": 440,
+      "aspect_ratio": "423:440"
+    },
+    {
+      "path": "assets/dog_stripes_1.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stripes 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 37534,
+      "sha256": "84443531cdbeaa28e7e8a9bcd9f154275f523a58a9eeca0281585e377a7f446d",
+      "width": 440,
+      "height": 384,
+      "aspect_ratio": "440:384"
+    },
+    {
+      "path": "assets/dog_stripes_2.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stripes 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 29846,
+      "sha256": "e66254eb3dd2f53f8530c0946cd7dadbf0312bb0410025af87300171b3b1362c",
+      "width": 268,
+      "height": 440,
+      "aspect_ratio": "268:440"
+    },
+    {
+      "path": "assets/dog_stripes_3.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stripes 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32054,
+      "sha256": "c4ee37da713379bb5bb091d3ba02633111f0ca0fcedbb27c4fd92b9feac6ba0c",
+      "width": 344,
+      "height": 440,
+      "aspect_ratio": "344:440"
+    },
+    {
+      "path": "assets/dog_stripes_4.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stripes 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 32768,
+      "sha256": "5a065380ddab73edb8106ddbba1ac5818b159eccf2b5041f07c98ab18da7daf8",
+      "width": 440,
+      "height": 407,
+      "aspect_ratio": "440:407"
+    },
+    {
+      "path": "assets/dog_stripes_5.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stripes 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 29022,
+      "sha256": "69bd2e6f53eb0e9a7c5e881e7d25a09e2a71e00608ec83446d546d8e9bc2468e",
+      "width": 341,
+      "height": 440,
+      "aspect_ratio": "341:440"
+    },
+    {
+      "path": "assets/dog_stripes_6.webp",
+      "kind": "image",
+      "description": "「子犬の撮影会」で使用する素材（dog stripes 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 35532,
+      "sha256": "61d1328c95a97b2d99d2d130ed3f6782f59bb2f69e67d106ce33a987e8e056d1",
+      "width": 335,
+      "height": 440,
+      "aspect_ratio": "335:440"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「子犬の撮影会」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 81740,
+      "sha256": "3fd3cff4a44adc64217392c01e308cdb00e93c4317af5155c058fe9b742a37e2"
+    },
+    {
+      "path": "assets/fonts/display.ttf",
+      "kind": "font",
+      "description": "「子犬の撮影会」で使用する素材（display）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 52236,
+      "sha256": "2a3cfcb21412e0c4e34a7f722007d6c8b265449828b536acdd214d9db05aa516"
+    },
+    {
+      "path": "assets/fonts/text.ttf",
+      "kind": "font",
+      "description": "「子犬の撮影会」で使用する素材（text）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 52244,
+      "sha256": "e5bbb167d4737f2dee926db4e64df97bae5aabd9d6113ea6ed3f9f62ed47e541"
+    },
+    {
+      "path": "assets/sfx_combo.mp3",
+      "kind": "audio",
+      "description": "「子犬の撮影会」で使用する素材（sfx combo）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 5477,
+      "sha256": "13c9ee927f99b56d88173664c59855c63fb69d399de1a86e1f998f722aaf23a2"
+    },
+    {
+      "path": "assets/sfx_final.mp3",
+      "kind": "audio",
+      "description": "「子犬の撮影会」で使用する素材（sfx final）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 13418,
+      "sha256": "c7cbb02e3960ad7d4fec8e087209b99fa5e019fa53af5a2aa615fdb2890e47be"
+    },
+    {
+      "path": "assets/sfx_pick.mp3",
+      "kind": "audio",
+      "description": "「子犬の撮影会」で使用する素材（sfx pick）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 1506,
+      "sha256": "5f012d20494de665a970de95051a5b26de90044d55d6d7ba4ee6fff08655796e"
+    },
+    {
+      "path": "assets/sfx_place.mp3",
+      "kind": "audio",
+      "description": "「子犬の撮影会」で使用する素材（sfx place）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 4641,
+      "sha256": "71a3e723c3b568e0b3f58192b6e5f557a3cfecc0dffd9e2d046a16a0d7494065"
+    },
+    {
+      "path": "assets/sfx_reveal.mp3",
+      "kind": "audio",
+      "description": "「子犬の撮影会」で使用する素材（sfx reveal）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 6522,
+      "sha256": "4e80afd79bd2a871c1186b91392325d3db0b013420855acbf7407e42132029df"
+    },
+    {
+      "path": "assets/sfx_wrong.mp3",
+      "kind": "audio",
+      "description": "「子犬の撮影会」で使用する素材（sfx wrong）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596"
+      },
+      "bytes": 4223,
+      "sha256": "2f96b89226ddd4f1f1164db65edab8bca3c356aeb85ebda079a930a44b27d14c"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "376aca10d58e5e14d440676fd13a9df73c91f281dd189c54c46cedba8d99d596",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

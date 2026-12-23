@@ -14,7 +14,10 @@
       "width": 192,
       "height": 192,
       "source": "provided",
-      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "FRIEND_CLOUDY",
@@ -23,7 +26,10 @@
       "width": 192,
       "height": 192,
       "source": "provided",
-      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "FRIEND_KITTY",
@@ -32,7 +38,10 @@
       "width": 192,
       "height": 192,
       "source": "provided",
-      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "FRIEND_STARRY",
@@ -41,28 +50,42 @@
       "width": 192,
       "height": 192,
       "source": "provided",
-      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo"
+      "description": "Provided SDK sandbox sample avatar; actual friends come from tt.getFriendsInfo",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "id": "PLAYFUL_FONT",
       "path": "assets/playful.woff2",
       "type": "font",
       "source": "provided",
-      "description": "Existing collection DynaPuff SemiBold display font"
+      "description": "Existing collection DynaPuff SemiBold display font",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0,
+      "ok": true
     },
     {
       "path": "assets/ui/Poppins-Regular.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "id": "PAPER_BACKDROP",
@@ -71,7 +94,10 @@
       "width": 256,
       "height": 256,
       "source": "procedural",
-      "description": "Seamless sky-blue #94bedb paper texture with faint ink speckling and fibers. White and black board/UI geometry is drawn in editable source."
+      "description": "Seamless sky-blue #94bedb paper texture with faint ink speckling and fibers. White and black board/UI geometry is drawn in editable source.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
+      "ok": true
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -85,7 +111,8 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
   "localization": {
@@ -93,5 +120,13 @@
     "title": "四目並べ",
     "source_locale": "it"
   },
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "style_anchor": "Reference recreation; portrait FYP; static live first frame — 四目並べ",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/fonts/japanese-ui.woff",
+    "assets/playful.woff2",
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

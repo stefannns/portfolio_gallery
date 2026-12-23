@@ -1,0 +1,63 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "ASCII Kaleidoscope",
+      "default": "ASCII Kaleidoscope",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Open camera",
+      "value": "Open camera",
+      "default": "Open camera",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Draw to start",
+      "value": "Draw to start",
+      "default": "Draw to start",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Camera · Live",
+      "value": "Camera · Live",
+      "default": "Camera · Live",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Change colors",
+      "value": "Change colors",
+      "default": "Change colors",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Kaleidoscope",
+      "value": "Kaleidoscope",
+      "default": "Kaleidoscope",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Living character kaleidoscope. Drag to warm the evolving particles.",
+      "value": "Living character kaleidoscope. Drag to warm the evolving particles.",
+      "default": "Living character kaleidoscope. Drag to warm the evolving particles.",
+      "max_length": 79
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

@@ -1,0 +1,119 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "English Crossword",
+      "default": "English Crossword",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Crossword letter pool",
+      "value": "Crossword letter pool",
+      "default": "Crossword letter pool",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Next Puzzle",
+      "value": "Next Puzzle",
+      "default": "Next Puzzle",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Available letter cards",
+      "value": "Available letter cards",
+      "default": "Available letter cards",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Restart this puzzle?",
+      "value": "Restart this puzzle?",
+      "default": "Restart this puzzle?",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Restart puzzle",
+      "value": "Restart puzzle",
+      "default": "Restart puzzle",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Not quite yet",
+      "value": "Not quite yet",
+      "default": "Not quite yet",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Puzzle 1 of 3",
+      "value": "Puzzle 1 of 3",
+      "default": "Puzzle 1 of 3",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Letter spaces",
+      "value": "Letter spaces",
+      "default": "Letter spaces",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Keep Playing",
+      "value": "Keep Playing",
+      "default": "Keep Playing",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Puzzle board",
+      "value": "Puzzle board",
+      "default": "Puzzle board",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Complete",
+      "value": "Complete",
+      "default": "Complete",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Restart",
+      "value": "Restart",
+      "default": "Restart",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "3 left",
+      "value": "3 left",
+      "default": "3 left",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "Hint",
+      "value": "Hint",
+      "default": "Hint",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

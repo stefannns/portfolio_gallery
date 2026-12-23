@@ -1,0 +1,122 @@
+{
+  "tweaks": [
+    {
+      "id": "FREQ_START",
+      "kind": "number",
+      "label": "開始周波数（Hz）",
+      "value": 500,
+      "default": 500,
+      "min": 100,
+      "max": 1000,
+      "step": 100
+    },
+    {
+      "id": "FREQ_END",
+      "kind": "number",
+      "label": "終了周波数（Hz）",
+      "value": 20000,
+      "default": 16000,
+      "min": 10000,
+      "max": 20000,
+      "step": 500
+    },
+    {
+      "id": "SWEEP_DURATION",
+      "kind": "number",
+      "label": "再生時間（秒）",
+      "value": 30,
+      "default": 15,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲームタイトル",
+      "value": "耳年齢は何歳",
+      "default": "耳年齢は何歳",
+      "max_length": 30
+    },
+    {
+      "id": "START_WARNING",
+      "label": "開始前の注意",
+      "value": "音量は小さめの快適な範囲にしてください。ヘッドホンを使うと音が聞き取りやすくなります。",
+      "default": "音量は小さめの快適な範囲にしてください。ヘッドホンを使うと音が聞き取りやすくなります。",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始ボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_STOP",
+      "label": "停止ボタン",
+      "value": "聞こえなくなった",
+      "default": "聞こえなくなった",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_PREFIX",
+      "label": "結果の見出し",
+      "value": "記録した周波数：",
+      "default": "記録した周波数：",
+      "max_length": 40
+    },
+    {
+      "id": "RES_YOUNG",
+      "label": "高音域の結果（14kHz超）",
+      "value": "高音域タイプ",
+      "default": "高音域タイプ",
+      "max_length": 50
+    },
+    {
+      "id": "RES_MID",
+      "label": "中音域の結果（10～14kHz）",
+      "value": "中音域タイプ",
+      "default": "中音域タイプ",
+      "max_length": 50
+    },
+    {
+      "id": "RES_OLD",
+      "label": "低音域の結果（10kHz未満）",
+      "value": "低音域タイプ",
+      "default": "低音域タイプ",
+      "max_length": 50
+    },
+    {
+      "id": "DISCLAIMER",
+      "label": "注意書き",
+      "value": "遊びとしてお楽しみください。聴力検査や実年齢の推定には使えません。",
+      "default": "遊びとしてお楽しみください。聴力検査や実年齢の推定には使えません。",
+      "max_length": 100
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "リプレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_EAR",
+      "label": "耳のイラスト",
+      "path": "./assets/ear-collage.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "4.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

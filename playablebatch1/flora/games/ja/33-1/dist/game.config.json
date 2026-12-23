@@ -1,0 +1,146 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "tap_open_duration",
+      "label": "タップで扉が開く時間（ミリ秒）",
+      "kind": "number",
+      "value": 420,
+      "default": 420,
+      "min": 250,
+      "max": 650,
+      "step": 10
+    },
+    {
+      "id": "sound_enabled",
+      "label": "サウンドを有効にする",
+      "kind": "boolean",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "boxTitle",
+      "label": "店頭のタイトル",
+      "value": "クリスマスの魔法",
+      "default": "クリスマスの魔法",
+      "max_length": 8
+    },
+    {
+      "id": "openHint",
+      "label": "最初の扉の案内",
+      "value": "好きな番号の扉をタップ",
+      "default": "好きな番号の扉をタップ",
+      "max_length": 11
+    },
+    {
+      "id": "newBox",
+      "label": "もう一度",
+      "value": "新しい箱を開ける",
+      "default": "新しい箱を開ける",
+      "max_length": 8
+    },
+    {
+      "id": "collected",
+      "label": "読み上げ用の進捗",
+      "value": "個のプレゼントをゲット",
+      "default": "個のプレゼントをゲット",
+      "max_length": 11
+    },
+    {
+      "id": "loading",
+      "label": "読み込み中",
+      "value": "…",
+      "default": "…",
+      "max_length": 1
+    }
+  ],
+  "images": [
+    {
+      "id": "box",
+      "label": "箱",
+      "path": "./assets/box.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-frost",
+      "label": "初霜と雪の結晶の靴下",
+      "path": "./assets/sock-frost.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-robin",
+      "label": "コマドリの靴下",
+      "path": "./assets/sock-robin.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-fir",
+      "label": "小さなモミの森の靴下",
+      "path": "./assets/sock-fir.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-snowman",
+      "label": "しましま雪だるまの靴下",
+      "path": "./assets/sock-snowman.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-skate",
+      "label": "仲良しペンギンの靴下",
+      "path": "./assets/sock-skate.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-sledge",
+      "label": "赤いそりの靴下",
+      "path": "./assets/sock-sledge.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-dachshund",
+      "label": "ダックスフンドの靴下",
+      "path": "./assets/sock-dachshund.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-cocoa",
+      "label": "ホットココアの靴下",
+      "path": "./assets/sock-cocoa.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-gingerbread",
+      "label": "ジンジャーブレッドの靴下",
+      "path": "./assets/sock-gingerbread.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-lights",
+      "label": "クリスマスのイルミネーションの靴下",
+      "path": "./assets/sock-lights.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-mail",
+      "label": "ヒイラギのチェック柄の靴下",
+      "path": "./assets/sock-mail.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-star",
+      "label": "雪降る青い夜の靴下",
+      "path": "./assets/sock-star.webp",
+      "replaceable": true
+    }
+  ]
+}

@@ -6,20 +6,32 @@
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Regular for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     },
     {
       "path": "assets/ui/Poppins-Bold.woff2",
       "produced_by": "provided_asset",
       "description": "Locally bundled Poppins-Bold for consistent, readable UI typography.",
       "type": "font",
-      "ok": true
+      "ok": true,
+      "produced_prompt": "",
+      "width": 0,
+      "height": 0
     }
   ],
-  "content_locale": "it",
+  "content_locale": "en",
   "localization": {
     "locale": "en",
     "title": "Hair Salon",
     "source_locale": "it"
-  }
+  },
+  "style_anchor": "A dark hair salon with flowing strands, a horizontal tool tray and bright color controls.",
+  "font_pack_id": "poppins",
+  "font_files": [
+    "assets/ui/Poppins-Bold.woff2",
+    "assets/ui/Poppins-Regular.woff2"
+  ]
 }

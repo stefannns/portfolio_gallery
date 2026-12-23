@@ -1,0 +1,562 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [],
+  "texts": [],
+  "images": [
+    {
+      "id": "bubble",
+      "label": "Soap bubble",
+      "path": "./assets/bubble.webp",
+      "replaceable": false
+    },
+    {
+      "id": "clasp",
+      "label": "Swivel clasp",
+      "path": "./assets/clasp.webp",
+      "replaceable": false
+    },
+    {
+      "id": "cord-tag",
+      "label": "Tree charm cord",
+      "path": "./assets/cord-tag.webp",
+      "replaceable": false
+    },
+    {
+      "id": "cord",
+      "label": "Cottage charm cord",
+      "path": "./assets/cord.webp",
+      "replaceable": false
+    },
+    {
+      "id": "cottage",
+      "label": "Acrylic cottage charm",
+      "path": "./assets/cottage.webp",
+      "replaceable": true
+    },
+    {
+      "id": "dot",
+      "label": "Confetti dot",
+      "path": "./assets/dot.webp",
+      "replaceable": false
+    },
+    {
+      "id": "eyelet",
+      "label": "Roof eyelet",
+      "path": "./assets/eyelet.webp",
+      "replaceable": false
+    },
+    {
+      "id": "house",
+      "label": "Paper house silhouette",
+      "path": "./assets/fc4184aaca-house.webp",
+      "replaceable": true
+    },
+    {
+      "id": "jump-link",
+      "label": "Silver connecting link",
+      "path": "./assets/jump-link.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-1",
+      "label": "Printed number 1",
+      "path": "./assets/number-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-10",
+      "label": "Printed number 10",
+      "path": "./assets/number-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-11",
+      "label": "Printed number 11",
+      "path": "./assets/number-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-12",
+      "label": "Printed number 12",
+      "path": "./assets/number-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-2",
+      "label": "Printed number 2",
+      "path": "./assets/number-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-3",
+      "label": "Printed number 3",
+      "path": "./assets/number-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-4",
+      "label": "Printed number 4",
+      "path": "./assets/number-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-5",
+      "label": "Printed number 5",
+      "path": "./assets/number-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-6",
+      "label": "Printed number 6",
+      "path": "./assets/number-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-7",
+      "label": "Printed number 7",
+      "path": "./assets/number-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-8",
+      "label": "Printed number 8",
+      "path": "./assets/number-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "number-9",
+      "label": "Printed number 9",
+      "path": "./assets/number-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "sky",
+      "label": "Winter park under a silver-blue sky",
+      "path": "./assets/fecbee9202-sky.webp",
+      "replaceable": true
+    },
+    {
+      "id": "snow",
+      "label": "Snow particle",
+      "path": "./assets/snow.webp",
+      "replaceable": false
+    },
+    {
+      "id": "star-ring",
+      "label": "Silver star ring",
+      "path": "./assets/star-ring.webp",
+      "replaceable": false
+    },
+    {
+      "id": "tag",
+      "label": "Green Christmas tree charm",
+      "path": "./assets/tag.webp",
+      "replaceable": true
+    },
+    {
+      "id": "title",
+      "label": "Christmas Wishes lettering",
+      "path": "./assets/title-paper-roof.webp",
+      "replaceable": true
+    },
+    {
+      "id": "balloon-1",
+      "label": "Paper window 1",
+      "path": "./assets/290d1f4c78-window-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-2",
+      "label": "Paper window 2",
+      "path": "./assets/321935678e-window-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-3",
+      "label": "Paper window 3",
+      "path": "./assets/aef40d9abe-window-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-4",
+      "label": "Paper window 4",
+      "path": "./assets/982f57e1bf-window-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-5",
+      "label": "Paper window 5",
+      "path": "./assets/49e396372d-window-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-6",
+      "label": "Paper window 6",
+      "path": "./assets/e32d72a98c-window-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-7",
+      "label": "Paper window 7",
+      "path": "./assets/35fcea8c46-window-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-8",
+      "label": "Paper window 8",
+      "path": "./assets/1c8000af5a-window-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-9",
+      "label": "Paper window 9",
+      "path": "./assets/ce54bba075-window-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-10",
+      "label": "Paper window 10",
+      "path": "./assets/f433eb3099-window-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-11",
+      "label": "Paper window 11",
+      "path": "./assets/be08fefaf7-window-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "balloon-12",
+      "label": "Paper window 12",
+      "path": "./assets/347e855058-window-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "charm-ring",
+      "label": "Tree charm jump ring",
+      "path": "./assets/charm-ring.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-1",
+      "label": "Printed paper on window 1",
+      "path": "./assets/e01068aca7-ornament-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-1",
+      "label": "Powder along revealed photo 1",
+      "path": "./assets/c5dedb3ece-snow-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-1",
+      "label": "Settled powder snow 1",
+      "path": "./assets/039fbb76f1-powder-1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-2",
+      "label": "Printed paper on window 2",
+      "path": "./assets/4928c27e69-ornament-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-2",
+      "label": "Powder along revealed photo 2",
+      "path": "./assets/786300db58-snow-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-2",
+      "label": "Settled powder snow 2",
+      "path": "./assets/473f3c47d6-powder-2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-3",
+      "label": "Printed paper on window 3",
+      "path": "./assets/d760afd43a-ornament-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-3",
+      "label": "Powder along revealed photo 3",
+      "path": "./assets/7d22247eeb-snow-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-3",
+      "label": "Settled powder snow 3",
+      "path": "./assets/b75cffc206-powder-3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-4",
+      "label": "Printed paper on window 4",
+      "path": "./assets/f471dfa375-ornament-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-4",
+      "label": "Powder along revealed photo 4",
+      "path": "./assets/a5d6108375-snow-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-4",
+      "label": "Settled powder snow 4",
+      "path": "./assets/2704ec797d-powder-4.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-5",
+      "label": "Printed paper on window 5",
+      "path": "./assets/4ada3dbaff-ornament-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-5",
+      "label": "Powder along revealed photo 5",
+      "path": "./assets/e7dfdf7c54-snow-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-5",
+      "label": "Settled powder snow 5",
+      "path": "./assets/838f685d5f-powder-5.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-6",
+      "label": "Printed paper on window 6",
+      "path": "./assets/ad8624516a-ornament-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-6",
+      "label": "Powder along revealed photo 6",
+      "path": "./assets/97c7d950b3-snow-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-6",
+      "label": "Settled powder snow 6",
+      "path": "./assets/590d90857b-powder-6.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-7",
+      "label": "Printed paper on window 7",
+      "path": "./assets/58c89e8e32-ornament-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-7",
+      "label": "Powder along revealed photo 7",
+      "path": "./assets/2c3b3d7e15-snow-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-7",
+      "label": "Settled powder snow 7",
+      "path": "./assets/4a65383230-powder-7.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-8",
+      "label": "Printed paper on window 8",
+      "path": "./assets/1e96dbdaf0-ornament-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-8",
+      "label": "Powder along revealed photo 8",
+      "path": "./assets/d96999afd5-snow-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-8",
+      "label": "Settled powder snow 8",
+      "path": "./assets/e3192661b6-powder-8.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-9",
+      "label": "Printed paper on window 9",
+      "path": "./assets/be5dc0570e-ornament-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-9",
+      "label": "Powder along revealed photo 9",
+      "path": "./assets/5f96be1ed9-snow-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-9",
+      "label": "Settled powder snow 9",
+      "path": "./assets/f9075155ce-powder-9.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-10",
+      "label": "Printed paper on window 10",
+      "path": "./assets/91ce4ea095-ornament-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-10",
+      "label": "Powder along revealed photo 10",
+      "path": "./assets/0abe07c40b-snow-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-10",
+      "label": "Settled powder snow 10",
+      "path": "./assets/89893d9b0e-powder-10.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-11",
+      "label": "Printed paper on window 11",
+      "path": "./assets/c19552ac1e-ornament-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-11",
+      "label": "Powder along revealed photo 11",
+      "path": "./assets/d21938f693-snow-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-11",
+      "label": "Settled powder snow 11",
+      "path": "./assets/99639bea3a-powder-11.webp",
+      "replaceable": false
+    },
+    {
+      "id": "ornament-12",
+      "label": "Printed paper on window 12",
+      "path": "./assets/310ff5eafc-ornament-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "snow-12",
+      "label": "Powder along revealed photo 12",
+      "path": "./assets/9d0cf5b8d4-snow-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "powder-12",
+      "label": "Settled powder snow 12",
+      "path": "./assets/0f1cfc533d-powder-12.webp",
+      "replaceable": false
+    },
+    {
+      "id": "window-paper",
+      "label": "Window lining paper",
+      "path": "./assets/window-paper-cream.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-frost",
+      "label": "First frost",
+      "path": "./assets/sock-frost.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-robin",
+      "label": "Robin on a fir branch",
+      "path": "./assets/sock-robin.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-fir",
+      "label": "The little fir forest",
+      "path": "./assets/sock-fir.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-snowman",
+      "label": "A striped snowman",
+      "path": "./assets/sock-snowman.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-skate",
+      "label": "Two penguins in striped jumpers",
+      "path": "./assets/sock-skate.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-sledge",
+      "label": "The red sled",
+      "path": "./assets/sock-sledge.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-dachshund",
+      "label": "Walking the dachshund",
+      "path": "./assets/sock-dachshund.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-cocoa",
+      "label": "Back home for cocoa",
+      "path": "./assets/sock-cocoa.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-gingerbread",
+      "label": "Gingerbread baking",
+      "path": "./assets/sock-gingerbread.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-lights",
+      "label": "Stringing the lights",
+      "path": "./assets/sock-lights.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-mail",
+      "label": "Holly red stripes and green checks",
+      "path": "./assets/sock-mail.webp",
+      "replaceable": true
+    },
+    {
+      "id": "sock-star",
+      "label": "Midnight snowdrifts",
+      "path": "./assets/sock-star.webp",
+      "replaceable": true
+    }
+  ],
+  "audio": {
+    "enabled": true
+  },
+  "calendar": {
+    "mode": "preview",
+    "startDate": "",
+    "timeZone": ""
+  },
+  "sounds": [
+    {
+      "id": "tear",
+      "path": "./assets/tear.wav",
+      "gain": 0.52
+    },
+    {
+      "id": "music",
+      "path": "./assets/fireplace-steady-84.mp3",
+      "gain": 0.32
+    }
+  ]
+}

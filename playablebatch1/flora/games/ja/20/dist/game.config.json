@@ -1,0 +1,192 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_QUESTIONS",
+      "kind": "number",
+      "label": "1回の問題数",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "QUESTION_TIME_SECONDS",
+      "kind": "number",
+      "label": "1問の制限時間（秒）",
+      "value": 10,
+      "default": 10,
+      "min": 10,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "FEEDBACK_DELAY_MS",
+      "kind": "number",
+      "label": "正誤の表示時間（ミリ秒）",
+      "value": 1010,
+      "default": 1100,
+      "min": 500,
+      "max": 3000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "サッカー通クイズ",
+      "default": "サッカー通クイズ",
+      "max_length": 30
+    },
+    {
+      "id": "QUESTION_PROMPT",
+      "label": "共通の問題文（空欄で非表示）",
+      "value": "",
+      "default": "",
+      "max_length": 90
+    },
+    {
+      "id": "TXT_START_HINT",
+      "label": "最初の操作ガイド",
+      "value": "答えをタップしてスタート",
+      "default": "答えをタップしてスタート",
+      "max_length": 45
+    },
+    {
+      "id": "TXT_SCORE",
+      "label": "スコア表示",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 15
+    },
+    {
+      "id": "MSG_CORRECT",
+      "label": "正解時の表示",
+      "value": "正解！",
+      "default": "正解！",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_INCORRECT",
+      "label": "正答の前の文字",
+      "value": "正解は",
+      "default": "正解は",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_KICKER",
+      "label": "結果の見出し",
+      "value": "試合終了",
+      "default": "試合終了",
+      "max_length": 20
+    },
+    {
+      "id": "EVAL_PERFECT",
+      "label": "正答率90〜100％",
+      "value": "さすが、サッカー博士！",
+      "default": "さすが、サッカー博士！",
+      "max_length": 60
+    },
+    {
+      "id": "EVAL_GREAT",
+      "label": "正答率70〜89％",
+      "value": "お見事！かなりのサッカー通だね。",
+      "default": "お見事！かなりのサッカー通だね。",
+      "max_length": 60
+    },
+    {
+      "id": "EVAL_GOOD",
+      "label": "正答率40〜69％",
+      "value": "ユニフォームは満点。答えはもう一歩！",
+      "default": "ユニフォームは満点。答えはもう一歩！",
+      "max_length": 60
+    },
+    {
+      "id": "EVAL_LOW",
+      "label": "正答率0〜39％",
+      "value": "サッカーの知識をおさらいしよう！",
+      "default": "サッカーの知識をおさらいしよう！",
+      "max_length": 60
+    },
+    {
+      "id": "BTN_PLAY_AGAIN",
+      "label": "再プレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_BACKGROUND",
+      "label": "背景色（HEX）",
+      "value": "#26974a",
+      "default": "#26974a",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_PRIMARY",
+      "label": "カードの色1（HEX）",
+      "value": "#ffdc32",
+      "default": "#ffdc32",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_SECONDARY",
+      "label": "カードの色2（HEX）",
+      "value": "#ed493b",
+      "default": "#ed493b",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CARD_TERTIARY",
+      "label": "カードの色3（HEX）",
+      "value": "#ffdc32",
+      "default": "#ffdc32",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_OPTION",
+      "label": "選択肢の色（HEX）",
+      "value": "#fffdf5",
+      "default": "#fffdf5",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_TEXT",
+      "label": "文字色（HEX）",
+      "value": "#171714",
+      "default": "#171714",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_ACCENT",
+      "label": "アクセント色（HEX）",
+      "value": "#c83228",
+      "default": "#c83228",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_CORRECT",
+      "label": "正解の色（HEX）",
+      "value": "#0b6f3c",
+      "default": "#0b6f3c",
+      "max_length": 9
+    },
+    {
+      "id": "COLOR_INCORRECT",
+      "label": "不正解の色（HEX）",
+      "value": "#b92f29",
+      "default": "#b92f29",
+      "max_length": 9
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

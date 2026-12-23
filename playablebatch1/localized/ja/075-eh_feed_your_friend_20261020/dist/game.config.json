@@ -11,7 +11,7 @@
     {
       "id": "gameDuration",
       "kind": "number",
-      "label": "gameDuration",
+      "label": "ゲーム時間",
       "value": 15,
       "default": 15,
       "min": 10,
@@ -21,7 +21,7 @@
     {
       "id": "scrollSpeed",
       "kind": "number",
-      "label": "scrollSpeed",
+      "label": "スクロール速度",
       "value": 400,
       "default": 400,
       "min": 100,
@@ -31,7 +31,7 @@
     {
       "id": "negativePercent",
       "kind": "number",
-      "label": "negativePercent",
+      "label": "苦手な食べ物の割合",
       "value": 20,
       "default": 20,
       "min": 0,
@@ -42,87 +42,88 @@
   "texts": [
     {
       "id": "GUIDE",
-      "label": "Opening guide",
+      "label": "開始時の操作案内",
       "value": "お皿をタップして食べさせよう",
-      "max_length": 64
+      "max_length": 64,
+      "default": "お皿をタップして食べさせよう"
     }
   ],
   "images": [
     {
       "id": "GOOD_0",
-      "label": "Good food 1",
+      "label": "好きな食べ物1",
       "path": "./assets/good_0.webp",
       "replaceable": true
     },
     {
       "id": "GOOD_1",
-      "label": "Good food 2",
+      "label": "好きな食べ物2",
       "path": "./assets/good_1.webp",
       "replaceable": true
     },
     {
       "id": "GOOD_2",
-      "label": "Good food 3",
+      "label": "好きな食べ物3",
       "path": "./assets/good_2.webp",
       "replaceable": true
     },
     {
       "id": "GOOD_3",
-      "label": "Good food 4",
+      "label": "好きな食べ物4",
       "path": "./assets/good_3.webp",
       "replaceable": true
     },
     {
       "id": "GOOD_4",
-      "label": "Good food 5",
+      "label": "好きな食べ物5",
       "path": "./assets/good_4.webp",
       "replaceable": true
     },
     {
       "id": "GOOD_5",
-      "label": "Good food 6",
+      "label": "好きな食べ物6",
       "path": "./assets/good_5.webp",
       "replaceable": true
     },
     {
       "id": "BAD_0",
-      "label": "Bad food 1",
+      "label": "苦手な食べ物1",
       "path": "./assets/bad_0.webp",
       "replaceable": true
     },
     {
       "id": "BAD_1",
-      "label": "Bad food 2",
+      "label": "苦手な食べ物2",
       "path": "./assets/bad_1.webp",
       "replaceable": true
     },
     {
       "id": "PLATE",
-      "label": "Food target plate",
+      "label": "食べ物を置く皿",
       "path": "./assets/plate.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_NORMAL",
-      "label": "Neutral portrait",
+      "label": "無表情の顔写真",
       "path": "./assets/photo_normal.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_SMILE",
-      "label": "Happy eating reaction",
+      "label": "うれしそうに食べる反応",
       "path": "./assets/photo_smile.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_YELL",
-      "label": "Bad food reaction",
+      "label": "苦手な食べ物への反応",
       "path": "./assets/photo_yell.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_FULL",
-      "label": "Full-cheek result",
+      "label": "頬がふくらんだ結果の顔",
       "path": "./assets/photo_full.webp",
       "replaceable": true
     }

@@ -11,7 +11,7 @@
     {
       "id": "totalTaps",
       "kind": "number",
-      "label": "totalTaps",
+      "label": "必要なタップ数",
       "value": 3,
       "default": 3,
       "min": 1,
@@ -21,7 +21,7 @@
     {
       "id": "bladeWidth",
       "kind": "number",
-      "label": "bladeWidth",
+      "label": "刃の幅",
       "value": 0.16,
       "default": 0.16,
       "min": 0.01,
@@ -31,7 +31,7 @@
     {
       "id": "panSpeed",
       "kind": "number",
-      "label": "panSpeed",
+      "label": "画面移動の速さ",
       "value": 0.3,
       "default": 0.3,
       "min": 0.01,
@@ -41,7 +41,7 @@
     {
       "id": "shaveSpeed",
       "kind": "number",
-      "label": "shaveSpeed",
+      "label": "そる速さ",
       "value": 0.65,
       "default": 0.65,
       "min": 0.01,
@@ -51,7 +51,7 @@
     {
       "id": "preset",
       "kind": "number",
-      "label": "preset",
+      "label": "プリセット",
       "value": 0,
       "default": 0,
       "min": 0,
@@ -62,45 +62,46 @@
   "texts": [
     {
       "id": "GUIDE",
-      "label": "Opening guide",
+      "label": "開始時の操作案内",
       "value": "タップして一列剃ろう",
-      "max_length": 64
+      "max_length": 64,
+      "default": "タップして一列剃ろう"
     }
   ],
   "images": [
     {
       "id": "PHOTO_ORIGINAL",
-      "label": "Unshaved portrait",
+      "label": "ひげをそる前の顔写真",
       "path": "./assets/photo_original.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_SHAVE_BALD",
-      "label": "Bald scalp",
+      "label": "髪のない頭",
       "path": "./assets/photo_shave_bald.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_SHAVE_BROWS",
-      "label": "Eyebrows removed",
+      "label": "眉をそった顔",
       "path": "./assets/photo_shave_brows.webp",
       "replaceable": true
     },
     {
       "id": "PHOTO_SHAVE_BEARD",
-      "label": "Clean-shaven face",
+      "label": "ひげをそった顔",
       "path": "./assets/photo_shave_beard.webp",
       "replaceable": true
     },
     {
       "id": "BUZZER",
-      "label": "Electric hair clipper",
+      "label": "電動バリカン",
       "path": "./assets/buzzer.webp",
       "replaceable": true
     },
     {
       "id": "FRAME",
-      "label": "Result photo frame",
+      "label": "結果写真のフレーム",
       "path": "./assets/frame.webp",
       "replaceable": true
     },
@@ -112,169 +113,169 @@
     },
     {
       "id": "FX_FLASH_00",
-      "label": "FX_FLASH frame 0",
+      "label": "FX_FLASHのフレーム0",
       "path": "./assets/fx_flash_00.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_01",
-      "label": "FX_FLASH frame 1",
+      "label": "FX_FLASHのフレーム1",
       "path": "./assets/fx_flash_01.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_02",
-      "label": "FX_FLASH frame 2",
+      "label": "FX_FLASHのフレーム2",
       "path": "./assets/fx_flash_02.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_03",
-      "label": "FX_FLASH frame 3",
+      "label": "FX_FLASHのフレーム3",
       "path": "./assets/fx_flash_03.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_04",
-      "label": "FX_FLASH frame 4",
+      "label": "FX_FLASHのフレーム4",
       "path": "./assets/fx_flash_04.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_05",
-      "label": "FX_FLASH frame 5",
+      "label": "FX_FLASHのフレーム5",
       "path": "./assets/fx_flash_05.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_06",
-      "label": "FX_FLASH frame 6",
+      "label": "FX_FLASHのフレーム6",
       "path": "./assets/fx_flash_06.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_07",
-      "label": "FX_FLASH frame 7",
+      "label": "FX_FLASHのフレーム7",
       "path": "./assets/fx_flash_07.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_08",
-      "label": "FX_FLASH frame 8",
+      "label": "FX_FLASHのフレーム8",
       "path": "./assets/fx_flash_08.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_09",
-      "label": "FX_FLASH frame 9",
+      "label": "FX_FLASHのフレーム9",
       "path": "./assets/fx_flash_09.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_10",
-      "label": "FX_FLASH frame 10",
+      "label": "FX_FLASHのフレーム10",
       "path": "./assets/fx_flash_10.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_11",
-      "label": "FX_FLASH frame 11",
+      "label": "FX_FLASHのフレーム11",
       "path": "./assets/fx_flash_11.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_12",
-      "label": "FX_FLASH frame 12",
+      "label": "FX_FLASHのフレーム12",
       "path": "./assets/fx_flash_12.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_13",
-      "label": "FX_FLASH frame 13",
+      "label": "FX_FLASHのフレーム13",
       "path": "./assets/fx_flash_13.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_14",
-      "label": "FX_FLASH frame 14",
+      "label": "FX_FLASHのフレーム14",
       "path": "./assets/fx_flash_14.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_15",
-      "label": "FX_FLASH frame 15",
+      "label": "FX_FLASHのフレーム15",
       "path": "./assets/fx_flash_15.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_16",
-      "label": "FX_FLASH frame 16",
+      "label": "FX_FLASHのフレーム16",
       "path": "./assets/fx_flash_16.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_17",
-      "label": "FX_FLASH frame 17",
+      "label": "FX_FLASHのフレーム17",
       "path": "./assets/fx_flash_17.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_18",
-      "label": "FX_FLASH frame 18",
+      "label": "FX_FLASHのフレーム18",
       "path": "./assets/fx_flash_18.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_19",
-      "label": "FX_FLASH frame 19",
+      "label": "FX_FLASHのフレーム19",
       "path": "./assets/fx_flash_19.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_20",
-      "label": "FX_FLASH frame 20",
+      "label": "FX_FLASHのフレーム20",
       "path": "./assets/fx_flash_20.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_21",
-      "label": "FX_FLASH frame 21",
+      "label": "FX_FLASHのフレーム21",
       "path": "./assets/fx_flash_21.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_22",
-      "label": "FX_FLASH frame 22",
+      "label": "FX_FLASHのフレーム22",
       "path": "./assets/fx_flash_22.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_23",
-      "label": "FX_FLASH frame 23",
+      "label": "FX_FLASHのフレーム23",
       "path": "./assets/fx_flash_23.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_24",
-      "label": "FX_FLASH frame 24",
+      "label": "FX_FLASHのフレーム24",
       "path": "./assets/fx_flash_24.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_25",
-      "label": "FX_FLASH frame 25",
+      "label": "FX_FLASHのフレーム25",
       "path": "./assets/fx_flash_25.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_26",
-      "label": "FX_FLASH frame 26",
+      "label": "FX_FLASHのフレーム26",
       "path": "./assets/fx_flash_26.webp",
       "replaceable": false
     },
     {
       "id": "FX_FLASH_27",
-      "label": "FX_FLASH frame 27",
+      "label": "FX_FLASHのフレーム27",
       "path": "./assets/fx_flash_27.webp",
       "replaceable": false
     }

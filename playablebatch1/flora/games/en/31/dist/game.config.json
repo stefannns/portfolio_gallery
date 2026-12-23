@@ -1,0 +1,321 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "title",
+      "value": "Fortune Cookies",
+      "default": "Fortune Cookies",
+      "max_length": 22
+    },
+    {
+      "id": "INSTRUCTION",
+      "label": "instruction",
+      "value": "Tap a cookie to reveal your fortune.",
+      "default": "Tap a cookie to reveal your fortune.",
+      "max_length": 44
+    },
+    {
+      "id": "OPENING",
+      "label": "opening",
+      "value": "Your fortune awaits…",
+      "default": "Your fortune awaits…",
+      "max_length": 26
+    },
+    {
+      "id": "REVEAL_TITLE",
+      "label": "revealTitle",
+      "value": "Your Fortune",
+      "default": "Your Fortune",
+      "max_length": 16
+    },
+    {
+      "id": "NEXT",
+      "label": "next",
+      "value": "Another Cookie",
+      "default": "Another Cookie",
+      "max_length": 17
+    },
+    {
+      "id": "ALL",
+      "label": "all",
+      "value": "All Fortunes",
+      "default": "All Fortunes",
+      "max_length": 21
+    },
+    {
+      "id": "COLLECTION_TITLE",
+      "label": "collectionTitle",
+      "value": "Your Fortunes",
+      "default": "Your Fortunes",
+      "max_length": 15
+    },
+    {
+      "id": "FRESH",
+      "label": "fresh",
+      "value": "New Cookies",
+      "default": "New Cookies",
+      "max_length": 14
+    },
+    {
+      "id": "BACK",
+      "label": "back",
+      "value": "Back to Cookies",
+      "default": "Back to Cookies",
+      "max_length": 17
+    },
+    {
+      "id": "EMPTY",
+      "label": "empty",
+      "value": "Six little surprises await.",
+      "default": "Six little surprises await.",
+      "max_length": 45
+    },
+    {
+      "id": "RETURN",
+      "label": "return",
+      "value": "Pick a Cookie",
+      "default": "Pick a Cookie",
+      "max_length": 18
+    },
+    {
+      "id": "DONE",
+      "label": "done",
+      "value": "You found every fortune!",
+      "default": "You found every fortune!",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_BEGIN",
+      "label": "Fortune: begin",
+      "value": "Tomorrow looks bright.",
+      "default": "Tomorrow looks bright.",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_KINDNESS",
+      "label": "Fortune: kindness",
+      "value": "Kindness finds its way.",
+      "default": "Kindness finds its way.",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_COURAGE",
+      "label": "Fortune: courage",
+      "value": "Take that little leap.",
+      "default": "Take that little leap.",
+      "max_length": 23
+    },
+    {
+      "id": "FORTUNE_JOY",
+      "label": "Fortune: joy",
+      "value": "Magic is in the little things.",
+      "default": "Magic is in the little things.",
+      "max_length": 33
+    },
+    {
+      "id": "FORTUNE_TRUST",
+      "label": "Fortune: trust",
+      "value": "Good things take time.",
+      "default": "Good things take time.",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_POSSIBILITY",
+      "label": "Fortune: possibility",
+      "value": "Say yes to a little adventure.",
+      "default": "Say yes to a little adventure.",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_REST",
+      "label": "Fortune: rest",
+      "value": "Leave room for wonder.",
+      "default": "Leave room for wonder.",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_CONNECTION",
+      "label": "Fortune: connection",
+      "value": "Someone’s glad you’re here.",
+      "default": "Someone’s glad you’re here.",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_CURIOSITY",
+      "label": "Fortune: curiosity",
+      "value": "Follow your curiosity.",
+      "default": "Follow your curiosity.",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_ENOUGH",
+      "label": "Fortune: enough",
+      "value": "The world needs your unique touch.",
+      "default": "The world needs your unique touch.",
+      "max_length": 38
+    },
+    {
+      "id": "FORTUNE_SURPRISE",
+      "label": "Fortune: surprise",
+      "value": "Make room for a sweet surprise.",
+      "default": "Make room for a sweet surprise.",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_PROGRESS",
+      "label": "Fortune: progress",
+      "value": "Small steps count too.",
+      "default": "Small steps count too.",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_SHAPE",
+      "label": "Fortune: shape",
+      "value": "Something good is taking shape.",
+      "default": "Something good is taking shape.",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_IDEAS",
+      "label": "Fortune: ideas",
+      "value": "Let your ideas shine.",
+      "default": "Let your ideas shine.",
+      "max_length": 32
+    },
+    {
+      "id": "FORTUNE_SMALL_JOY",
+      "label": "Fortune: small-joy",
+      "value": "A little joy is on its way.",
+      "default": "A little joy is on its way.",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_TODAY",
+      "label": "Fortune: today",
+      "value": "Let today surprise you.",
+      "default": "Let today surprise you.",
+      "max_length": 29
+    },
+    {
+      "id": "FORTUNE_GLOW",
+      "label": "Fortune: glow",
+      "value": "Your kindness leaves a glow.",
+      "default": "Your kindness leaves a glow.",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_OPEN_DOOR",
+      "label": "Fortune: open-door",
+      "value": "A new door is opening.",
+      "default": "A new door is opening.",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_SPARK",
+      "label": "Fortune: spark",
+      "value": "Trust that spark.",
+      "default": "Trust that spark.",
+      "max_length": 27
+    },
+    {
+      "id": "FORTUNE_ROOM_FOR_JOY",
+      "label": "Fortune: room-for-joy",
+      "value": "Save a little room for joy.",
+      "default": "Save a little room for joy.",
+      "max_length": 28
+    },
+    {
+      "id": "FORTUNE_CLOSER",
+      "label": "Fortune: closer",
+      "value": "You’re closer than you think.",
+      "default": "You’re closer than you think.",
+      "max_length": 37
+    },
+    {
+      "id": "FORTUNE_LOVELY",
+      "label": "Fortune: lovely",
+      "value": "Good things start small.",
+      "default": "Good things start small.",
+      "max_length": 34
+    },
+    {
+      "id": "FORTUNE_PACE",
+      "label": "Fortune: pace",
+      "value": "Go at your own pace.",
+      "default": "Go at your own pace.",
+      "max_length": 26
+    },
+    {
+      "id": "FORTUNE_KIND_WORD",
+      "label": "Fortune: kind-word",
+      "value": "One kind word can change someone’s day.",
+      "default": "One kind word can change someone’s day.",
+      "max_length": 45
+    },
+    {
+      "id": "FORTUNE_NEW_PATHS",
+      "label": "Fortune: new-paths",
+      "value": "New paths, new stories.",
+      "default": "New paths, new stories.",
+      "max_length": 28
+    },
+    {
+      "id": "FORTUNE_BRAVE_YES",
+      "label": "Fortune: brave-yes",
+      "value": "Make your next yes a bold one.",
+      "default": "Make your next yes a bold one.",
+      "max_length": 34
+    },
+    {
+      "id": "FORTUNE_BLOOMING",
+      "label": "Fortune: blooming",
+      "value": "Your hard work is blooming.",
+      "default": "Your hard work is blooming.",
+      "max_length": 30
+    },
+    {
+      "id": "FORTUNE_ORDINARY_MAGIC",
+      "label": "Fortune: ordinary-magic",
+      "value": "Find magic in every day.",
+      "default": "Find magic in every day.",
+      "max_length": 31
+    },
+    {
+      "id": "FORTUNE_COMPANY",
+      "label": "Fortune: company",
+      "value": "Good company brings good luck.",
+      "default": "Good company brings good luck.",
+      "max_length": 33
+    },
+    {
+      "id": "FORTUNE_UNEXPECTED",
+      "label": "Fortune: unexpected",
+      "value": "A happy detour awaits.",
+      "default": "A happy detour awaits.",
+      "max_length": 33
+    }
+  ],
+  "images": [
+    {
+      "id": "COOKIE",
+      "label": "Fortune cookie",
+      "path": "./assets/cookie.webp",
+      "replaceable": true
+    },
+    {
+      "id": "PAPER",
+      "label": "Eight-frame paper atlas",
+      "path": "./assets/paper-uncrumple-atlas.webp",
+      "replaceable": false
+    }
+  ]
+}

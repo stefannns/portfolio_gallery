@@ -1,0 +1,105 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "神から微妙まで",
+      "default": "神から微妙まで",
+      "max_length": 30
+    },
+    {
+      "id": "TIER_0",
+      "label": "ランク1",
+      "value": "神",
+      "default": "神",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_1",
+      "label": "ランク2",
+      "value": "最強",
+      "default": "最強",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_2",
+      "label": "ランク3",
+      "value": "主人公",
+      "default": "主人公",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_3",
+      "label": "ランク4",
+      "value": "脇役",
+      "default": "脇役",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_4",
+      "label": "ランク5",
+      "value": "微妙",
+      "default": "微妙",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_SKINNY",
+      "label": "体型：かなり細身",
+      "path": "./assets/body_skinny_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_SLIM",
+      "label": "体型：細身",
+      "path": "./assets/body_slim_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AVERAGE",
+      "label": "体型：標準",
+      "path": "./assets/body_average_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_TONED",
+      "label": "体型：引き締まった体",
+      "path": "./assets/body_toned_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ATHLETIC",
+      "label": "体型：スポーツ体型",
+      "path": "./assets/body_athletic_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MUSCULAR",
+      "label": "体型：筋肉質",
+      "path": "./assets/body_muscular_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_OBESE",
+      "label": "体型：ふくよか",
+      "path": "./assets/body_obese_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_EXTREME",
+      "label": "体型：かなりふくよか",
+      "path": "./assets/body_extreme_v2.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

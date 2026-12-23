@@ -5,15 +5,18 @@
   "assets": [
     {
       "path": "assets/friend-avatar.webp",
-      "produced_by": "Aime image-generate",
-      "produced_prompt": "Existing task-generated avatar: friendly clay-style adult portrait, brown sculpted hair, green shirt, warm cream background. Integrated from generated_image_025010_1_1.png; exact upstream prompt retained by primary agent.",
+      "produced_by": "provided_asset",
+      "produced_prompt": "",
       "description": "Generated example friend avatar, locally replaceable without upload",
       "aspect_ratio": "1:1",
       "size_tier": "small",
       "recommended_size": "256x256",
       "width": 256,
       "height": 256,
-      "ok": true
+      "ok": true,
+      "original_producer": "Aime image-generate",
+      "reference_brief": "Generated example friend avatar, locally replaceable without upload",
+      "type": "image"
     },
     {
       "path": "assets/fonts/Poppins-Regular.woff2",
@@ -25,7 +28,8 @@
       "recommended_size": "original",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/Poppins-Bold.woff2",
@@ -37,7 +41,8 @@
       "recommended_size": "original",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -51,7 +56,8 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
   "content_locale": "ja",
@@ -62,5 +68,10 @@
     "locale": "ja",
     "title": "ツボを狙おう",
     "source_locale": "it"
-  }
+  },
+  "font_files": [
+    "assets/fonts/Poppins-Bold.woff2",
+    "assets/fonts/Poppins-Regular.woff2",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

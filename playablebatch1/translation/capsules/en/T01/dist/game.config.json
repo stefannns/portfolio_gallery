@@ -1,0 +1,105 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Title",
+      "value": "FROM GOATED TO COOKED",
+      "default": "FROM GOATED TO COOKED",
+      "max_length": 30
+    },
+    {
+      "id": "TIER_0",
+      "label": "Tier 1",
+      "value": "GOATED",
+      "default": "GOATED",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_1",
+      "label": "Tier 2",
+      "value": "TOP TIER",
+      "default": "TOP TIER",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_2",
+      "label": "Tier 3",
+      "value": "MAIN CHARACTER",
+      "default": "MAIN CHARACTER",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_3",
+      "label": "Tier 4",
+      "value": "NPC",
+      "default": "NPC",
+      "max_length": 20
+    },
+    {
+      "id": "TIER_4",
+      "label": "Tier 5",
+      "value": "COOKED",
+      "default": "COOKED",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_SKINNY",
+      "label": "Body type: Very Skinny",
+      "path": "./assets/body_skinny_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_SLIM",
+      "label": "Body type: Slim",
+      "path": "./assets/body_slim_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_AVERAGE",
+      "label": "Body type: Average",
+      "path": "./assets/body_average_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_TONED",
+      "label": "Body type: Toned",
+      "path": "./assets/body_toned_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_ATHLETIC",
+      "label": "Body type: Athletic",
+      "path": "./assets/body_athletic_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_MUSCULAR",
+      "label": "Body type: Muscular",
+      "path": "./assets/body_muscular_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_OBESE",
+      "label": "Body type: Obese",
+      "path": "./assets/body_obese_v2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_EXTREME",
+      "label": "Body type: Extremely Obese",
+      "path": "./assets/body_extreme_v2.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

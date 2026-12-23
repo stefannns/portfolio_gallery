@@ -1,0 +1,123 @@
+{
+  "tweaks": [
+    {
+      "id": "TOLERANCE_DEG",
+      "kind": "number",
+      "label": "Angle tolerance (degrees)",
+      "value": 5,
+      "default": 5,
+      "min": 2,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "HOLD_MS",
+      "kind": "number",
+      "label": "Hold time (ms)",
+      "value": 700,
+      "default": 700,
+      "min": 300,
+      "max": 1500,
+      "step": 100
+    },
+    {
+      "id": "SENSITIVITY",
+      "kind": "number",
+      "label": "Sensitivity",
+      "value": 0.005,
+      "default": 0.005,
+      "min": 0.001,
+      "max": 0.015,
+      "step": 0.001
+    },
+    {
+      "id": "CAM_Z",
+      "kind": "number",
+      "label": "Camera distance",
+      "value": 100,
+      "default": 100,
+      "min": 50,
+      "max": 200,
+      "step": 10
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Title",
+      "value": "3D Photo Puzzle",
+      "default": "3D Photo Puzzle",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start button",
+      "value": "START",
+      "default": "START",
+      "max_length": 15
+    },
+    {
+      "id": "LBL_LEVEL",
+      "label": "Level label",
+      "value": "Level",
+      "default": "Level",
+      "max_length": 15
+    },
+    {
+      "id": "LBL_TIME",
+      "label": "Time label",
+      "value": "Time",
+      "default": "Time",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_RESET",
+      "label": "Reset view button",
+      "value": "Reset View",
+      "default": "Reset View",
+      "max_length": 25
+    },
+    {
+      "id": "BTN_HINT",
+      "label": "Hint button",
+      "value": "Hint",
+      "default": "Hint",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_WIN",
+      "label": "Completion message",
+      "value": "Complete!",
+      "default": "Complete!",
+      "max_length": 25
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_LEVEL_1",
+      "label": "Level 1 image",
+      "path": "./assets/editorial-cat.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BG_LEVEL_2",
+      "label": "Level 2 image",
+      "path": "./assets/editorial-pigeon.webp",
+      "replaceable": true
+    },
+    {
+      "id": "BG_LEVEL_3",
+      "label": "Level 3 image",
+      "path": "./assets/editorial-capybara.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,4 @@
+Bundled fonts (all SIL Open Font License 1.1 unless their own file says otherwise):
+- SpecialElite-Regular.ttf — see SpecialElite-LICENSE.txt
+- GochiHand-Regular.ttf — see GochiHand-OFL.txt
+- AmaticSC-Bold.ttf — Amatic SC, SIL OFL 1.1 (copied from previews/versions/11a/v5-it/dist/assets/fonts/amatic_sc in playable-library; no licence file was stored beside it there)

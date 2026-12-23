@@ -13,7 +13,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/atomic-ink.webp",
@@ -25,7 +26,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/auto-ink.webp",
@@ -37,7 +39,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/axe-ink.webp",
@@ -49,7 +52,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/bat-ink.webp",
@@ -61,7 +65,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/blackhole-ink.webp",
@@ -73,7 +78,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/bomb-ink.webp",
@@ -85,7 +91,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/chainsaw-ink.webp",
@@ -97,7 +104,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/comet-ink.webp",
@@ -109,7 +117,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/fist-ink.webp",
@@ -121,7 +130,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/galaxy-ink.webp",
@@ -133,7 +143,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/katana-ink.webp",
@@ -145,7 +156,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/laser-ink.webp",
@@ -157,7 +169,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/plasma-ink.webp",
@@ -169,7 +182,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/rocket-ink.webp",
@@ -181,7 +195,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/sledge-ink.webp",
@@ -193,7 +208,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/arsenal/ufo-ink.webp",
@@ -205,7 +221,8 @@
       "recommended_size": "128x128",
       "width": 128,
       "height": 128,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/bangers/Bangers-Regular.woff2",
@@ -217,7 +234,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/sfx_boom_hit.mp3",
@@ -229,7 +247,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_clear.mp3",
@@ -241,7 +260,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_heavy_hit.mp3",
@@ -253,7 +273,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_light_hit.mp3",
@@ -265,7 +286,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_tech_hit.mp3",
@@ -277,7 +299,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/sfx_ui.mp3",
@@ -289,7 +312,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "audio"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -303,8 +327,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/bangers/Bangers-Regular.woff2",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

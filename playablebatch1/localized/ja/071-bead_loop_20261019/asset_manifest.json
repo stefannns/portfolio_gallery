@@ -13,19 +13,22 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/textures/tabby-face.jpg",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A three-dimensional vertical loop of spherical beads on a light background. Preserve the current material choices, camera-facing cat texture, soft lighting and compact material strip. Asset requirement: Square tabby cat face photograph mapped to the front of the spherical beads. Keep the face centered and facing the viewer.",
+      "produced_prompt": "",
       "description": "Square tabby cat face photograph mapped to the front of the spherical beads. Keep the face centered and facing the viewer.",
       "aspect_ratio": "1:1",
       "size_tier": "medium",
       "recommended_size": "768x768",
       "width": 768,
       "height": 768,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A three-dimensional vertical loop of spherical beads on a light background. Preserve the current material choices, camera-facing cat texture, soft lighting and compact material strip. Asset requirement: Square tabby cat face photograph mapped to the front of the spherical beads. Keep the face centered and facing the viewer.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -39,8 +42,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/DMSans.woff",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

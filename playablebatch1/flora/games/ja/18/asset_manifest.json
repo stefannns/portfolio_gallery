@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "game_id": "18",
+  "locale": "ja",
+  "style_anchor": "An illustrated world-flag quiz with compact answer tiles and score feedback.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "CuriousCat-AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「世界の国旗クイズ」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "69bfa018ba3feb46fb70c330867bb8a2d13d2459a25dee20d3114ec9f569751d"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「世界の国旗クイズ」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "69bfa018ba3feb46fb70c330867bb8a2d13d2459a25dee20d3114ec9f569751d",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 141192,
+      "sha256": "4f00f3306d9f30ce69327d2c7d1a59074bbd756c78f5654749720c80a3338051"
+    },
+    {
+      "path": "assets/fonts/curious-cat/CuriousCat-AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "「世界の国旗クイズ」で使用する素材（CuriousCat AmaticSC Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "69bfa018ba3feb46fb70c330867bb8a2d13d2459a25dee20d3114ec9f569751d"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "69bfa018ba3feb46fb70c330867bb8a2d13d2459a25dee20d3114ec9f569751d",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

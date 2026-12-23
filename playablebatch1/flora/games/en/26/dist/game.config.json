@@ -1,0 +1,105 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Food Wheel",
+      "default": "Food Wheel",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Spin the Wheel",
+      "value": "Spin the Wheel",
+      "default": "Spin the Wheel",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Mute Sound",
+      "value": "Mute Sound",
+      "default": "Mute Sound",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Back to Wheel",
+      "value": "Back to Wheel",
+      "default": "Back to Wheel",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Food choices",
+      "value": "Food choices",
+      "default": "Food choices",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Close Menu",
+      "value": "Close Menu",
+      "default": "Close Menu",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "Edit Menu",
+      "value": "Edit Menu",
+      "default": "Edit Menu",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Spin Again",
+      "value": "Spin Again",
+      "default": "Spin Again",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Tap to Play",
+      "value": "Tap to Play",
+      "default": "Tap to Play",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Choose 2–8 dishes for the wheel.",
+      "value": "Choose 2–8 dishes for the wheel.",
+      "default": "Choose 2–8 dishes for the wheel.",
+      "max_length": 44
+    },
+    {
+      "id": "LABEL_10",
+      "label": "Clear Picks",
+      "value": "Clear Picks",
+      "default": "Clear Picks",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Reset Menu",
+      "value": "Reset Menu",
+      "default": "Reset Menu",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Save Menu",
+      "value": "Save Menu",
+      "default": "Save Menu",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

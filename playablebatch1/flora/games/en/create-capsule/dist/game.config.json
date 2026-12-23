@@ -1,0 +1,182 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Make Your Own Game",
+      "default": "Make Your Own Game",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "Tap Post",
+      "value": "Tap Post",
+      "default": "Tap Post",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "Tap next",
+      "value": "Tap next",
+      "default": "Tap next",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "Tap to create",
+      "value": "Tap to create",
+      "default": "Tap to create",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "Tap for ideas",
+      "value": "Tap for ideas",
+      "default": "Tap for ideas",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "Swipe to Playable",
+      "value": "Swipe to Playable",
+      "default": "Swipe to Playable",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "START OVER",
+      "value": "START OVER",
+      "default": "START OVER",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "Post",
+      "value": "Post",
+      "default": "Post",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "Send",
+      "value": "Send",
+      "default": "Send",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_9",
+      "label": "Add caption",
+      "value": "Add caption",
+      "default": "Add caption",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_10",
+      "label": "New Playable",
+      "value": "New Playable",
+      "default": "New Playable",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_11",
+      "label": "Next",
+      "value": "Next",
+      "default": "Next",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_12",
+      "label": "Describe your idea…",
+      "value": "Describe your idea…",
+      "default": "Describe your idea…",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_13",
+      "label": "PLAYABLE",
+      "value": "PLAYABLE",
+      "default": "PLAYABLE",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_14",
+      "label": "Template",
+      "value": "Template",
+      "default": "Template",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_15",
+      "label": "Tricks",
+      "value": "Tricks",
+      "default": "Tricks",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_16",
+      "label": "Images",
+      "value": "Images",
+      "default": "Images",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_17",
+      "label": "Create the Tilt Maze",
+      "value": "Create the Tilt Maze",
+      "default": "Create the Tilt Maze",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_18",
+      "label": "Describe your idea",
+      "value": "Describe your idea",
+      "default": "Describe your idea",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_19",
+      "label": "CREATE",
+      "value": "CREATE",
+      "default": "CREATE",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_20",
+      "label": "POST",
+      "value": "POST",
+      "default": "POST",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_21",
+      "label": "Switch to Playable",
+      "value": "Switch to Playable",
+      "default": "Switch to Playable",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_22",
+      "label": "Tap the plus to create",
+      "value": "Tap the plus to create",
+      "default": "Tap the plus to create",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_23",
+      "label": "Create your own game",
+      "value": "Create your own game",
+      "default": "Create your own game",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

@@ -1,0 +1,107 @@
+{
+  "tweaks": [
+    {
+      "id": "BRUSH_SIZE",
+      "kind": "number",
+      "label": "Sculpting brush size",
+      "value": 8,
+      "default": 8,
+      "min": 4,
+      "max": 16,
+      "step": 1
+    },
+    {
+      "id": "BRUSH_STRENGTH",
+      "kind": "number",
+      "label": "Sculpting strength",
+      "value": 0.15,
+      "default": 0.15,
+      "min": 0.05,
+      "max": 0.5,
+      "step": 0.01
+    },
+    {
+      "id": "ROTATION_SPEED",
+      "kind": "number",
+      "label": "Wheel speed",
+      "value": 0.02,
+      "default": 0.02,
+      "min": 0.01,
+      "max": 0.1,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "TXT_STEP1",
+      "label": "Sculpting hint",
+      "value": "Shape the clay",
+      "default": "Shape the clay",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_STEP2",
+      "label": "Glazing hint",
+      "value": "Choose a glaze",
+      "default": "Choose a glaze",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_STEP3",
+      "label": "Firing hint",
+      "value": "Firing in the kiln…",
+      "default": "Firing in the kiln…",
+      "max_length": 20
+    },
+    {
+      "id": "TXT_STEP4",
+      "label": "Result title",
+      "value": "Your creation",
+      "default": "Your creation",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_FINISH_SCULPT",
+      "label": "Finish shaping button",
+      "value": "Done",
+      "default": "Done",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_FINISH_PAINT",
+      "label": "Fire in kiln button",
+      "value": "Fire",
+      "default": "Fire",
+      "max_length": 10
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Restart button",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 10
+    }
+  ],
+  "images": [
+    {
+      "id": "TEX_CLAY",
+      "label": "Clay texture",
+      "path": "./assets/tex_clay.webp",
+      "replaceable": true
+    },
+    {
+      "id": "TEX_WOOD",
+      "label": "Wooden wheel texture",
+      "path": "./assets/tex_wood.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

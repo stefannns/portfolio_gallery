@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "game_id": "27",
+  "locale": "en",
+  "style_anchor": "An illustrated guardian-animal personality quiz and personal animal result.",
+  "font_profile": {
+    "bundled_files": [
+      "Evangel_CinzelDecorative-Regular.ttf",
+      "Telegraph_SpecialElite-Regular.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/celestial-melody.m4a",
+      "kind": "audio",
+      "description": "Provided audio used by Guardian Animal: celestial melody.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 1863854,
+      "sha256": "9467eed418fc5c23cd32a4dd2e785fdcd72942204592a8c7fa7f35aff8a2b5c7"
+    },
+    {
+      "path": "assets/cover-pangolin-v3.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: cover pangolin v3.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 71114,
+      "sha256": "0e6313603b6bfeb423e6b542b722d0090531db4514b901643b5cdfa88382ea35",
+      "width": 672,
+      "height": 900,
+      "aspect_ratio": "672:900"
+    },
+    {
+      "path": "assets/fonts/Evangel_CinzelDecorative-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by Guardian Animal: Evangel CinzelDecorative Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 58828,
+      "sha256": "f4adcf85e403dd67a32091167a011d48c0f3811259242b6dfa4556213a27d452"
+    },
+    {
+      "path": "assets/fonts/Telegraph_SpecialElite-Regular.ttf",
+      "kind": "font",
+      "description": "Provided font used by Guardian Animal: Telegraph SpecialElite Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 151068,
+      "sha256": "14780ea85064dcb150c23c9a87e2b870439c38668b6d8f1dad5c6db701ab9520"
+    },
+    {
+      "path": "assets/magic-twinkle.mp3",
+      "kind": "audio",
+      "description": "Provided audio used by Guardian Animal: magic twinkle.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 34605,
+      "sha256": "459a11e7f0ac2c3d89f090922d5e8137a0393d3d9fcbf43bc6b0c27711a77f91"
+    },
+    {
+      "path": "assets/result-deer.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result deer.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 71418,
+      "sha256": "8829a135e92b6d8a189e847b9b5166b9190ea48d9c39034154bf03b9c6550d6c",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    },
+    {
+      "path": "assets/result-lion.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result lion.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 70028,
+      "sha256": "d867378eb8a20a7a823fc92f7a8aac56435ffdab61d9de4d55e09f8bb4836c0e",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    },
+    {
+      "path": "assets/result-owl.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result owl.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 64502,
+      "sha256": "7195bb11aadf908f01df1cc362e567cd6ad1aeaf603377d92bf2ba6c0d583211",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    },
+    {
+      "path": "assets/result-pangolin-v2.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result pangolin v2.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 72186,
+      "sha256": "41e289edb1fb5fd17adb9e8357961f2fbaa0f121a58c3374e4e9c04506ec8dfe",
+      "width": 340,
+      "height": 480,
+      "aspect_ratio": "340:480"
+    },
+    {
+      "path": "assets/result-raven.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result raven.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 63366,
+      "sha256": "486c7dab936c1d34b5ed42aeee40beeb75577cf16c89f06985e9130bc2c497ed",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    },
+    {
+      "path": "assets/result-snake.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result snake.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 63650,
+      "sha256": "88b3a755ef05c993746fa196ec7db0b12fd9ce9903180d89d5f422ecc1511ab9",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    },
+    {
+      "path": "assets/result-unicorn.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result unicorn.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 76444,
+      "sha256": "20a2f86708892eea38c4bf22c06889f9b76df7df4afc35dc013f50c84c6673a0",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    },
+    {
+      "path": "assets/result-wind-chimes.m4a",
+      "kind": "audio",
+      "description": "Provided audio used by Guardian Animal: result wind chimes.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 564877,
+      "sha256": "96005f7397e5c7425ccdc6c081c48a02ccfb71b64d18b0f73a0beb291976c932"
+    },
+    {
+      "path": "assets/result-wolf.webp",
+      "kind": "image",
+      "description": "Provided image used by Guardian Animal: result wolf.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6"
+      },
+      "bytes": 67278,
+      "sha256": "e4d2a1c9176f6842678b68e4792ed1e91643f33d06b6c2d9e6b9f20ed65229cd",
+      "width": 358,
+      "height": 480,
+      "aspect_ratio": "358:480"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "531c863e90681b2cb7fac7bd096f631bd83ce28981f31cc6975d185406468aa6",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

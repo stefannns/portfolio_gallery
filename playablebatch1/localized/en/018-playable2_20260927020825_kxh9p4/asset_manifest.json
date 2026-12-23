@@ -13,7 +13,8 @@
       "recommended_size": "64x64",
       "width": 64,
       "height": 64,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/bg_paper_clean.svg",
@@ -25,7 +26,8 @@
       "recommended_size": "590x1280",
       "width": 590,
       "height": 1280,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/paper-grain.svg",
@@ -37,7 +39,8 @@
       "recommended_size": "220x220",
       "width": 220,
       "height": 220,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
@@ -49,7 +52,12 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2"
   ]
 }

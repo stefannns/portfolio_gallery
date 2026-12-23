@@ -1,0 +1,134 @@
+{
+  "tweaks": [
+    {
+      "id": "BASE_FLOW_RATE",
+      "kind": "number",
+      "label": "生地の基本流量",
+      "value": 1.5,
+      "default": 1.5,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1
+    },
+    {
+      "id": "TARGET_TOLERANCE",
+      "kind": "number",
+      "label": "許容誤差",
+      "value": 0.08,
+      "default": 0.08,
+      "min": 0.02,
+      "max": 0.15,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "ゲーム名",
+      "value": "パンケーキキッチン",
+      "default": "パンケーキキッチン",
+      "max_length": 25
+    },
+    {
+      "id": "GAME_DESC",
+      "label": "説明",
+      "value": "生地を流して広げて、ひっくり返そう",
+      "default": "生地を流して広げて、ひっくり返そう",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始ボタン",
+      "value": "スタート",
+      "default": "スタート",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_POUR",
+      "label": "生地を流すボタン",
+      "value": "袋を押して生地を出そう",
+      "default": "袋を押して生地を出そう",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "再プレイボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 15
+    },
+    {
+      "id": "MSG_TOO_SMALL",
+      "label": "小さすぎる場合",
+      "value": "小さすぎる！",
+      "default": "小さすぎる！",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_TOO_LARGE",
+      "label": "多すぎる場合",
+      "value": "多すぎる！",
+      "default": "多すぎる！",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_PERFECT",
+      "label": "成功メッセージ",
+      "value": "完璧！",
+      "default": "完璧！",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_KITCHEN",
+      "label": "キッチンの背景",
+      "path": "./assets/perfectcook/BG_01.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BAG",
+      "label": "絞り袋",
+      "path": "./assets/img_bag.svg",
+      "replaceable": true
+    },
+    {
+      "id": "PC_TEXT_PERFECT",
+      "label": "成功の文字",
+      "path": "./assets/perfectcook/Text_Perfect.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_BUTTON_COOKAGAIN",
+      "label": "再調理ボタン",
+      "path": "./assets/perfectcook/Button_CookAgain.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_TIME_BOX",
+      "label": "タイマー枠",
+      "path": "./assets/perfectcook/Time_box.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_PAN",
+      "label": "フライパン",
+      "path": "./assets/perfectcook/Pan.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_BG_02",
+      "label": "背景2",
+      "path": "./assets/perfectcook/BG_02.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

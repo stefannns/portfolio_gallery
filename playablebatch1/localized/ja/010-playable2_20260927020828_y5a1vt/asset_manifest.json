@@ -6,14 +6,16 @@
     {
       "path": "assets/bg_wheel.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback. Asset requirement: Existing Color Wheel artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Color Wheel artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "497:506",
       "size_tier": "full",
       "recommended_size": "497x506",
       "width": 497,
       "height": 506,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback. Asset requirement: Existing Color Wheel artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
@@ -25,19 +27,22 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/icon_needle.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback. Asset requirement: Existing Needle Indicator artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing Needle Indicator artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "37:633",
       "size_tier": "small",
       "recommended_size": "37x633",
       "width": 37,
       "height": 633,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. A color-wheel timing game with a large circular wheel and a needle. Preserve the color-coded target text, wheel artwork, technical display lettering and clear timing feedback. Asset requirement: Existing Needle Indicator artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/japanese-ui.woff",
@@ -51,8 +56,13 @@
       "height": 0,
       "ok": true,
       "license": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp"
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+      "type": "font"
     }
   ],
-  "content_locale": "ja"
+  "content_locale": "ja",
+  "font_files": [
+    "assets/fonts/audiowide/Audiowide-Regular.woff2",
+    "assets/fonts/japanese-ui.woff"
+  ]
 }

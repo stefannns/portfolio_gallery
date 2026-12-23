@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_id": "18",
+  "locale": "en",
+  "style_anchor": "An illustrated world-flag quiz with compact answer tiles and score feedback.",
+  "font_profile": {
+    "bundled_files": [
+      "CuriousCat-AmaticSC-Bold.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/fonts/curious-cat/CuriousCat-AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "Provided font used by World Flag Quiz: CuriousCat AmaticSC Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "69bfa018ba3feb46fb70c330867bb8a2d13d2459a25dee20d3114ec9f569751d"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "69bfa018ba3feb46fb70c330867bb8a2d13d2459a25dee20d3114ec9f569751d",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

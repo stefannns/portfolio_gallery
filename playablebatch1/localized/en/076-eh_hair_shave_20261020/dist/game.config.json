@@ -64,7 +64,8 @@
       "id": "GUIDE",
       "label": "Opening guide",
       "value": "Tap to shave a strip",
-      "max_length": 64
+      "max_length": 64,
+      "default": "Tap to shave a strip"
     }
   ],
   "images": [

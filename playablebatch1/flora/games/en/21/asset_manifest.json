@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "game_id": "21",
+  "locale": "en",
+  "style_anchor": "A photograph-backed minesweeper grid with readable revealed cells and reset controls.",
+  "font_profile": {
+    "bundled_files": [
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [
+    {
+      "path": "assets/cat-photo.webp",
+      "kind": "image",
+      "description": "Provided image used by Photo Minesweeper: cat photo.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3c80f28e018b4983220d3ea75926547fe01ddf2f331b7fbbca6925606c73df42"
+      },
+      "bytes": 212592,
+      "sha256": "a4664499134213067cdf7a3298ac0712caca48046c414231a64f391ba48bef25",
+      "width": 1024,
+      "height": 1024,
+      "aspect_ratio": "1024:1024"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "Provided font used by Photo Minesweeper: Poppins Bold.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3c80f28e018b4983220d3ea75926547fe01ddf2f331b7fbbca6925606c73df42"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "Provided font used by Photo Minesweeper: Poppins Regular.",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "3c80f28e018b4983220d3ea75926547fe01ddf2f331b7fbbca6925606c73df42"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "3c80f28e018b4983220d3ea75926547fe01ddf2f331b7fbbca6925606c73df42",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "game_id": "01",
+  "locale": "ja",
+  "style_anchor": "Rough editorial cartoon in thin irregular oxblood ink. Ivory narrow face with two eye strokes, one bent nose and one solid oval mouth. Giant asymmetric curling hair, mustard trapezoid tunic, pale lavender trousers and long dark shoes. Flat mint backdrop, cream paper title and mustard microphone controls. Preserve the approved figure, four facial marks and elastic slow hair/body motion.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "PatrickHandSC-Regular.ttf",
+      "Poppins-Bold.woff2",
+      "Poppins-Regular.woff2"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「叫んでスッキリ！」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「叫んでスッキリ！」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 79784,
+      "sha256": "0dcd29df801df514a74052ce1cbc920f6a5dae066ae8b2690ce15491bc0c7fc1"
+    },
+    {
+      "path": "assets/fonts/PatrickHandSC-Regular.ttf",
+      "kind": "font",
+      "description": "「叫んでスッキリ！」で使用する素材（PatrickHandSC Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe"
+      },
+      "bytes": 167376,
+      "sha256": "83eff88cfa3c4e501e25f334c0a1a88eb4d4af1ea9d4c32900edf2fb178244dc"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Bold.woff2",
+      "kind": "font",
+      "description": "「叫んでスッキリ！」で使用する素材（Poppins Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe"
+      },
+      "bytes": 50616,
+      "sha256": "b6a12de89021c40c278b9d2ce154faff99a803d87602f051c51e3bd51d6af3df"
+    },
+    {
+      "path": "assets/fonts/poppins/Poppins-Regular.woff2",
+      "kind": "font",
+      "description": "「叫んでスッキリ！」で使用する素材（Poppins Regular）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe"
+      },
+      "bytes": 51212,
+      "sha256": "d7f6c75a417abbd81f1081ddaa7cd3c3d49e23ca7ed136504dbe7aaf6e8b1811"
+    },
+    {
+      "path": "assets/frizz-simple-shout.png",
+      "kind": "image",
+      "description": "Approved four-mark shouting-face source; only the face region is sampled at runtime",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe",
+        "original_label": "generate_image",
+        "original_creation_prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET, an existing transparent two-state game sprite sheet. Preserve the exact 1536 x 1024 canvas, both characters' placement and scale, original ragged thin ink style, colors, clothing, silhouette and transparency.\nChange ONLY the marks INSIDE the RIGHT figure's ivory face. Return the same whole two-character sprite sheet.\nCRITICAL GRAPHIC INVENTORY: the RIGHT face must contain EXACTLY FOUR separate graphic elements:\n1. ONE short thin dark line for the left closed eye.\n2. ONE short thin dark line for the right closed eye.\n3. ONE continuous bent dark line for the nose, copied in the original angular nose shape.\n4. ONE small solid dark vertical oval for the mouth, copied in the original oval shape.\nThere must be ONLY these four marks inside the face. NO eyebrows at all. NO second line above either eye. NO pupils, eyelashes, cheeks, cheek slashes, furrow, forehead creases, stress ticks, teeth, white highlights, tongue, lips, mouth outline or decorative symbols.\nMake the expression more annoyed / angry ONLY by repositioning and rotating these same existing marks: tilt the two eye strokes inward and slightly downward toward the nose (left eye slopes down to the right; right eye slopes down to the left), bring their inner ends a little closer without joining them. Keep their original thin hand-drawn weight, not thick eyebrows. Move the original small vertical oval mouth slightly higher / nearer the nose, keeping its original dimensions, solid fill and oval silhouette. Keep the original single crooked nose stroke; do not replace it with a new facial design.\nAbsolutely do not interpret anger as permission to add details. This must be exactly the original ultra-minimal face vocabulary rearranged, NOT a conventional angry cartoon face.\nLEFT calm character entirely unchanged. RIGHT hair, hands, neck, scarf, clothing, legs, shoes, outer head contour and flat colors entirely unchanged. No new expressions outside this small right facial area. Genuinely transparent background.\n"
+      },
+      "bytes": 1315043,
+      "sha256": "742fb407db5f9892d4314fdf2d183da55e87db6db215b132b49d6b8676e5145f",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/frizz-two-states.png",
+      "kind": "image",
+      "description": "Approved two-state original character",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe",
+        "original_label": "generate_image",
+        "original_creation_prompt": "Use case: style-transfer / character redesign.\nINPUT ROLES: Image 1 is an earlier original game character whose bold, wonky proportions were liked. Image 2 is the user's exact rough editorial drawing-style reference. Preserve that awkward graphic personality and image 2's actual hand-drawn ink language, NOT normal human proportions or polished friendly cartoon design.\nRedesign the character as specified below. Draw two full-body states side by side, LEFT holding in frustration, RIGHT giving a theatrical shout. Same identity, costume and scale. Clear silhouette and transparent margin around all limbs and hair. Opaque flat color fills and genuinely transparent background. No writing, labels, panel border, quote, symbols, scene, props or ground shadow.\nThe pen line must be ragged, irregular, occasionally blunt, like a spontaneous printed editorial cartoon. Minimal interior strokes; bold flat unusual colors. Do not add fuzzy crayon shading, lighting gradients, glossy volume, cute cheeks or smooth mascot geometry. Humor should be slightly awkward and absurd, not sanitized into attractive illustrated people. Keep the mouth readable but compact (no more than a third of face height): a plain dark flat opening, at most one simple tooth, no tongue/throat/anatomy. No giant facial cavity or bulging eyes.\nCHARACTER C — DEADPAN FACE, IMPOSSIBLE HAIR: Redesign into an entirely different wiry adult with one ENORMOUS off-center black ink curl rising above a tiny long ivory face, like a single bent comma-shaped flame. This solitary absurd hair shape is the dominant identifier; NOT realistic curly hair, NOT many fluffy curls. Small two-stroke sharp elbow nose, two narrow horizontal eyelids, short neutral mouth. Thin burgundy ink outline for face and costume, huge solid nearly-black oxblood hair mass. Body is an asymmetrical mustard trapezoid long tunic, tiny oxblood scarf, long pale lavender trousers and very long narrow black shoes. One leg always points in a slightly absurd direction. The head remains small relative to the costume; all exaggeration is hair and posture, not oral anatomy.\nLEFT: one enormous hair curl droops horizontally to the left; the character stands stiffly with hands clasped behind back, one shoulder higher, eyelids almost shut in smug false calm. The contour is sharply asymmetrical and instantly recognizable.\nRIGHT: hair UNCOILS into a huge crooked upright lightning-shaped ink flame while the face remains almost deadpan: one raised eyelid and a small round dark calling mouth. Shoulders spring up, thin elbows bend in opposite directions, flat hands beside the ears, knees buckle sideways. Keep all hair fully inside the image, and maintain the same costume/face. The joke is the mismatch between restrained face and wildly betraying hair. No realistic hair strands or cute boy quiff. Match image 2's thin wine-red ink, unshaded paper-white face and blunt drawn clothing lines."
+      },
+      "bytes": 1337279,
+      "sha256": "b4f54e1fe0ff0f6db5b8aae5cc2abbb81ed7bda9b78cb9da237ce9d55ea074ef",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "0b569f54414885eee78b098aeae64c09858f8d4d9e3d8fb65d02b356b9e967fe",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

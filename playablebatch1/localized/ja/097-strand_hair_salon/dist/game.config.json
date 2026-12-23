@@ -9,5 +9,169 @@
     "full_capability_level": 1
   },
   "tweaks": [],
-  "config_version": "2.0"
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "ヘアサロン",
+      "value": "ヘアサロン",
+      "default": "ヘアサロン",
+      "max_length": 40
+    },
+    {
+      "id": "BLOW",
+      "label": "乾かす",
+      "value": "乾かす",
+      "default": "乾かす",
+      "max_length": 40
+    },
+    {
+      "id": "BRUSH",
+      "label": "ブラシ：",
+      "value": "ブラシ：",
+      "default": "ブラシ：",
+      "max_length": 40
+    },
+    {
+      "id": "BRUSH_START",
+      "label": "ブラシ：S",
+      "value": "ブラシ：S",
+      "default": "ブラシ：S",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "道具を選んでスタイリング",
+      "value": "道具を選んでスタイリング",
+      "default": "道具を選んでスタイリング",
+      "max_length": 40
+    },
+    {
+      "id": "PICKER",
+      "label": "色を選ぶ",
+      "value": "色を選ぶ",
+      "default": "色を選ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "COLORS",
+      "label": "カラー",
+      "value": "カラー",
+      "default": "カラー",
+      "max_length": 40
+    },
+    {
+      "id": "DARK",
+      "label": "暗く",
+      "value": "暗く",
+      "default": "暗く",
+      "max_length": 40
+    },
+    {
+      "id": "DONE",
+      "label": "完了",
+      "value": "完了",
+      "default": "完了",
+      "max_length": 40
+    },
+    {
+      "id": "DROP",
+      "label": "離す",
+      "value": "離す",
+      "default": "離す",
+      "max_length": 40
+    },
+    {
+      "id": "AREA",
+      "label": "ヘアスタイリングエリア",
+      "value": "ヘアスタイリングエリア",
+      "default": "ヘアスタイリングエリア",
+      "max_length": 40
+    },
+    {
+      "id": "HAND",
+      "label": "ハンド",
+      "value": "ハンド",
+      "default": "ハンド",
+      "max_length": 40
+    },
+    {
+      "id": "HOLD",
+      "label": "ホールド",
+      "value": "ホールド",
+      "default": "ホールド",
+      "max_length": 40
+    },
+    {
+      "id": "LIGHT",
+      "label": "明るく",
+      "value": "明るく",
+      "default": "明るく",
+      "max_length": 40
+    },
+    {
+      "id": "PAUSE",
+      "label": "一時停止",
+      "value": "一時停止",
+      "default": "一時停止",
+      "max_length": 40
+    },
+    {
+      "id": "REGROW",
+      "label": "伸ばす",
+      "value": "伸ばす",
+      "default": "伸ばす",
+      "max_length": 40
+    },
+    {
+      "id": "RESET",
+      "label": "リセット",
+      "value": "リセット",
+      "default": "リセット",
+      "max_length": 40
+    },
+    {
+      "id": "RESUME",
+      "label": "再開",
+      "value": "再開",
+      "default": "再開",
+      "max_length": 40
+    },
+    {
+      "id": "SCISSORS",
+      "label": "はさみ",
+      "value": "はさみ",
+      "default": "はさみ",
+      "max_length": 40
+    },
+    {
+      "id": "SWIPE_HINT",
+      "label": "スワイプで道具を選ぶ",
+      "value": "スワイプで道具を選ぶ",
+      "default": "スワイプで道具を選ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "SWIPE_BROWSE",
+      "label": "スワイプで道具を選べます",
+      "value": "スワイプで道具を選べます",
+      "default": "スワイプで道具を選べます",
+      "max_length": 40
+    },
+    {
+      "id": "SWIPE_TOOLS",
+      "label": "左右にスワイプして道具を選ぶ",
+      "value": "左右にスワイプして道具を選ぶ",
+      "default": "左右にスワイプして道具を選ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "WASH",
+      "label": "洗う",
+      "value": "洗う",
+      "default": "洗う",
+      "max_length": 40
+    }
+  ],
+  "images": []
 }

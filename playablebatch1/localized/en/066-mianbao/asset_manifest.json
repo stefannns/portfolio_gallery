@@ -6,14 +6,16 @@
     {
       "path": "assets/burnt_bread.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing burnt bread artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing burnt bread artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "561:701",
       "size_tier": "large",
       "recommended_size": "1122x1402",
       "width": 1122,
       "height": 1402,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing burnt bread artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Bold.woff2",
@@ -25,7 +27,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/poppins/Poppins-Regular.woff2",
@@ -37,7 +40,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/ui/NunitoSans.woff",
@@ -49,44 +53,56 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/normal_bread.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing normal bread artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing normal bread artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "561:701",
       "size_tier": "large",
       "recommended_size": "1122x1402",
       "width": 1122,
       "height": 1402,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing normal bread artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/toaster.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing toaster artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing toaster artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "701:561",
       "size_tier": "large",
       "recommended_size": "1402x1122",
       "width": 1402,
       "height": 1122,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing toaster artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     },
     {
       "path": "assets/toaster_handle.webp",
       "produced_by": "provided_asset",
-      "produced_prompt": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing toaster handle artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "produced_prompt": "",
       "description": "Existing toaster handle artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
       "aspect_ratio": "4:3",
       "size_tier": "medium",
       "recommended_size": "1448x1086",
       "width": 1448,
       "height": 1086,
-      "ok": true
+      "ok": true,
+      "reference_brief": "Reference brief for a preserved asset; the original creation prompt is unavailable. An illustrated toaster interaction with aligned bread, handle and toaster layers. Preserve the current appliance art, burnt and normal bread variants, restrained controls and guide above the toaster. Asset requirement: Existing toaster handle artwork used by this game. Preserve its current crop, color, transparency and alignment with the interactive scene.",
+      "type": "image"
     }
   ],
-  "content_locale": "en"
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/poppins/Poppins-Bold.woff2",
+    "assets/fonts/poppins/Poppins-Regular.woff2",
+    "assets/fonts/ui/NunitoSans.woff"
+  ]
 }

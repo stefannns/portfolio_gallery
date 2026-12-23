@@ -3,7 +3,7 @@
     {
       "id": "TRACE_CLOSE_GAP",
       "kind": "number",
-      "label": "Trace close gap",
+      "label": "線を閉じる隙間",
       "value": 28,
       "default": 28,
       "min": 12,
@@ -13,7 +13,7 @@
     {
       "id": "TRACE_MIN_LENGTH",
       "kind": "number",
-      "label": "Minimum trace length",
+      "label": "線の長さの最小値",
       "value": 90,
       "default": 90,
       "min": 40,
@@ -23,7 +23,7 @@
     {
       "id": "SOFT_BODY_COLUMNS",
       "kind": "number",
-      "label": "Soft body columns",
+      "label": "柔らかい物体の列数",
       "value": 9,
       "default": 9,
       "min": 7,
@@ -33,7 +33,7 @@
     {
       "id": "SOFT_BODY_ROWS",
       "kind": "number",
-      "label": "Soft body rows",
+      "label": "柔らかい物体の行数",
       "value": 9,
       "default": 9,
       "min": 7,
@@ -43,7 +43,7 @@
     {
       "id": "GRAVITY",
       "kind": "number",
-      "label": "Soft body gravity",
+      "label": "柔らかい物体の重力",
       "value": 0.7,
       "default": 0.7,
       "min": 0.6,
@@ -53,7 +53,7 @@
     {
       "id": "BODY_WIDTH_RATIO",
       "kind": "number",
-      "label": "Body width ratio",
+      "label": "体の幅の比率",
       "value": 0.8,
       "default": 0.74,
       "min": 0.55,
@@ -64,49 +64,49 @@
   "texts": [
     {
       "id": "GUIDE_TEXT",
-      "label": "Trace guide",
+      "label": "なぞり描きの案内",
       "value": "ねこの輪郭をなぞろう",
       "default": "ねこの輪郭をなぞろう",
       "max_length": 80
     },
     {
       "id": "RESET_LABEL",
-      "label": "Reset button",
+      "label": "リセットボタン",
       "value": "リセット",
       "default": "リセット",
       "max_length": 20
     },
     {
       "id": "CONFIRM_LABEL",
-      "label": "Confirm button",
+      "label": "確定ボタン",
       "value": "スクイーズを作る",
       "default": "スクイーズを作る",
       "max_length": 20
     },
     {
       "id": "RESET_SHAPE_LABEL",
-      "label": "Compact reset shape button",
+      "label": "図形をリセットする小型ボタン",
       "value": "形をリセット",
       "default": "形をリセット",
       "max_length": 30
     },
     {
       "id": "CHOOSE_LABEL",
-      "label": "Choose image button",
+      "label": "画像を選ぶボタン",
       "value": "画像を選ぶ",
       "default": "画像を選ぶ",
       "max_length": 30
     },
     {
       "id": "PICKER_TITLE",
-      "label": "Picker title",
+      "label": "選択画面のタイトル",
       "value": "画像を選ぶ",
       "default": "画像を選ぶ",
       "max_length": 30
     },
     {
       "id": "BACK_LABEL",
-      "label": "Picker back button",
+      "label": "選択画面の戻るボタン",
       "value": "戻る",
       "default": "戻る",
       "max_length": 20
@@ -115,19 +115,19 @@
   "images": [
     {
       "id": "HAMSTER_HONEY",
-      "label": "Cat on the rug",
+      "label": "ラグの上の猫",
       "path": "./assets/cat-phone-rug.webp",
       "replaceable": true
     },
     {
       "id": "HAMSTER_CARAMEL",
-      "label": "Cat on the sofa",
+      "label": "ソファの上の猫",
       "path": "./assets/cat-phone-sofa.webp",
       "replaceable": true
     },
     {
       "id": "HAMSTER_SILVER",
-      "label": "Cat by the window",
+      "label": "窓辺の猫",
       "path": "./assets/cat-phone-window.webp",
       "replaceable": true
     }

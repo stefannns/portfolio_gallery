@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "game_id": "05",
+  "locale": "en",
+  "style_anchor": "ASCII particle patterns that respond to drawing and camera colors.",
+  "font_profile": {
+    "bundled_files": [],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": null
+  },
+  "assets": [],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "86f05ffded79bfd894600f38a2c23ebbb329f5108980dd82dbe8f2034d380359",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

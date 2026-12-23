@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 145" role="img" aria-label="Pizza Pop!">
+<title>Pizza Pop! — bold hand-painted capitals</title>
+<defs>
+<path id="P" fill-rule="evenodd" d="M7 148Q3 100 7 18Q7 8 18 7L49 6Q78 6 81 36Q84 67 69 80Q59 89 37 88L37 145Q25 151 7 148ZM38 32L37 62Q49 64 50 49Q51 32 38 32Z"/>
+<path id="I" d="M7 9Q27 5 46 9L44 37L38 38L36 119L46 119L44 148Q25 150 4 146L5 120L13 119L14 38L6 37Z"/>
+<path id="Z" d="M5 10Q41 4 77 10L78 38Q56 76 37 117L77 115L76 147Q39 151 3 146L3 120L43 40L5 41Z"/>
+<path id="A" fill-rule="evenodd" d="M2 148L22 13Q24 7 33 6L59 8Q64 10 66 19L87 148L54 149L51 119L36 120L32 148ZM39 94L49 94L44 51Z"/>
+<path id="O" fill-rule="evenodd" d="M41 4Q76 3 79 37Q83 73 78 119Q76 151 42 151Q8 151 5 120Q0 76 5 37Q7 5 41 4ZM40 36Q35 35 35 48L34 108Q34 119 40 119Q46 119 46 107L47 48Q47 35 40 36Z"/>
+<g id="letters">
+<use href="#P" transform="translate(8 5) rotate(-3 42 75)"/>
+<use href="#I" transform="translate(99 7) rotate(3 25 75)"/>
+<use href="#Z" transform="translate(155 4) rotate(-2 40 75)"/>
+<use href="#Z" transform="translate(243 8) rotate(2 40 75)"/>
+<use href="#A" transform="translate(329 3) rotate(-3 44 75)"/>
+<use href="#P" transform="translate(451 7) rotate(3 40 75)"/>
+<use href="#O" transform="translate(541 5) rotate(-4 40 75)"/>
+<use href="#P" transform="translate(631 7) rotate(3 40 75)"/>
+<path d="M724 13Q736 10 743 14L738 109L722 111ZM723 124L740 123L738 148L722 149Z"/>
+</g>
+<filter id="edge" x="-3%" y="-5%" width="106%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".034 .06" numOctaves="2" seed="19" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="paint"><feTurbulence type="fractalNoise" baseFrequency=".13 .035" numOctaves="3" seed="8"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .12 .86"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<mask id="brush"><rect width="750" height="170" fill="white"/><g stroke="black" opacity=".09" stroke-linecap="round" fill="none"><path stroke-width="3" d="M23 41L21 131M67 24L68 52M119 51L118 108M173 24L216 23M179 131L209 130M260 27L304 29M278 77L259 121M351 53L343 123M391 76L397 131M468 44L470 130M561 49Q556 92 562 121M601 40L600 113M651 41L653 130M682 24L689 55"/><path stroke-width="1" d="M28 61L27 111M193 23L215 23M296 121L312 120M363 33L359 58M475 64L476 117M575 20L589 20M658 77L658 110"/></g></mask>
+</defs>
+<use href="#letters" transform="scale(1 .84)" stroke="#fff4cd" stroke-width="3" stroke-linejoin="round" fill="#fff4cd" filter="url(#edge)" mask="url(#brush)"/>
+</svg>

@@ -129,37 +129,37 @@
   "images": [
     {
       "id": "RUG_MAIN",
-      "label": "Overhead patterned rug",
+      "label": "真上から見た模様入りラグ",
       "path": "./assets/rug-overhead.webp",
       "replaceable": true
     },
     {
       "id": "UPHOLSTERY_MAIN",
-      "label": "Overhead woven upholstery",
+      "label": "真上から見た織り生地",
       "path": "./assets/upholstery-overhead.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_SPRAY",
-      "label": "Spray bottle photo",
+      "label": "スプレーボトルの写真",
       "path": "./assets/tool-spray-photo-v1.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_BRUSH",
-      "label": "Hand brush photo",
+      "label": "手持ちブラシの写真",
       "path": "./assets/tool-brush-photo-v1.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_RINSE",
-      "label": "Rinse nozzle photo",
+      "label": "すすぎノズルの写真",
       "path": "./assets/tool-rinse-photo-v1.webp",
       "replaceable": true
     },
     {
       "id": "TOOL_DRY",
-      "label": "Fabric extractor photo",
+      "label": "布用吸引クリーナーの写真",
       "path": "./assets/tool-dry-photo-v1.webp",
       "replaceable": true
     }

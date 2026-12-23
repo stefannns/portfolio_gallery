@@ -9,5 +9,120 @@
     "full_capability_level": 1
   },
   "tweaks": [],
-  "config_version": "2.0"
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "スポーツチャレンジ",
+      "value": "スポーツチャレンジ",
+      "default": "スポーツチャレンジ",
+      "max_length": 40
+    },
+    {
+      "id": "COURT",
+      "label": "3Dスポーツコート",
+      "value": "3Dスポーツコート",
+      "default": "3Dスポーツコート",
+      "max_length": 40
+    },
+    {
+      "id": "BASKET",
+      "label": "シュート成功！",
+      "value": "シュート成功！",
+      "default": "シュート成功！",
+      "max_length": 40
+    },
+    {
+      "id": "BASEBALL",
+      "label": "野球",
+      "value": "野球",
+      "default": "野球",
+      "max_length": 40
+    },
+    {
+      "id": "BASKETBALL",
+      "label": "バスケットボール",
+      "value": "バスケットボール",
+      "default": "バスケットボール",
+      "max_length": 40
+    },
+    {
+      "id": "GOAL",
+      "label": "ゴール！",
+      "value": "ゴール！",
+      "default": "ゴール！",
+      "max_length": 40
+    },
+    {
+      "id": "END",
+      "label": "ゲームオーバー",
+      "value": "ゲームオーバー",
+      "default": "ゲームオーバー",
+      "max_length": 40
+    },
+    {
+      "id": "HOME_RUN",
+      "label": "ホームラン！",
+      "value": "ホームラン！",
+      "default": "ホームラン！",
+      "max_length": 40
+    },
+    {
+      "id": "MISS",
+      "label": "ミス",
+      "value": "ミス",
+      "default": "ミス",
+      "max_length": 40
+    },
+    {
+      "id": "POINT",
+      "label": "ポイント！",
+      "value": "ポイント！",
+      "default": "ポイント！",
+      "max_length": 40
+    },
+    {
+      "id": "REPLAY",
+      "label": "もう一度遊ぶ",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "SOCCER",
+      "label": "サッカー",
+      "value": "サッカー",
+      "default": "サッカー",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "同じボールをタップ",
+      "value": "同じボールをタップ",
+      "default": "同じボールをタップ",
+      "max_length": 40
+    },
+    {
+      "id": "TENNIS",
+      "label": "テニス",
+      "value": "テニス",
+      "default": "テニス",
+      "max_length": 40
+    },
+    {
+      "id": "VOLLEYBALL",
+      "label": "バレーボール",
+      "value": "バレーボール",
+      "default": "バレーボール",
+      "max_length": 40
+    },
+    {
+      "id": "WINNER",
+      "label": "決まった！",
+      "value": "決まった！",
+      "default": "決まった！",
+      "max_length": 40
+    }
+  ],
+  "images": []
 }

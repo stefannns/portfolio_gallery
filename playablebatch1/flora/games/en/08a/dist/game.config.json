@@ -1,0 +1,84 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Soul Color",
+      "default": "Soul Color",
+      "max_length": 20
+    },
+    {
+      "id": "INTRO_DESC",
+      "label": "Intro Description",
+      "value": "Trust your first instinct. There are no right or wrong answers. Choose the option that feels most like you, and let your choices reveal your soul energy.",
+      "default": "Trust your first instinct. There are no right or wrong answers. Choose the option that feels most like you, and let your choices reveal your soul energy.",
+      "max_length": 200
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start Button",
+      "value": "Begin",
+      "default": "Begin",
+      "max_length": 15
+    },
+    {
+      "id": "LOADING_1",
+      "label": "Loading Text 1",
+      "value": "Reading your choices...",
+      "default": "Reading your choices...",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_2",
+      "label": "Loading Text 2",
+      "value": "Tracing your inner patterns...",
+      "default": "Tracing your inner patterns...",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_3",
+      "label": "Loading Text 3",
+      "value": "Revealing your soul energy...",
+      "default": "Revealing your soul energy...",
+      "max_length": 40
+    },
+    {
+      "id": "RES_SUBTITLE",
+      "label": "Result Subtitle",
+      "value": "Your Soul Energy Is",
+      "default": "Your Soul Energy Is",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RETAKE",
+      "label": "Retake Button",
+      "value": "Retake Test",
+      "default": "Retake Test",
+      "max_length": 20
+    },
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Soul Color",
+      "default": "Soul Color",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_SILHOUETTE",
+      "label": "Human Silhouette",
+      "path": "./assets/img_silhouette_flow-v3.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,658 @@
+{
+  "config_version": 1,
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "TIME_LIMIT",
+      "kind": "number",
+      "label": "Time limit (seconds)",
+      "value": 45,
+      "default": 45,
+      "min": 20,
+      "max": 90,
+      "step": 1
+    },
+    {
+      "id": "FOOD_MAX",
+      "kind": "number",
+      "label": "Food target",
+      "value": 20,
+      "default": 20,
+      "min": 5,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "id": "DRINK_MAX",
+      "kind": "number",
+      "label": "Drink target",
+      "value": 10,
+      "default": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "EAT_SPEED_MS",
+      "kind": "number",
+      "label": "Food action speed (ms/unit)",
+      "value": 200,
+      "default": 200,
+      "min": 50,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "DRINK_SPEED_MS",
+      "kind": "number",
+      "label": "Drink action speed (ms/unit)",
+      "value": 300,
+      "default": 300,
+      "min": 50,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "WARNING_MS",
+      "kind": "number",
+      "label": "Warning duration (ms)",
+      "value": 600,
+      "default": 600,
+      "min": 200,
+      "max": 1500,
+      "step": 100
+    },
+    {
+      "id": "TEACHER_MIN_WAIT",
+      "kind": "number",
+      "label": "Minimum safe time (ms)",
+      "value": 2000,
+      "default": 2000,
+      "min": 1000,
+      "max": 5000,
+      "step": 500
+    },
+    {
+      "id": "TEACHER_MAX_WAIT",
+      "kind": "number",
+      "label": "Maximum safe time (ms)",
+      "value": 4000,
+      "default": 4000,
+      "min": 2000,
+      "max": 8000,
+      "step": 500
+    },
+    {
+      "id": "TEACHER_MIN_LOOK",
+      "kind": "number",
+      "label": "Minimum watching time (ms)",
+      "value": 1000,
+      "default": 1000,
+      "min": 500,
+      "max": 3000,
+      "step": 100
+    },
+    {
+      "id": "TEACHER_MAX_LOOK",
+      "kind": "number",
+      "label": "Maximum watching time (ms)",
+      "value": 2000,
+      "default": 2000,
+      "min": 1000,
+      "max": 5000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game Title",
+      "value": "On the Sly",
+      "default": "On the Sly",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Btn Restart",
+      "value": "Try Again",
+      "default": "Try Again",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_REPLAY_ALL",
+      "label": "Btn Replay All",
+      "value": "Play All Again",
+      "default": "Play All Again",
+      "max_length": 40
+    },
+    {
+      "id": "MSG_WIN",
+      "label": "Msg Win",
+      "value": "All three.\nUnnoticed.",
+      "default": "All three.\nUnnoticed.",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT_OFFICE",
+      "label": "Next Office",
+      "value": "Off to work →",
+      "default": "Off to work →",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT_GULL",
+      "label": "Next Gull",
+      "value": "To the seaside →",
+      "default": "To the seaside →",
+      "max_length": 40
+    },
+    {
+      "id": "PAUSED_TITLE",
+      "label": "Paused Title",
+      "value": "Paused",
+      "default": "Paused",
+      "max_length": 40
+    },
+    {
+      "id": "BTN_RESUME",
+      "label": "Btn Resume",
+      "value": "Resume",
+      "default": "Resume",
+      "max_length": 40
+    },
+    {
+      "id": "HOST_RESUME",
+      "label": "Host Resume",
+      "value": "Resume from the preview.",
+      "default": "Resume from the preview.",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_NAME",
+      "label": "Classroom Name",
+      "value": "Snack Class",
+      "default": "Snack Class",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_ACTIONS_1",
+      "label": "Classroom Actions 1",
+      "value": "Eat",
+      "default": "Eat",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_ACTIONS_2",
+      "label": "Classroom Actions 2",
+      "value": "Drink",
+      "default": "Drink",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_LABELS_1",
+      "label": "Classroom Labels 1",
+      "value": "Snack",
+      "default": "Snack",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_LABELS_2",
+      "label": "Classroom Labels 2",
+      "value": "Soda",
+      "default": "Soda",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_SAFE",
+      "label": "Classroom Safe",
+      "value": "Teacher is busy. Go!",
+      "default": "Teacher is busy. Go!",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_WARNING",
+      "label": "Classroom Warning",
+      "value": "Turning around. Let go!",
+      "default": "Turning around. Let go!",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_LOOKING",
+      "label": "Classroom Looking",
+      "value": "Eyes on you. Hands off!",
+      "default": "Eyes on you. Hands off!",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_WIN",
+      "label": "Classroom Win",
+      "value": "Lunch accomplished.",
+      "default": "Lunch accomplished.",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_CAUGHT",
+      "label": "Classroom Caught",
+      "value": "Snack busted.",
+      "default": "Snack busted.",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_TIMEOUT",
+      "label": "Classroom Timeout",
+      "value": "The bell rang.",
+      "default": "The bell rang.",
+      "max_length": 40
+    },
+    {
+      "id": "CLASSROOM_ROLES",
+      "label": "Classroom Roles",
+      "value": "Student and teacher",
+      "default": "Student and teacher",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_NAME",
+      "label": "Office Name",
+      "value": "Busy Doing Nothing",
+      "default": "Busy Doing Nothing",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_ACTIONS_1",
+      "label": "Office Actions 1",
+      "value": "Scroll",
+      "default": "Scroll",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_ACTIONS_2",
+      "label": "Office Actions 2",
+      "value": "Play",
+      "default": "Play",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_LABELS_1",
+      "label": "Office Labels 1",
+      "value": "Feed",
+      "default": "Feed",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_LABELS_2",
+      "label": "Office Labels 2",
+      "value": "Switch",
+      "default": "Switch",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_SAFE",
+      "label": "Office Safe",
+      "value": "Boss is busy. Go!",
+      "default": "Boss is busy. Go!",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_WARNING",
+      "label": "Office Warning",
+      "value": "Boss is turning. Let go!",
+      "default": "Boss is turning. Let go!",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_LOOKING",
+      "label": "Office Looking",
+      "value": "Boss is watching. Hands off!",
+      "default": "Boss is watching. Hands off!",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_WIN",
+      "label": "Office Win",
+      "value": "Peak productivity.",
+      "default": "Peak productivity.",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_CAUGHT",
+      "label": "Office Caught",
+      "value": "Busted at work.",
+      "default": "Busted at work.",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_TIMEOUT",
+      "label": "Office Timeout",
+      "value": "Break is over.",
+      "default": "Break is over.",
+      "max_length": 40
+    },
+    {
+      "id": "OFFICE_ROLES",
+      "label": "Office Roles",
+      "value": "Employee and boss",
+      "default": "Employee and boss",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_NAME",
+      "label": "Gull Name",
+      "value": "Grand Theft Fries",
+      "default": "Grand Theft Fries",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_ACTIONS_1",
+      "label": "Gull Actions 1",
+      "value": "Snatch",
+      "default": "Snatch",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_ACTIONS_2",
+      "label": "Gull Actions 2",
+      "value": "Sip",
+      "default": "Sip",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_LABELS_1",
+      "label": "Gull Labels 1",
+      "value": "Fries",
+      "default": "Fries",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_LABELS_2",
+      "label": "Gull Labels 2",
+      "value": "Soda",
+      "default": "Soda",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_SAFE",
+      "label": "Gull Safe",
+      "value": "They looked away. Go!",
+      "default": "They looked away. Go!",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_WARNING",
+      "label": "Gull Warning",
+      "value": "They are turning. Let go!",
+      "default": "They are turning. Let go!",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_LOOKING",
+      "label": "Gull Looking",
+      "value": "You have been spotted!",
+      "default": "You have been spotted!",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_CAUGHT",
+      "label": "Gull Caught",
+      "value": "Caught beak-handed.",
+      "default": "Caught beak-handed.",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_TIMEOUT",
+      "label": "Gull Timeout",
+      "value": "Lunch got away.",
+      "default": "Lunch got away.",
+      "max_length": 40
+    },
+    {
+      "id": "GULL_ROLES",
+      "label": "Gull Roles",
+      "value": "Seagull and beachgoer",
+      "default": "Seagull and beachgoer",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "CLASSROOM_IDLE_0",
+      "label": "Classroom Idle 0",
+      "path": "./assets/classroom-idle-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_IDLE_1",
+      "label": "Classroom Idle 1",
+      "path": "./assets/classroom-idle-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_IDLE_2",
+      "label": "Classroom Idle 2",
+      "path": "./assets/classroom-idle-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_IDLE_3",
+      "label": "Classroom Idle 3",
+      "path": "./assets/classroom-idle-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_0",
+      "label": "Classroom Eat 0",
+      "path": "./assets/classroom-eat-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_1",
+      "label": "Classroom Eat 1",
+      "path": "./assets/classroom-eat-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_2",
+      "label": "Classroom Eat 2",
+      "path": "./assets/classroom-eat-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_EAT_3",
+      "label": "Classroom Eat 3",
+      "path": "./assets/classroom-eat-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_0",
+      "label": "Classroom Drink 0",
+      "path": "./assets/classroom-drink-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_1",
+      "label": "Classroom Drink 1",
+      "path": "./assets/classroom-drink-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_2",
+      "label": "Classroom Drink 2",
+      "path": "./assets/classroom-drink-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_DRINK_3",
+      "label": "Classroom Drink 3",
+      "path": "./assets/classroom-drink-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "CLASSROOM_OBSERVER_ATLAS",
+      "label": "Classroom Observer Atlas",
+      "path": "./assets/classroom-observer-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_0",
+      "label": "Office Idle 0",
+      "path": "./assets/office-idle-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_1",
+      "label": "Office Idle 1",
+      "path": "./assets/office-idle-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_2",
+      "label": "Office Idle 2",
+      "path": "./assets/office-idle-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_IDLE_3",
+      "label": "Office Idle 3",
+      "path": "./assets/office-idle-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_0",
+      "label": "Office Eat 0",
+      "path": "./assets/office-eat-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_1",
+      "label": "Office Eat 1",
+      "path": "./assets/office-eat-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_2",
+      "label": "Office Eat 2",
+      "path": "./assets/office-eat-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_EAT_3",
+      "label": "Office Eat 3",
+      "path": "./assets/office-eat-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_0",
+      "label": "Office Drink 0",
+      "path": "./assets/office-drink-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_1",
+      "label": "Office Drink 1",
+      "path": "./assets/office-drink-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_2",
+      "label": "Office Drink 2",
+      "path": "./assets/office-drink-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_DRINK_3",
+      "label": "Office Drink 3",
+      "path": "./assets/office-drink-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "OFFICE_OBSERVER_ATLAS",
+      "label": "Office Observer Atlas",
+      "path": "./assets/office-observer-atlas.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_0",
+      "label": "Gull Idle 0",
+      "path": "./assets/gull-idle-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_1",
+      "label": "Gull Idle 1",
+      "path": "./assets/gull-idle-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_2",
+      "label": "Gull Idle 2",
+      "path": "./assets/gull-idle-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_IDLE_3",
+      "label": "Gull Idle 3",
+      "path": "./assets/gull-idle-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_0",
+      "label": "Gull Eat 0",
+      "path": "./assets/gull-eat-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_1",
+      "label": "Gull Eat 1",
+      "path": "./assets/gull-eat-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_2",
+      "label": "Gull Eat 2",
+      "path": "./assets/gull-eat-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_EAT_3",
+      "label": "Gull Eat 3",
+      "path": "./assets/gull-eat-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_0",
+      "label": "Gull Drink 0",
+      "path": "./assets/gull-drink-0.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_1",
+      "label": "Gull Drink 1",
+      "path": "./assets/gull-drink-1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_2",
+      "label": "Gull Drink 2",
+      "path": "./assets/gull-drink-2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_DRINK_3",
+      "label": "Gull Drink 3",
+      "path": "./assets/gull-drink-3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "GULL_OBSERVER_ATLAS",
+      "label": "Gull Observer Atlas",
+      "path": "./assets/gull-observer-atlas.webp",
+      "replaceable": true
+    }
+  ]
+}

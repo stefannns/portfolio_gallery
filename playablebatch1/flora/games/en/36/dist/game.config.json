@@ -1,0 +1,164 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "BRUSH_RADIUS",
+      "kind": "number",
+      "label": "Brush Radius",
+      "value": 43,
+      "default": 43,
+      "min": 30,
+      "max": 58,
+      "step": 1
+    },
+    {
+      "id": "SOFTNESS",
+      "kind": "number",
+      "label": "Softness",
+      "value": 0.94,
+      "default": 0.94,
+      "min": 0.45,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "REBOUND",
+      "kind": "number",
+      "label": "Rebound",
+      "value": 0.035,
+      "default": 0.035,
+      "min": 0,
+      "max": 0.12,
+      "step": 0.005
+    },
+    {
+      "id": "COCOA",
+      "kind": "boolean",
+      "label": "Cocoa",
+      "value": false,
+      "default": false
+    },
+    {
+      "id": "SOUND",
+      "kind": "boolean",
+      "label": "Sound",
+      "value": true,
+      "default": true
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Shape Your Gingerbread",
+      "default": "Shape Your Gingerbread",
+      "max_length": 100
+    },
+    {
+      "id": "HINT",
+      "label": "Hint",
+      "value": "Press and drag an edge.",
+      "default": "Press and drag an edge.",
+      "max_length": 100
+    },
+    {
+      "id": "UNDO",
+      "label": "Undo",
+      "value": "Undo",
+      "default": "Undo",
+      "max_length": 100
+    },
+    {
+      "id": "RESET",
+      "label": "Delete",
+      "value": "Clear",
+      "default": "Clear",
+      "max_length": 100
+    },
+    {
+      "id": "DONE",
+      "label": "Done",
+      "value": "Done",
+      "default": "Done",
+      "max_length": 100
+    },
+    {
+      "id": "RESULT",
+      "label": "Result",
+      "value": "One of a kind!",
+      "default": "One of a kind!",
+      "max_length": 100
+    },
+    {
+      "id": "CONTINUE",
+      "label": "Continue",
+      "value": "Keep Shaping",
+      "default": "Keep Shaping",
+      "max_length": 100
+    },
+    {
+      "id": "NEW",
+      "label": "New",
+      "value": "Start Over",
+      "default": "Start Over",
+      "max_length": 100
+    },
+    {
+      "id": "CANVAS_LABEL",
+      "label": "Canvas Label",
+      "value": "Soft gingerbread dough. Press and drag to shape it.",
+      "default": "Soft gingerbread dough. Press and drag to shape it.",
+      "max_length": 144
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Getting ready…",
+      "default": "Getting ready…",
+      "max_length": 100
+    },
+    {
+      "id": "ERROR",
+      "label": "Error",
+      "value": "Couldn’t load the dough. Close and reopen the game.",
+      "default": "Couldn’t load the dough. Close and reopen the game.",
+      "max_length": 159
+    },
+    {
+      "id": "DOWNLOAD",
+      "label": "Download",
+      "value": "Save Creation",
+      "default": "Save Creation",
+      "max_length": 100
+    },
+    {
+      "id": "SAVE_ERROR",
+      "label": "Save Error",
+      "value": "Couldn’t save. Try again.",
+      "default": "Couldn’t save. Try again.",
+      "max_length": 100
+    },
+    {
+      "id": "SAVED",
+      "label": "Saved",
+      "value": "Saved to your photos",
+      "default": "Saved to your photos",
+      "max_length": 100
+    },
+    {
+      "id": "DOWNLOADING",
+      "label": "Downloading",
+      "value": "Download started",
+      "default": "Download started",
+      "max_length": 100
+    }
+  ],
+  "images": []
+}

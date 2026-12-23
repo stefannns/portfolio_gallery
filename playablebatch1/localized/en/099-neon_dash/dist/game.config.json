@@ -10,5 +10,77 @@
   },
   "tweaks": [],
   "images": [],
-  "config_version": "2.0"
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Neon Dash",
+      "value": "Neon Dash",
+      "default": "Neon Dash",
+      "max_length": 40
+    },
+    {
+      "id": "LOCKED",
+      "label": " locked",
+      "value": " locked",
+      "default": " locked",
+      "max_length": 40
+    },
+    {
+      "id": "BEST",
+      "label": "BEST ",
+      "value": "BEST ",
+      "default": "BEST ",
+      "max_length": 40
+    },
+    {
+      "id": "BEST_START",
+      "label": "BEST 0%",
+      "value": "BEST 0%",
+      "default": "BEST 0%",
+      "max_length": 40
+    },
+    {
+      "id": "CHOOSE",
+      "label": "Choose level",
+      "value": "Choose level",
+      "default": "Choose level",
+      "max_length": 40
+    },
+    {
+      "id": "CLEAR",
+      "label": "Level complete",
+      "value": "Level complete",
+      "default": "Level complete",
+      "max_length": 40
+    },
+    {
+      "id": "AREA",
+      "label": "Neon Dash playfield",
+      "value": "Neon Dash playfield",
+      "default": "Neon Dash playfield",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT",
+      "label": "Next level",
+      "value": "Next level",
+      "default": "Next level",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Tap to jump",
+      "value": "Tap to jump",
+      "default": "Tap to jump",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Try again",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 40
+    }
+  ]
 }

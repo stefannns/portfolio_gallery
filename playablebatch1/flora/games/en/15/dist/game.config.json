@@ -1,0 +1,134 @@
+{
+  "tweaks": [
+    {
+      "id": "BASE_FLOW_RATE",
+      "kind": "number",
+      "label": "Base flow rate",
+      "value": 1.5,
+      "default": 1.5,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1
+    },
+    {
+      "id": "TARGET_TOLERANCE",
+      "kind": "number",
+      "label": "Size tolerance",
+      "value": 0.08,
+      "default": 0.08,
+      "min": 0.02,
+      "max": 0.15,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "Game title",
+      "value": "Pancake Kitchen",
+      "default": "Pancake Kitchen",
+      "max_length": 25
+    },
+    {
+      "id": "GAME_DESC",
+      "label": "Description",
+      "value": "Tap, spread & flip a pancake",
+      "default": "Tap, spread & flip a pancake",
+      "max_length": 150
+    },
+    {
+      "id": "BTN_START",
+      "label": "Start button",
+      "value": "Play",
+      "default": "Play",
+      "max_length": 15
+    },
+    {
+      "id": "BTN_POUR",
+      "label": "Pour button",
+      "value": "Tap bag to pour",
+      "default": "Tap bag to pour",
+      "max_length": 20
+    },
+    {
+      "id": "BTN_RESTART",
+      "label": "Replay button",
+      "value": "Again",
+      "default": "Again",
+      "max_length": 15
+    },
+    {
+      "id": "MSG_TOO_SMALL",
+      "label": "Too small",
+      "value": "Too small",
+      "default": "Too small",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_TOO_LARGE",
+      "label": "Too much",
+      "value": "Too much",
+      "default": "Too much",
+      "max_length": 20
+    },
+    {
+      "id": "MSG_PERFECT",
+      "label": "Perfect result",
+      "value": "Perfect!",
+      "default": "Perfect!",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "BG_KITCHEN",
+      "label": "Kitchen backdrop",
+      "path": "./assets/perfectcook/BG_01.webp",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BAG",
+      "label": "Piping bag",
+      "path": "./assets/img_bag.svg",
+      "replaceable": true
+    },
+    {
+      "id": "PC_TEXT_PERFECT",
+      "label": "Perfect text",
+      "path": "./assets/perfectcook/Text_Perfect.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_BUTTON_COOKAGAIN",
+      "label": "Cook again button",
+      "path": "./assets/perfectcook/Button_CookAgain.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_TIME_BOX",
+      "label": "Timer frame",
+      "path": "./assets/perfectcook/Time_box.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_PAN",
+      "label": "Frying pan",
+      "path": "./assets/perfectcook/Pan.png",
+      "replaceable": true
+    },
+    {
+      "id": "PC_BG_02",
+      "label": "Backdrop 2",
+      "path": "./assets/perfectcook/BG_02.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

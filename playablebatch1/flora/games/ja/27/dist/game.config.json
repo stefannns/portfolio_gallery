@@ -1,0 +1,132 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "タイトル",
+      "value": "守護 動物",
+      "default": "守護 動物",
+      "max_length": 20
+    },
+    {
+      "id": "INTRO_DESC",
+      "label": "導入文",
+      "value": "あなたの",
+      "default": "あなたの",
+      "max_length": 200
+    },
+    {
+      "id": "BTN_START",
+      "label": "開始ボタン",
+      "value": "タップでスタート",
+      "default": "タップでスタート",
+      "max_length": 15
+    },
+    {
+      "id": "LOADING_1",
+      "label": "読み込み中の文言1",
+      "value": "",
+      "default": "",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_2",
+      "label": "読み込み中の文言2",
+      "value": "",
+      "default": "",
+      "max_length": 40
+    },
+    {
+      "id": "LOADING_3",
+      "label": "読み込み中の文言3",
+      "value": "",
+      "default": "",
+      "max_length": 40
+    },
+    {
+      "id": "RES_SUBTITLE",
+      "label": "結果の見出し",
+      "value": "あなたの守護動物",
+      "default": "あなたの守護動物",
+      "max_length": 30
+    },
+    {
+      "id": "BTN_RETAKE",
+      "label": "再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "守護動物診断",
+      "default": "守護動物診断",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_SILHOUETTE",
+      "label": "表紙の紋章（表紙設定で管理）",
+      "path": "./assets/cover-pangolin-v3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "RESULT_LION",
+      "label": "ライオンの紋章",
+      "path": "./assets/result-lion.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_UNICORN",
+      "label": "ユニコーンの紋章",
+      "path": "./assets/result-unicorn.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_OWL",
+      "label": "フクロウの紋章",
+      "path": "./assets/result-owl.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_WOLF",
+      "label": "オオカミの紋章",
+      "path": "./assets/result-wolf.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_SNAKE",
+      "label": "ヘビの紋章",
+      "path": "./assets/result-snake.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_DEER",
+      "label": "シカの紋章",
+      "path": "./assets/result-deer.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_RAVEN",
+      "label": "ワタリガラスの紋章",
+      "path": "./assets/result-raven.webp",
+      "replaceable": true
+    },
+    {
+      "id": "RESULT_PANGOLIN",
+      "label": "センザンコウの紋章",
+      "path": "./assets/result-pangolin-v2.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

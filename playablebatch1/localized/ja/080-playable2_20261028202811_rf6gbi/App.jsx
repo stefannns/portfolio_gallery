@@ -1689,6 +1689,7 @@ function App() {
   const rafRef = useRef(0);
   const resizeObserverRef = useRef(null);
   const cfgRef = useRef(DEFAULT_CFG);
+  const eyeFramesRef = useRef([]);
   const paletteRef = useRef(0);
   const colorSetRef = useRef(0);
   const gravityModeRef = useRef('calm');
@@ -1729,6 +1730,14 @@ function App() {
       };
       [...(raw.tweaks || []), ...(raw.texts || [])].forEach(item => {
         next[item.id] = item.value;
+      });
+      // Keep the original render loop and its physics state while artwork loads.
+      const frames = eyeFramesRef.current;
+      ['EYES_CLASSIC','EYES_SLEEPY','EYES_GOOGLY','EYES_HAPPY'].forEach((id, i) => {
+        const path = raw.images?.find(item => item.id === id)?.path;
+        if(typeof path !== 'string' || path === EYE_FILES[i]) return;
+        if(!/^(?:\.\/)?assets\/[\w./-]+$/.test(path) || path.includes('..')) return;
+        frames[i] = createEyeFrame(path);
       });
       setCfg(next);
     }).catch(() => {});
@@ -1976,7 +1985,7 @@ function App() {
     const onContactActive = event => {
       noteShapeContacts(contactsRef.current, event.pairs, performance.now(), false);
     };
-    const eyeFrames = EYE_FILES.map(createEyeFrame);
+    const eyeFrames = eyeFramesRef.current = EYE_FILES.map(createEyeFrame);
     const ctx = canvas.getContext('2d');
     const paperImage = new Image();
     let paperPattern = null;

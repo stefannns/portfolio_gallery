@@ -1,0 +1,77 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "組み分け帽子",
+      "default": "組み分け帽子",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "前の質問",
+      "value": "前の質問",
+      "default": "前の質問",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "カードを保存",
+      "value": "カードを保存",
+      "default": "カードを保存",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "選択からわかるあなたの個性",
+      "value": "選択からわかるあなたの個性",
+      "default": "選択からわかるあなたの個性",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "組み分けを始める",
+      "value": "組み分けを始める",
+      "default": "組み分けを始める",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "組み分け帽子のイラスト",
+      "value": "組み分け帽子のイラスト",
+      "default": "組み分け帽子のイラスト",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_7",
+      "label": "ホグワーツ",
+      "value": "ホグワーツ",
+      "default": "ホグワーツ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_8",
+      "label": "画像を再読み込み",
+      "value": "画像を再読み込み",
+      "default": "画像を再読み込み",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

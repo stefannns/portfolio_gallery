@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "game_id": "04",
+  "locale": "ja",
+  "style_anchor": "A tactile face collage with cutout facial parts and a clear drag-and-place workspace.",
+  "font_profile": {
+    "bundled_files": [
+      "DynaPuff-SemiBold.ttf",
+      "flora-jp.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/DynaPuff-SemiBold.ttf",
+      "kind": "font",
+      "description": "「絵文字メーカー」で使用する素材（DynaPuff SemiBold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 90452,
+      "sha256": "5fd1dcf2bf8a4e62c7bc4ebb875e22c88f6124515cc95fd26d6636dc3fed2984"
+    },
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「絵文字メーカー」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/face.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（face）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 127096,
+      "sha256": "b13747daa29bbd9a0f1309a37500b838b72ea8c8335ca0146c2b7b1f6b877601",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「絵文字メーカー」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 81036,
+      "sha256": "2ab5a2718feae97acb3d13c1d25f3c746afaee5ee15ca2b7174894f734a5a9c7"
+    },
+    {
+      "path": "assets/part-0.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 0）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 149582,
+      "sha256": "4a4c98f101ae694e2a0bdc2ac01f1888417e5cd8b3a2c614d52b3ac7f6edf733",
+      "width": 1457,
+      "height": 1080,
+      "aspect_ratio": "1457:1080"
+    },
+    {
+      "path": "assets/part-1.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 85704,
+      "sha256": "1a2535d125cb310bda9f8a5e0df87a6f3e9016dc8bf975f7f7f4e38256dcb0b1",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/part-10.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 10）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 385592,
+      "sha256": "7cbbb939c3bbb1be73a44ce28a54fe109271168b76a93963ecf724d680cbc11c",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/part-11.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 11）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 92328,
+      "sha256": "fab224a4e7e6976e8bf809a755097bd575f80a0cffdb4c59137513f1898dda8b",
+      "width": 1374,
+      "height": 1145,
+      "aspect_ratio": "1374:1145"
+    },
+    {
+      "path": "assets/part-12.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 12）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 127274,
+      "sha256": "2ab54544c8d4f09f8bc2754a2635b4ea63efd7b0db19e73608aa5d98935500a5",
+      "width": 1391,
+      "height": 1131,
+      "aspect_ratio": "1391:1131"
+    },
+    {
+      "path": "assets/part-13.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 13）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 301272,
+      "sha256": "ef83e32afb4ba2ec19fab7b925e6f0c9ee499b34fee3682bd107a06923c0890c",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/part-14.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 14）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 153202,
+      "sha256": "b549167e7550e7d42884928692e78bd1ff5ecdf1bd5202032c6ebdbc8eb1f94f",
+      "width": 1254,
+      "height": 1254,
+      "aspect_ratio": "1254:1254"
+    },
+    {
+      "path": "assets/part-15.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 15）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 112414,
+      "sha256": "32534552ba00009ebb81141b3a9ade9b3284918b098cd7b31a0c865fa04603cb",
+      "width": 1312,
+      "height": 1199,
+      "aspect_ratio": "1312:1199"
+    },
+    {
+      "path": "assets/part-16.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 16）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 151618,
+      "sha256": "4534ecda6d21fc31c9ccedb28c2ec7aba711eeff17c559d707f138f26e3394a3",
+      "width": 1297,
+      "height": 1212,
+      "aspect_ratio": "1297:1212"
+    },
+    {
+      "path": "assets/part-17.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 17）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 139442,
+      "sha256": "684768e0d8ff1b38fdee778ef3ca4cacb440b6f4e4f7056a6fb8f35ff788f707",
+      "width": 1306,
+      "height": 1205,
+      "aspect_ratio": "1306:1205"
+    },
+    {
+      "path": "assets/part-18.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 18）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 98156,
+      "sha256": "302f7d78023db3c67e91197e7c0724fb3c1f9e900365ee3a7270a8f253b89e6e",
+      "width": 1312,
+      "height": 1199,
+      "aspect_ratio": "1312:1199"
+    },
+    {
+      "path": "assets/part-19.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 19）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 152958,
+      "sha256": "918c70cc90b7a62edfacbb1f6415a7dfe0d670e630fb92d4bb8167b57b5f2374",
+      "width": 1536,
+      "height": 1024,
+      "aspect_ratio": "1536:1024"
+    },
+    {
+      "path": "assets/part-2.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 122262,
+      "sha256": "cc1fba25841d00860c32048c335126db455edd7bca4949bcb1b16e72bf0c994b",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/part-3.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 48730,
+      "sha256": "0686fd578429969df7fe62c1b7914355b7af6cb7fcc22306beb9d5e530b9f3e5",
+      "width": 1842,
+      "height": 854,
+      "aspect_ratio": "1842:854"
+    },
+    {
+      "path": "assets/part-4.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 174448,
+      "sha256": "86e45f986aa95f8f78922688767b06543df1b69898bbfb20db19d2114a162663",
+      "width": 2172,
+      "height": 724,
+      "aspect_ratio": "2172:724"
+    },
+    {
+      "path": "assets/part-5.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 101344,
+      "sha256": "76bee0150d7376eb36f8da1be9fbcabc454bd91997931ebc4a18cd08a736a1ff",
+      "width": 1342,
+      "height": 1172,
+      "aspect_ratio": "1342:1172"
+    },
+    {
+      "path": "assets/part-6.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 25816,
+      "sha256": "90a12d6476879b646096245efcff8f1a1cfea442029d80b6298c5e5e215b059a",
+      "width": 1588,
+      "height": 991,
+      "aspect_ratio": "1588:991"
+    },
+    {
+      "path": "assets/part-7.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 7）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 47786,
+      "sha256": "02bdfa4a2e6e433d3a8e47c3ef80c0416b259e94c9f5365c84bd84259842cae5",
+      "width": 1774,
+      "height": 887,
+      "aspect_ratio": "1774:887"
+    },
+    {
+      "path": "assets/part-8.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 8）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 69674,
+      "sha256": "4f9a4c6fa0df4f822f49fa3190a8cc0bf531ff3cea31eba4f0045ac9248ee537",
+      "width": 2172,
+      "height": 724,
+      "aspect_ratio": "2172:724"
+    },
+    {
+      "path": "assets/part-9.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 9）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 57388,
+      "sha256": "2833a58896117d8b756738c1206113dabcd45b228f610c4e232740a5d3637b3a",
+      "width": 1312,
+      "height": 1199,
+      "aspect_ratio": "1312:1199"
+    },
+    {
+      "path": "assets/standby/face.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（face）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 294480,
+      "sha256": "d1890fd0bce32c8ed4187af7905bb53514a543a24c35534a756b6ca7bd70052a",
+      "width": 837,
+      "height": 837,
+      "aspect_ratio": "837:837"
+    },
+    {
+      "path": "assets/standby/part-0.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 0）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 97632,
+      "sha256": "46f0cf34ca3f725b3c60bf72a800c3523afb6dbb69d6f82c3b35b1a4d4abb219",
+      "width": 584,
+      "height": 433,
+      "aspect_ratio": "584:433"
+    },
+    {
+      "path": "assets/standby/part-1.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 68912,
+      "sha256": "e2e1d6174c42b3940797b94b65daab7eeb7dab9715d729c92b1604f49396a039",
+      "width": 801,
+      "height": 400,
+      "aspect_ratio": "801:400"
+    },
+    {
+      "path": "assets/standby/part-10.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 10）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 236514,
+      "sha256": "c97642418f177f4d79a138ee0914689a1b32cd92470192c75bd6cbf341d30b64",
+      "width": 749,
+      "height": 499,
+      "aspect_ratio": "749:499"
+    },
+    {
+      "path": "assets/standby/part-11.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 11）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 221494,
+      "sha256": "3cf07470814ae40421f42bc34779f60dd7e3b9ce515f5defa1f51ffe9c255f98",
+      "width": 998,
+      "height": 832,
+      "aspect_ratio": "998:832"
+    },
+    {
+      "path": "assets/standby/part-12.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 12）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 202392,
+      "sha256": "ed6d2d0ad3bebdcbb147a7c93e6e29645b9626612a9722b9dd8a2ada1aff85ec",
+      "width": 958,
+      "height": 779,
+      "aspect_ratio": "958:779"
+    },
+    {
+      "path": "assets/standby/part-13.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 13）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 30068,
+      "sha256": "414bc13d2d0b66a39319c3587c94c6d91e06e767381c6249ea2366ec135d777d",
+      "width": 252,
+      "height": 168,
+      "aspect_ratio": "252:168"
+    },
+    {
+      "path": "assets/standby/part-14.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 14）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 100904,
+      "sha256": "25d1325bd8efbab75657fb3a26d29ae94a152da668afa60b5fae93163379c105",
+      "width": 756,
+      "height": 756,
+      "aspect_ratio": "756:756"
+    },
+    {
+      "path": "assets/standby/part-15.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 15）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 48934,
+      "sha256": "1d007419d01786d31533d2ce83a026ee6f42435dc5eec94674fdaf14593cfda8",
+      "width": 385,
+      "height": 352,
+      "aspect_ratio": "385:352"
+    },
+    {
+      "path": "assets/standby/part-16.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 16）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 95182,
+      "sha256": "f2ed6416179f34a7c922f3f2eb417ea077358ea59e5c40e1b2b237efa3492ff0",
+      "width": 588,
+      "height": 549,
+      "aspect_ratio": "588:549"
+    },
+    {
+      "path": "assets/standby/part-17.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 17）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 82460,
+      "sha256": "35588d5d07e9b95a28c9790da11e0cf4571e1072f58e595f1f9ee7f946e711ae",
+      "width": 482,
+      "height": 445,
+      "aspect_ratio": "482:445"
+    },
+    {
+      "path": "assets/standby/part-18.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 18）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 65646,
+      "sha256": "abaa2434e754945e9c93e219afb7df4fab320096a3ea8006a4c5bf3a1f81cc87",
+      "width": 529,
+      "height": 483,
+      "aspect_ratio": "529:483"
+    },
+    {
+      "path": "assets/standby/part-19.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 19）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 220214,
+      "sha256": "55e6e7e7d2282e411fe566a4ba57a47a3a6966fb6509d907a963a0c7d329bc80",
+      "width": 846,
+      "height": 564,
+      "aspect_ratio": "846:564"
+    },
+    {
+      "path": "assets/standby/part-2.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 72138,
+      "sha256": "c18cc0140be3fe19e4d50b907c6046df776fc48c5b9841b6ead2251a65a4baec",
+      "width": 654,
+      "height": 327,
+      "aspect_ratio": "654:327"
+    },
+    {
+      "path": "assets/standby/part-3.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 20142,
+      "sha256": "b7f2b9e870164f943cf554fdcc895717a9d27b6a2895a7757a6ee215d73488e5",
+      "width": 651,
+      "height": 302,
+      "aspect_ratio": "651:302"
+    },
+    {
+      "path": "assets/standby/part-4.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 26492,
+      "sha256": "b5b743dcc28990d3217851be2e44e491e7338c1087abfb2b7eca6780839b140c",
+      "width": 502,
+      "height": 167,
+      "aspect_ratio": "502:167"
+    },
+    {
+      "path": "assets/standby/part-5.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 19822,
+      "sha256": "606b9e1254b91ef328425001598afca559ffadded6b48051d55cff3dfce8a0aa",
+      "width": 234,
+      "height": 204,
+      "aspect_ratio": "234:204"
+    },
+    {
+      "path": "assets/standby/part-6.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 9046,
+      "sha256": "5028c99d9d0a604ca8e10b35f5faf0b55f7696614e92c3d29354417f1f6bd0ba",
+      "width": 444,
+      "height": 277,
+      "aspect_ratio": "444:277"
+    },
+    {
+      "path": "assets/standby/part-8.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 8）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 9664,
+      "sha256": "d5d1c5dc716ae9fdc7a2dfd7552db95906e050e0c31e1d3bf31e5703398f4b12",
+      "width": 387,
+      "height": 129,
+      "aspect_ratio": "387:129"
+    },
+    {
+      "path": "assets/standby/part-9.webp",
+      "kind": "image",
+      "description": "「絵文字メーカー」で使用する素材（part 9）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062"
+      },
+      "bytes": 11288,
+      "sha256": "598ee548225ea44b76d5bf7e9f2151ea59a0de89247e78e787e54036397d0b3c",
+      "width": 355,
+      "height": 324,
+      "aspect_ratio": "355:324"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "d04cf9989e6ad72fecee8718f134d3a137040ba2a77643b793546f587a23b062",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

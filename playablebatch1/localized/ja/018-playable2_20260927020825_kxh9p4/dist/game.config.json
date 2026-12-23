@@ -3,7 +3,7 @@
     {
       "id": "ANT_SPEED",
       "kind": "number",
-      "label": "Ant speed",
+      "label": "アリの速さ",
       "value": 3,
       "default": 3,
       "min": 1,
@@ -13,7 +13,7 @@
     {
       "id": "REWARD_AMOUNT",
       "kind": "number",
-      "label": "Hit reward ($)",
+      "label": "命中時の報酬（ドル）",
       "value": 10,
       "default": 10,
       "min": 1,
@@ -23,7 +23,7 @@
     {
       "id": "ADD_ANT_COST",
       "kind": "number",
-      "label": "Add ant cost ($)",
+      "label": "アリの追加費用（ドル）",
       "value": 50,
       "default": 50,
       "min": 0,
@@ -34,28 +34,28 @@
   "texts": [
     {
       "id": "TITLE_ANTS",
-      "label": "Ant count text",
+      "label": "アリの数の表示",
       "value": "アリ",
       "default": "アリ",
       "max_length": 15
     },
     {
       "id": "BTN_ADD_ANT",
-      "label": "Add ant button",
+      "label": "アリを追加するボタン",
       "value": "追加",
       "default": "追加",
       "max_length": 15
     },
     {
       "id": "BTN_CLEAR",
-      "label": "Clear all button",
+      "label": "すべて消すボタン",
       "value": "すべて消す",
       "default": "すべて消す",
       "max_length": 15
     },
     {
       "id": "HINT_TEXT",
-      "label": "Hint text",
+      "label": "ヒントの文言",
       "value": "線でアリを囲もう！命中で+$10",
       "default": "線でアリを囲もう！命中で+$10",
       "max_length": 50
@@ -64,13 +64,13 @@
   "images": [
     {
       "id": "BG_MAIN",
-      "label": "Paper background",
+      "label": "紙の背景",
       "path": "./assets/bg_paper_clean.svg",
       "replaceable": true
     },
     {
       "id": "CHAR_ANT",
-      "label": "Ant sprite",
+      "label": "アリの画像",
       "path": "./assets/ant-ink-v2.svg",
       "replaceable": true
     }

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "game_id": "23",
+  "locale": "ja",
+  "style_anchor": "A compact English crossword board with word clues, keyboard input and completion feedback.",
+  "font_profile": {
+    "bundled_files": [
+      "AmaticSC-Bold.ttf",
+      "flora-jp.woff"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/AmaticSC-Bold.ttf",
+      "kind": "font",
+      "description": "「英単語クロスワード」で使用する素材（AmaticSC Bold）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ad0e74dbee6cf3a02816925a7b53fb8394233da43c6c173503e3aafa51c2b8d8"
+      },
+      "bytes": 146796,
+      "sha256": "046da5ed5e476902671c28ff17b5d001dc01f0ed0c0ca23bda278f71e4ee62cc"
+    },
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「英単語クロスワード」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ad0e74dbee6cf3a02816925a7b53fb8394233da43c6c173503e3aafa51c2b8d8"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「英単語クロスワード」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "ad0e74dbee6cf3a02816925a7b53fb8394233da43c6c173503e3aafa51c2b8d8",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 72336,
+      "sha256": "55e2c2775ea824287ff0e59a4f799c18b25a06ec1c39591cb2ed0d932f790c32"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "ad0e74dbee6cf3a02816925a7b53fb8394233da43c6c173503e3aafa51c2b8d8",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

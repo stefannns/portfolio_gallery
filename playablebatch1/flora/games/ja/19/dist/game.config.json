@@ -1,0 +1,80 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "ホットドッグ屋さん",
+      "default": "ホットドッグ屋さん",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "トレーを動かして食材を順番にキャッチしよう。",
+      "value": "トレーを動かして食材を順番にキャッチしよう。",
+      "default": "トレーを動かして食材を順番にキャッチしよう。",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "続ける",
+      "value": "続ける",
+      "default": "続ける",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "音を消す",
+      "value": "音を消す",
+      "default": "音を消す",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [
+    {
+      "id": "ROUND_SPEED_0",
+      "kind": "number",
+      "label": "速さ 1",
+      "value": 280,
+      "default": 280,
+      "min": 60,
+      "max": 800,
+      "step": 1
+    },
+    {
+      "id": "ROUND_SPEED_1",
+      "kind": "number",
+      "label": "速さ 2",
+      "value": 450,
+      "default": 450,
+      "min": 60,
+      "max": 800,
+      "step": 1
+    },
+    {
+      "id": "ROUND_SPEED_2",
+      "kind": "number",
+      "label": "速さ 3",
+      "value": 680,
+      "default": 680,
+      "min": 60,
+      "max": 800,
+      "step": 1
+    }
+  ],
+  "images": []
+}

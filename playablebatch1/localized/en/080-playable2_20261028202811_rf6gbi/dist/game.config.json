@@ -74,22 +74,26 @@
     {
       "id": "EYES_CLASSIC",
       "label": "Classic eyes",
-      "path": "./assets/eyes-frame-classic.webp"
+      "path": "./assets/eyes-frame-classic.webp",
+      "replaceable": true
     },
     {
       "id": "EYES_SLEEPY",
       "label": "Sleepy eyes",
-      "path": "./assets/eyes-frame-sleepy.webp"
+      "path": "./assets/eyes-frame-sleepy.webp",
+      "replaceable": true
     },
     {
       "id": "EYES_GOOGLY",
       "label": "Googly eyes",
-      "path": "./assets/eyes-frame-googly.webp"
+      "path": "./assets/eyes-frame-googly.webp",
+      "replaceable": true
     },
     {
       "id": "EYES_HAPPY",
       "label": "Happy eyes",
-      "path": "./assets/eyes-frame-happy.webp"
+      "path": "./assets/eyes-frame-happy.webp",
+      "replaceable": true
     }
   ],
   "config_version": "2.0",

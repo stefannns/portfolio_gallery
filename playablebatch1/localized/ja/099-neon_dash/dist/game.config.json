@@ -10,5 +10,77 @@
   },
   "tweaks": [],
   "images": [],
-  "config_version": "2.0"
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "ネオンダッシュ",
+      "value": "ネオンダッシュ",
+      "default": "ネオンダッシュ",
+      "max_length": 40
+    },
+    {
+      "id": "LOCKED",
+      "label": " ロック中",
+      "value": " ロック中",
+      "default": " ロック中",
+      "max_length": 40
+    },
+    {
+      "id": "BEST",
+      "label": "ベスト ",
+      "value": "ベスト ",
+      "default": "ベスト ",
+      "max_length": 40
+    },
+    {
+      "id": "BEST_START",
+      "label": "ベスト 0%",
+      "value": "ベスト 0%",
+      "default": "ベスト 0%",
+      "max_length": 40
+    },
+    {
+      "id": "CHOOSE",
+      "label": "ステージを選ぶ",
+      "value": "ステージを選ぶ",
+      "default": "ステージを選ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "CLEAR",
+      "label": "ステージクリア",
+      "value": "ステージクリア",
+      "default": "ステージクリア",
+      "max_length": 40
+    },
+    {
+      "id": "AREA",
+      "label": "ネオンダッシュのフィールド",
+      "value": "ネオンダッシュのフィールド",
+      "default": "ネオンダッシュのフィールド",
+      "max_length": 40
+    },
+    {
+      "id": "NEXT",
+      "label": "次のステージ",
+      "value": "次のステージ",
+      "default": "次のステージ",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "タップでジャンプ",
+      "value": "タップでジャンプ",
+      "default": "タップでジャンプ",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "もう一度",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    }
+  ]
 }

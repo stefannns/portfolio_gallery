@@ -9,5 +9,120 @@
     "full_capability_level": 1
   },
   "tweaks": [],
-  "config_version": "2.0"
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Sports Reflex",
+      "value": "Sports Reflex",
+      "default": "Sports Reflex",
+      "max_length": 40
+    },
+    {
+      "id": "COURT",
+      "label": "3D sports court",
+      "value": "3D sports court",
+      "default": "3D sports court",
+      "max_length": 40
+    },
+    {
+      "id": "BASKET",
+      "label": "BASKET!",
+      "value": "BASKET!",
+      "default": "BASKET!",
+      "max_length": 40
+    },
+    {
+      "id": "BASEBALL",
+      "label": "Baseball",
+      "value": "Baseball",
+      "default": "Baseball",
+      "max_length": 40
+    },
+    {
+      "id": "BASKETBALL",
+      "label": "Basketball",
+      "value": "Basketball",
+      "default": "Basketball",
+      "max_length": 40
+    },
+    {
+      "id": "GOAL",
+      "label": "GOAL!",
+      "value": "GOAL!",
+      "default": "GOAL!",
+      "max_length": 40
+    },
+    {
+      "id": "END",
+      "label": "Game over",
+      "value": "Game over",
+      "default": "Game over",
+      "max_length": 40
+    },
+    {
+      "id": "HOME_RUN",
+      "label": "HOME RUN!",
+      "value": "HOME RUN!",
+      "default": "HOME RUN!",
+      "max_length": 40
+    },
+    {
+      "id": "MISS",
+      "label": "MISS",
+      "value": "MISS",
+      "default": "MISS",
+      "max_length": 40
+    },
+    {
+      "id": "POINT",
+      "label": "POINT!",
+      "value": "POINT!",
+      "default": "POINT!",
+      "max_length": 40
+    },
+    {
+      "id": "REPLAY",
+      "label": "Play again",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 40
+    },
+    {
+      "id": "SOCCER",
+      "label": "Soccer",
+      "value": "Soccer",
+      "default": "Soccer",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Tap the matching ball",
+      "value": "Tap the matching ball",
+      "default": "Tap the matching ball",
+      "max_length": 40
+    },
+    {
+      "id": "TENNIS",
+      "label": "Tennis",
+      "value": "Tennis",
+      "default": "Tennis",
+      "max_length": 40
+    },
+    {
+      "id": "VOLLEYBALL",
+      "label": "Volleyball",
+      "value": "Volleyball",
+      "default": "Volleyball",
+      "max_length": 40
+    },
+    {
+      "id": "WINNER",
+      "label": "WINNER!",
+      "value": "WINNER!",
+      "default": "WINNER!",
+      "max_length": 40
+    }
+  ],
+  "images": []
 }

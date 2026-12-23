@@ -1,0 +1,63 @@
+{
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "config_version": "2.0",
+  "texts": [
+    {
+      "id": "GAME_TITLE",
+      "label": "タイトル",
+      "value": "文字の万華鏡",
+      "default": "文字の万華鏡",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_1",
+      "label": "カメラを開く",
+      "value": "カメラを開く",
+      "default": "カメラを開く",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_2",
+      "label": "描いてみよう",
+      "value": "描いてみよう",
+      "default": "描いてみよう",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_3",
+      "label": "カメラ・ライブ",
+      "value": "カメラ・ライブ",
+      "default": "カメラ・ライブ",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_4",
+      "label": "色を変える",
+      "value": "色を変える",
+      "default": "色を変える",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_5",
+      "label": "万華鏡",
+      "value": "万華鏡",
+      "default": "万華鏡",
+      "max_length": 40
+    },
+    {
+      "id": "LABEL_6",
+      "label": "文字の万華鏡。ドラッグして粒の色を変えよう。",
+      "value": "文字の万華鏡。ドラッグして粒の色を変えよう。",
+      "default": "文字の万華鏡。ドラッグして粒の色を変えよう。",
+      "max_length": 40
+    }
+  ],
+  "tweaks": [],
+  "images": []
+}

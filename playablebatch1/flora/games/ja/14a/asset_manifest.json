@@ -1,0 +1,899 @@
+{
+  "schema_version": 1,
+  "game_id": "14a",
+  "locale": "ja",
+  "style_anchor": "Pixel-art office characters, comic projectile reactions and a compact score HUD.",
+  "font_profile": {
+    "bundled_files": [
+      "flora-jp.woff",
+      "type.ttf"
+    ],
+    "fallback": "system-ui, sans-serif",
+    "japanese_fallback": "Noto Sans JP"
+  },
+  "assets": [
+    {
+      "path": "assets/NotoSansJP-OFL.txt",
+      "kind": "license",
+      "description": "「自慢話に一撃！」で使用する素材（NotoSansJP OFL）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/angry.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（angry）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 14870,
+      "sha256": "5a243b9d05bd2c0a80bce01c8794d11eab16272265bd10f823d2c67f29bb6848",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/bottle.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（bottle）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 376,
+      "sha256": "2fed5081e2675a4f0e461703a91f2f32f4a2e215a86961a7c5b6161c7d2f8753",
+      "width": 28,
+      "height": 28,
+      "aspect_ratio": "28:28"
+    },
+    {
+      "path": "assets/brag-05.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 05）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 19653,
+      "sha256": "b0085b5d63c9e8d49ea60a70770344355b375ae443e3648b95f620616129288b"
+    },
+    {
+      "path": "assets/brag-06.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 06）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 21189,
+      "sha256": "ddebe72f1e54e1e44da5668782dfdc30dc027b7da6d0933243c1343968b11d2d"
+    },
+    {
+      "path": "assets/brag-07.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 07）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 19459,
+      "sha256": "4f8a2b63f839ad742eb35386d8b5933c1601e3e6efefd23c3f5961c58d5e9ed4"
+    },
+    {
+      "path": "assets/brag-10.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 10）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 27361,
+      "sha256": "c3c52a3f1dd7a93a5b8f6bc08bbc0f28cbc061b6a85f8777a10a8b3bdebdb755"
+    },
+    {
+      "path": "assets/brag-13.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 13）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 19784,
+      "sha256": "ddf8dd76d2856739c07c66cca08c4800fc1ae84bfb1f603b0506e366b4fa386f"
+    },
+    {
+      "path": "assets/brag-15.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 15）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 22457,
+      "sha256": "b9812daafbf9e024210acac5cdaaa3029737f24b851007c6075261036ea5d9dc"
+    },
+    {
+      "path": "assets/brag-17.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 17）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 25372,
+      "sha256": "e99fc63f5361e81a91c39b4262e3d989c4a81c2bf572bf652a2e03a2ffbfddb9"
+    },
+    {
+      "path": "assets/brag-18.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 18）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 28168,
+      "sha256": "548c0aba5167a88a67e83a3ee3e07ff01c3aa38f79deca8db071776a78f888f9"
+    },
+    {
+      "path": "assets/brag-22.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 22）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 24501,
+      "sha256": "8426a42bffe39ea977a49cd878b060e4a79fd3010716d439bcce6ae68089bd9c"
+    },
+    {
+      "path": "assets/brag-23.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 23）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 20870,
+      "sha256": "cdcc2a6600fca12847e68b0813b0caf65913e0bc7b640ecf52bb84c978a7e09e"
+    },
+    {
+      "path": "assets/brag-25.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 25）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 19793,
+      "sha256": "cd1cbf068e3daf8ccb26a0fc7c99442771271007814438eb382f7e0c6dd7a067"
+    },
+    {
+      "path": "assets/brag-27.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 27）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 21713,
+      "sha256": "b859d3dc32e85519614e9b14ac80315cc0a3e00fb86b2fcb6fe0de8bbf6849f9"
+    },
+    {
+      "path": "assets/brag-28.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 28）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 29443,
+      "sha256": "a0b2f4fba723d6207849fe503e21714f77434615132623fe3963ee1771ee4a14"
+    },
+    {
+      "path": "assets/brag-30.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 30）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 21152,
+      "sha256": "6d5d1373baed1851387005b4a299d27905fad0d8d3afcc81b3fc94f86f09ca9e"
+    },
+    {
+      "path": "assets/brag-32.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 32）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 20312,
+      "sha256": "305066ee56c322aaae8ed38dcb5c02934bd27184ff36d4c050bb5a38f50cb2e3"
+    },
+    {
+      "path": "assets/brag-35.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 35）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 21157,
+      "sha256": "756c9b27cb64eac3f1c264851d4a1c82d6406eef6c2c702427d330391467dfb7"
+    },
+    {
+      "path": "assets/brag-37.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 37）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 28807,
+      "sha256": "8a15c471d99aee006599beb1c7b8f679f5bb88175fbffc0c5bc9d254318814f5"
+    },
+    {
+      "path": "assets/brag-40.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 40）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 23062,
+      "sha256": "85cae4f5065f9c164e8a36f3adb8fc61dd970fc7df6b5affee527554178bc7ef"
+    },
+    {
+      "path": "assets/brag-41.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 41）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 26047,
+      "sha256": "f85bdbc959a1626bd8fa26cde6f3553b587a1c19410d17fae3998da3fa84c6c8"
+    },
+    {
+      "path": "assets/brag-45.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 45）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 21122,
+      "sha256": "56fbd2fdd769735dca54606d96c3fd43b105767971451425d96d78063cb43f4a"
+    },
+    {
+      "path": "assets/brag-46.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 46）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 24639,
+      "sha256": "b87e27a9a7b7a921addfb30f11b8ca38656ebd7eb56317e3887e4e1affc8c36d"
+    },
+    {
+      "path": "assets/brag-50.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 50）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 22554,
+      "sha256": "cbaadd66bf4140d5cba23c6090fb5391971ac2b3f3c155761a01ffe629aa6f85"
+    },
+    {
+      "path": "assets/brag-53.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 53）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 22275,
+      "sha256": "b0de648e9e29efe3e9432b026b35311df6588b8444f293a4dd6945f315818483"
+    },
+    {
+      "path": "assets/brag-54.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 54）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 26367,
+      "sha256": "de2daf387072ceb266d18e003aa325416a132c857f5df84c24e4dca38def71af"
+    },
+    {
+      "path": "assets/brag-57.m4a",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag 57）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 24098,
+      "sha256": "bf0a20f6a52fca7cfca5de67d88447e166713f5d835093beb7401622f37febe5"
+    },
+    {
+      "path": "assets/brag-car.wav",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag car）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 94720,
+      "sha256": "5f00692a3496a1f88735ab31ae09037f823a28fc9e74e83f8fbd757f4b6e1f5b"
+    },
+    {
+      "path": "assets/brag-home.wav",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag home）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 101546,
+      "sha256": "db4ee206440e5289942c87abe6615574dc5a59b12379b98fbb945b0ff478e258"
+    },
+    {
+      "path": "assets/brag-jet.wav",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag jet）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 105454,
+      "sha256": "5d9940f27ffc309d45f215b2ff4004e2ec3276cd4338fcd54b5cc4fdcf146532"
+    },
+    {
+      "path": "assets/brag-money.wav",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag money）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 108052,
+      "sha256": "ce8f8e6b7e6589170e9d4daac1e7c673bc197f5c9a4e6a70ae403b9ab2c32f0f"
+    },
+    {
+      "path": "assets/brag-yacht.wav",
+      "kind": "audio",
+      "description": "「自慢話に一撃！」で使用する素材（brag yacht）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 89298,
+      "sha256": "4f1d1ec5ae79c2ffe7a3cbfb37f511550884bf8492f583c69a217cd4a4a8cbdb"
+    },
+    {
+      "path": "assets/cake.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（cake）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 470,
+      "sha256": "e9dfac65c0d0b507a16daa97acf7135477f862d8c0f5069e3a23d30d4b40469e",
+      "width": 32,
+      "height": 32,
+      "aspect_ratio": "32:32"
+    },
+    {
+      "path": "assets/catch.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（catch）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 11652,
+      "sha256": "763147041846f904b3ecd8097d88d24ba369089263570e341f7bc77d182c97f4",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/chocolate.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（chocolate）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 373,
+      "sha256": "8f17c6275d79ccb8deb3d5e46ff8d242893eb6d09f5807a2f3faa9adfcea37fe",
+      "width": 28,
+      "height": 28,
+      "aspect_ratio": "28:28"
+    },
+    {
+      "path": "assets/eggshell.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（eggshell）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 363,
+      "sha256": "58da3e604a2857e12083ea45794cc922dc8c21d9f5579d3cef760bb48e8efdf3",
+      "width": 28,
+      "height": 28,
+      "aspect_ratio": "28:28"
+    },
+    {
+      "path": "assets/flinch.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（flinch）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 12478,
+      "sha256": "6e248fb74928bc215b39e09150714abc4c8fb62da63977428b4b39fe0e5c5208",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/flora-jp.woff",
+      "kind": "font",
+      "description": "「自慢話に一撃！」で使用する素材（flora jp）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a",
+        "processing": "Subset of provided Noto Sans JP for this game’s shipped Japanese source and configuration."
+      },
+      "bytes": 155892,
+      "sha256": "afa400600c7fd7bef1514d934eeebc36a0fa30894386cb1b3eeb141b5bb576cd"
+    },
+    {
+      "path": "assets/look.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（look）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 11834,
+      "sha256": "6d6dfaac8a9e107d4532e5cf14fdf1925c70dfaa1c8060f46b2953e4a5b7ac0c",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/paper.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（paper）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 467,
+      "sha256": "822676ba72dfd2edab6244513819926604556ab674ddddb8d7dd85498b245017",
+      "width": 32,
+      "height": 32,
+      "aspect_ratio": "32:32"
+    },
+    {
+      "path": "assets/peel.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（peel）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 389,
+      "sha256": "fbfe5305dc723b15d271c4eb259616d0ac554469bb208cec1355f6fe5998c75d",
+      "width": 32,
+      "height": 32,
+      "aspect_ratio": "32:32"
+    },
+    {
+      "path": "assets/pose0.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（pose0）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 10458,
+      "sha256": "2708738a8e6eaa340b9a46c195ddcc0612ca9a2c94c2c536e962e6557c9c90f1",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/pose1.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（pose1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 11126,
+      "sha256": "275e10223ec70656e067988415e3f003cad96f6eb9bb7e031670bcbaa0599d10",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/pose2.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（pose2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 11578,
+      "sha256": "0aa650f97b1066390ee365304b76fcdcc0c55cc66356f5be418dd6148ac426a7",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/pose3.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（pose3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 11426,
+      "sha256": "dc40507895e26fcab1a80ba75b5863fa1513d23b79f333b7fa0b01d687fcee13",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/prone.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（prone）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 12484,
+      "sha256": "aa1c652ab8ad261cca19adf419826da78615978b3cc3bd29554575f5de6d235c",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/score-digits.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（score digits）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 462,
+      "sha256": "7067308adbbe40393edc604713a5e61a7ab499ba70163f05211234022aee5283",
+      "width": 99,
+      "height": 12,
+      "aspect_ratio": "99:12"
+    },
+    {
+      "path": "assets/shoulder.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（shoulder）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 11946,
+      "sha256": "e0ad3569858517640852f32c7d1ad6c65e0c9284f451b6feec6122f7f8bf9c77",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/slime.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（slime）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 341,
+      "sha256": "d9e305d9d727dd3b1ea50234adbec6284fae1e9fd3934ee39d923190618548bc",
+      "width": 28,
+      "height": 28,
+      "aspect_ratio": "28:28"
+    },
+    {
+      "path": "assets/star.png",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（star）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 218,
+      "sha256": "b3f51579bade7586e0cff7235c7bf7a88c6fc3f3f992a525d1565a4c95309ab7",
+      "width": 13,
+      "height": 13,
+      "aspect_ratio": "13:13"
+    },
+    {
+      "path": "assets/stride-0.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 0）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 189090,
+      "sha256": "5e3dc1ea1752104cdb0972cba9e756d6ba2865e3fd5b81a67afc92217bb7e6d8",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-1.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 1）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 187646,
+      "sha256": "e51ceb20be789396dda4403bfe9cbb2a39fe34cbde50dffccd793b4968b2401c",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-2.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 2）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 188386,
+      "sha256": "8b497388f8bc0ccb644e0a574394963b6e6c9b9aeafd930fd5044a00dd247aa2",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-3.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 3）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 189206,
+      "sha256": "d1645ecd978314f8aa82f0ffa2e84a857820665690136551c1feadd0ca87ba62",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-4.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 4）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 190734,
+      "sha256": "1925745a1ec62b08c02dd80b0653fe917352476456f9b8e8a64beec80cf9d356",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-5.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 5）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 189446,
+      "sha256": "17370ccac1ed074c401bf6834e336cd6c332bb8d7edd33083f899928063af318",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-6.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 6）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 186622,
+      "sha256": "f19085553d38c0509348a116666770084b2c47acf29351ff01dd11fc79e1a2f1",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stride-7.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stride 7）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 185872,
+      "sha256": "bf9f0e933e39c3b98654ee2a71df746edb0c1900a02be71f5973a7f4ab44986c",
+      "width": 1024,
+      "height": 2688,
+      "aspect_ratio": "1024:2688"
+    },
+    {
+      "path": "assets/stumble.webp",
+      "kind": "image",
+      "description": "「自慢話に一撃！」で使用する素材（stumble）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 12318,
+      "sha256": "4f2b0e0f4ce973f23474ee824cfa78bc2b24ce8f85461a8554afcc64367f183c",
+      "width": 512,
+      "height": 672,
+      "aspect_ratio": "512:672"
+    },
+    {
+      "path": "assets/type.ttf",
+      "kind": "font",
+      "description": "「自慢話に一撃！」で使用する素材（type）。",
+      "produced_by": "provided",
+      "provenance": {
+        "type": "provided",
+        "source": "Flora imported playable baseline",
+        "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a"
+      },
+      "bytes": 79160,
+      "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5"
+    }
+  ],
+  "source_provenance": {
+    "type": "provided",
+    "source_archive_sha256": "4102483f2cb493fe3a863fb27502ab8bf3da12c5777def6f914d785a4fbffd8a",
+    "local_build": "SDK rebuild from readable App.jsx"
+  }
+}

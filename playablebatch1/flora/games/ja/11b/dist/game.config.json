@@ -1,0 +1,425 @@
+{
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  },
+  "tweaks": [
+    {
+      "id": "SNAP_ASSIST",
+      "kind": "number",
+      "label": "額の判定の余裕（px）",
+      "value": 16,
+      "default": 16,
+      "min": 6,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "LEVEL2_HARDNESS",
+      "kind": "number",
+      "label": "第2ステージ終盤の難易度（0〜100）",
+      "value": 85,
+      "default": 85,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "id": "LEVEL2_KINDS",
+      "kind": "number",
+      "label": "第2ステージで追加する子犬の種類（最大30）",
+      "value": 30,
+      "default": 30,
+      "min": 6,
+      "max": 30,
+      "step": 6
+    },
+    {
+      "id": "LEVEL2_PUPS",
+      "kind": "number",
+      "label": "第2ステージの子犬の数（最初の6匹を除く）",
+      "value": 102,
+      "default": 102,
+      "min": 36,
+      "max": 144,
+      "step": 6
+    },
+    {
+      "id": "LEVEL2_EASY_ROWS",
+      "kind": "number",
+      "label": "最初から子犬を選べる段数",
+      "value": 2,
+      "default": 2,
+      "min": 0,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "id": "LEVEL2_THINK_ROWS",
+      "kind": "number",
+      "label": "先に1匹動かす必要がある段数",
+      "value": 3,
+      "default": 3,
+      "min": 0,
+      "max": 12,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TAGLINE",
+      "label": "最初の操作ガイド",
+      "value": "子犬をドラッグして、服と同じ柄の額に入れよう",
+      "default": "子犬をドラッグして、服と同じ柄の額に入れよう",
+      "max_length": 22
+    },
+    {
+      "id": "PUPS",
+      "label": "アルバムの子犬数",
+      "value": "子犬",
+      "default": "子犬",
+      "max_length": 2
+    },
+    {
+      "id": "BEST",
+      "label": "最高記録",
+      "value": "ベスト",
+      "default": "ベスト",
+      "max_length": 3
+    },
+    {
+      "id": "NEW_PUP",
+      "label": "新しい子犬の表示",
+      "value": "新しい子！",
+      "default": "新しい子！",
+      "max_length": 5
+    },
+    {
+      "id": "ALBUM_CLOSE",
+      "label": "アルバムを閉じるヒント",
+      "value": "タップで戻る",
+      "default": "タップで戻る",
+      "max_length": 6
+    },
+    {
+      "id": "HIDDEN_TOAST",
+      "label": "隠れた子犬",
+      "value": "もう1匹隠れてた！",
+      "default": "もう1匹隠れてた！",
+      "max_length": 9
+    },
+    {
+      "id": "BLOCKED_TOAST",
+      "label": "手前に子犬がいる場合",
+      "value": "手前の子から動かそう",
+      "default": "手前の子から動かそう",
+      "max_length": 10
+    },
+    {
+      "id": "WRONG_TOAST",
+      "label": "柄が違う場合",
+      "value": "柄が違うよ",
+      "default": "柄が違うよ",
+      "max_length": 5
+    },
+    {
+      "id": "LOCKED_TOAST",
+      "label": "未開放の段",
+      "value": "この段はまだ使えないよ",
+      "default": "この段はまだ使えないよ",
+      "max_length": 11
+    },
+    {
+      "id": "BENCH_FULL_TOAST",
+      "label": "待機場所が満杯の場合",
+      "value": "待機場所がいっぱい",
+      "default": "待機場所がいっぱい",
+      "max_length": 9
+    },
+    {
+      "id": "LEVEL_DONE",
+      "label": "第1ステージクリア",
+      "value": "全員そろった！",
+      "default": "全員そろった！",
+      "max_length": 7
+    },
+    {
+      "id": "LEVEL2_RULE_ROW",
+      "label": "第2ステージのヒント1",
+      "value": "明るい段から埋めよう",
+      "default": "明るい段から埋めよう",
+      "max_length": 10
+    },
+    {
+      "id": "LEVEL2_RULE_BENCH",
+      "label": "第2ステージのヒント2",
+      "value": "合う額がないときは点線の枠で待たせよう",
+      "default": "合う額がないときは点線の枠で待たせよう",
+      "max_length": 19
+    },
+    {
+      "id": "NEXT",
+      "label": "次のステージへ",
+      "value": "次もいこう！",
+      "default": "次もいこう！",
+      "max_length": 6
+    },
+    {
+      "id": "FAILED_TITLE",
+      "label": "失敗時の見出し",
+      "value": "もう動かせない！",
+      "default": "もう動かせない！",
+      "max_length": 8
+    },
+    {
+      "id": "FAILED_COPY",
+      "label": "失敗の理由",
+      "value": "待機場所がいっぱいで、空いている額に合う子がいません。",
+      "default": "待機場所がいっぱいで、空いている額に合う子がいません。",
+      "max_length": 27
+    },
+    {
+      "id": "RETRY",
+      "label": "再挑戦ボタン",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 4
+    },
+    {
+      "id": "SUMMARY_TITLE",
+      "label": "クリア時の見出し",
+      "value": "みんな額に入ったよ！",
+      "default": "みんな額に入ったよ！",
+      "max_length": 10
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "再プレイボタン",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 6
+    }
+  ],
+  "images": [
+    {
+      "id": "DOG_STRIPES_1",
+      "label": "しま模様の子犬1（両ステージ）",
+      "path": "./assets/dog_stripes_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_2",
+      "label": "しま模様の子犬2（第2ステージ）",
+      "path": "./assets/dog_stripes_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_3",
+      "label": "しま模様の子犬3（第2ステージ）",
+      "path": "./assets/dog_stripes_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_4",
+      "label": "しま模様の子犬4（第2ステージ）",
+      "path": "./assets/dog_stripes_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_5",
+      "label": "しま模様の子犬5（第2ステージ）",
+      "path": "./assets/dog_stripes_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STRIPES_6",
+      "label": "しま模様の子犬6（第2ステージ）",
+      "path": "./assets/dog_stripes_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_1",
+      "label": "水玉の子犬1（両ステージ）",
+      "path": "./assets/dog_dots_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_2",
+      "label": "水玉の子犬2（第2ステージ）",
+      "path": "./assets/dog_dots_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_3",
+      "label": "水玉の子犬3（第2ステージ）",
+      "path": "./assets/dog_dots_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_4",
+      "label": "水玉の子犬4（第2ステージ）",
+      "path": "./assets/dog_dots_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_5",
+      "label": "水玉の子犬5（第2ステージ）",
+      "path": "./assets/dog_dots_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DOTS_6",
+      "label": "水玉の子犬6（第2ステージ）",
+      "path": "./assets/dog_dots_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_1",
+      "label": "市松模様の子犬1（両ステージ）",
+      "path": "./assets/dog_checker_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_2",
+      "label": "市松模様の子犬2（第2ステージ）",
+      "path": "./assets/dog_checker_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_3",
+      "label": "市松模様の子犬3（第2ステージ）",
+      "path": "./assets/dog_checker_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_4",
+      "label": "市松模様の子犬4（第2ステージ）",
+      "path": "./assets/dog_checker_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_5",
+      "label": "市松模様の子犬5（第2ステージ）",
+      "path": "./assets/dog_checker_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_CHECKER_6",
+      "label": "市松模様の子犬6（第2ステージ）",
+      "path": "./assets/dog_checker_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_1",
+      "label": "花柄の子犬1（両ステージ）",
+      "path": "./assets/dog_flowers_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_2",
+      "label": "花柄の子犬2（第2ステージ）",
+      "path": "./assets/dog_flowers_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_3",
+      "label": "花柄の子犬3（第2ステージ）",
+      "path": "./assets/dog_flowers_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_4",
+      "label": "花柄の子犬4（第2ステージ）",
+      "path": "./assets/dog_flowers_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_5",
+      "label": "花柄の子犬5（第2ステージ）",
+      "path": "./assets/dog_flowers_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_FLOWERS_6",
+      "label": "花柄の子犬6（第2ステージ）",
+      "path": "./assets/dog_flowers_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_1",
+      "label": "星柄の子犬1（両ステージ）",
+      "path": "./assets/dog_stars_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_2",
+      "label": "星柄の子犬2（第2ステージ）",
+      "path": "./assets/dog_stars_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_3",
+      "label": "星柄の子犬3（第2ステージ）",
+      "path": "./assets/dog_stars_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_4",
+      "label": "星柄の子犬4（第2ステージ）",
+      "path": "./assets/dog_stars_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_5",
+      "label": "星柄の子犬5（第2ステージ）",
+      "path": "./assets/dog_stars_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_STARS_6",
+      "label": "星柄の子犬6（第2ステージ）",
+      "path": "./assets/dog_stars_6.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_1",
+      "label": "ひし形の子犬1（両ステージ）",
+      "path": "./assets/dog_diamonds_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_2",
+      "label": "ひし形の子犬2（第2ステージ）",
+      "path": "./assets/dog_diamonds_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_3",
+      "label": "ひし形の子犬3（第2ステージ）",
+      "path": "./assets/dog_diamonds_3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_4",
+      "label": "ひし形の子犬4（第2ステージ）",
+      "path": "./assets/dog_diamonds_4.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_5",
+      "label": "ひし形の子犬5（第2ステージ）",
+      "path": "./assets/dog_diamonds_5.webp",
+      "replaceable": true
+    },
+    {
+      "id": "DOG_DIAMONDS_6",
+      "label": "ひし形の子犬6（第2ステージ）",
+      "path": "./assets/dog_diamonds_6.webp",
+      "replaceable": true
+    }
+  ]
+}

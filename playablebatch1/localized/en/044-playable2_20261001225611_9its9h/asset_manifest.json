@@ -13,7 +13,8 @@
       "recommended_size": "400x600",
       "width": 400,
       "height": 600,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/bg_blueprint.webp",
@@ -25,7 +26,8 @@
       "recommended_size": "1600x2848",
       "width": 1600,
       "height": 2848,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/fonts/audiowide/Audiowide-Regular.woff2",
@@ -37,7 +39,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/bangers/Bangers-Regular.woff2",
@@ -49,7 +52,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2",
@@ -61,7 +65,8 @@
       "recommended_size": "",
       "width": 0,
       "height": 0,
-      "ok": true
+      "ok": true,
+      "type": "font"
     },
     {
       "path": "assets/obj-enemy-yellow-v5.svg",
@@ -73,7 +78,8 @@
       "recommended_size": "64x64",
       "width": 64,
       "height": 64,
-      "ok": true
+      "ok": true,
+      "type": "image"
     },
     {
       "path": "assets/obj_target.webp",
@@ -85,7 +91,14 @@
       "recommended_size": "2048x2048",
       "width": 2048,
       "height": 2048,
-      "ok": true
+      "ok": true,
+      "type": "image"
     }
+  ],
+  "content_locale": "en",
+  "font_files": [
+    "assets/fonts/audiowide/Audiowide-Regular.woff2",
+    "assets/fonts/bangers/Bangers-Regular.woff2",
+    "assets/fonts/dynapuff/DynaPuff-SemiBold.woff2"
   ]
 }
