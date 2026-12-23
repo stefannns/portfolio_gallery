@@ -8,13 +8,22 @@ const make = (tag, text, klass) => {
   return n;
 };
 const languages=['en','ja'], labels=['English','日本語'];
-const groups={topics:'话题作品',published:'已上线作品',ink:'Ink 模板',capsules:'胶囊与模板'};
-const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板',template:'模板',capsule:'胶囊'};
+const groups={topics:'话题作品',published:'已上线作品',ink:'Ink 模板',capsules:'胶囊与模板',flora:'冷启动-flora'};
+const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板',template:'模板',capsule:'胶囊',creative:'创意与 DIY',quiz:'测评与问答',puzzle:'益智',action:'挑战',social:'好友互动',surprise:'惊喜'};
 const compact=matchMedia('(max-width:740px)');
 let data=[],filtered=[],current=null,group,mode='copy',language='en';
-const storageKey='playable.translation.drafts.20261222';
+const storageKeys={translation:'playable.translation.drafts.20261222',flora:'playable.flora.drafts.20261223'};
 let drafts=new Map(),saved=true;
-try{drafts=new Map(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{saved=false}
+function readDrafts(){
+  const combined=new Map();
+  for(const storageKey of Object.values(storageKeys)){
+    try{for(const pair of JSON.parse(localStorage.getItem(storageKey)||'[]')){
+      if(Array.isArray(pair)&&pair.length===2&&pair.every(x=>typeof x==='string'))combined.set(...pair);
+    }}catch{saved=false}
+  }
+  return combined;
+}
+drafts=readDrafts();
 const key=(r,f,i)=>[r.id,f[0],languages[i]].join('/');
 const value=(r,f,i)=>drafts.get(key(r,f,i))??f[2+i];
 const changed=r=>r.fields.some(f=>languages.some((_,i)=>drafts.has(key(r,f,i))));
@@ -26,14 +35,22 @@ function status(){
   if(item)item.querySelector('i').hidden=!changed(current);
 }
 function save(){
-  try{localStorage.setItem(storageKey,JSON.stringify([...drafts]));saved=true}catch{saved=false}
+  try{
+    const storageKey=current.group==='flora'?storageKeys.flora:storageKeys.translation;
+    const stored=new Map(JSON.parse(localStorage.getItem(storageKey)||'[]'));
+    // Update only this work, preserving drafts written in other tabs or collections.
+    for(const f of current.fields)languages.forEach((_,i)=>{
+      const k=key(current,f,i);if(drafts.has(k))stored.set(k,drafts.get(k));else stored.delete(k);
+    });
+    localStorage.setItem(storageKey,JSON.stringify([...stored]));saved=true;drafts=readDrafts();
+  }catch{saved=false}
   status();
 }
 function route(){
   const p=new URLSearchParams(location.search);
   const id=p.get('id'),match=data.find(x=>x.id===id);
   language=p.get('lang')==='ja'?'ja':'en';
-  showGroup(match?.group||(Object.hasOwn(groups,p.get('group'))?p.get('group'):'topics'),id);
+  showGroup(match?.group||(Object.hasOwn(groups,p.get('group'))?p.get('group'):(document.body.dataset.defaultGroup||'topics')),id);
 }
 function setLink(){
   const url=new URL(location.href);
@@ -51,7 +68,7 @@ function showGroup(name,id){
   const picker=$('#section');
   picker.replaceChildren(new Option('全部分类 · '+rows.length,''));
   for(const section of new Set(rows.map(x=>x.section))){
-    picker.add(new Option(sections[section]+' · '+rows.filter(r=>r.section===section).length,section));
+    picker.add(new Option((sections[section]||section)+' · '+rows.filter(r=>r.section===section).length,section));
   }
   if(!rows.length){
     current=null;filtered=[];setLink();
@@ -74,7 +91,7 @@ function filter(preferred){
   games.replaceChildren();mobile.replaceChildren();
   for(const r of filtered){
     const btn=make('button',null,'item');
-    const img=make('img');img.alt='';img.loading='lazy';img.src='thumb/'+r.number+'.jpg';
+    const img=make('img');img.alt='';img.loading='lazy';img.src=(r.group==='flora'?'/playablebatch1/flora/thumb/':'/playablebatch1/translation/thumb/')+r.number+'.jpg';
     const wrap=make('span');
     wrap.append(make('b',r.zh||r.fields[0][2]),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
     const dot=make('i');dot.hidden=!changed(r);dot.title='已修改';
@@ -102,18 +119,18 @@ function select(r){
   if(current===r){setLink();return;}
   current=r;mode='copy';setLink();
   $('#title').textContent=r.fields[0][2];
-  $('.caption').textContent=r.group==='capsules'?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV';
-  $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+sections[r.section]+(r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
+  $('.caption').textContent=['capsules','flora'].includes(r.group)?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV';
+  $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+(sections[r.section]||r.section)+(r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
   const downloads=$('#downloads');
   downloads.replaceChildren();
   languages.forEach((lang,i)=>{
     const link=make('a');
-    link.href=group==='ink'?'ink/Magical-Ink-'+lang+'.zip':'packs/Playable-'+r.number+'-'+lang+'.zip';
+    link.href=group==='flora'?'/playablebatch1/flora/packs/Flora-'+r.number+'-'+lang+'.zip':group==='ink'?'/playablebatch1/translation/ink/Magical-Ink-'+lang+'.zip':'/playablebatch1/translation/packs/Playable-'+r.number+'-'+lang+'.zip';
     link.download=link.href.split('/').pop();
     if(group==='capsules')link.download=link.download.replace('.zip','-source.zip');
-    link.title=r.fields[0][i+2]+' · '+labels[i]+(group==='capsules'?' · 下载完整源码和运行包':' ZIP');
+    link.title=r.fields[0][i+2]+' · '+labels[i]+(['capsules','flora'].includes(group)?' · 下载完整源码和运行包':' ZIP');
     link.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
-    link.append(group==='capsules'?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP'));
+    link.append(['capsules','flora'].includes(group)?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP'));
     downloads.append(link);
   });
   renderViews();renderFields();
@@ -241,9 +258,14 @@ function download(){
   setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 }
 async function start(){
-  const res=await fetch('./catalog.json?v=capsules-polished-3');
-  if(!res.ok)throw Error('Catalog '+res.status);
-  data=await res.json();
+  const catalogs=await Promise.all([
+    '/playablebatch1/translation/catalog.json?v=unified-1',
+    '/playablebatch1/flora/catalog.json?v=unified-1'
+  ].map(async url=>{
+    const res=await fetch(url);if(!res.ok)throw Error('Catalog '+res.status);return res.json();
+  }));
+  data=catalogs.flat();
+  if(new Set(data.map(r=>r.id)).size!==data.length)throw Error('Duplicate game ID');
   $$('[data-group]').forEach(b=>b.onclick=()=>showGroup(b.dataset.group));
   $$('[data-lang]').forEach(b=>b.onclick=()=>{if(language===b.dataset.lang)return;language=b.dataset.lang;setLink();renderViews()});
   $$('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;renderFields()});
@@ -263,6 +285,11 @@ async function start(){
   compact.addEventListener('change',renderViews);
   new ResizeObserver(resize).observe($('#views'));
   window.addEventListener('resize',()=>$$('textarea').forEach(fit));
+  window.addEventListener('storage',event=>{
+    if(!Object.values(storageKeys).includes(event.key))return;
+    drafts=readDrafts();
+    if(current){if(document.activeElement?.tagName==='TEXTAREA')status();else renderFields();}
+  });
   route();
 }
 start().catch(error=>{

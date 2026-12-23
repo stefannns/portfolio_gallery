@@ -127,3 +127,9 @@ dialog .actions button{padding:9px 15px}
  .bar a{width:auto;font-size:12px}
  .bar a:before{content:"新窗口试玩"}
 }
+
+/* Every collection stays visible as an in-page tab on narrow screens. */
+@media(max-width:740px){
+ nav.project-nav{height:auto;min-height:51px;flex-wrap:wrap;justify-content:flex-start;gap:0 16px;overflow:visible;padding-bottom:6px}
+ nav.project-nav button{min-height:38px;flex:none}
+}
