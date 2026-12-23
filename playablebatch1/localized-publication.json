@@ -18,7 +18,7 @@
       "cover_sha256": "5578d2856a80d0e07d6339e7c40c6fe0ed33917865e0c1421b9246195e250f5c",
       "config_sha256": "ccd609c37097723a3014b969efc86504b4fed0ade68f16341813bc98373b15b3",
       "cover_path": "/playablebatch1/localized-covers/en/001-playable2_20260924214501_peqvrc.png",
-      "check_sha256": "fc49500432b597d34e4d52c073e9f164407de9d559e0b6abc71f74bb17f9c9a7",
+      "check_sha256": "7d18d80e687c730b6bdb4affe63774a0037960c4dc1b20eb06b6cb7d96fd2b37",
       "manifest_sha256": "282c29193c50f779ef2f9dfd7af63ec639d2289d7e058b3976a50532980414b5"
     },
     {
@@ -32,7 +32,7 @@
       "cover_sha256": "40ae8f604341591f31f3a4b601de857ccb424e6a2efdc46a90d508c9a1356d44",
       "config_sha256": "73f81c723219d1b28ea7d80b87be21709f401659ef5fa77dd736ee97c88013e4",
       "cover_path": "/playablebatch1/localized-covers/ja/001-playable2_20260924214501_peqvrc.png",
-      "check_sha256": "59c389cfd485fa71cdcca0c0f51558e4cbf39562bef50d302905620a1e799969",
+      "check_sha256": "42b3055b50a324ced9d58b2fb25f465c0c1225ffac79aaa2b3d86bce7b48e837",
       "manifest_sha256": "c3f20aabc198e16b7696a1992c0f8e8105ff6acd5eae4a10348d6dfb9dec8393"
     },
     {
@@ -46,7 +46,7 @@
       "cover_sha256": "a301098a637fbe829c7c97f14cec12c816ae93cebef5136129b899f21bee8185",
       "config_sha256": "c96f8eafe21a3542a8d805c4780336a10143c7adf2c14ddadd8c29a7d4c29dc1",
       "cover_path": "/playablebatch1/localized-covers/en/002-playable_20260924213804_34rslj.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "15f406dc0a1e1b4dd956e94c1b3376f9f371dd68f06eec1b4070810cff003ccd"
     },
     {
@@ -60,7 +60,7 @@
       "cover_sha256": "90c548c2679844af511596230e11824a8106b8cdffafdbec690e9f4deab86e0c",
       "config_sha256": "3494709114aae42e14d122799a683c4b4442dd6dbf308705b58debeebf59da93",
       "cover_path": "/playablebatch1/localized-covers/ja/002-playable_20260924213804_34rslj.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "545abfb7677cabe44c0a39281dbf445b300900eef39b6bdeb56f6ea187dcc3d4"
     },
     {
@@ -74,7 +74,7 @@
       "cover_sha256": "04e62b623fb97b9c54ac05f5128a9dca76c69695d7276762d91f14abf78ae38b",
       "config_sha256": "c76e23cc0ce4a70ddcb429fbcb7eb9ade59929d13fc4d2a35bee51a96c3ed675",
       "cover_path": "/playablebatch1/localized-covers/en/003-playable2_20260927020828_5pmrhn.png",
-      "check_sha256": "5ec75ef6850e8086d1a39182475ee71efa28e44db808e3345aa55a79accdb9b7",
+      "check_sha256": "08a3573910bd47e37a910c0ecdad63fe4cfd5dbe47c470951afb3e806395af74",
       "manifest_sha256": "6acfbc4a79f7b3e47bd43dbdbce762ff9913d959cf042d2a03f0aeb763ba2d13"
     },
     {
@@ -88,7 +88,7 @@
       "cover_sha256": "04e62b623fb97b9c54ac05f5128a9dca76c69695d7276762d91f14abf78ae38b",
       "config_sha256": "a7146da429d78b8f6c0203c18817dde04767bed34959b3e681db36ae0cfbbff5",
       "cover_path": "/playablebatch1/localized-covers/ja/003-playable2_20260927020828_5pmrhn.png",
-      "check_sha256": "5ec75ef6850e8086d1a39182475ee71efa28e44db808e3345aa55a79accdb9b7",
+      "check_sha256": "08a3573910bd47e37a910c0ecdad63fe4cfd5dbe47c470951afb3e806395af74",
       "manifest_sha256": "b97360594b739d1aec1cc64f3685f28424ee3b798503087152a9111683068b28"
     },
     {
@@ -102,7 +102,7 @@
       "cover_sha256": "a7ca0b9bc721a016b64997cdf0c2375482aec5ff024533960335567b59afae92",
       "config_sha256": "fd7eafebe0c5615db85525722d804a953d20bc94f3bc5a86b868f3eb90ca8479",
       "cover_path": "/playablebatch1/localized-covers/en/006-playable2_20260927020828_oumj12.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "c42dcf1f3dd6bf69203572868a84e1e5a9e0b48e22d5257c2754452079a62881"
     },
     {
@@ -116,7 +116,7 @@
       "cover_sha256": "8c65d164406c4e7c527eb6fa81d19ad8d06381965212e212f8325bd2c42ba541",
       "config_sha256": "62a99cffbd36b9438ee81a2f3b9d2b1bcddee3713da61e48c121298be3730f33",
       "cover_path": "/playablebatch1/localized-covers/ja/006-playable2_20260927020828_oumj12.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "2c6037c7d94eea66a59301ca7edb8e82612c7cdc1858a03ca5e51a612d3c4e9c"
     },
     {
@@ -130,7 +130,7 @@
       "cover_sha256": "ce23d57d877e00268bee06b70e7aec91a88509c52a44044ef916e800a09fd73d",
       "config_sha256": "5f21156af91bbdbf4ca07552e25e728f6669236c49e2a7c6adec15d731e3620e",
       "cover_path": "/playablebatch1/localized-covers/en/009-playable2_20260927020828_86gl5z.png",
-      "check_sha256": "858724ea5b04e325344f5b150ed5e5ec75de11b46015db66cb85b47e64b69734",
+      "check_sha256": "90ef561f09b9c99c962b8551da18177ff5075804da9fb6a29e185252e29fef56",
       "manifest_sha256": "d8aa48f9bd2571202d761dd7f9351cdcd2a6c7b40bd82d620653bdbe1f771df5"
     },
     {
@@ -144,7 +144,7 @@
       "cover_sha256": "d6ea2d2b0d7927a38b6fadf8264198f71c95d5b86525ccfd1de26a4f4d3c1fd2",
       "config_sha256": "2e023479aa2dbfacbaa9d3d045cc81b1347e9af06881f61f0871bf283d920a45",
       "cover_path": "/playablebatch1/localized-covers/ja/009-playable2_20260927020828_86gl5z.png",
-      "check_sha256": "858724ea5b04e325344f5b150ed5e5ec75de11b46015db66cb85b47e64b69734",
+      "check_sha256": "90ef561f09b9c99c962b8551da18177ff5075804da9fb6a29e185252e29fef56",
       "manifest_sha256": "d8e3ca0d33887110eb97ec6aa1029203951fe3e10e3df93d2aa331e90d2771d8"
     },
     {
@@ -158,7 +158,7 @@
       "cover_sha256": "a207425a40563d9f838300bb8d91775a00d1211807ea7fdcf37f87d8a3736b89",
       "config_sha256": "8921ea2a10c33904178b35da0447fe1d23e87eef151ad6365c8059dc2167ae88",
       "cover_path": "/playablebatch1/localized-covers/en/010-playable2_20260927020828_y5a1vt.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "d0b9e80d6e554bab172acaf49937a209b6687ab126594df5f9922fbc795d6259"
     },
     {
@@ -172,7 +172,7 @@
       "cover_sha256": "df4511718f6b593ce0fff936fb5c505ca15cb1dfa9dd8ec3364ea05bd4e20d15",
       "config_sha256": "c3bda33f00bc9e35c7f7063b6c1e9bf0cba45a29540284ec2c56a9cfb894a16f",
       "cover_path": "/playablebatch1/localized-covers/ja/010-playable2_20260927020828_y5a1vt.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "a99d67d2aa3175de22d89827d546f7157325e1cc958c88a5f7716021fa28cf05"
     },
     {
@@ -186,7 +186,7 @@
       "cover_sha256": "9c5aa0ccba291885c6c205674fe97194fbdadfe4455e1f3fd880f6d000863bc6",
       "config_sha256": "09a2f6241bb133b091a392a04e277ec2183c656dabec847bffd9b1a51007a018",
       "cover_path": "/playablebatch1/localized-covers/en/011-playable2_20260927021659_jfkvov.png",
-      "check_sha256": "c032868e5bb7babce756a72cbd0119ccb8588a8586b715c9bb80356ba53ccafa",
+      "check_sha256": "f761a3a6da19cfa0c05f811654e45593e2348ea82f4cba2fcca906eae1e19226",
       "manifest_sha256": "8a9fdfb22f281f90d4578c22b891a92201cbc90220889fc6c6748a8b3ead3bb4"
     },
     {
@@ -200,7 +200,7 @@
       "cover_sha256": "a2cc76612da028079ae80813c57fa00cfb3de4a5765ac58ae956854f0cbe4cc8",
       "config_sha256": "58089c477f979ff47f0dbe9f16807bcc8c2c77111a234d672cf0205f51e6c95e",
       "cover_path": "/playablebatch1/localized-covers/ja/011-playable2_20260927021659_jfkvov.png",
-      "check_sha256": "c032868e5bb7babce756a72cbd0119ccb8588a8586b715c9bb80356ba53ccafa",
+      "check_sha256": "f761a3a6da19cfa0c05f811654e45593e2348ea82f4cba2fcca906eae1e19226",
       "manifest_sha256": "1e3de65b8f2c992ab6e587447d70db8a23801cee0401f084d0d1cbf6c8ab7297"
     },
     {
@@ -214,7 +214,7 @@
       "cover_sha256": "1d992dd7258345383f70948b9215f708f2bdc1309126fbd7344ffd5d6629a515",
       "config_sha256": "1fdb9d52925d4fab747d4476adeefe92eec99934f4dc980345ff41bf6fad8cfb",
       "cover_path": "/playablebatch1/localized-covers/en/014-playable2_20260927020825_hjn7q5.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "e2d168063aa2b744ecdd0be64543d690c88d7eebe26f072571f4a05b4a182ad0"
     },
     {
@@ -228,7 +228,7 @@
       "cover_sha256": "7c841fc43be5901614d1f1932ac37b0bb79bc68d300fc8b0441f24d1747a043a",
       "config_sha256": "320db00953ec78437a1db5d3bf48203dea637d7d24b41a928f488192afe7a624",
       "cover_path": "/playablebatch1/localized-covers/ja/014-playable2_20260927020825_hjn7q5.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "f00f23225fb7b3deb9e3d3c4ab3f2873a4f8b9845b565bc2943994d11a389611"
     },
     {
@@ -242,7 +242,7 @@
       "cover_sha256": "d255515825a70fb9f385adea44e9c524f13d486ff6cc843288c60a81dfc24e03",
       "config_sha256": "6853a97307087c74ac435d417f07569b9153a81f0265cc79eb80aa9ddfb2268c",
       "cover_path": "/playablebatch1/localized-covers/en/015-playable2_20260927020825_n4r34c.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "f72c4082c392f417bcb38571825e09798766a6988deb111ebf553206bccc0ffd"
     },
     {
@@ -256,7 +256,7 @@
       "cover_sha256": "c5a3275c429c17c9801f28103052119880ca7f3cf1a675a44ac74711ff81b83f",
       "config_sha256": "162147615ee989fc726e20b650d586ef5e87ee2eb7bf1e0b98b004e82c1893a3",
       "cover_path": "/playablebatch1/localized-covers/ja/015-playable2_20260927020825_n4r34c.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "6cbca14ec59f800449851fc35675b2e74ddb588627130f03ddd1769ac689e21e"
     },
     {
@@ -270,7 +270,7 @@
       "cover_sha256": "f8c7b58d0fa676743f48d004c490ead57957963c014586e382934e7d1980ef6e",
       "config_sha256": "3f24e5e619f6350246cbfbbd2a2f894f3a7b904b2fd03e526ff840bf058358d8",
       "cover_path": "/playablebatch1/localized-covers/en/016-playable2_20260927020825_lnwh1h.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "f85d272b7fa01b7b32180db3a27668cff83772344a0ca41a8786756e3538eaa5"
     },
     {
@@ -284,7 +284,7 @@
       "cover_sha256": "f8c7b58d0fa676743f48d004c490ead57957963c014586e382934e7d1980ef6e",
       "config_sha256": "18854a2c9ffd4dc08bf4f630bd5343eb9d84cc18fe5798e8361482afd0966efc",
       "cover_path": "/playablebatch1/localized-covers/ja/016-playable2_20260927020825_lnwh1h.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "bb99e70be0d7d2836c6c5028a9ad53b2353ed726bdeafc7657a97ef77c5b62c6"
     },
     {
@@ -298,7 +298,7 @@
       "cover_sha256": "2a35333aedc688302a36bc8a895b2f0e9eb39c238dec1fe0945221ef1616b461",
       "config_sha256": "5fb38c202cc401f430042aac7c41befc216904ccf64a72da1c3bb07a2c314daf",
       "cover_path": "/playablebatch1/localized-covers/en/017-playable2_20260927020825_ufhwuj.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "bbc3c26f942f1aa5236bbe66a31889d699c4b0b306df3cf8e847718ed1c2c418"
     },
     {
@@ -312,7 +312,7 @@
       "cover_sha256": "2a35333aedc688302a36bc8a895b2f0e9eb39c238dec1fe0945221ef1616b461",
       "config_sha256": "64adc9ba5f9311b723474e65f4d302069bfbcf7411ce76d3da38f62099b932bc",
       "cover_path": "/playablebatch1/localized-covers/ja/017-playable2_20260927020825_ufhwuj.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "640888570c1c933ef282f4c18efac070265af8f06049a9018a522504e30bba75"
     },
     {
@@ -326,7 +326,7 @@
       "cover_sha256": "da3ab5b59d03268ba8bbe32d818152202802be9668d24ffdd51382ee98f3ec74",
       "config_sha256": "9b0c08fc9f458cb8fc266e324d1517f97fd80409dd2408e4bfb2c04e943a78db",
       "cover_path": "/playablebatch1/localized-covers/en/018-playable2_20260927020825_kxh9p4.png",
-      "check_sha256": "b2fc94793002fe5154b2c04877e22410db1be6eaab23c705a34461df14045b33",
+      "check_sha256": "704055d0333ea57064097e5634ae1b0355194fdcb986ce9a35345bfa31cbabc8",
       "manifest_sha256": "089c848f214b8d6c7cbdcbd66d0a1bfedd3b158b989aecce0e5f78d4a39324cf"
     },
     {
@@ -340,7 +340,7 @@
       "cover_sha256": "0ccadb76da6ebd49e89cea0a94eb14a496aa96318335c30e4ddd1f83aa9d8963",
       "config_sha256": "f61f0d2f26e0301a8455d044a3910c853aa627546e53e86209b8e173b2c1b130",
       "cover_path": "/playablebatch1/localized-covers/ja/018-playable2_20260927020825_kxh9p4.png",
-      "check_sha256": "b2fc94793002fe5154b2c04877e22410db1be6eaab23c705a34461df14045b33",
+      "check_sha256": "704055d0333ea57064097e5634ae1b0355194fdcb986ce9a35345bfa31cbabc8",
       "manifest_sha256": "ae8dd611a668ddde5a26c133da27b6b0723c1d4153e23982438106cdc07e2b6b"
     },
     {
@@ -354,7 +354,7 @@
       "cover_sha256": "65b57bb36423bc556b1d06e3fe6cf6e8d8ee9bcb3b6584348755a55eaada548b",
       "config_sha256": "8bee47fe8091fccf27938e27650e344fe8eb530426fdd79db60b5d8ebdd9d885",
       "cover_path": "/playablebatch1/localized-covers/en/019-playable2_20260927021136_x3i163.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "a201f7538bb1b92e88e852ffe636deb16d67773b57aeb5e216549f378c1ce905"
     },
     {
@@ -368,7 +368,7 @@
       "cover_sha256": "65b57bb36423bc556b1d06e3fe6cf6e8d8ee9bcb3b6584348755a55eaada548b",
       "config_sha256": "6bce331db873c84268355fbbc0d05876356486324c4779e3bc245d8bb14c6dbe",
       "cover_path": "/playablebatch1/localized-covers/ja/019-playable2_20260927021136_x3i163.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "0f91f3c5a76734a3f8fe98ca6791e993c3ba9c1f91b6b908d678ed04cfa65fa6"
     },
     {
@@ -382,7 +382,7 @@
       "cover_sha256": "fbf8c9837fcfff5cad8795fe6c05fabb8d8fc5fa92174b0c5ab2124b8cb44d1a",
       "config_sha256": "bca30f56049d03cf3d4699865fceec60af70443ec4dd372dcecd7073b02cd009",
       "cover_path": "/playablebatch1/localized-covers/en/021-playable2_20260928023148_i47u62.png",
-      "check_sha256": "ddf2d4f4a3120e577c5d55ca884d9c6795e8ba5e6dcf4bb5c57f4379340782dd",
+      "check_sha256": "1a14397d7bf0da9356dc84e51c8cf67b39c0f1e8ddf4e87013bdb655ed770c8b",
       "manifest_sha256": "686227721133830d06b0ceffdb9ce1cf7f0e8beb502c4985e3d7e83e5f824f46"
     },
     {
@@ -396,7 +396,7 @@
       "cover_sha256": "6f578d423c9b4b0d9f8b1e6a105329bc0e337c425e7d3f039b90a6bd67d745c0",
       "config_sha256": "b789604cf6fd130843dc38dcc7cb630e394b352f5aea4245d7936756b6da6563",
       "cover_path": "/playablebatch1/localized-covers/ja/021-playable2_20260928023148_i47u62.png",
-      "check_sha256": "ddf2d4f4a3120e577c5d55ca884d9c6795e8ba5e6dcf4bb5c57f4379340782dd",
+      "check_sha256": "1a14397d7bf0da9356dc84e51c8cf67b39c0f1e8ddf4e87013bdb655ed770c8b",
       "manifest_sha256": "d9ac5f9e667cc176996c966c1327ade1b2d6645db143d7d87a42b1215985b67c"
     },
     {
@@ -410,7 +410,7 @@
       "cover_sha256": "8b1b843056899de5d6648f0680f372e1fe03656bbe17bda71cbb60e3a2e004e3",
       "config_sha256": "5ad447c9a50dcbdcfc724df8a7f00055eb547f67731986e8ef2a804c905eac77",
       "cover_path": "/playablebatch1/localized-covers/en/022-playable2_20260928023148_kiq9wu.png",
-      "check_sha256": "8fd26408f4efc5fdc623572e810ef1261271b726b37747e2e07066823daa726d",
+      "check_sha256": "fd22305fa427a9af7e436f1aed7421550d5a27fc9ec146592de5ee7548aeb165",
       "manifest_sha256": "93fcffa0fa9aa1556117eb536966cbe6abc3165b0c30255b38f4938e1550a91a"
     },
     {
@@ -424,7 +424,7 @@
       "cover_sha256": "484e68b63aa8bd4e6e79e7b9f99adc1cffbba76917d713e77b6e817fbccc51cc",
       "config_sha256": "55aa8d3165a954e9b4a20ad35de70cb14a7105c1bce472ae25b16fb426280cb6",
       "cover_path": "/playablebatch1/localized-covers/ja/022-playable2_20260928023148_kiq9wu.png",
-      "check_sha256": "8fd26408f4efc5fdc623572e810ef1261271b726b37747e2e07066823daa726d",
+      "check_sha256": "fd22305fa427a9af7e436f1aed7421550d5a27fc9ec146592de5ee7548aeb165",
       "manifest_sha256": "db649a5453437758efe923fd6e0d98d5153db4ced1e7f64f27f371c87e420f43"
     },
     {
@@ -438,7 +438,7 @@
       "cover_sha256": "ad92c610add49159fcb1c19b3bebbfbdd96140b27ccba21d29262bc0028dc9c1",
       "config_sha256": "96f823f1b8f2ef0bd31e66cc5a25297d0ef0bf8cf038d5e6be8cd26f7ee1dea7",
       "cover_path": "/playablebatch1/localized-covers/en/023-playable2_20260928024159_iasubp.png",
-      "check_sha256": "44e130213dabbc17ad594b96c4a76bd5f5b858dfc879465c2b62c9eac341a1ee",
+      "check_sha256": "93227d6d8bf15cacc3e8e245d0910f2543f816cff6b4a27434dcf795231daee0",
       "manifest_sha256": "d16bf62818cd72c0febf9107ad406edac8a901ed5d2d8d9754b8bc2bebf1dd86"
     },
     {
@@ -452,7 +452,7 @@
       "cover_sha256": "ad92c610add49159fcb1c19b3bebbfbdd96140b27ccba21d29262bc0028dc9c1",
       "config_sha256": "a952ddf717df32790483a9f30b8bd0db0671bfe97e73440b5a88e92917aabf07",
       "cover_path": "/playablebatch1/localized-covers/ja/023-playable2_20260928024159_iasubp.png",
-      "check_sha256": "44e130213dabbc17ad594b96c4a76bd5f5b858dfc879465c2b62c9eac341a1ee",
+      "check_sha256": "93227d6d8bf15cacc3e8e245d0910f2543f816cff6b4a27434dcf795231daee0",
       "manifest_sha256": "c4f71d86f51fe3a6112d2b3cfc5beca56d49f96657e281beea851e15d384fc9b"
     },
     {
@@ -466,7 +466,7 @@
       "cover_sha256": "6f8f4a298c1c43c0f6a58bddccf3b30dcf86d45b6215a237468a97cb61998417",
       "config_sha256": "0100f332cdf0375f5b2b67c88339140a39c15f0974b70e06c410e50aa558215c",
       "cover_path": "/playablebatch1/localized-covers/en/024-playable2_20260928024549_3bsc4d.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "55bb225b751bea5556b8d56593c01c12e1ccf22b91bff2538d94a7b592edf972"
     },
     {
@@ -480,7 +480,7 @@
       "cover_sha256": "c877707c7a4cff1a00ceadd4f38f6080da04c5970dd92ed7d2eeb4aadad63974",
       "config_sha256": "d5a090bc16229bd4007f99a927e1ed6fb044b4e7bc279ac6a5782356c982b08c",
       "cover_path": "/playablebatch1/localized-covers/ja/024-playable2_20260928024549_3bsc4d.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "97fe19b18abaee15d74eaf942e26a66d96e7d74320798542f3ac3fcd52089794"
     },
     {
@@ -494,7 +494,7 @@
       "cover_sha256": "ec583ba5c04adef6ad4949f1e6d4c0f19755d6f75a924efefbea6950ae1c1c0f",
       "config_sha256": "a798c303d3f7312e137e80c883d60699f1c199d1f545e06ec46673cd53c1e1f5",
       "cover_path": "/playablebatch1/localized-covers/en/031-playable2_20260928030211_tdjer2.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "737eb7411093311ded651b021e4130da2b129cfe39a1ba417832ea67ed590c0b"
     },
     {
@@ -508,7 +508,7 @@
       "cover_sha256": "d93418fa2bca9450153c34685c7e6e8afb5c2c323d51448e58529cbd83b8a643",
       "config_sha256": "0e13751fd6d3d020883434b72dd36fea43fa77b4c14ab97ae90d999d0898990f",
       "cover_path": "/playablebatch1/localized-covers/ja/031-playable2_20260928030211_tdjer2.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "d0a6bf94ede87e92c8f5f7323ebbdd83c1cc6805e32102e8a3fecbcae2ed8baf"
     },
     {
@@ -522,7 +522,7 @@
       "cover_sha256": "43204e3e88b0932ddbdda32e7c8ac7a27b03e75bc2dbd75854753c028168a070",
       "config_sha256": "de8abbe61f3cfe4c2067bb75d3f1dc6856a6770e5d1804a8dd7efe6a59d06756",
       "cover_path": "/playablebatch1/localized-covers/en/032-playable2_20260928030642_uthymy.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "2f5656e32ae4f72cc0a4c58d06e0d2f224f5f88c6bb8a2bcc2b202b6078644ee"
     },
     {
@@ -536,7 +536,7 @@
       "cover_sha256": "28c5db25c87fcf68a98a55927961ba38b89b077057832f925e8290f47632ed63",
       "config_sha256": "562fdf293d01d021edebe2a2d5d71fc69f4db9e6069e99d90faff9a0ab3c351c",
       "cover_path": "/playablebatch1/localized-covers/ja/032-playable2_20260928030642_uthymy.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "73a7b2f22925ade832bf2a5bc15961dc802874400fc4728752bca7787e9717c2"
     },
     {
@@ -550,7 +550,7 @@
       "cover_sha256": "f2c3497ea7175d5db2581e324e2ac1c1709be0748818c3994f20e55d368cc3f2",
       "config_sha256": "8c63fa7d0c07e5c897dfd7af63ba4a4f2ddccc984d4395c3c6a9bd965002a58c",
       "cover_path": "/playablebatch1/localized-covers/en/033-playable2_20260928030932_n6urd6.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "a88e7dce1e5832efbeef42019e22b2b7b8f5a017e440d7e6f54be16660e971d2"
     },
     {
@@ -564,7 +564,7 @@
       "cover_sha256": "f2c3497ea7175d5db2581e324e2ac1c1709be0748818c3994f20e55d368cc3f2",
       "config_sha256": "3b616b4fefbb48df89b806c0c4fd7cbeb07a8151d1c874abc8efaedc34ad1971",
       "cover_path": "/playablebatch1/localized-covers/ja/033-playable2_20260928030932_n6urd6.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "e52cf4f3eceff92e50237bf8c5d5d59e4e32264bd4697620b3c59cc7a0a01284"
     },
     {
@@ -578,7 +578,7 @@
       "cover_sha256": "fe7516c9596a651807cf8c438105321a98cac209f81305c661a0076c4dfc228f",
       "config_sha256": "94a4e6dccaee3d03e36d8baaeec6c7b6e413f5840b72cabeec3c4c694b306c51",
       "cover_path": "/playablebatch1/localized-covers/en/035-playable2_20260928031559_rckaf4.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "df8117ea59829bb8d229b53cb10be8e2eb7a825291ffa663d76fda24f61facdb"
     },
     {
@@ -592,7 +592,7 @@
       "cover_sha256": "b15b6e8e3741d398545bec4917c95216cb91b6405ba52ae4703dfac838065f90",
       "config_sha256": "0e53d1cf3085d37a2f4ed6ac2dbe3d3de501174148abb5aeb3aa22e72531cd85",
       "cover_path": "/playablebatch1/localized-covers/ja/035-playable2_20260928031559_rckaf4.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "7dcd52d6ee1ab3771cc142d8bbfbddd23aac20c6bf69aa8a32c3a52772639986"
     },
     {
@@ -606,7 +606,7 @@
       "cover_sha256": "db5b40066bfecc941a638affff9de13e535615f8de8acd7f600ede8a1a9e5cdc",
       "config_sha256": "80647c281f964935efc82b3b298ce3bbf6ee0717a87467150a3a125ec5b7171b",
       "cover_path": "/playablebatch1/localized-covers/en/036-playable2_20260928031734_t68did.png",
-      "check_sha256": "b519e4ac3ebe71f0a1d3fe18fb584f9f3e9cadc8f5d30be2638ec01bcbdcbce2",
+      "check_sha256": "e167fc7a4d5ec6741534f4fa0d545976927befbf1bd0862011d4d60989eca9ab",
       "manifest_sha256": "38d4666b6e7a7fd26e65f0aa07717739cbf1c7e94b7009328906597c119a0c83"
     },
     {
@@ -620,7 +620,7 @@
       "cover_sha256": "a174b5dc0a0274309c83a7b4b821cdbe9585520ec2448bb6ef9ee69c35a64da3",
       "config_sha256": "f7627243399945ca8435e3ab0e8de6f967f72fa7421294db2a2984c551faaa91",
       "cover_path": "/playablebatch1/localized-covers/ja/036-playable2_20260928031734_t68did.png",
-      "check_sha256": "b519e4ac3ebe71f0a1d3fe18fb584f9f3e9cadc8f5d30be2638ec01bcbdcbce2",
+      "check_sha256": "e167fc7a4d5ec6741534f4fa0d545976927befbf1bd0862011d4d60989eca9ab",
       "manifest_sha256": "34c6823c8a1a0c0e7df328004796230c76856e12ac0e6ef23c3e4fb9de234a9b"
     },
     {
@@ -634,7 +634,7 @@
       "cover_sha256": "e06d8ac0bf9853dfdd2b8116058ee7ebf73e7edfb43e3502236ba46f63babaa7",
       "config_sha256": "b6bc7437d8f59147bca8628df943af1eb92605e0e32bb47719c56c7ead6da8ca",
       "cover_path": "/playablebatch1/localized-covers/en/040-playable2_20261001225611_zgfls0.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "b511a289a758d119945a50ec65e28aff2d0d238c924a2a073fe73208a4a229f1"
     },
     {
@@ -648,7 +648,7 @@
       "cover_sha256": "1e06080761dcd2b085e46bdc2c4a85be16cf0057d9582ef184c18fc2ea187246",
       "config_sha256": "6fa2f6d457d22a746c0931bd50609e18bdbbdbde180e6c5a5c682437f9506bd9",
       "cover_path": "/playablebatch1/localized-covers/ja/040-playable2_20261001225611_zgfls0.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "a8e49061c65d963eac019868315aa1719c6bf6c57b6a0b37963c58fc9fcd6cdb"
     },
     {
@@ -662,7 +662,7 @@
       "cover_sha256": "819e287a20252ed09772407eefd44813a59f7d4c9b5976607accb1ab14723394",
       "config_sha256": "e87d35b06cfa23f926b43970524742e67bda2c971eb01a9e97e0f7cf6be763ae",
       "cover_path": "/playablebatch1/localized-covers/en/041-playable2_20261001225611_23t98b.png",
-      "check_sha256": "fd36203550fed321ff45a2c1f9caf80bfc011dfa2b39ce93f89ab0443dfaed25",
+      "check_sha256": "b68e01e49af645002304d8f418e99ea64ca65b390f0665dfa2180c27b72a05f9",
       "manifest_sha256": "b1f7c0af5e57509d383236ccd4bfa9df91959093565c6a6a4abccd480bac7289"
     },
     {
@@ -676,7 +676,7 @@
       "cover_sha256": "445bb4b1188b2c443e658580bda07642acf4187740ba4fa86658dffca19dd0e7",
       "config_sha256": "0c014b7b046cf9a4bc15b765fb5e63503163a60b5666283ba66ad4cfe9c40a7d",
       "cover_path": "/playablebatch1/localized-covers/ja/041-playable2_20261001225611_23t98b.png",
-      "check_sha256": "e29737af158defef4eafd47b337f6552bf3269358f3426c6a2588d4aba2a6cae",
+      "check_sha256": "b15ead4a39b57931ad34ce38216b960f54db401fc41cc35aa787bdb7c53b1490",
       "manifest_sha256": "6e7537e03726c2aab0c5cd28cdbcdd4518962d4ec57832dddd3f6280d04f1182"
     },
     {
@@ -690,7 +690,7 @@
       "cover_sha256": "4b4019678d0bc99f168ef698f04360cabaa00909b154084604a56652bebae35f",
       "config_sha256": "bbeb06c00799b47eba0289ebdef82a569f675de7ec8a9e724a301471f4733354",
       "cover_path": "/playablebatch1/localized-covers/en/044-playable2_20261001225611_9its9h.png",
-      "check_sha256": "2ff54a30711f75c07033f2816b8c7a782ccbf705e738fe1c87cd5dcb558d70d8",
+      "check_sha256": "d2fd563f9ba39c322c91104d5d1111978d1a2975c76170896c9b07a962d40351",
       "manifest_sha256": "470ddfe8d9a53cfb788d311a0aaf8ec30f7a6440ec3831bad23e4751895c7360"
     },
     {
@@ -704,7 +704,7 @@
       "cover_sha256": "2d3ad92a82b5e1571c7c7cc8e1122b2369d168c8a9735ad393157f49f992b45e",
       "config_sha256": "d2b1491c06ef04a8f1704fba4342ecb2ef2c69c6132fe9c19f88869f762095f1",
       "cover_path": "/playablebatch1/localized-covers/ja/044-playable2_20261001225611_9its9h.png",
-      "check_sha256": "2ff54a30711f75c07033f2816b8c7a782ccbf705e738fe1c87cd5dcb558d70d8",
+      "check_sha256": "d2fd563f9ba39c322c91104d5d1111978d1a2975c76170896c9b07a962d40351",
       "manifest_sha256": "4db888f52d388ffedd32708ce3027c05c7db08703a275b6f64502ef9e5e4db39"
     },
     {
@@ -718,7 +718,7 @@
       "cover_sha256": "4cdc0d1cababda3e53b0096b746341b1430f03ba190fce81f8879b13a2361ff9",
       "config_sha256": "d59262d467308d3db25836a3a01dbff8b577ed31a1ad4e8e6e1844b0d2a84bd8",
       "cover_path": "/playablebatch1/localized-covers/en/045-playable2_20261001225821_af5uee.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "db3fc229661a137f316786955e610e900fb6db3c3fd5dbb9f811368345122b11"
     },
     {
@@ -732,7 +732,7 @@
       "cover_sha256": "c327e1bff27ebf372cd8f6c21469929eaff910712d7085b143f1793777027b44",
       "config_sha256": "7d0874fe2a3f58c261d5afd48d252fb0222f671b70fe2595d23d3f38ebee5e84",
       "cover_path": "/playablebatch1/localized-covers/ja/045-playable2_20261001225821_af5uee.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "12a7139223f6b7f7759104af460ce7bf9c414cde730beb3f4cadecfcb539ddd9"
     },
     {
@@ -746,7 +746,7 @@
       "cover_sha256": "dd89d5ce2ff623103e2960e0ed9800af71a82dc45bc447310d703c80dde9d247",
       "config_sha256": "7b2b4456b50c63a32457733273ba165c0952f697eca523d56e9c080c861c6534",
       "cover_path": "/playablebatch1/localized-covers/en/047-playable2_20261001225842_2d0kul.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "c263c11d97ddb48931e37ef7435a946afbd126eb81f62c7a8263359619382417"
     },
     {
@@ -760,7 +760,7 @@
       "cover_sha256": "dd89d5ce2ff623103e2960e0ed9800af71a82dc45bc447310d703c80dde9d247",
       "config_sha256": "9850b8ca6d5ec7b906c4aad474ad991a02588dbcab06104cc00bcb83e1826ddc",
       "cover_path": "/playablebatch1/localized-covers/ja/047-playable2_20261001225842_2d0kul.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "6463d5a701195246f96da9a063a3f4631a468764101ed54265d1f59deae595b2"
     },
     {
@@ -774,7 +774,7 @@
       "cover_sha256": "fb1f619a98765d1cf1ddf85ec8f4abadef86c3571ece992949e706595d1df1ea",
       "config_sha256": "ccb36e703722de0b51b4c2b2c28e999240fd57840de050d3fca899aa84f1ef4d",
       "cover_path": "/playablebatch1/localized-covers/en/050-playable2_20261001230001_ag49cj.png",
-      "check_sha256": "2b6a1f5c87561582d9d968a41a4c75c540a555d0d58770f36a9bc6c0439fd3b5",
+      "check_sha256": "fcf0fcb3cf9423826da565ff8db95ce309c1fc6fa75a6829d0a3a21bace2583b",
       "manifest_sha256": "fa0e6f995d8cc142c8c74c3a56f8e3e7c9a244338c7b2a1c7d26b2882df8b6db"
     },
     {
@@ -788,7 +788,7 @@
       "cover_sha256": "fb1f619a98765d1cf1ddf85ec8f4abadef86c3571ece992949e706595d1df1ea",
       "config_sha256": "8d76c44db27cef433c0c5f01b44108ba60631ebc8a2fbd482085a1dfd62995d5",
       "cover_path": "/playablebatch1/localized-covers/ja/050-playable2_20261001230001_ag49cj.png",
-      "check_sha256": "2b6a1f5c87561582d9d968a41a4c75c540a555d0d58770f36a9bc6c0439fd3b5",
+      "check_sha256": "fcf0fcb3cf9423826da565ff8db95ce309c1fc6fa75a6829d0a3a21bace2583b",
       "manifest_sha256": "41db80c42e42fd2629ed273a50feea2d10dd8515acb75245ce3e0eed4b4c72cc"
     },
     {
@@ -802,7 +802,7 @@
       "cover_sha256": "b6b2660f0fc27317893b5a87912b0545ef4a6dfa2ee37feab42937dd6b8ca424",
       "config_sha256": "d2959102f1535dae88745b5a1327c78c2eec783a287e797011f21f31db19d9a8",
       "cover_path": "/playablebatch1/localized-covers/en/051-playable2_20261001230052_xrken6b.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "741474ef21860aa18bc1832a817acea57f2b4e017eefe1c620ee85f28724facd"
     },
     {
@@ -816,7 +816,7 @@
       "cover_sha256": "b6b2660f0fc27317893b5a87912b0545ef4a6dfa2ee37feab42937dd6b8ca424",
       "config_sha256": "9b996c09731e45459aaaa50d0d49e2eeceb2895bf7d2e3497f44e968608d03fc",
       "cover_path": "/playablebatch1/localized-covers/ja/051-playable2_20261001230052_xrken6b.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "0dce2f7a4a6327f2198a1baed2cfaf1801457a9df77bcc4a09faaee72cc25580"
     },
     {
@@ -830,7 +830,7 @@
       "cover_sha256": "6cba1b5e700ef931a73a5b44b0b764bcb25d7ad00166bb1a5411fc3156024f09",
       "config_sha256": "f39100239425f47b5e7634b686af5336ddad803fd79a1b3900f1d1123c91ecca",
       "cover_path": "/playablebatch1/localized-covers/en/052-playable2_20261001230112_0ivocb.png",
-      "check_sha256": "fd7c72e7df6e4849e5d50333ca9d9fd00a0f14f9383b15f1770717bc70646f60",
+      "check_sha256": "b77d1b93f8d8c0bd44fcf6131bf936a3379fa7c1034ddc19f3cee6dd59db3c7f",
       "manifest_sha256": "8f75903ca567c4714bc4434e00adcae7796d703fb69cf8121223a35531071054"
     },
     {
@@ -844,7 +844,7 @@
       "cover_sha256": "3e4a7bae4a72a1f52f890b9c59fff7533830917f5c5443d7c38948e253a330ed",
       "config_sha256": "fed32d0460d614f6c24ffe4161d223e8499890ee803bb23be169e3bdfaae5845",
       "cover_path": "/playablebatch1/localized-covers/ja/052-playable2_20261001230112_0ivocb.png",
-      "check_sha256": "fd7c72e7df6e4849e5d50333ca9d9fd00a0f14f9383b15f1770717bc70646f60",
+      "check_sha256": "b77d1b93f8d8c0bd44fcf6131bf936a3379fa7c1034ddc19f3cee6dd59db3c7f",
       "manifest_sha256": "493a7eaf2db23d2bb0587d5aa4815ac8b219384cf427822d66a9536b22bbd7e1"
     },
     {
@@ -858,7 +858,7 @@
       "cover_sha256": "a6aba87e032fffde50fe1fe6862ca61d4fba927d0e0a06c1dc6cfd5e775a8cef",
       "config_sha256": "b76d6c7f99d24aed97575b1b5f34a3dda478a875a48b17d2f0c4be6b8cca8914",
       "cover_path": "/playablebatch1/localized-covers/en/053-playable2_20261001230122_0sowkn.png",
-      "check_sha256": "9b0acfbf9a3bdfbcdee29b4b38a547988ad3e1dfdeeb55fd623998d2df788fb8",
+      "check_sha256": "cb0d8a37b92f9f26ea9e95a0cefa282b012433ea865a4c183b3c8b322c279785",
       "manifest_sha256": "940923258ddf2793873e53b62b8173b86dd4150466daf3fd8d616e15fef19bf7"
     },
     {
@@ -872,7 +872,7 @@
       "cover_sha256": "e7a82613cdaa4f105ccdee437ee3fcfeeeaed8c19ec873b2e01215aac53e8a8e",
       "config_sha256": "13d3f8e6a3facae24bcf381e60501b113d063c030adc50c0800512b33c04eb06",
       "cover_path": "/playablebatch1/localized-covers/ja/053-playable2_20261001230122_0sowkn.png",
-      "check_sha256": "9b0acfbf9a3bdfbcdee29b4b38a547988ad3e1dfdeeb55fd623998d2df788fb8",
+      "check_sha256": "cb0d8a37b92f9f26ea9e95a0cefa282b012433ea865a4c183b3c8b322c279785",
       "manifest_sha256": "a9766c7751b6e9e0bca3d6949bbd2a79959714713238b9408b073ab30698a7e4"
     },
     {
@@ -886,7 +886,7 @@
       "cover_sha256": "cdda972207729c9accd121ff39487ae658ee3e5dcb441d6878a8521f190c6d10",
       "config_sha256": "8eb263f49988cdf1b097fed5066ffe64a676471b2f87f40ce36c9bb77058073a",
       "cover_path": "/playablebatch1/localized-covers/en/055-playable2_20261001230222_8qptsc.png",
-      "check_sha256": "54f3f916292238e0d9f8b40678c36800292ed9247b2493326381946386da6e84",
+      "check_sha256": "11a6f7e4567c9018e331ecd2b42c83f4bd490de85ca53d267cf4000361b90c26",
       "manifest_sha256": "933a86405b18234e319f3cf36ecfd1de407dc47dda3aaaae8236fa3d8d277f0a"
     },
     {
@@ -900,7 +900,7 @@
       "cover_sha256": "a629800dc9d052c86615839d70f5456d290b72f60c2491e0c8c04f537b81ac8b",
       "config_sha256": "02b74da359ea21f5ab2e9e5ce9fe9d21322f0f461f93bea34760c6127fcb820f",
       "cover_path": "/playablebatch1/localized-covers/ja/055-playable2_20261001230222_8qptsc.png",
-      "check_sha256": "54f3f916292238e0d9f8b40678c36800292ed9247b2493326381946386da6e84",
+      "check_sha256": "11a6f7e4567c9018e331ecd2b42c83f4bd490de85ca53d267cf4000361b90c26",
       "manifest_sha256": "cb4573956adf1b5ed74d529613aae51d15fb20d27018f64f6b0be8b5cbe84195"
     },
     {
@@ -914,7 +914,7 @@
       "cover_sha256": "d65a5a56679d90baa1cd5eac2f6e494ba16e53f7a1a30668c5c0360a725bc7c2",
       "config_sha256": "b085ebadc220dbf7b93c972cbaa1ec2375b468d1cc46b28df480fe86b3513330",
       "cover_path": "/playablebatch1/localized-covers/en/057-playable2_20261001230352_h4uxll.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "0153ce9375f9b1f99e3d948dfa88e20f78c6712705ddfe283c127634bd5a8681"
     },
     {
@@ -928,7 +928,7 @@
       "cover_sha256": "d65a5a56679d90baa1cd5eac2f6e494ba16e53f7a1a30668c5c0360a725bc7c2",
       "config_sha256": "59ca870b257d19409a0b875f61bbe0b20bcc686780098d33cb053b12a60ca51f",
       "cover_path": "/playablebatch1/localized-covers/ja/057-playable2_20261001230352_h4uxll.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "2d52ceb88c145cdb24513c50a7efadd14afd233015b283c2299e09d85700080a"
     },
     {
@@ -942,7 +942,7 @@
       "cover_sha256": "d341400d66dbffeb1436f1b2ebe5c48f6ba0f083c01e97ab4981497092eec189",
       "config_sha256": "236e5cd16c084aa31b4413e89161d4209f9a6582e4f673912ae955035db025d6",
       "cover_path": "/playablebatch1/localized-covers/en/058-playable2_20261001230412_o52e38.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "3b2ea74705d5f62ab44d610fca494ff5fd1752a6f1a0246533327e77413ff67d"
     },
     {
@@ -956,7 +956,7 @@
       "cover_sha256": "af411f873eee8363f8ec196a9b5baddde51d0e1ec07a2973b323fd9e7d2ba62b",
       "config_sha256": "c56d8673fcf58fce7de8106fa793620a1ef5d7e67f6eb80bfaa402b74d249c98",
       "cover_path": "/playablebatch1/localized-covers/ja/058-playable2_20261001230412_o52e38.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "bd47aa5c39f13b1d95261f0f9d6d81f24fb665395fa1f76b2772191a7990b1bd"
     },
     {
@@ -970,7 +970,7 @@
       "cover_sha256": "646c8b32bdb99f9223630f012d65022051cc969b926770a53f0c516d72c80b5c",
       "config_sha256": "d62f6a38d9d1c29d08da4ae5bb1b0b75837ede72e958eafb44709cb4135fb4e6",
       "cover_path": "/playablebatch1/localized-covers/en/060-playable2_20261013020814_b973b1.png",
-      "check_sha256": "6e57b55a351906462a28bd65d4c037b610ebdbeb40d6ae0a721f1873f431ecb6",
+      "check_sha256": "ec93ea8bed3ee979c4bdf45974bc8bfc07ceba52c3a1c5814becb4ecb6ca4d3f",
       "manifest_sha256": "bf768ede782a6313e86df41b3434439be331cb823c3c6f06da735dbbdb27be48"
     },
     {
@@ -984,7 +984,7 @@
       "cover_sha256": "646c8b32bdb99f9223630f012d65022051cc969b926770a53f0c516d72c80b5c",
       "config_sha256": "a2ba47f61ec624d1f05687cd0b43b43f6f93fefcf28261a2b0abf783f63df342",
       "cover_path": "/playablebatch1/localized-covers/ja/060-playable2_20261013020814_b973b1.png",
-      "check_sha256": "ef0265cedab889a2ebcb35579d9dd9d252eb90ced2dc090b5f69329620947102",
+      "check_sha256": "c758caf2241e36f74c1c9c78a462434d57552a6977efe322c4a3db251650b669",
       "manifest_sha256": "dfd59b8f86da89c38e4fc56f64b4a4ba7dc9d0bf19697ed9ecaf838329169864"
     },
     {
@@ -998,7 +998,7 @@
       "cover_sha256": "4e15ecb7eabec79279472cb5267c7d402b75a83e6c070cf74e9f75d73d389def",
       "config_sha256": "a209aad069af0ac1be59c50f34143affc876af6580193ffccebde9700595a17a",
       "cover_path": "/playablebatch1/localized-covers/en/061-playable2_20261013020955_2hyyml.png",
-      "check_sha256": "1f8cc73dccc98d12da098bc134d8fcf7f72e823566fd6c31deb321ace78eafbb",
+      "check_sha256": "ca2597d5f60104cc5d26f7ee56e4e9e556b2d79f783fe522def3ec501830793c",
       "manifest_sha256": "ae04337aba91a2136f00e6d717367e38f945b2ff93d4f1eea3668a4bea99e6ea"
     },
     {
@@ -1012,7 +1012,7 @@
       "cover_sha256": "181b06c74710b015be8383aa72259c03dfb48ed1395be48d9315c9b9917c2bfc",
       "config_sha256": "a3aea04fba666474a5759f9d018cc55befdf6a986194835c14786b6d9401c1ae",
       "cover_path": "/playablebatch1/localized-covers/ja/061-playable2_20261013020955_2hyyml.png",
-      "check_sha256": "1f8cc73dccc98d12da098bc134d8fcf7f72e823566fd6c31deb321ace78eafbb",
+      "check_sha256": "ca2597d5f60104cc5d26f7ee56e4e9e556b2d79f783fe522def3ec501830793c",
       "manifest_sha256": "a4ee923eafffde7f98d44f1700a82440933d53cd8c4489d339d9dbc42a96dc8a"
     },
     {
@@ -1026,7 +1026,7 @@
       "cover_sha256": "9f3e0068599fc85a8703e564b63ae7bd4fb5fa6e5ad6b69775989e257b3fb474",
       "config_sha256": "b38335829ca2ee897dc93c0b28533e3ecd4f5dbde350ef407d5677cd5b7249ab",
       "cover_path": "/playablebatch1/localized-covers/en/062-playable2_20261013021144_kzqdfu.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "a89f9f02a6ce3d0398eefdf1e7969ce4fded04ec334188df2b222383250134bb"
     },
     {
@@ -1040,7 +1040,7 @@
       "cover_sha256": "03321e7b657de7f89633370646a2432313d3e112e772e66dd8ea020e613839bc",
       "config_sha256": "1bb9c3cd2b4bc3968ab8b27f920858252f8671c86475e9b807bd43486eaa283b",
       "cover_path": "/playablebatch1/localized-covers/ja/062-playable2_20261013021144_kzqdfu.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "90e8b40100952337651ad0b27c7f44844d5e2c4b87b810d7dc47c105e1ffd773"
     },
     {
@@ -1054,7 +1054,7 @@
       "cover_sha256": "20c46f3d0f60411c1974e0cca1c0276331f4093d3d0179a107a6147d68896bd2",
       "config_sha256": "c9debddc1f566f615ede46d11faf1f569b85a9de58a3c8a119336c40d19418b9",
       "cover_path": "/playablebatch1/localized-covers/en/063-01_petme_9gw00a_game.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "1a804b79d93758fe9aa944ea33f246c5bed2892579ca94a2a512085497bd52b3"
     },
     {
@@ -1068,7 +1068,7 @@
       "cover_sha256": "20c46f3d0f60411c1974e0cca1c0276331f4093d3d0179a107a6147d68896bd2",
       "config_sha256": "f9662e14b40ce50ad14da41efb03e5bc55d33b958f45421acf0fb89d84594065",
       "cover_path": "/playablebatch1/localized-covers/ja/063-01_petme_9gw00a_game.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "535f0f99e92b84d78b81467aa002a0935185f4bb56a3e4d0788aae5fc19fb134"
     },
     {
@@ -1082,7 +1082,7 @@
       "cover_sha256": "5e6711d16f899e4273a4110e557b24149f983ac28664b8ae134a2c4b2de5431b",
       "config_sha256": "a88933999a59113de68f84f609186bac90441a7df894638af11b705201567a49",
       "cover_path": "/playablebatch1/localized-covers/en/064-playable_20260727203355_w1cgvm.png",
-      "check_sha256": "0f1b9a42579071baefa6adcbc1d901741cdc73a2c3bc39b8f7f7a3fc801174c9",
+      "check_sha256": "4a0a16e4fce3945d4d26836380dae9d225fb0e1ece94e6c30304c49d664a0f5a",
       "manifest_sha256": "373b83e42a00c37af5c70eed0692f6230757ad0584634582073151f18c518b97"
     },
     {
@@ -1096,7 +1096,7 @@
       "cover_sha256": "5e6711d16f899e4273a4110e557b24149f983ac28664b8ae134a2c4b2de5431b",
       "config_sha256": "122e87bdda5cc11e93e84f5bbc9d9e370c9f9c511fd6992d49fcc58209593159",
       "cover_path": "/playablebatch1/localized-covers/ja/064-playable_20260727203355_w1cgvm.png",
-      "check_sha256": "7f5bbe9c7f82dca4ac43b6d8a84a930fd541d7c4414ac10b176dc01aa84fedee",
+      "check_sha256": "1a52717b0ba995fe1c354ce199810c9a77e9e870ad54ca25c2c6e822b2f37be2",
       "manifest_sha256": "bde838e9460336eddbe75027c24e1f3bb9b2b7805c3316d414615618dabd2cf1"
     },
     {
@@ -1110,7 +1110,7 @@
       "cover_sha256": "36dcc137d00033ac96e284aef94f6fc04d313b909941cc772f993a31385d772e",
       "config_sha256": "16d6fec34f5915104f4f96f0e52fae96114996ea0c08843e89950a15aeb8cb37",
       "cover_path": "/playablebatch1/localized-covers/en/065-05c_timemachine_male_black_wall.png",
-      "check_sha256": "7f27dbac48fb29c708c7de320fd06a161a70f7f7365572475d9a97e6231dad8a",
+      "check_sha256": "07696e11e553e31f2630780f59981b244b6294f82aded77a5c03bc5329151659",
       "manifest_sha256": "3116c14eb345cd5149b8dd243f88e40bcdcee15d1ac3fb2d1aeb1825ecee8fc5"
     },
     {
@@ -1124,7 +1124,7 @@
       "cover_sha256": "ac1bf83353a7e858acb787b7427d81a8ef1299b8d6b98e990fba2ecd55b0cce5",
       "config_sha256": "f7f44e7000c88eb4e8bc64bfde6979928d128b926bce73f927cc3c58109c5af0",
       "cover_path": "/playablebatch1/localized-covers/ja/065-05c_timemachine_male_black_wall.png",
-      "check_sha256": "56d92d02f1a6e72b8c703c5b85f7f87863a3661cff57b2a386bb62d329cba7ef",
+      "check_sha256": "017facbdea0326c15a23e51d637bc2dea57cd771cace9d247ca5040eee8fb74b",
       "manifest_sha256": "9281957623bc1852cc478e2f0f3138980a374b4338b12ef21e5f7d6700a53479"
     },
     {
@@ -1138,7 +1138,7 @@
       "cover_sha256": "81564e05e20671f26e485e54f6ab9a8484064ee7c2d0cc2e7659556edffc53bc",
       "config_sha256": "bfc1588c03ae73333825d12a80dd4d597bf63b59a3ee341271eb552a63c9cd7d",
       "cover_path": "/playablebatch1/localized-covers/en/066-mianbao.png",
-      "check_sha256": "1182340299a0ed837b0ca1811dd2c1a4a718fe33756b324bb63a9bff05a3b7f3",
+      "check_sha256": "bcd2b0d89ce6e29760e55c40efc155b7e69644dfee67a341a3d0656439ef5580",
       "manifest_sha256": "1d1ea1d2196d468c55af175c29bb8df279860e76770daf42f6ca99098eb92572"
     },
     {
@@ -1152,7 +1152,7 @@
       "cover_sha256": "602abf05f802455fd93806e3a611879dc37687896f0554064de55670b9e293f5",
       "config_sha256": "70b3c3481d65f7a876759ea110a370859f51f23f97e69aced42c0f2f21c927ea",
       "cover_path": "/playablebatch1/localized-covers/ja/066-mianbao.png",
-      "check_sha256": "0aad4b3f0c71b9a328ce75571a59cf510a3cab02d0f2a1738a0d4ce225f7b8d9",
+      "check_sha256": "a7744dce5236639e62cd7a7cbd83552bd78ee34d590dd371e6612b0064bc15f5",
       "manifest_sha256": "295ceee42e520d6ca9ce4dde949a441b277fa94155d5a903ed38f29e12fe1548"
     },
     {
@@ -1166,7 +1166,7 @@
       "cover_sha256": "6576cb2a6d06f9661e0eae0eae6893f1f46802d24caf608a425693f95067a677",
       "config_sha256": "25a88a1131eeab93151319067461e8745fc34b6d0560402f3dc9410b95be9f35",
       "cover_path": "/playablebatch1/localized-covers/en/067-playable_20260807211217_q9i9d6.png",
-      "check_sha256": "4eeb6b2889f63f0ad71819203d9b91b24221b85c1111b3e2274a924017443a06",
+      "check_sha256": "6e8b6a2f3b52fa6fc47cc3efba7f1ff26b74c9b22cf363563bcceae03605e5e6",
       "manifest_sha256": "18a241c8fcc179337dfe7849ee1395cdce6f1505322b5a0f17d5ce89dbdb3ccd"
     },
     {
@@ -1180,7 +1180,7 @@
       "cover_sha256": "6576cb2a6d06f9661e0eae0eae6893f1f46802d24caf608a425693f95067a677",
       "config_sha256": "b7930d187c6e97b9c8d44df9e445a54c244e8f5eaf3b13439582464e9c0d9148",
       "cover_path": "/playablebatch1/localized-covers/ja/067-playable_20260807211217_q9i9d6.png",
-      "check_sha256": "4eeb6b2889f63f0ad71819203d9b91b24221b85c1111b3e2274a924017443a06",
+      "check_sha256": "6e8b6a2f3b52fa6fc47cc3efba7f1ff26b74c9b22cf363563bcceae03605e5e6",
       "manifest_sha256": "109aa52ccb20a89e7160c26f817f04ebea16e3080eeead256e7a0760f7f74329"
     },
     {
@@ -1194,7 +1194,7 @@
       "cover_sha256": "806517b71256b9050507c37ae55906d85324d19e437bb838dc116f74c5ddb4db",
       "config_sha256": "9be508483200dd77aff33ac28ffaad2147075e46682933aa9a07bb51db2426b5",
       "cover_path": "/playablebatch1/localized-covers/en/068-06a_coloring_game_final.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "01941aae6ea8c6d7c0ea7c6a17066d3bd0a72b1379abcecac33ddede7ea406c0"
     },
     {
@@ -1208,7 +1208,7 @@
       "cover_sha256": "d3cb9b35171b6c083b44255c2363781a8ef6dc1e082ac5997f6b6a91d71ecd6d",
       "config_sha256": "f6fbc3cc29a19c0dc197aff62b2c7147b9a30dad18cfdc70bf8c3fa5432fb35d",
       "cover_path": "/playablebatch1/localized-covers/ja/068-06a_coloring_game_final.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "34c88e2442baa934fef7f2b4acc68e8f10dad0b47def7848006d73b4a25f7f3d"
     },
     {
@@ -1222,7 +1222,7 @@
       "cover_sha256": "a711e604626d4ae9f72ae9504bea551b0b9b1715984226e224c2b1ffc00ec705",
       "config_sha256": "70848522c88919d0d82f56e9147dc5df72af0438636baf4f119188a8d60c52c5",
       "cover_path": "/playablebatch1/localized-covers/en/069-02e_pickalook_p8xys3_game.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "5d51ee1f62396987ed897e83d95ac9f9506d0729998dfa0f0eab036eab2f44c5"
     },
     {
@@ -1236,7 +1236,7 @@
       "cover_sha256": "a711e604626d4ae9f72ae9504bea551b0b9b1715984226e224c2b1ffc00ec705",
       "config_sha256": "71f9f519acdee9df5beb80c1729a5bf659724d51c82f7c552dbb7d0771bfbf2a",
       "cover_path": "/playablebatch1/localized-covers/ja/069-02e_pickalook_p8xys3_game.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "0bdd297e266782fc4f6217db67dcb05e1b607e23f5ab9a43d8dbd30817172688"
     },
     {
@@ -1250,7 +1250,7 @@
       "cover_sha256": "316ad9502c614648866699c9174dc7fa2f9663cf3b78a9fe5e2bde521dd11783",
       "config_sha256": "5da742ded83d20dc4f942a66cdf91ec50aa6907e721621e32cd46f4b1a020902",
       "cover_path": "/playablebatch1/localized-covers/en/070-playable_20261015220925_0pn002.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "a60062e2b35a9dcf1a3b23bd55d4eb0b5ce6f1edf6cfec28425c8004c3007167"
     },
     {
@@ -1264,7 +1264,7 @@
       "cover_sha256": "316ad9502c614648866699c9174dc7fa2f9663cf3b78a9fe5e2bde521dd11783",
       "config_sha256": "8d5cb777e43cc5c8803e637f07da313a0d8c68b91d3eb260e66626d904433368",
       "cover_path": "/playablebatch1/localized-covers/ja/070-playable_20261015220925_0pn002.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "844954aeb67df9b9a4f31c6b00c7006df2b24440f39b655507f1070328e8a3d5"
     },
     {
@@ -1278,7 +1278,7 @@
       "cover_sha256": "1e071bdffdff70ce2002a514a2b5f77fc66589ca62a7fcee3df9d5a6c614c4ed",
       "config_sha256": "41fd74053dacdb239b80947f304e359455ce7a06be60fb840a2b37e67bf5242f",
       "cover_path": "/playablebatch1/localized-covers/en/071-bead_loop_20261019.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "0f7120de30a2baaee46f4fa9f6c17a56f9e4bb5401cecf466b17943e4b7bde16"
     },
     {
@@ -1292,7 +1292,7 @@
       "cover_sha256": "0c5b782af6d09b4c74dee0e34a152056d0bd425bb9b8d723d3988aeacfab2c3c",
       "config_sha256": "f40d1d671f3fee84b8e98a3147f6a34da71b95cd2caff27d9e8e9e77ab192667",
       "cover_path": "/playablebatch1/localized-covers/ja/071-bead_loop_20261019.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "26f80451dfef478ea6ffa3e7ba26a592d4cc3d29cb38e9c5b37248146e7f194d"
     },
     {
@@ -1306,7 +1306,7 @@
       "cover_sha256": "289eab21a35e4ffd5506a5c33c8dd050e0eadb40d864c6810e38c518338971d8",
       "config_sha256": "64d24b12faba0cc91fcb355b86bce713cba275cdf7e3c3c875561521487d7d32",
       "cover_path": "/playablebatch1/localized-covers/en/072-height_together_20261019.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "82de39cf917a9b2987917d3c188aeb395c8463a53a038bb41329b48eb54046a5"
     },
     {
@@ -1320,7 +1320,7 @@
       "cover_sha256": "8036c6dc2e5a7fb6dc2a708571877df612256ee68c112d4e8c4b679bb15ec293",
       "config_sha256": "9416118f1d9e27048f03a58417dd7d03e871a2b308e37c0e295341a83c8d8910",
       "cover_path": "/playablebatch1/localized-covers/ja/072-height_together_20261019.png",
-      "check_sha256": "3f188c8fcc92f757ec6fc0beb4107be231f33838b6295e79af6c934a4bc595cd",
+      "check_sha256": "de93910bdf4ec8ceda22ec80bf1e1aaa8524bf4e0e2189a1382948874a8932c7",
       "manifest_sha256": "c4d60327121c10de3f0ce33ee2cdfa228793bc8a17199873b5a4fe5755d9fb9b"
     },
     {
@@ -1334,7 +1334,7 @@
       "cover_sha256": "506bd875a966b0cbf95dc8c59083884de364258fef383d8de309614be84f8200",
       "config_sha256": "260a454b0e024a923c68ea3521c32b88b31b5de753246d1ba5f7009df55c0745",
       "cover_path": "/playablebatch1/localized-covers/en/075-eh_feed_your_friend_20261020.png",
-      "check_sha256": "c811a9522b42ab97df1a236bba3938ad004ab0e3ebd2e10b280ab1006bceadd2",
+      "check_sha256": "99ab588ef306102093ffc84cf1124604ca0915787acdc6972abf7b6719b1c7af",
       "manifest_sha256": "87fed3ac3cfd25c51a5aa4d1e7ff4987a9d9d46e1d64dd8deea3fa921b4109ef"
     },
     {
@@ -1348,7 +1348,7 @@
       "cover_sha256": "c23e422df4c2013574c4d84f10a22b5969a67f91a537b2dabc325451069c8746",
       "config_sha256": "f3f3e6564aea3747c87e4f604856acd8fd1ff702034e89b7466dea8c1b4f8ec5",
       "cover_path": "/playablebatch1/localized-covers/ja/075-eh_feed_your_friend_20261020.png",
-      "check_sha256": "c811a9522b42ab97df1a236bba3938ad004ab0e3ebd2e10b280ab1006bceadd2",
+      "check_sha256": "99ab588ef306102093ffc84cf1124604ca0915787acdc6972abf7b6719b1c7af",
       "manifest_sha256": "03e821a69e6995118ebd7bc6bc2f30553d1188c3bccd9e67b533dc856df6a28a"
     },
     {
@@ -1362,7 +1362,7 @@
       "cover_sha256": "e511cfd8b07020cd814961d2d4050f0769888319bfb59b8cfccd5b477dc25ce4",
       "config_sha256": "770b4e24d6726ad5a2434c1b8b357d8bdd49d2f5804f636f40028e7e12e3082c",
       "cover_path": "/playablebatch1/localized-covers/en/076-eh_hair_shave_20261020.png",
-      "check_sha256": "b826f4e3ab2e486e1bd008a8036d1d358ff1083343bbc8afcb77139283ef97a2",
+      "check_sha256": "034c00d436970aeba03acb36f824945952776fedb75a7c5170aba8c64098a001",
       "manifest_sha256": "412e1232b75002314fe256c053eeedd3ddafba1cace219c41ccff4171c2a4bdc"
     },
     {
@@ -1376,7 +1376,7 @@
       "cover_sha256": "27058e66b2ba875d6cc2a38b1551710866828a158aafb1da218fcb4989c4a31f",
       "config_sha256": "b9b08d5a0f80ef402203fbba9a30d87bb91d80a8277ebc4dfc5df1b1919ed7c0",
       "cover_path": "/playablebatch1/localized-covers/ja/076-eh_hair_shave_20261020.png",
-      "check_sha256": "b826f4e3ab2e486e1bd008a8036d1d358ff1083343bbc8afcb77139283ef97a2",
+      "check_sha256": "034c00d436970aeba03acb36f824945952776fedb75a7c5170aba8c64098a001",
       "manifest_sha256": "fff7ae6daad741ebfe2e4bc7cc3149b0e4c431e799d908b03b77525b0e39ed89"
     },
     {
@@ -1390,7 +1390,7 @@
       "cover_sha256": "0d81d2fa4a601fd30e9924126e84f967dc42e3992dc6c806ff91dffa9d2a634d",
       "config_sha256": "500fdc2f1d7624e1a1827472cf10ca5a353342632c8aece1aab2ccd231f4b86e",
       "cover_path": "/playablebatch1/localized-covers/en/077-eh_catch_the_hair_20261020.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "03471dfac97596b4981e381a92f02c2abb45ba61252e8e01eb790aa2c715881d"
     },
     {
@@ -1404,7 +1404,7 @@
       "cover_sha256": "0d81d2fa4a601fd30e9924126e84f967dc42e3992dc6c806ff91dffa9d2a634d",
       "config_sha256": "d733f4833181c884f316bbc2811cd73b94dcdd0bc9c1986a6767fd10bab19f5e",
       "cover_path": "/playablebatch1/localized-covers/ja/077-eh_catch_the_hair_20261020.png",
-      "check_sha256": "98991d82e41c3e73c80767dfaa13f341acff442363dcdc31f1c7b94c24029bb4",
+      "check_sha256": "f5e82cc0e83c39e2bc2c9e2764a9d8c619ff2dae204a1a69cbef478f40ec7412",
       "manifest_sha256": "c93a15fe2362a4bd76eabaa21533884dc9bae36526d6bd4befdd3ee1ceb13242"
     },
     {
@@ -1418,7 +1418,7 @@
       "cover_sha256": "8d5cf77e01d7f3fa3cc01a1041d8d27c8fb1354c2c277e8376f0906001b7fe52",
       "config_sha256": "a66c27a39098ded81f29546cbe83d91d2e37367bc92d7a101b044bb3d554ed45",
       "cover_path": "/playablebatch1/localized-covers/en/078-eh_makeover_20261020.png",
-      "check_sha256": "50db8b3c7687b1234d61f8d6b13af97d794cb12dc8e3b4dfbe76bff7bd5695e2",
+      "check_sha256": "baab7548c1a86973120ff0e67328f88e000cd2b2e8626241e4683888ae9251c1",
       "manifest_sha256": "0756f6dd3d73e79dc301555a711ca1894e92257d55668295a6d54c203dc60e98"
     },
     {
@@ -1432,7 +1432,7 @@
       "cover_sha256": "5c2d986bc493d7fed45e72805bf61f9fef35dbc99626965499174e58f292725f",
       "config_sha256": "23a1ae250a77bd91850d6e25be8326a34edd66091f409754f92ffe32f52a2293",
       "cover_path": "/playablebatch1/localized-covers/ja/078-eh_makeover_20261020.png",
-      "check_sha256": "50db8b3c7687b1234d61f8d6b13af97d794cb12dc8e3b4dfbe76bff7bd5695e2",
+      "check_sha256": "baab7548c1a86973120ff0e67328f88e000cd2b2e8626241e4683888ae9251c1",
       "manifest_sha256": "0a1064775db262b37b67d6fb03a3a216c744c677fea998690cad5e9c99a76f14"
     },
     {
@@ -1446,7 +1446,7 @@
       "cover_sha256": "8d84d992208f87faf87725fe55f9491f8b80010427200659581b80d04fd42d7a",
       "config_sha256": "acda48e1ca02580eed263cd5df31e89753b43296eca34f6171d99858fca03ef3",
       "cover_path": "/playablebatch1/localized-covers/en/079-playable2_20261028202811_hz9v37.png",
-      "check_sha256": "d4879172ead8a6937dca0ab684f89272452daf62759b916665a532ae70c0c30d",
+      "check_sha256": "fc628824d600b2ee0ad6930c264f600a9a6649f0c45debf07eb3af2c5d7d75fc",
       "manifest_sha256": "2f85cf74ff3ed78a2705fbc1a53e216111e51b50e66d7ff20fd44f8e32710b56"
     },
     {
@@ -1460,7 +1460,7 @@
       "cover_sha256": "7c913e63c721b444f7733fb66ef5d2b9335863740499f7a8261ec6fc5a362555",
       "config_sha256": "67775f247c0e6e1546dd8cf13db64a7f01888f0d75c93734e8d814bc33ef23ce",
       "cover_path": "/playablebatch1/localized-covers/ja/079-playable2_20261028202811_hz9v37.png",
-      "check_sha256": "d4879172ead8a6937dca0ab684f89272452daf62759b916665a532ae70c0c30d",
+      "check_sha256": "fc628824d600b2ee0ad6930c264f600a9a6649f0c45debf07eb3af2c5d7d75fc",
       "manifest_sha256": "5285a4bde3affdc72dc6a4f73bc702f296acad17c519cd66402316e6a7fd566f"
     },
     {
@@ -1474,7 +1474,7 @@
       "cover_sha256": "5a8fbb30a350c95b4194ba33357bfda77d977b332ae8c09e654c322770d8568b",
       "config_sha256": "0675ec328b95e36f741dffc72b1eb6c16acde7cb55dca030e8722abb40011471",
       "cover_path": "/playablebatch1/localized-covers/en/080-playable2_20261028202811_rf6gbi.png",
-      "check_sha256": "a4cb2c2fb569c41a938861abe46ec07e5c0c2057c194b78ba8a53fd2b6b973f8",
+      "check_sha256": "93eefa75f40e1cc16a27d4ad1e04c557b308640ea605d8f271d48b3f16043b8b",
       "manifest_sha256": "f3b8cbd8bd30eda53655b6b16b20e97ba71f358755b0d9f59ebd7a142bb621b9"
     },
     {
@@ -1488,7 +1488,7 @@
       "cover_sha256": "c88a7b9faf88605739ce196a2cd68684481d0770637a94ffd15b97150755fca3",
       "config_sha256": "6b86b30bf2dc2dc088a9b31d8946ded88bf6c4d655da2437508a21826d11a7ab",
       "cover_path": "/playablebatch1/localized-covers/ja/080-playable2_20261028202811_rf6gbi.png",
-      "check_sha256": "a4cb2c2fb569c41a938861abe46ec07e5c0c2057c194b78ba8a53fd2b6b973f8",
+      "check_sha256": "93eefa75f40e1cc16a27d4ad1e04c557b308640ea605d8f271d48b3f16043b8b",
       "manifest_sha256": "4f04462f425953950ce49f61e45632e5d4c30c9bb3b077c102e5adfcc7f022c2"
     },
     {
@@ -1502,7 +1502,7 @@
       "cover_sha256": "9ce14a6e5db1097a70312a6823fab7dc52e3c3967cb3b1fc937deeae503947e2",
       "config_sha256": "21ad5239a17486b51eaecb7a62648111b09dc9fbecf57ab64df221aa85a843e4",
       "cover_path": "/playablebatch1/localized-covers/en/081-playable2_20261028202811_dsl58j.png",
-      "check_sha256": "e44472a3f2d5cb112215a6b08f74a30880aec167a4448ac77390badc9bde9bc2",
+      "check_sha256": "8c7917ae854f21c3e5bc614ee1ca862f1c52f7921cb8dfdd1029f898a974606b",
       "manifest_sha256": "9bd661d81db4edbaa6728fa07e3c4e9886ecc1ad7f663c7fae5c1cce5953ef8e"
     },
     {
@@ -1516,7 +1516,7 @@
       "cover_sha256": "03dc8e8abbd12bc2d566dc7af31724c5205d70a6eca2969d9e42fc87a83b98be",
       "config_sha256": "b2d82e39aef532167d751521953f61500f2e44770187ca1f4559d93e7afbc539",
       "cover_path": "/playablebatch1/localized-covers/ja/081-playable2_20261028202811_dsl58j.png",
-      "check_sha256": "e44472a3f2d5cb112215a6b08f74a30880aec167a4448ac77390badc9bde9bc2",
+      "check_sha256": "8c7917ae854f21c3e5bc614ee1ca862f1c52f7921cb8dfdd1029f898a974606b",
       "manifest_sha256": "bb41b61ac4df6918c98fc03f3f76548fcc22e314b685c68536e4748b4d5d19a7"
     },
     {
@@ -1530,7 +1530,7 @@
       "cover_sha256": "179580263a39572688c6f9ee92a06dd83024c26321590e592f36920e1791c1da",
       "config_sha256": "228852e275e93b15add0f1250b72668d1676301084cfedf004c9edc5ec2c4dea",
       "cover_path": "/playablebatch1/localized-covers/en/082-playable2_20261028202811_gia8r5.png",
-      "check_sha256": "ed5e45a714b05a9a048149da25387ba114aa511dfc600e03e6aa3775f25d065d",
+      "check_sha256": "98446fe01d3b163a7b5a863b4f0d5be17d53c6a6fdb5ed2f246d6389da341170",
       "manifest_sha256": "9977892a047b47eb7edb46d025d6b0e7f1620761e1151821e26deed17c096409"
     },
     {
@@ -1544,7 +1544,7 @@
       "cover_sha256": "7373fb64eb54c10f550986b080430057f77e98ab1ec18f3f69f8b21e60d3ae95",
       "config_sha256": "5065c64ebb6f76a1cbd9946a316f0948f46249d19853622cb4c2b20db61ab29e",
       "cover_path": "/playablebatch1/localized-covers/ja/082-playable2_20261028202811_gia8r5.png",
-      "check_sha256": "ed5e45a714b05a9a048149da25387ba114aa511dfc600e03e6aa3775f25d065d",
+      "check_sha256": "98446fe01d3b163a7b5a863b4f0d5be17d53c6a6fdb5ed2f246d6389da341170",
       "manifest_sha256": "ff29c3f46a47cfaef5b2e34ecd51f61b42a34d99851d07d064a1583aa662b7b8"
     },
     {
@@ -1558,7 +1558,7 @@
       "cover_sha256": "2d6459c76a5ddb78df7472837517fa3fc25896e78ebc98c20a243d0c1898b884",
       "config_sha256": "1066655193e73207cd8efac2b22ab739ad98271c2f6c1ca66f58a854db560503",
       "cover_path": "/playablebatch1/localized-covers/en/083-playable2_20261028202811_5uuyhb.png",
-      "check_sha256": "34b24363476931e431e992c27d01d95da6abe28033f19a9426c7a6ef9bd4fced",
+      "check_sha256": "d7a4091abf52c0bf27c2b494f165c15d5f8e802e5eed55d105f6b6c351a2c8a0",
       "manifest_sha256": "204fbcae5acc90f8fb9ab755dd081752450128c3e024ae714cf77d18e907c8cd"
     },
     {
@@ -1572,7 +1572,7 @@
       "cover_sha256": "54ba29809d9682794bb035c0f50af4af6db13544be87319d65c4c20cf87c9fd1",
       "config_sha256": "76e158ef3c98f8afb7604a45f6917414f98e90b9c2a342844d5e7a1e3747a483",
       "cover_path": "/playablebatch1/localized-covers/ja/083-playable2_20261028202811_5uuyhb.png",
-      "check_sha256": "34b24363476931e431e992c27d01d95da6abe28033f19a9426c7a6ef9bd4fced",
+      "check_sha256": "d7a4091abf52c0bf27c2b494f165c15d5f8e802e5eed55d105f6b6c351a2c8a0",
       "manifest_sha256": "2634a9dc3e3c3e82109fe914dc33e4451078106303027ac0c2c86d4ce7336b36"
     },
     {
@@ -1586,7 +1586,7 @@
       "cover_sha256": "67234f404abca8b9c2c56e630eeec8d57274ec1bf183419b91aa153555fb05be",
       "config_sha256": "58182c2054c311a2b7de2f133a89a46a46d8efe6f9dde8b616ec7afc0bbfc109",
       "cover_path": "/playablebatch1/localized-covers/en/085-playable2_20261028202811_ke0xpl.png",
-      "check_sha256": "732ddce958c8bb0b65c5b05f1bac8eead75d6025a256e4eef1e7106d3e2e8bb4",
+      "check_sha256": "03cdeff03e318fb30850674b111483ef2b26ef71ddc160a43dc5e786343c6ea1",
       "manifest_sha256": "2bef3c42234213a066208550918ab1dc51b65a3c1475c0755ffbb5db4fa3ba5c"
     },
     {
@@ -1600,7 +1600,7 @@
       "cover_sha256": "7effd98b52fc45ddc15f6f4abdd1b99578cca982099bb044f02edfa32a01834f",
       "config_sha256": "f18cd6bff2bb6ea1f43dafb54a9e05bec61265baa3590cd5d7afe808e1636f46",
       "cover_path": "/playablebatch1/localized-covers/ja/085-playable2_20261028202811_ke0xpl.png",
-      "check_sha256": "732ddce958c8bb0b65c5b05f1bac8eead75d6025a256e4eef1e7106d3e2e8bb4",
+      "check_sha256": "03cdeff03e318fb30850674b111483ef2b26ef71ddc160a43dc5e786343c6ea1",
       "manifest_sha256": "7b0139872203574cb44a4a02d90bb36f06e66d73f20ae86cae2868572e535e42"
     },
     {
@@ -1614,7 +1614,7 @@
       "cover_sha256": "976f9edf3b70233081b91ffd81023312ec26d2cffc9ead26aca4c7fdd1e5b27a",
       "config_sha256": "aad8747ce8c996f179ddabb48486bfdc8169deb8da86f7a4a11b720e32a974d4",
       "cover_path": "/playablebatch1/localized-covers/en/086-playable2_20261029183430_hxuf8g.png",
-      "check_sha256": "805fbf859f8ccef9fbdf61276e39d5c104401616857ba947f1d7203cdd24d877",
+      "check_sha256": "3a8e085ededc7f7107b059780d4315c7b07227db60b025ef2ce5ebc876ba60a6",
       "manifest_sha256": "00e70c0ee3a58d042450cbd76e134ecad4b5d8763364d1e526c704e0ad3cb725"
     },
     {
@@ -1628,7 +1628,7 @@
       "cover_sha256": "9ec66fea3790a2bcd0cb576476147af5818e0c80d42649b6120471a378852e46",
       "config_sha256": "a0183df72e457b703a159835529230fb1e4912d710491609406079c4884d519a",
       "cover_path": "/playablebatch1/localized-covers/ja/086-playable2_20261029183430_hxuf8g.png",
-      "check_sha256": "805fbf859f8ccef9fbdf61276e39d5c104401616857ba947f1d7203cdd24d877",
+      "check_sha256": "3a8e085ededc7f7107b059780d4315c7b07227db60b025ef2ce5ebc876ba60a6",
       "manifest_sha256": "d838aa7e84c12f42c6b2eb8f256d8f8068f6582e99c0a45d9f9d665c2d86a733"
     },
     {
@@ -1642,7 +1642,7 @@
       "cover_sha256": "7766168bdae66666d3f45cd7c011f27b63c53378c8a8a5e4fd54eccbfba451aa",
       "config_sha256": "9f16de230775ed21962c87b30311d3710f6ff9c92b0ab40ac297ba89d2446a28",
       "cover_path": "/playablebatch1/localized-covers/en/087-playable2_20261029183430_v5avg1.png",
-      "check_sha256": "2071338ef69acc05b9d47b32cdf75693a400d30e63077d34529e5900f2634e34",
+      "check_sha256": "8a7734cf5cba88ed32e60eadcb750f9a1620b79abd71d592339e5efad4717b5b",
       "manifest_sha256": "9d4eb254e7e96b8b90133e1d54d55819fc66a4d1eece5ea542d325a266a90736"
     },
     {
@@ -1656,7 +1656,7 @@
       "cover_sha256": "7766168bdae66666d3f45cd7c011f27b63c53378c8a8a5e4fd54eccbfba451aa",
       "config_sha256": "d426887d17c591be9ee77a7ee8c1616925727f2c4ec7acd166de005e178a838e",
       "cover_path": "/playablebatch1/localized-covers/ja/087-playable2_20261029183430_v5avg1.png",
-      "check_sha256": "2071338ef69acc05b9d47b32cdf75693a400d30e63077d34529e5900f2634e34",
+      "check_sha256": "8a7734cf5cba88ed32e60eadcb750f9a1620b79abd71d592339e5efad4717b5b",
       "manifest_sha256": "1f847483337fdca976c20ccd1bcc9badb6b720ab8aab08509e56dcdd5029454a"
     },
     {
@@ -1670,7 +1670,7 @@
       "cover_sha256": "a543c080ceb8f8c8bf2b6e08ab0e285ae75738af476dfaf9c02cf6374fdac80b",
       "config_sha256": "901fa0733c105c1d0352efa799ea8ef28492102201bb246c7b364e1939b78e08",
       "cover_path": "/playablebatch1/localized-covers/en/88b-playable2_20261029183430_9mlt5d_88b.png",
-      "check_sha256": "5740bc7b2d7d1af55a4a54371564152819424df97aa583ed85b9184659707f0d",
+      "check_sha256": "e672ddd51a256b58565568db60937d8681eb7ad8b8badd2ca7e0e489bb418188",
       "manifest_sha256": "8f0f1e4aea1f640c09a3f55f2a6dfb7bf316dd901a1a1dd5cf9977dfb88b8b53"
     },
     {
@@ -1684,7 +1684,7 @@
       "cover_sha256": "761fc1e0ca58f1e8f4ae946d1a70d6cd3216160f9ae62005f719de9d72bfae19",
       "config_sha256": "0f4601fbd7bbee2c32d29b1107a637dd3a3bca0d04301c86578225a43c189a44",
       "cover_path": "/playablebatch1/localized-covers/ja/88b-playable2_20261029183430_9mlt5d_88b.png",
-      "check_sha256": "5740bc7b2d7d1af55a4a54371564152819424df97aa583ed85b9184659707f0d",
+      "check_sha256": "e672ddd51a256b58565568db60937d8681eb7ad8b8badd2ca7e0e489bb418188",
       "manifest_sha256": "1025e2b692474e0c74e1ada30fa21883fb1f2686181de69ba014734bc9a985c6"
     },
     {
@@ -1698,7 +1698,7 @@
       "cover_sha256": "a2373bc06bd126d0809e46a16af268d9c8fe3651bf4c1cfd8eedd094934fd00e",
       "config_sha256": "9778df228a5a8b8172b894095b99919911a484530b84c7b7ad5ab6b1464207a8",
       "cover_path": "/playablebatch1/localized-covers/en/089-playable2_20261029183430_ctpmni.png",
-      "check_sha256": "5f224a5e2aa75a0518ab2739fb5daf45f1b90e0b0c9491d7a8a920b5042f7dc3",
+      "check_sha256": "6bbea87c117ca0c75720d32a23ee599b77209a0f9c33f2ec0814622d1baef3dc",
       "manifest_sha256": "34f039f235317993d135b039247eb8647d4a73dbc1c7b5c87860ef790fd482ff"
     },
     {
@@ -1712,7 +1712,7 @@
       "cover_sha256": "98b2df9a730e74974b3ca9544d07fa97f52beed877b6d258855a9db90a7e5477",
       "config_sha256": "55249bf7261881212dab89d0ed9a1c7da7c1b59bc564a777aa983282af18b92f",
       "cover_path": "/playablebatch1/localized-covers/ja/089-playable2_20261029183430_ctpmni.png",
-      "check_sha256": "5f224a5e2aa75a0518ab2739fb5daf45f1b90e0b0c9491d7a8a920b5042f7dc3",
+      "check_sha256": "6bbea87c117ca0c75720d32a23ee599b77209a0f9c33f2ec0814622d1baef3dc",
       "manifest_sha256": "92888f07f50cee98bb75bc2ecd53c9e73dfa5f62285380192bdf202fe2cbb413"
     },
     {
@@ -1726,7 +1726,7 @@
       "cover_sha256": "32a8303e7c9d94a87e8ef582190c58db93e7248dee2c6456441bdf59193796ce",
       "config_sha256": "b2b9cff43cdfffca93ffba98959e301c76a06f767216ad391ea92bce2b314f70",
       "cover_path": "/playablebatch1/localized-covers/en/090-playable2_20261029183430_cvsxhd.png",
-      "check_sha256": "ef549a488e530c07bb2e9746f87fe6ae4f765294e6dd498e95a12f21b84ecf9b",
+      "check_sha256": "416a1a23402cd9f33008df86c41d17f0126b061c0112d1f71f4c9a3ce8fd14be",
       "manifest_sha256": "512a9c8767510264ac76edbad953b5740b39bed57b62feb0e29220ee69327510"
     },
     {
@@ -1740,7 +1740,7 @@
       "cover_sha256": "34933cde58f0d8e5f78ec3d2f8b3eff9b29aa080fb678e5e03fe73a3e96d4ef0",
       "config_sha256": "dddec8f1f59c15fe0416d0107dfd643e4e4cf4ec903e9c1485a84e4c11d119df",
       "cover_path": "/playablebatch1/localized-covers/ja/090-playable2_20261029183430_cvsxhd.png",
-      "check_sha256": "ef549a488e530c07bb2e9746f87fe6ae4f765294e6dd498e95a12f21b84ecf9b",
+      "check_sha256": "416a1a23402cd9f33008df86c41d17f0126b061c0112d1f71f4c9a3ce8fd14be",
       "manifest_sha256": "79ce75b730d84d57534aba91993b8a899769d604c2eff3dd91ef1f39e234478e"
     },
     {
@@ -1754,7 +1754,7 @@
       "cover_sha256": "1c0af54322008108416d5bec293971e44cfb5553ef88554cd8e64177efa35126",
       "config_sha256": "54ae9491389d73277696adbda2bba7aae540e6d22f96bfcea4a4957145cccf96",
       "cover_path": "/playablebatch1/localized-covers/en/091-playable2_20261105004109_ifgmqt.png",
-      "check_sha256": "d2c18bc712fd7a844ed7685b76f30f92964381ccedcebdc9aa487b2915f45fe9",
+      "check_sha256": "6d9c0bb653d0d3a92228d4f6b5d5654bcc007a6826d7dbc0dc7a468cd2939e08",
       "manifest_sha256": "80f22733e143484df0c5c6482ee4353715523f6efb2ac9e80ccc002610c248cc"
     },
     {
@@ -1768,7 +1768,7 @@
       "cover_sha256": "da7b8ed3255c1ac817e327ccbad81475fe4a31066ab78f99e041e573ead3e310",
       "config_sha256": "969fdf9f8ecc0aab4b8aa12cb9012156ae04098bb74d29d483f5227b3a084adb",
       "cover_path": "/playablebatch1/localized-covers/ja/091-playable2_20261105004109_ifgmqt.png",
-      "check_sha256": "d2c18bc712fd7a844ed7685b76f30f92964381ccedcebdc9aa487b2915f45fe9",
+      "check_sha256": "6d9c0bb653d0d3a92228d4f6b5d5654bcc007a6826d7dbc0dc7a468cd2939e08",
       "manifest_sha256": "97a667cc5cdfccff42bfeee89df851fd2972ba08183a6bd1ab38164c1bdcab06"
     },
     {
@@ -1782,7 +1782,7 @@
       "cover_sha256": "41bb337e6b1c4eae5610f3e742aa179d422edd665d5122f33fae769d53d34141",
       "config_sha256": "ded07227c57d6f0c322457b3f59fbbfab24006b0aa46611a8fd47139c17942f7",
       "cover_path": "/playablebatch1/localized-covers/en/092-playable2_20261106233254_un2vyl.png",
-      "check_sha256": "455d8f60a87e4aaabc8b07ee72d305254689cb799a3eef9563ce8af52acabe25",
+      "check_sha256": "d93a18bfa6bf7f83aa3bfa52e1683bf8507d9401bf27f3ae6b658c552d166d57",
       "manifest_sha256": "8362f8527fb721951950ed0da62cd4372504478e388597d25f946849e3121d0e"
     },
     {
@@ -1796,7 +1796,7 @@
       "cover_sha256": "41bb337e6b1c4eae5610f3e742aa179d422edd665d5122f33fae769d53d34141",
       "config_sha256": "3657ca8cc51f5f113885a16bd4655c4f7a7f5d1743b6f6d50e75cd2c63625050",
       "cover_path": "/playablebatch1/localized-covers/ja/092-playable2_20261106233254_un2vyl.png",
-      "check_sha256": "e4640dcb82e98044de43ddb82052b5e94e150e1692b7ca67d3ed3dfe6034041d",
+      "check_sha256": "6bb9ea77a25f3096c1d3fa7e1de358cf13b37da036c05f5da14f80b1f09a3d60",
       "manifest_sha256": "0afadeaf1f2879739f1fd027ca3a7a46a435bca9834583babc11aaccdd19ad7a"
     },
     {
@@ -1810,7 +1810,7 @@
       "cover_sha256": "7ec7e4eed665d2a7a5d8cf59c1e4fd7d7cc41e8e8cb6fff17d581b813a86afa2",
       "config_sha256": "d1d1fb63ca18bcf63987a117a8a4bf5c87b3647c611beada51d14b31b5014f53",
       "cover_path": "/playablebatch1/localized-covers/en/093-playable2_20261106233254_5hr2uj.png",
-      "check_sha256": "177c07e3db93f21a293a7509108787df3d3bcb823586326ca6698b9d8820e800",
+      "check_sha256": "eaa543fd598062d6f230669022b32736c916519941a26c711f7b0c559cf2ecdd",
       "manifest_sha256": "7e215b13a7d2e7845fdbf420e37e37625bbf22e7968b98ec339379cdb9b1fa25"
     },
     {
@@ -1824,7 +1824,7 @@
       "cover_sha256": "7ec7e4eed665d2a7a5d8cf59c1e4fd7d7cc41e8e8cb6fff17d581b813a86afa2",
       "config_sha256": "a9d043e2bb6af7fb42e45d862e4e1864bc168b9a60b3b3dfaaee46126331b28b",
       "cover_path": "/playablebatch1/localized-covers/ja/093-playable2_20261106233254_5hr2uj.png",
-      "check_sha256": "177c07e3db93f21a293a7509108787df3d3bcb823586326ca6698b9d8820e800",
+      "check_sha256": "eaa543fd598062d6f230669022b32736c916519941a26c711f7b0c559cf2ecdd",
       "manifest_sha256": "22b4107a8503a0b9b817eefb9a3dd81f91ff941f6d09b87b9b95858bae16c09d"
     },
     {
@@ -1838,7 +1838,7 @@
       "cover_sha256": "23c02b7c4109a105556dcde5eb981ce93e60d9b8599a735988180fca217567af",
       "config_sha256": "9890093f88aba67fdb760fede770c177ee69347183286f99a20c55bd546fc953",
       "cover_path": "/playablebatch1/localized-covers/en/094-playable2_20261106233254_pa6hu0.png",
-      "check_sha256": "e3945ac1313d3394ddfa2a10a034de3b87bb626be610d3e3e2c6cc145f854e28",
+      "check_sha256": "849bf654f9292ffc6dca54397be3e8c69693c984aa531b41368d956c67c53759",
       "manifest_sha256": "60001f71eada95ac4d3e7d5bc0c3327aec988904af2a41f654389e9042a84f58"
     },
     {
@@ -1852,7 +1852,7 @@
       "cover_sha256": "23c02b7c4109a105556dcde5eb981ce93e60d9b8599a735988180fca217567af",
       "config_sha256": "a6bbe930b922790b3f32acf6c629085c80b102162770a2e2deb0720427e25ec7",
       "cover_path": "/playablebatch1/localized-covers/ja/094-playable2_20261106233254_pa6hu0.png",
-      "check_sha256": "f64dff4df923e939d6ab92a01929b391fd92641c111f9dabbabac2d5d5c062f5",
+      "check_sha256": "f470ef6bb6ea708b6332e426c917408be1baab148f456b0078234460826054fa",
       "manifest_sha256": "38c512757d3ce72db368a6e43ee0469fcb8335d6700ee40a45893f91a069edf3"
     },
     {
@@ -1866,7 +1866,7 @@
       "cover_sha256": "57e6ee144907baa046964a4213b69ece95abcc3cc3c32b5af327a97cbbb6e1f1",
       "config_sha256": "fd1e5a38f281f01c8584c9794e1c6c468092362f52aadf093577e11e4357543e",
       "cover_path": "/playablebatch1/localized-covers/en/095-playable2_20261106233254_599qyk.png",
-      "check_sha256": "55a18100ac5350fada63b529ab4157856fe5c5b55171fbab1ee1c0a4d0b631c2",
+      "check_sha256": "a6adde5632d92d7864b524ba6ed2aecdb271869b71e4289ff19a91eb8bbdb8fe",
       "manifest_sha256": "57910a207efe09512b54580a8a4952230952a0890a1e53793ded0f5e8f66633d"
     },
     {
@@ -1880,7 +1880,7 @@
       "cover_sha256": "ec9b71dae214993bfae16ac2de4054a4923fd8e7c1236f1b8212ea81bd0e0ddf",
       "config_sha256": "61b8fb7072e99b7650fcd35885446635bf5729ab9fb58dc92aa15f2fd2cbc9c7",
       "cover_path": "/playablebatch1/localized-covers/ja/095-playable2_20261106233254_599qyk.png",
-      "check_sha256": "55a18100ac5350fada63b529ab4157856fe5c5b55171fbab1ee1c0a4d0b631c2",
+      "check_sha256": "a6adde5632d92d7864b524ba6ed2aecdb271869b71e4289ff19a91eb8bbdb8fe",
       "manifest_sha256": "6ceb3b1d13b0cedfdbf2dbbe3886516006b9ecdf9745b4f316400f3e08143da5"
     },
     {
@@ -1894,7 +1894,7 @@
       "cover_sha256": "df96e4dd49f1614c1e50c285cfe746a0019ea42878cde31313156b90c7b083ec",
       "config_sha256": "37291057d5535f2253c7ac923a5da99e9cf2d132471e0d2031a1387947db171d",
       "cover_path": "/playablebatch1/localized-covers/en/096-playable2_20261106233254_j7lmui.png",
-      "check_sha256": "cbacdbdda87575965821b65589e89da0b1806b4e0349f25e9b7723f353246c4c",
+      "check_sha256": "7361c14ad63374948ca2418bcfd5d02f896b96801ad2064fa2b627acc9ff65f9",
       "manifest_sha256": "bafec817803cadc56721301a4a46048e70340cc61a283ea936116d5c0e3f99d2"
     },
     {
@@ -1908,7 +1908,7 @@
       "cover_sha256": "df96e4dd49f1614c1e50c285cfe746a0019ea42878cde31313156b90c7b083ec",
       "config_sha256": "b2197429b3882598874eaeac0fff14fef059155cd24d1935c5a782fe82fa2f93",
       "cover_path": "/playablebatch1/localized-covers/ja/096-playable2_20261106233254_j7lmui.png",
-      "check_sha256": "cbacdbdda87575965821b65589e89da0b1806b4e0349f25e9b7723f353246c4c",
+      "check_sha256": "7361c14ad63374948ca2418bcfd5d02f896b96801ad2064fa2b627acc9ff65f9",
       "manifest_sha256": "474168101d531c43ab70f87d04e4dfcf0729067ac1fd2a862013cb2ed3643cf1"
     },
     {
@@ -1922,7 +1922,7 @@
       "cover_sha256": "28e24c04ce23365971bced0c2e4c5bf7009ca7e48ad77ae3ce8f16bd6a2da28b",
       "config_sha256": "8dda0e50a82101a1fb9245229db62e278789b67f96b79092be178e097e608f0b",
       "cover_path": "/playablebatch1/localized-covers/en/097-strand_hair_salon.png",
-      "check_sha256": "01a15610aac1156ffef6e46b83e10f555b9eb0c6a22dff332f9835b3703f34df",
+      "check_sha256": "57ffdde520ffcdb9efd7079356baf04ce287ca63d0da61cf33f00b992136fa63",
       "manifest_sha256": "63b100c73edac645d59a6ea1028f684d865439a3edd128e9562435c4fb4173a8"
     },
     {
@@ -1936,7 +1936,7 @@
       "cover_sha256": "28e24c04ce23365971bced0c2e4c5bf7009ca7e48ad77ae3ce8f16bd6a2da28b",
       "config_sha256": "595ce26f84f439ac7b359a57851e350aab1d805bede5e8b388db94bafe79133f",
       "cover_path": "/playablebatch1/localized-covers/ja/097-strand_hair_salon.png",
-      "check_sha256": "01a15610aac1156ffef6e46b83e10f555b9eb0c6a22dff332f9835b3703f34df",
+      "check_sha256": "57ffdde520ffcdb9efd7079356baf04ce287ca63d0da61cf33f00b992136fa63",
       "manifest_sha256": "cd67cb9650dc1330c9a2c0e1c2c09ee3ad67cbc92898c2e8aa30ca2c3ca0ea60"
     },
     {
@@ -1950,7 +1950,7 @@
       "cover_sha256": "3ff6c7dc062567a19eab58efd00f0cf386c9403a6b1278f2bd6a713cd6718ace",
       "config_sha256": "7fb70c9e6936a7b2396ed1b6bb381ab22bc958d9840597df594e0286c665302b",
       "cover_path": "/playablebatch1/localized-covers/en/098-multi_sport_reflex.png",
-      "check_sha256": "5bbc08267dde0b68ac8f3b512200ea8ae216d8be41e27b7bcdd40e4d41f4f667",
+      "check_sha256": "6ef785b532ea94b290a0c913083c41ed11243ee7cd3ad0d95af4eec9735e36bf",
       "manifest_sha256": "ccee79c86d38159b9ff43a7317b7ee119675200a3d9da118d49bdc11cb8db7da"
     },
     {
@@ -1964,7 +1964,7 @@
       "cover_sha256": "3ff6c7dc062567a19eab58efd00f0cf386c9403a6b1278f2bd6a713cd6718ace",
       "config_sha256": "223d60269f82efb4e800d881c3811de7e637fcfe5c08d86e072b787441734da7",
       "cover_path": "/playablebatch1/localized-covers/ja/098-multi_sport_reflex.png",
-      "check_sha256": "5bbc08267dde0b68ac8f3b512200ea8ae216d8be41e27b7bcdd40e4d41f4f667",
+      "check_sha256": "6ef785b532ea94b290a0c913083c41ed11243ee7cd3ad0d95af4eec9735e36bf",
       "manifest_sha256": "9b4672f632487f621bfdb7cd0d3a6196b6e6301f509fc6959b5512221e7f8bfb"
     },
     {
@@ -1978,7 +1978,7 @@
       "cover_sha256": "892641efe32c2cd6455009dc41b867b73b38b7bb72f134ce11c541d61680a496",
       "config_sha256": "d7f3eade67e5e0b3f5ff8d2a4519fe8a163642066df923a41bed0961f567f72d",
       "cover_path": "/playablebatch1/localized-covers/en/099-neon_dash.png",
-      "check_sha256": "226f6854759523e75e84c2ef9159a9e73468ea949e2898c63db7086f2adb3f9d",
+      "check_sha256": "15cf2612e93e202cfe5a3fb3d9917e73ed95d710ce110cea6f032a17c8049c99",
       "manifest_sha256": "2d8cf19415aad5350e28ca4700ee689ffc2fafeeae5578128d0b76ee20ec7bf7"
     },
     {
@@ -1992,7 +1992,7 @@
       "cover_sha256": "892641efe32c2cd6455009dc41b867b73b38b7bb72f134ce11c541d61680a496",
       "config_sha256": "8b3f4056611a696289a9d648ca48122d4d944f4a1d30df8ce51dcdc2e6b6ea61",
       "cover_path": "/playablebatch1/localized-covers/ja/099-neon_dash.png",
-      "check_sha256": "fad1a422d59beb3071d58220df8afda13b58675c632ae2c81b4b36e01223036d",
+      "check_sha256": "93263b77d844cc68c52d33c89c6ea21318486e3c902e36f92b74f91b68f673b7",
       "manifest_sha256": "6e485c9c564cf01da4ee5aadd24d28193bbd050e0c52b63ec4ea99178abef661"
     },
     {
@@ -2006,7 +2006,7 @@
       "cover_sha256": "cab82797abc8272653a11ebb0d07404e81e3baced7bd1e0c16df15af0b42c0c3",
       "config_sha256": "9a2c04c896c7cf178688c480c70cb93424b2fd447038e8c467ed42269d146d8e",
       "cover_path": "/playablebatch1/localized-covers/en/100-tilt_etch_sketch.png",
-      "check_sha256": "731acd9de3dbc0fbcf445e6e00ef44778aa58a9a5e2f31ad89fafbc0e8e60d8c",
+      "check_sha256": "45e12ed56fbd15123802d17b6e841829229a9217ac196a1b1ec40d8b437a01f0",
       "manifest_sha256": "0ba60afbb8d9b71eda27746d5210fd83c45e2fc3734c381d61bfcac789b23198"
     },
     {
@@ -2020,7 +2020,7 @@
       "cover_sha256": "863c0a94d117b218b0a117196fb287e6521e87df86f1f46dd696afa3e0413407",
       "config_sha256": "dd330607339b3f9cd004f98249de3caeeaf74fe8ce80770324b9d6e5089de3de",
       "cover_path": "/playablebatch1/localized-covers/ja/100-tilt_etch_sketch.png",
-      "check_sha256": "731acd9de3dbc0fbcf445e6e00ef44778aa58a9a5e2f31ad89fafbc0e8e60d8c",
+      "check_sha256": "45e12ed56fbd15123802d17b6e841829229a9217ac196a1b1ec40d8b437a01f0",
       "manifest_sha256": "2e391584634ff9443d68836ccbc36681ab01e085ff93ecd16e9c704b5d3c43c1"
     },
     {
@@ -2034,7 +2034,7 @@
       "cover_sha256": "82b1cddc059a29ca08088e8874ab62ec7e27cdeb21522292cf83029416837cd8",
       "config_sha256": "0731e9861c4e1242710a4111da256f4f5900b399e005a917476d7db3831758a5",
       "cover_path": "/playablebatch1/localized-covers/en/101-tilt_magic_eight.png",
-      "check_sha256": "0cc2e7e88954b96cb2ca4971a012250ece022bae7f421ea8f054e465c8dcefdf",
+      "check_sha256": "1086a5ab43e2bd89f4bc69c1810e545db4e00880172b0ae42d38b8b8576bd78f",
       "manifest_sha256": "9f61309c5fbcdb9000b720aa1a5ab92e564cfe0d3eca2dcab2481de60a9eaea9"
     },
     {
@@ -2048,7 +2048,7 @@
       "cover_sha256": "82b1cddc059a29ca08088e8874ab62ec7e27cdeb21522292cf83029416837cd8",
       "config_sha256": "a83423898b87bee2c31cb01d241ab9e6e59e28e6203f389c48572e31386021b5",
       "cover_path": "/playablebatch1/localized-covers/ja/101-tilt_magic_eight.png",
-      "check_sha256": "0cc2e7e88954b96cb2ca4971a012250ece022bae7f421ea8f054e465c8dcefdf",
+      "check_sha256": "1086a5ab43e2bd89f4bc69c1810e545db4e00880172b0ae42d38b8b8576bd78f",
       "manifest_sha256": "ef60ee885f7318a5efb7fc3fbd1edf5b854a750af5ac4a558ff4162b333eee1f"
     },
     {
@@ -2062,7 +2062,7 @@
       "cover_sha256": "78a82934234eb81a5e05c4abd8385baca6ac56f5e31fd3f1445066d7d3a3bea1",
       "config_sha256": "09a94f5cd9efc817a5577bb54bd489535ccc2cb9ed3ba92ea2196d99661450ca",
       "cover_path": "/playablebatch1/localized-covers/en/102-tilt_cat_jump.png",
-      "check_sha256": "167ff3a3b6872c48a5b7e33667faa241c13e471c7aec17a556a088ee52481dbc",
+      "check_sha256": "edd457e33eebdfceffdc6d1cccb975207a5e05dba4f28fd97cd81dfc0afab9b0",
       "manifest_sha256": "e11f218858476eb16482c4db3e38c82e79b82ca066d41208c93012ac4dece7c7"
     },
     {
@@ -2076,7 +2076,7 @@
       "cover_sha256": "78a82934234eb81a5e05c4abd8385baca6ac56f5e31fd3f1445066d7d3a3bea1",
       "config_sha256": "952b2b06df32c231344b23d15de18717c47e26a535a78ee214f8b8d314c47b40",
       "cover_path": "/playablebatch1/localized-covers/ja/102-tilt_cat_jump.png",
-      "check_sha256": "167ff3a3b6872c48a5b7e33667faa241c13e471c7aec17a556a088ee52481dbc",
+      "check_sha256": "edd457e33eebdfceffdc6d1cccb975207a5e05dba4f28fd97cd81dfc0afab9b0",
       "manifest_sha256": "16a515de546e3601296729495075f51cce3953dd25f1e9a4aa426f430902f754"
     },
     {
@@ -2090,7 +2090,7 @@
       "cover_sha256": "8c4e609ca9f8d94dd9e6f87e8e0edfc548d343e62756452861efee01ec3f7939",
       "config_sha256": "6c510a281b5e51a1e9405cc867f546ba3b2fceddb8a671b6a34ee1ce25c2d47e",
       "cover_path": "/playablebatch1/localized-covers/en/103-tilt_fortune_sticks.png",
-      "check_sha256": "987cbcca57f1b7c07eae41b7280afd253a3ab369b6710f97ebe44f9d30ca3816",
+      "check_sha256": "b3e5e1620070bdceca331313e20f6853f0cfad4d46786ecad2387e3943ef4df0",
       "manifest_sha256": "54a4e107794b9151454b1932c4e3d176ec446eaf409a5805747d4035bd1315ae"
     },
     {
@@ -2104,7 +2104,7 @@
       "cover_sha256": "8c4e609ca9f8d94dd9e6f87e8e0edfc548d343e62756452861efee01ec3f7939",
       "config_sha256": "ad7fb804e071e16df82bdc03ce2afccac9dbae96478feb702dec71c0373b6c32",
       "cover_path": "/playablebatch1/localized-covers/ja/103-tilt_fortune_sticks.png",
-      "check_sha256": "987cbcca57f1b7c07eae41b7280afd253a3ab369b6710f97ebe44f9d30ca3816",
+      "check_sha256": "b3e5e1620070bdceca331313e20f6853f0cfad4d46786ecad2387e3943ef4df0",
       "manifest_sha256": "e378152cd69a4860906a9bcc274d79cba96013346371181bec699053d68a955f"
     },
     {
@@ -2118,7 +2118,7 @@
       "cover_sha256": "0259b9bed053d51fb8b33fc610c213eb97ee5c364ca25785194ee819ada0383d",
       "config_sha256": "4837f4922b4203bd7314717aef6f1343403b32d27237905c9d9895e545962506",
       "cover_path": "/playablebatch1/localized-covers/en/104-tilt_christmas_cabin.png",
-      "check_sha256": "72b191a65a65f42b9f34bf6c953d37e63c4e1c34e7b3d9cbe61f91ea537272a7",
+      "check_sha256": "56f138c28b68ccf0b3ae749ba209b6957fc451f78b57917bd8870a9bfd9c71cb",
       "manifest_sha256": "97fd736a9c13da1c78a61c65b154de8d44e4feaad2c7fdc72f7ed77d239997f3"
     },
     {
@@ -2132,7 +2132,7 @@
       "cover_sha256": "0259b9bed053d51fb8b33fc610c213eb97ee5c364ca25785194ee819ada0383d",
       "config_sha256": "24fc555c2857e565bc545d551b4d19246743930f4e5a75c4304a6f56d6e21871",
       "cover_path": "/playablebatch1/localized-covers/ja/104-tilt_christmas_cabin.png",
-      "check_sha256": "72b191a65a65f42b9f34bf6c953d37e63c4e1c34e7b3d9cbe61f91ea537272a7",
+      "check_sha256": "56f138c28b68ccf0b3ae749ba209b6957fc451f78b57917bd8870a9bfd9c71cb",
       "manifest_sha256": "63d20321d54873b38bbe0c3e765beff5ad2f5fd772f046c81ffb5d6b8a8b2d2e"
     },
     {
@@ -2146,7 +2146,7 @@
       "cover_sha256": "6cc75c963b65a9aec20a04289c27b05ae56540708858a00b30b76684f65a02f5",
       "config_sha256": "31c5880f333305e2311569da1b6e1b844caca62d84ec2c38016289b34e2e76b2",
       "cover_path": "/playablebatch1/localized-covers/en/105-camera_meme_face.png",
-      "check_sha256": "aee40032da7f12ddf21ffaf41dd8a2ee7423dafdeb39da6fc5f6c07d840108f5",
+      "check_sha256": "175d9dd9f898555e1790e509b5e8e56928a70d9ea8d010363628b31f27708544",
       "manifest_sha256": "a9d23b08e48c67a1deeff49782bde6ff676ae3cb972693b2196b6742214d9384"
     },
     {
@@ -2160,7 +2160,7 @@
       "cover_sha256": "a015b3806e72a4ff1fdce9780ff9e1590b9630160bbd461dc591aee6dc1db840",
       "config_sha256": "c168b7d541f51c6f3862e1326dff4adf53c98b1d745308d08bcb7d84e91cb383",
       "cover_path": "/playablebatch1/localized-covers/ja/105-camera_meme_face.png",
-      "check_sha256": "aee40032da7f12ddf21ffaf41dd8a2ee7423dafdeb39da6fc5f6c07d840108f5",
+      "check_sha256": "175d9dd9f898555e1790e509b5e8e56928a70d9ea8d010363628b31f27708544",
       "manifest_sha256": "c7be3104523b52352983c54bdb8c2cc6b0a19701960727884cff5d2b6f32cc75"
     },
     {
@@ -2174,7 +2174,7 @@
       "cover_sha256": "e43b99a3557b9aa689da7c4416175e804daa7d89b86788346050351e75cb3e92",
       "config_sha256": "4be1e63eb407cde69aceccc94f2f342bad0a19bdb300dcf5423f677c4f36731a",
       "cover_path": "/playablebatch1/localized-covers/en/106-camera_photo_puzzle.png",
-      "check_sha256": "896e30e75c798513968fbeec090ea264d2982a2756b8707300f3dd4b424d7894",
+      "check_sha256": "4f18b5310c72322b12ebeca06b6427d1470e3b35dd823a54c6459dc2960b24e9",
       "manifest_sha256": "9f5326c8344715ca9d1f3af776f5632a6608f828db5ea853ccf28d33a3833ae2"
     },
     {
@@ -2188,7 +2188,7 @@
       "cover_sha256": "e43b99a3557b9aa689da7c4416175e804daa7d89b86788346050351e75cb3e92",
       "config_sha256": "e6ee04230472a46aa805db7787677288a15a44a867ff7965c839be0a2bd5ba16",
       "cover_path": "/playablebatch1/localized-covers/ja/106-camera_photo_puzzle.png",
-      "check_sha256": "896e30e75c798513968fbeec090ea264d2982a2756b8707300f3dd4b424d7894",
+      "check_sha256": "4f18b5310c72322b12ebeca06b6427d1470e3b35dd823a54c6459dc2960b24e9",
       "manifest_sha256": "a1aceeab486b0f81fa05e97892e21d785f46eabf3629333f77f5deaeff979432"
     },
     {
@@ -2202,7 +2202,7 @@
       "cover_sha256": "14898cb9cee125fa803bf2356342eab058654c36cab04fd17611f4192ae554bb",
       "config_sha256": "7cc540c023f2eba0193056f4cd0851f8377df10ce7f69be46628049cc71c1f04",
       "cover_path": "/playablebatch1/localized-covers/en/107-camera_doodle_booth.png",
-      "check_sha256": "6e84ac1dc8b45925aeec6e66c3ddc38a3b1ecbee562e2b397597d1d883cd4753",
+      "check_sha256": "420da6ccfd85e1fdb97d474f109988c859eab53d8846dfe1a29f4ba87a7bc3bc",
       "manifest_sha256": "055ffd1dbbb8275b4d7abf40b267a67f9e6f886ac26e493bd5326e12854d67a3"
     },
     {
@@ -2216,7 +2216,7 @@
       "cover_sha256": "14898cb9cee125fa803bf2356342eab058654c36cab04fd17611f4192ae554bb",
       "config_sha256": "8b9d57f14c12a136a19a5e1461c4357822328d7554800fbb56cb840dd95397d9",
       "cover_path": "/playablebatch1/localized-covers/ja/107-camera_doodle_booth.png",
-      "check_sha256": "6e84ac1dc8b45925aeec6e66c3ddc38a3b1ecbee562e2b397597d1d883cd4753",
+      "check_sha256": "420da6ccfd85e1fdb97d474f109988c859eab53d8846dfe1a29f4ba87a7bc3bc",
       "manifest_sha256": "d65009c92b14f844efe357d3c076440c792f5cfb95a01ba1a474dcbf242b6b20"
     },
     {
@@ -2230,7 +2230,7 @@
       "cover_sha256": "596389fa4176f7a336e55f00fa060bc2f5bfadd8aa0ba916352ff83b4746b57b",
       "config_sha256": "c4572cea1ba24062a421d0158aa334f8519f2fc9475c84fc3e6898b881fa2d74",
       "cover_path": "/playablebatch1/localized-covers/en/108-mic_voice_flight.png",
-      "check_sha256": "1687cdea441b02bbb4e23068783201fc99d242ccc49acf74d514c0a3be4a5cb5",
+      "check_sha256": "6e60059e7e97fd7853cf963b3afcdbbf32e301d8ebb47dd480d7c6b7f3126335",
       "manifest_sha256": "cd06fa61da9ea42fe696b8edc1008a166251c0ad638bbf914acee4e6aa1567fc"
     },
     {
@@ -2244,7 +2244,7 @@
       "cover_sha256": "596389fa4176f7a336e55f00fa060bc2f5bfadd8aa0ba916352ff83b4746b57b",
       "config_sha256": "88920f312d1f8377b141317b8cf7535ec4657e6a5cb2283cff68e6ddeac87f04",
       "cover_path": "/playablebatch1/localized-covers/ja/108-mic_voice_flight.png",
-      "check_sha256": "1687cdea441b02bbb4e23068783201fc99d242ccc49acf74d514c0a3be4a5cb5",
+      "check_sha256": "6e60059e7e97fd7853cf963b3afcdbbf32e301d8ebb47dd480d7c6b7f3126335",
       "manifest_sha256": "3f89eac8843c2d263397f618990aa0c17b1ac5e7210ddb6780bcf77a7f2e92f9"
     },
     {
@@ -2258,7 +2258,7 @@
       "cover_sha256": "60ebf2cb8a62918a018abcabbe7a23ee0435878e081cb48b07e634423c200adf",
       "config_sha256": "19e047004161c6d57bb5527a5a3aab814a054ef305926bb401f09c0d27adbf7b",
       "cover_path": "/playablebatch1/localized-covers/en/109-mic_karate_shout.png",
-      "check_sha256": "efe9d6ae1f5e273ece1cc9909ba7875c3bce17463eee579b3659c26ace809069",
+      "check_sha256": "9daa4bcec430263501fb61e1843e257a3aae2e98ce6692d45c39f8a3b1a8e558",
       "manifest_sha256": "31c5c2b36097567a821d6dfc488ec18a0e45911d24236f534f69600885991596"
     },
     {
@@ -2272,7 +2272,7 @@
       "cover_sha256": "9b874bb7efb8ae16a1ba605f53523f43177d5bb1a3fee9f5960608ca839c07e1",
       "config_sha256": "f9b48ea58acceea1fe713f681aa0006695cef98eca22feac157b60fd73ee5692",
       "cover_path": "/playablebatch1/localized-covers/ja/109-mic_karate_shout.png",
-      "check_sha256": "efe9d6ae1f5e273ece1cc9909ba7875c3bce17463eee579b3659c26ace809069",
+      "check_sha256": "9daa4bcec430263501fb61e1843e257a3aae2e98ce6692d45c39f8a3b1a8e558",
       "manifest_sha256": "d57d400ff00d4cfc93cef15362aed7c6fc3855f5ce2a85793112ced16519f568"
     },
     {
@@ -2286,7 +2286,7 @@
       "cover_sha256": "5a4b1d3fcb39ea475b6206f1b9c408e8e64ce3c3a0a25b59bc7351d5548603c7",
       "config_sha256": "e4bd25f4c122596261c74470eb84a938a6d90f4f04868883b0999b80009daf36",
       "cover_path": "/playablebatch1/localized-covers/en/110-mic_wake_puppy.png",
-      "check_sha256": "db8e5e3857c07cab4e6aa93d0eb9ce036fc6859ca2625255970844bdc84d38ef",
+      "check_sha256": "79020cb49b8d28980fc83eaf89fe4ff1a697b8ba87e4c75dba060279b8f35660",
       "manifest_sha256": "215868fda8eef0953df46197e0f3df2a9a5af39a57dc09dd81a4445923a420fe"
     },
     {
@@ -2300,7 +2300,7 @@
       "cover_sha256": "5a4b1d3fcb39ea475b6206f1b9c408e8e64ce3c3a0a25b59bc7351d5548603c7",
       "config_sha256": "cc44f1246d9a10a5c207bf24724cd30c0ca7855fadf7b170cf6eac6b28978260",
       "cover_path": "/playablebatch1/localized-covers/ja/110-mic_wake_puppy.png",
-      "check_sha256": "db8e5e3857c07cab4e6aa93d0eb9ce036fc6859ca2625255970844bdc84d38ef",
+      "check_sha256": "79020cb49b8d28980fc83eaf89fe4ff1a697b8ba87e4c75dba060279b8f35660",
       "manifest_sha256": "c2780a6fbea06d938839d5a6f44052ca8da7232fdd70ca21c6a579eff7b52121"
     },
     {
@@ -2314,7 +2314,7 @@
       "cover_sha256": "6b44dc8a07d73866c9daece5f73100a262566a875579a84711a0955d507a2c7b",
       "config_sha256": "77abca934eb4739d749a2c37184d10138d47c3c3532d978d8d3b836228939c36",
       "cover_path": "/playablebatch1/localized-covers/en/111-mic_sugar_animals.png",
-      "check_sha256": "1537bc578a76b3068c4377c42130e8de0b1ef66f68ce41853fb19f407dd630a7",
+      "check_sha256": "f5ea2a52f1d84b4d6f29dfb09cabca41f93061c7e6defb931d9df9da8f90ea42",
       "manifest_sha256": "fbcefa0eff46196ff875f3cb56245b6bb2e11c64e514ff9ac986514addc5bced"
     },
     {
@@ -2328,7 +2328,7 @@
       "cover_sha256": "6b44dc8a07d73866c9daece5f73100a262566a875579a84711a0955d507a2c7b",
       "config_sha256": "0c7354f434697c039af4ccb9598df27565d3b6159bab5c0ce0b7237d3d9c6228",
       "cover_path": "/playablebatch1/localized-covers/ja/111-mic_sugar_animals.png",
-      "check_sha256": "1537bc578a76b3068c4377c42130e8de0b1ef66f68ce41853fb19f407dd630a7",
+      "check_sha256": "f5ea2a52f1d84b4d6f29dfb09cabca41f93061c7e6defb931d9df9da8f90ea42",
       "manifest_sha256": "23c71c83435453e977977ca7941fcf1aecfb3d56f3c5448cbbf0804e4d46c1be"
     },
     {
@@ -2342,7 +2342,7 @@
       "cover_sha256": "200bb2f161aa8f7574fa1b23bd92e160bcfca43f083d2229a5aa146988b3a660",
       "config_sha256": "314819ad708760b731bb0437c1bf0c6a645be9b8e838f83d82e0d3aa874b4a27",
       "cover_path": "/playablebatch1/localized-covers/en/112-mic_pixel_dino.png",
-      "check_sha256": "1687cdea441b02bbb4e23068783201fc99d242ccc49acf74d514c0a3be4a5cb5",
+      "check_sha256": "6e60059e7e97fd7853cf963b3afcdbbf32e301d8ebb47dd480d7c6b7f3126335",
       "manifest_sha256": "a5c1c789829d5278ac06c4e3ce5cf097b77961f370b5902c92b66892003042c9"
     },
     {
@@ -2356,7 +2356,7 @@
       "cover_sha256": "200bb2f161aa8f7574fa1b23bd92e160bcfca43f083d2229a5aa146988b3a660",
       "config_sha256": "feb38cfcd8a3dad66bbf8fcd92d275545acc5065e9ec7e6ac1cdf70dcab1cb59",
       "cover_path": "/playablebatch1/localized-covers/ja/112-mic_pixel_dino.png",
-      "check_sha256": "1687cdea441b02bbb4e23068783201fc99d242ccc49acf74d514c0a3be4a5cb5",
+      "check_sha256": "6e60059e7e97fd7853cf963b3afcdbbf32e301d8ebb47dd480d7c6b7f3126335",
       "manifest_sha256": "53841a99ba4e7bd270804233eec8b91e4e41589d8d8fb6d8a57d15d0f58e5951"
     },
     {
@@ -2370,7 +2370,7 @@
       "cover_sha256": "d3c8e67927651bec1db1d8857ffb08c3e4dcbc202fde75056018ca1190425f12",
       "config_sha256": "3a88ac514527af9fadc0af799c2c308b3dc8bd429359c7795cc822d64ce844e6",
       "cover_path": "/playablebatch1/localized-covers/en/113-friends_avatar_merge.png",
-      "check_sha256": "aff2fe006259d2be073320cb6361c60900777fd7587b1b3d7e080c430bce803c",
+      "check_sha256": "e4218b2264abe3b1a436078d24e93dc8d9a28d3b08a993a33ecb06afbb056043",
       "manifest_sha256": "4c7e13ded58588424100c9893c7503de7ff4ed8375e6cda6bd4f925a661bb335"
     },
     {
@@ -2384,7 +2384,7 @@
       "cover_sha256": "d3c8e67927651bec1db1d8857ffb08c3e4dcbc202fde75056018ca1190425f12",
       "config_sha256": "b40c6f315317a2dc16a3598bb507cbe59114e6384fb2ac15b7a90b13ee8322fd",
       "cover_path": "/playablebatch1/localized-covers/ja/113-friends_avatar_merge.png",
-      "check_sha256": "aff2fe006259d2be073320cb6361c60900777fd7587b1b3d7e080c430bce803c",
+      "check_sha256": "e4218b2264abe3b1a436078d24e93dc8d9a28d3b08a993a33ecb06afbb056043",
       "manifest_sha256": "d0f7dca439955a8a69a5aaef127e904a38440cfc5a6c4503454f072a087a20e8"
     },
     {
@@ -2398,7 +2398,7 @@
       "cover_sha256": "ffa717e6580bfaa5b44c4c322e4af032f43a907b3eee323b8b00b048ca2384cf",
       "config_sha256": "d252b09e40ba6a86520ef923010bb27707afe625721ca922a6a311ef7a1ce46a",
       "cover_path": "/playablebatch1/localized-covers/en/114-friends_bubble_shooter.png",
-      "check_sha256": "d116161e490e8578f026e3ee5f0d304715d9457710f8e133b3323b21b16ecdac",
+      "check_sha256": "48176acf0b73c3732f3fff08f5dcea9f093aa7c32b74e45a70b3b109a7a0cb72",
       "manifest_sha256": "d43da6df25d1e0abd399b05e437e2c542e4b3a299469f0aad2d943e5571e0bf5"
     },
     {
@@ -2412,7 +2412,7 @@
       "cover_sha256": "ffa717e6580bfaa5b44c4c322e4af032f43a907b3eee323b8b00b048ca2384cf",
       "config_sha256": "e9f813c8cc5209d23f173e8091bb5078fd2f32adc48ff6fd105f59a28fa355d3",
       "cover_path": "/playablebatch1/localized-covers/ja/114-friends_bubble_shooter.png",
-      "check_sha256": "d116161e490e8578f026e3ee5f0d304715d9457710f8e133b3323b21b16ecdac",
+      "check_sha256": "48176acf0b73c3732f3fff08f5dcea9f093aa7c32b74e45a70b3b109a7a0cb72",
       "manifest_sha256": "efbb8a56a014c170dc689624d4cdc7af89097303adb707f99eb41471796f2cae"
     },
     {
@@ -2426,7 +2426,7 @@
       "cover_sha256": "b5bdf2bf3069045cbc157bf262cddda2a3134f40f9c13ebbbd998ef78742f4dd",
       "config_sha256": "b6449461c091c3fe0579175e7acd84b9e004ced4948a28937ba359a905d7931b",
       "cover_path": "/playablebatch1/localized-covers/en/115-friends_billiards.png",
-      "check_sha256": "558508291ad75812e7bf02189af8fd9d13884e5800d86a3b8bbc5cd0f497d826",
+      "check_sha256": "a0c799334e4ee1b50b7709e09d19caf918d16a4dc3d088b3f5013a55c101aeba",
       "manifest_sha256": "21d93eb458c4bffbaff7b6c485f87cca10528272831d03a37e0fe70d79217b41"
     },
     {
@@ -2440,7 +2440,7 @@
       "cover_sha256": "b5bdf2bf3069045cbc157bf262cddda2a3134f40f9c13ebbbd998ef78742f4dd",
       "config_sha256": "b1040c99b30107245ce825c96ff61cc2cb73b74720383cf716a3b2065fe09515",
       "cover_path": "/playablebatch1/localized-covers/ja/115-friends_billiards.png",
-      "check_sha256": "558508291ad75812e7bf02189af8fd9d13884e5800d86a3b8bbc5cd0f497d826",
+      "check_sha256": "a0c799334e4ee1b50b7709e09d19caf918d16a4dc3d088b3f5013a55c101aeba",
       "manifest_sha256": "6245003199f9d7d2e236192231802f954ccfa12644113b20c4d957696553e3f1"
     },
     {
@@ -2454,7 +2454,7 @@
       "cover_sha256": "6909b1295f1d76506b55dd3a0d8cc4265fcaa97e4ae9bffa541ea939f7e95dea",
       "config_sha256": "20cbb3ff78c875f324260cf7fe10cd642c5d1ac13146a7db6b0a619bd5bd44b3",
       "cover_path": "/playablebatch1/localized-covers/en/116-friends_bowling.png",
-      "check_sha256": "98f3a3c86dfd8eb0bbf4f22af584313076c5561975a7a15073d68f4d70d215b7",
+      "check_sha256": "64c6aa10660f0712080b408a404ce88705e40b0b871685150638abc9dad3e293",
       "manifest_sha256": "5601e0b22dbf45f5478053b72f1d73f06591fa0c9ff2884bc4dced8133fef507"
     },
     {
@@ -2468,7 +2468,7 @@
       "cover_sha256": "6909b1295f1d76506b55dd3a0d8cc4265fcaa97e4ae9bffa541ea939f7e95dea",
       "config_sha256": "d20f035d0b65e47c05b86633911528dc9748748caafdb3426b98606c45e4d64d",
       "cover_path": "/playablebatch1/localized-covers/ja/116-friends_bowling.png",
-      "check_sha256": "98f3a3c86dfd8eb0bbf4f22af584313076c5561975a7a15073d68f4d70d215b7",
+      "check_sha256": "64c6aa10660f0712080b408a404ce88705e40b0b871685150638abc9dad3e293",
       "manifest_sha256": "269fde03e8393faec0a3b44bbb89d26b3ccfef790f7444ac5fc57fb21d53439d"
     },
     {
@@ -2482,7 +2482,7 @@
       "cover_sha256": "c9046aa6017f5f7af7be6b59d31f6ff11fb5a64dcd274ba37498e50e15fdde63",
       "config_sha256": "aeac9c75b94cfbbdd9e6882f4be4c4ffe19a14f241094052812606b650c47660",
       "cover_path": "/playablebatch1/localized-covers/en/117-friends_whack_a_mole.png",
-      "check_sha256": "30edf62decc07707d127ece13a69f4385b4c7cc13883c4fc79eeaf3a501d635d",
+      "check_sha256": "cf923d51809228ea92fc4b7d2de78109f432d9d78fc95247f05fee573a08e5f9",
       "manifest_sha256": "b536739990055f1db519d3b71ce9c48919eca2c7643db6ce461126c4c572c6fc"
     },
     {
@@ -2496,7 +2496,7 @@
       "cover_sha256": "c9046aa6017f5f7af7be6b59d31f6ff11fb5a64dcd274ba37498e50e15fdde63",
       "config_sha256": "353d983495b8530698bdce0878aaa2383e43f2889a6e1260dced6e64fb3f4402",
       "cover_path": "/playablebatch1/localized-covers/ja/117-friends_whack_a_mole.png",
-      "check_sha256": "30edf62decc07707d127ece13a69f4385b4c7cc13883c4fc79eeaf3a501d635d",
+      "check_sha256": "cf923d51809228ea92fc4b7d2de78109f432d9d78fc95247f05fee573a08e5f9",
       "manifest_sha256": "a836382d45579c18755cf847db8f6f34a71799dc36a6b25edee08b58890964fc"
     },
     {
@@ -2510,7 +2510,7 @@
       "cover_sha256": "58c6253f02c2182c5a0546d41d8b61a0034e10824479a3bd96d9a32ddb0658c8",
       "config_sha256": "3db9d47b677507b26a0b717d9a7d2c5c17e1faae4f41da7311abb671d2774645",
       "cover_path": "/playablebatch1/localized-covers/en/118-friends_connect_four.png",
-      "check_sha256": "d671ee27a838b4e18ec7711ae284503f37b0540aafbc31fb428fc506a760dea0",
+      "check_sha256": "19e7395573691a38fed2f34c9a54b8967b9a2e735a8076ad8fb5f4ec74f2bf14",
       "manifest_sha256": "c9bd5d418fc3b63b0769bffec1862b99530e753cd1bcb957a43f0feba9fe03fd"
     },
     {
@@ -2524,7 +2524,7 @@
       "cover_sha256": "58c6253f02c2182c5a0546d41d8b61a0034e10824479a3bd96d9a32ddb0658c8",
       "config_sha256": "86021ac1247eaa9d934c7b018fc5f5c08fcc69b8ca28b437eece754bf67e62f7",
       "cover_path": "/playablebatch1/localized-covers/ja/118-friends_connect_four.png",
-      "check_sha256": "d671ee27a838b4e18ec7711ae284503f37b0540aafbc31fb428fc506a760dea0",
+      "check_sha256": "19e7395573691a38fed2f34c9a54b8967b9a2e735a8076ad8fb5f4ec74f2bf14",
       "manifest_sha256": "817cd742fb93646ec06627a691e9650f26dd11f856237d3cbb37b53a1636e61c"
     },
     {
@@ -2538,7 +2538,7 @@
       "cover_sha256": "a40723ba7af5afe2798487a4be371f0b0d9a910bc8b5c4613554b89dcb3666d6",
       "config_sha256": "02a390d4ef734e0f856acffc7faba8122931ccdea2d7e92c184fdacf480ce879",
       "cover_path": "/playablebatch1/localized-covers/en/119-friends_tic_tac_toe.png",
-      "check_sha256": "b3eb6c8443ffc70b4aab388cda3d2500a887e9a7914f17868d6d938e61dd6135",
+      "check_sha256": "d8bab3e02dab2ad05fcb7f5476835d5014a0f8b351abbd1282f15fe26bc572f1",
       "manifest_sha256": "65046d978b1dc79549d6829ce019152bd4afc45c26ee282abe660ea54352c2a1"
     },
     {
@@ -2552,7 +2552,7 @@
       "cover_sha256": "a40723ba7af5afe2798487a4be371f0b0d9a910bc8b5c4613554b89dcb3666d6",
       "config_sha256": "c87f22e07adb0a50cbefa8acb1a12d64b485262e80a39633efcb19c46c3a5c29",
       "cover_path": "/playablebatch1/localized-covers/ja/119-friends_tic_tac_toe.png",
-      "check_sha256": "b3eb6c8443ffc70b4aab388cda3d2500a887e9a7914f17868d6d938e61dd6135",
+      "check_sha256": "d8bab3e02dab2ad05fcb7f5476835d5014a0f8b351abbd1282f15fe26bc572f1",
       "manifest_sha256": "b24a76465a8ed3574932927c9530293d22bd2c0eaf315fe6a2a804319af072bb"
     },
     {
@@ -2566,7 +2566,7 @@
       "cover_sha256": "272c174dddabb1de7c4c2d55732875abb2de17abf56cfc57d50324006474174d",
       "config_sha256": "d2283af3a4225495a424a288c4d371202caaacc43b37fffd8248197d844fd6d2",
       "cover_path": "/playablebatch1/localized-covers/en/120-friends_award_scratch.png",
-      "check_sha256": "e090246f95996a4547c2c600c45cf08c2fe391292ccf7269a7dbe9ea1403a4a1",
+      "check_sha256": "192349c87f7da372caa450ede15b19492f8699f1a9e562a456757d6a1e9273a1",
       "manifest_sha256": "6b2268369423335988aac8cdc43850a200b39f386705e1be3fd64312e5b594bd"
     },
     {
@@ -2580,7 +2580,7 @@
       "cover_sha256": "272c174dddabb1de7c4c2d55732875abb2de17abf56cfc57d50324006474174d",
       "config_sha256": "a0fd8b8576c42b3cbd8d69c47ddfb914aa42af0e408d520da89478f0c5c4d703",
       "cover_path": "/playablebatch1/localized-covers/ja/120-friends_award_scratch.png",
-      "check_sha256": "e090246f95996a4547c2c600c45cf08c2fe391292ccf7269a7dbe9ea1403a4a1",
+      "check_sha256": "192349c87f7da372caa450ede15b19492f8699f1a9e562a456757d6a1e9273a1",
       "manifest_sha256": "0e2a7e1e4c32e7b3612db579304b69e66c00972508033d3bcb53b08dcc57104f"
     },
     {
@@ -2594,7 +2594,7 @@
       "cover_sha256": "accfaaec4e100daa3251816fe4df7b86ee5cf06233bad70f67c4811e28966a01",
       "config_sha256": "bb4240526411f3ab7a818cff1be2a1388ccd8b78fdc2c7ec7ec99be9418bfaf2",
       "cover_path": "/playablebatch1/localized-covers/en/121-friends_tilt_pick.png",
-      "check_sha256": "c2ce76db98643b7c468cdce3b2df8c657c308cb37f5ce365ac1f48e31f0ca885",
+      "check_sha256": "fb36993122e2a07cc83e889e12149e99d1c49933e6fcc86b8b296756cca9480b",
       "manifest_sha256": "a2198bdd23a56e0c78e7aca7c32fb245b0a785d251651973285d8525eb72ac75"
     },
     {
@@ -2608,7 +2608,7 @@
       "cover_sha256": "0263218194a8d42cbbe9ef7adbcb900ab228c65536abfb135004f9d77875f5a7",
       "config_sha256": "fc4bf4c9dfef050c4bdf3947cb7f1e68a3210606d2762694a90b96ca826adf04",
       "cover_path": "/playablebatch1/localized-covers/ja/121-friends_tilt_pick.png",
-      "check_sha256": "c2ce76db98643b7c468cdce3b2df8c657c308cb37f5ce365ac1f48e31f0ca885",
+      "check_sha256": "fb36993122e2a07cc83e889e12149e99d1c49933e6fcc86b8b296756cca9480b",
       "manifest_sha256": "c7eacc16166abf47edf0929063beb246671e8c2ade8a8eb7ab0da1658de49114"
     },
     {
@@ -2622,7 +2622,7 @@
       "cover_sha256": "471a8ca34fef1cc38f2648f4969892e86a7c0de72d5fec3f75b44ea11011009d",
       "config_sha256": "05ed80e13c1ba91e2e97774825741aa028b281ace1c97628f5c7d7e1396b2672",
       "cover_path": "/playablebatch1/localized-covers/en/122-friends_crystal_fortune.png",
-      "check_sha256": "8f045ce7aee41324f0c92d5310ae6ba7ba9271ed051999b5e4180f42d7f0d354",
+      "check_sha256": "2c530edb4498f1c3b06be00e1cf5e54f3fd938308d03346d737cfe53b59632b8",
       "manifest_sha256": "dfef4da3879dffa038558420a33a3c85139e94d803aaaddcdfe07e2191fae017"
     },
     {
@@ -2636,7 +2636,7 @@
       "cover_sha256": "471a8ca34fef1cc38f2648f4969892e86a7c0de72d5fec3f75b44ea11011009d",
       "config_sha256": "5710bdb25cfcc0b38cdc293e8413c401267aff08d98f4097b46b7996f27203ae",
       "cover_path": "/playablebatch1/localized-covers/ja/122-friends_crystal_fortune.png",
-      "check_sha256": "8f045ce7aee41324f0c92d5310ae6ba7ba9271ed051999b5e4180f42d7f0d354",
+      "check_sha256": "2c530edb4498f1c3b06be00e1cf5e54f3fd938308d03346d737cfe53b59632b8",
       "manifest_sha256": "1e4bd1b3c5ab98ab73fd16674c4b4ca433b4e4b17d03b4e8409ab25d9d62ab13"
     },
     {
@@ -2650,7 +2650,7 @@
       "cover_sha256": "3d0089b4100c5bf64e904a2e834db50ade18fee8e4134e88e1adefc157253f20",
       "config_sha256": "92d5309c104f478e431666eea66de53055da6be44218acba3b473e720625acc0",
       "cover_path": "/playablebatch1/localized-covers/en/123-friends_personality_quiz.png",
-      "check_sha256": "28907a3e8a8cb9157706ee05ed291a7028ada3b786cde9b9290120b7abd902d9",
+      "check_sha256": "4c120e496123a6b60e5f4ab54da9db1fd0cd0e4c69ecfdb649532607075dbbe3",
       "manifest_sha256": "4fb463d83ab621f1bbe0a407148e1dbd225d9b98e18f51a7862c63fa4e2c6dc7"
     },
     {
@@ -2664,7 +2664,7 @@
       "cover_sha256": "f2d76194b3f722fc1b87b55143300a30fc2ac3508dab5d53dfbcaab8e6466506",
       "config_sha256": "462c5dd906153e67de32975b1e0a355a518828645f58e92c393c913efb29e067",
       "cover_path": "/playablebatch1/localized-covers/ja/123-friends_personality_quiz.png",
-      "check_sha256": "28907a3e8a8cb9157706ee05ed291a7028ada3b786cde9b9290120b7abd902d9",
+      "check_sha256": "4c120e496123a6b60e5f4ab54da9db1fd0cd0e4c69ecfdb649532607075dbbe3",
       "manifest_sha256": "000b7905d5dd35fe4258118eb0798f8ec98704888710c43781097498c710aeea"
     },
     {
@@ -2678,7 +2678,7 @@
       "cover_sha256": "a97ccbf32b2158450b5448dca2aa97398a4bc733027d13d9a8401d15b3c77790",
       "config_sha256": "3144dba44312557a8531ccf232318ac4fb94eb6f8b93b28f922f949f0bd9cb24",
       "cover_path": "/playablebatch1/localized-covers/en/124-meme_klondike.png",
-      "check_sha256": "9413de9df49b95bc4f7ba018c5fea9bbb4525a9eaec747b97cb4dc6cb050a847",
+      "check_sha256": "f3060223358eb41fe09af0938b8fc8b000041972154b6de611f08e511fa10552",
       "manifest_sha256": "1b030d710c18008dc78a1f6195bfbe24f024c55477901cb2df0929a6a7abf629"
     },
     {
@@ -2692,7 +2692,7 @@
       "cover_sha256": "a97ccbf32b2158450b5448dca2aa97398a4bc733027d13d9a8401d15b3c77790",
       "config_sha256": "9f287a0c1f2b273b29224220f0ca444264d4bbca22fb71e40ba0f00e50722ab8",
       "cover_path": "/playablebatch1/localized-covers/ja/124-meme_klondike.png",
-      "check_sha256": "9413de9df49b95bc4f7ba018c5fea9bbb4525a9eaec747b97cb4dc6cb050a847",
+      "check_sha256": "f3060223358eb41fe09af0938b8fc8b000041972154b6de611f08e511fa10552",
       "manifest_sha256": "1cf7c77b796e02bd9b10e4287b26b2882de835c3b66dc8cf007a0c1b8e05d2b6"
     },
     {
@@ -2706,7 +2706,7 @@
       "cover_sha256": "403491b8c3f2ef09f7416c399b3940fe175a9495b08e168e43814836a5cec6c8",
       "config_sha256": "a05ebdc5eae16d9f08bd1ac63ff8fd811b4631b16783d7c4cd641e3bdcafc685",
       "cover_path": "/playablebatch1/localized-covers/en/125b-acupuncture_flick_125b.png",
-      "check_sha256": "ca13704a5dc6d55aa6454f67b002f02d312556acbbb3218142ebcee8e84df549",
+      "check_sha256": "40a58c33c9534b50374ae35b87b2e776a1b2d961193c0c7870e0fe5f0d299f1c",
       "manifest_sha256": "576f6ca3acdc51efa6993343b0e9df627d756464fafc52f37d8de80269f5f11f"
     },
     {
@@ -2720,7 +2720,7 @@
       "cover_sha256": "403491b8c3f2ef09f7416c399b3940fe175a9495b08e168e43814836a5cec6c8",
       "config_sha256": "b053ed3bd4ff1be5fa67b487e77bbb593aeec36b8a847f8f0daf9edd9bcdad5c",
       "cover_path": "/playablebatch1/localized-covers/ja/125b-acupuncture_flick_125b.png",
-      "check_sha256": "ca13704a5dc6d55aa6454f67b002f02d312556acbbb3218142ebcee8e84df549",
+      "check_sha256": "40a58c33c9534b50374ae35b87b2e776a1b2d961193c0c7870e0fe5f0d299f1c",
       "manifest_sha256": "f805fdb8c432773c889cb05f91f15b5c7fa25e0e0dabc5234d207e59ae3a861f"
     },
     {
@@ -2734,7 +2734,7 @@
       "cover_sha256": "de2b52d4807afa60adf6e2f4e9527f2f1e5ea66387630905fed623e7318849e9",
       "config_sha256": "07d1141f223f2ceb4b88614dc182ae2402f34e8ca339319eafdadb1e96250bb7",
       "cover_path": "/playablebatch1/localized-covers/en/126-neon_ufo_runner_r1.png",
-      "check_sha256": "7c812d8192b6ddc029e98400d088c8947984ef2ad24b0c31b3d9068e9f713368",
+      "check_sha256": "b01f4b8cc3001c0f8d408e6846a73bf6f46f8a1e5bc5635d7bac6f5fe74be9c5",
       "manifest_sha256": "134dce43530ba6ca6918f30f177b695588b9f357fa99dea75fcb150c3fd35951"
     },
     {
@@ -2748,7 +2748,7 @@
       "cover_sha256": "de2b52d4807afa60adf6e2f4e9527f2f1e5ea66387630905fed623e7318849e9",
       "config_sha256": "ca9ed1257df5de5e94f751162bf0ed50635fa06602f337d6fec31d985a3ac938",
       "cover_path": "/playablebatch1/localized-covers/ja/126-neon_ufo_runner_r1.png",
-      "check_sha256": "7c812d8192b6ddc029e98400d088c8947984ef2ad24b0c31b3d9068e9f713368",
+      "check_sha256": "b01f4b8cc3001c0f8d408e6846a73bf6f46f8a1e5bc5635d7bac6f5fe74be9c5",
       "manifest_sha256": "98f3f7f4c079283717c2df2f44e75a35054633bb5366a79db8509ddb1c2e1561"
     },
     {
@@ -2762,7 +2762,7 @@
       "cover_sha256": "5bbd74d07a9e21bf4bdad4eb531e2cf6e86e7c654f8e4a82fe2d4a2e2ce642d0",
       "config_sha256": "820fb611a1d9e8fbc4c325bd3f41fcd1215d13fbba9b49dc3a1cc58e4780037b",
       "cover_path": "/playablebatch1/localized-covers/en/127-orbit_switch_r1.png",
-      "check_sha256": "69b0e284556ca16a843fcc76d232eb7480570a8254e26c6e004257661744f936",
+      "check_sha256": "870bd19e701e79aa09b38b70afc9606dbfa6c072e4b5e8a2f4b5c8666ddc5b8e",
       "manifest_sha256": "f515a07515ea1bcb74a9599f1176a2e1091fd965851075c43a6d51938aad5416"
     },
     {
@@ -2776,8 +2776,10 @@
       "cover_sha256": "6c77b27275fbd55a164f27d030d0b9ba22ea5923b0bd93efcf213288ad45283e",
       "config_sha256": "a20ec675448cfdcdf6336fcc590292fce2b4405a82456491381aa4874eb288d9",
       "cover_path": "/playablebatch1/localized-covers/ja/127-orbit_switch_r1.png",
-      "check_sha256": "69b0e284556ca16a843fcc76d232eb7480570a8254e26c6e004257661744f936",
+      "check_sha256": "870bd19e701e79aa09b38b70afc9606dbfa6c072e4b5e8a2f4b5c8666ddc5b8e",
       "manifest_sha256": "e82fceb5d6d9914cb9d3358bc014cf498eb4f7b8b69c1793c0a045ce3c85dd4b"
     }
-  ]
+  ],
+  "check_profile": "portable remote-compatible contract; local restricted-browser tested",
+  "remote_check_acceptance": false
 }

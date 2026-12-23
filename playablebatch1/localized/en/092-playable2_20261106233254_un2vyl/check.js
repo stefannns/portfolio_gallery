@@ -1,20 +1,36 @@
-async function checkGameplay(page) {
+async function checkGameplay(page, checkRecord) {
   const scene = page.locator('.scene canvas');
-  await scene.waitFor({ state: 'visible' });
+  await scene.waitFor({
+    state: 'visible'
+  });
   const box = await scene.boundingBox();
   await page.mouse.move(box.x + box.width * .45, box.y + box.height * .5);
   await page.mouse.down();
-  await page.mouse.move(box.x + box.width * .65, box.y + box.height * .5, { steps: 5 });
+  await page.mouse.move(box.x + box.width * .65, box.y + box.height * .5, {
+    steps: 5
+  });
+  await page.screenshot({
+    path: '.preview/check-playing.png'
+  });
+  checkRecord.screenshots.push('.preview/check-playing.png');
   await page.mouse.up();
-  await page.getByRole('button', { name: "Brake", exact: true }).waitFor({ state: 'visible' });
-  return { ok: true };
-};
+  await page.getByRole('button', {
+    name: "Brake",
+    exact: true
+  }).waitFor({
+    state: 'visible'
+  });
+  return {
+    ok: true
+  };
+}
+;
 
-module.exports = async function check(page, ctx = {}) {
-  const fs = require('fs'), path = require('path');
-  const out = ctx.outputDir || path.resolve(ctx.workDir || process.cwd(), '.preview');
-  fs.mkdirSync(out, {recursive:true});
-  const report = {ok:false, screenshots:[]};
+module.exports = async function check(page) {
+  const report = { ok: false, screenshots: [] };
+  const pageErrors = [];
+  const onPageError = error => pageErrors.push(String(error));
+  page.on('pageerror', onPageError);
   try {
     await page.waitForFunction(() => {
       const root = document.getElementById('root');
@@ -22,21 +38,25 @@ module.exports = async function check(page, ctx = {}) {
         const r = node.getBoundingClientRect();
         return r.width > 0 && r.height > 0;
       });
-    }, null, {timeout:8500});
+    }, null, { timeout: 8500 });
     await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({path:path.join(out, 'initial.png')});
-    report.screenshots.push('initial.png');
-    const result = await checkGameplay(page, ctx);
-    if (result?.ok !== true) throw new Error('Gameplay assertion failed');
-    await page.screenshot({path:path.join(out, 'gameplay.png')});
-    report.screenshots.push('gameplay.png');
-    report.gameplay = result;
+    await page.screenshot({ path: '.preview/initial.png' });
+    report.screenshots.push('.preview/initial.png');
+    report.gameplay = await checkGameplay(page, report);
+    if (report.gameplay?.ok !== true) throw new Error('Gameplay assertion failed');
+    await page.screenshot({ path: '.preview/gameplay.png' });
+    report.screenshots.push('.preview/gameplay.png');
+    if (pageErrors.length) throw new Error(pageErrors.join('\n'));
     report.ok = true;
     return report;
-  } catch(error) {
-    report.error = String(error.message || error);
+  } catch (error) {
+    report.error = String(error?.message ?? error);
     throw error;
   } finally {
-    fs.writeFileSync(path.join(out, 'check-report.json'), JSON.stringify(report,null,2)+'\n');
+    try { page.off('pageerror', onPageError); } catch { report.cleanupFailed = true; }
+    if (pageErrors.length) report.pageErrors = pageErrors;
+    try { console.log('CHECK_REPORT ' + JSON.stringify(report)); } catch (diagnosticError) {
+      if (report.ok) throw diagnosticError;
+    }
   }
 };

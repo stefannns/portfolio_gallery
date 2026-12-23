@@ -1,15 +1,10 @@
 // Runner owns navigation and viewport. Evidence stays outside delivery files.
-let PLAYABLE_CHECK_DIR;
+
 // Gate 3 entry for the platform runner: module.exports = async (page, ctx) => {}
 // Loads the game (it opens straight into level 1) and makes one real pointer match.
 module.exports = async function check(page, ctx) {
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
-  const shot = async name => {
-    if (ctx && ctx.outputDir) await page.screenshot({
-      path: require('path').join(ctx.outputDir, name + '.png')
-    });
-  };
   const state = () => page.evaluate(() => {
     const root = document.querySelector('[data-game="pet-shop-pattern-match"]');
     const rb = root.getBoundingClientRect();
@@ -54,7 +49,10 @@ module.exports = async function check(page, ctx) {
   let s = await state();
   if (s.children < 2) throw new Error('first screen has no content');
   if (s.phase !== 'play') throw new Error('expected the game to open in play, got ' + s.phase);
-  await shot('initial');
+  await page.screenshot({
+    path: ".preview/initial.png",
+    timeout: 10000
+  });
   await page.waitForFunction(() => document.querySelector('[data-game]').dataset.phase === 'play', null, {
     timeout: 5000
   });
@@ -62,7 +60,10 @@ module.exports = async function check(page, ctx) {
   s = await state();
   if (s.dogs.filter(d => d.operable).length < 1) throw new Error('no pup can be picked up');
   if (s.cells.length !== 6) throw new Error('expected 6 frames, got ' + s.cells.length);
-  await shot('playing');
+  await page.screenshot({
+    path: ".preview/playing.png",
+    timeout: 10000
+  });
 
   // one real drag: a pickable pup into a fully visible frame with the same pattern
   let pair = null;
@@ -86,7 +87,10 @@ module.exports = async function check(page, ctx) {
   s = await state();
   if (s.score !== 10 || s.streak !== 1) throw new Error('a correct match did not score 10 (score ' + s.score + ', streak ' + s.streak + ')');
   if (s.cells.find(x => x.i === c.i).status !== 'filled') throw new Error('the frame did not keep the pup');
-  await shot('matched');
+  await page.screenshot({
+    path: ".preview/matched.png",
+    timeout: 10000
+  });
   if (errors.length) throw new Error(errors.join('\n'));
   return {
     passed: true,
@@ -94,21 +98,48 @@ module.exports = async function check(page, ctx) {
     pageerrors: errors
   };
 };
-
 const PLAYABLE_GAMEPLAY_CHECK = module.exports;
-module.exports = async(page,ctx={})=>{
- const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
- PLAYABLE_CHECK_DIR=path.resolve(ctx.outputDir||process.env.PLAYABLE_QA_DIR||(process.env.PREVIEW_RESULT?path.dirname(process.env.PREVIEW_RESULT):fs.mkdtempSync(path.join(os.tmpdir(),'playable-check-'))));
- fs.mkdirSync(PLAYABLE_CHECK_DIR,{recursive:true});
- const errors=[],onError=e=>errors.push(String(e));page.on('pageerror',onError);
- const started=Date.now();let result;
- try{
-  await page.waitForFunction(()=>document.getElementById('root')?.childElementCount>0,null,{timeout:8000});
-  await page.screenshot({path:path.join(PLAYABLE_CHECK_DIR,'first-frame.png')});
-  result=await PLAYABLE_GAMEPLAY_CHECK(page,ctx);
-  if(errors.length)throw Error(errors.join('\n'));
-  await page.screenshot({path:path.join(PLAYABLE_CHECK_DIR,'after-action.png')});
-  const report={id:"11b",locale:"en",ok:true,elapsed_ms:Date.now()-started,scope:'first frame and authored gameplay checks',details:result||null,physical_device_verified:false};
-  fs.writeFileSync(path.join(PLAYABLE_CHECK_DIR,'check-report.json'),JSON.stringify(report,null,2));return report;
- }catch(e){fs.writeFileSync(path.join(PLAYABLE_CHECK_DIR,'check-report.json'),JSON.stringify({id:"11b",locale:"en",ok:false,error:String(e),page_errors:errors},null,2));throw e;}finally{page.off('pageerror',onError);}
+module.exports = async (page, ctx = {}) => {
+  const errors = [],
+    onError = e => errors.push(String(e));
+  page.on('pageerror', onError);
+  const started = Date.now();
+  let result;
+  try {
+    await page.waitForFunction(() => document.getElementById('root')?.childElementCount > 0, null, {
+      timeout: 8000
+    });
+    await page.screenshot({
+      path: ".preview/first-frame.png"
+    });
+    result = await PLAYABLE_GAMEPLAY_CHECK(page, ctx);
+    if (errors.length) throw Error(errors.join('\n'));
+    await page.screenshot({
+      path: ".preview/after-action.png"
+    });
+    const report = {
+      id: "11b",
+      locale: "en",
+      ok: true,
+      elapsed_ms: Date.now() - started,
+      scope: 'first frame and authored gameplay checks',
+      details: result || null,
+      physical_device_verified: false
+    };
+    console.log("CHECK_REPORT " + JSON.stringify(report));
+    return report;
+  } catch (e) {
+    console.log("CHECK_REPORT " + JSON.stringify({
+      id: "11b",
+      locale: "en",
+      ok: false,
+      error: String(e),
+      page_errors: errors
+    }));
+    throw e;
+  } finally {
+    try {
+      page.off('pageerror', onError);
+    } catch (cleanupError) {}
+  }
 };
