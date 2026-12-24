@@ -68,12 +68,8 @@ module.exports = async function check(page, context = {}) {
     assert.ok(first.length > 1000, 'First frame is empty');
     await tap('.machine-shutter', 1100);
     if (!(await page.evaluate(() => document.querySelector('video')?.videoWidth > 0))) {
-      await loc('input[type=file]').setInputFiles({
-        name: 'test.png',
-        mimeType: 'image/png',
-        buffer: first
-      });
-      report.input = 'Uploaded the opening screenshot via the photo picker';
+      await tap('.camera-controls .sample-photo', 350);
+      report.input = 'Selected a bundled photo';
       await see('.primary');
     } else {
       report.input = 'Camera stream';

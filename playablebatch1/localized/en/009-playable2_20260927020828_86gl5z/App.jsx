@@ -39,7 +39,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "MATCH_THRESHOLD",
     "kind": "number",
-    "label": "匹配成功阈值(%)",
+    "label": "Required color match (%)",
     "value": 90,
     "default": 90,
     "min": 50,
@@ -48,64 +48,64 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "TXT_LEVEL",
-    "label": "关卡文案",
+    "label": "Level label",
     "value": "LEVEL",
     "default": "LEVEL",
     "max_length": 15
   }, {
     "id": "TXT_TARGET",
-    "label": "目标颜色文案",
+    "label": "Target color label",
     "value": "Target Color",
     "default": "Target Color",
     "max_length": 25
   }, {
     "id": "TXT_MATCH",
-    "label": "匹配进度文案",
+    "label": "Match progress label",
     "value": "Match",
     "default": "Match",
     "max_length": 15
   }, {
     "id": "TXT_SUCCESS_MSG",
-    "label": "过关提示语",
+    "label": "Level complete message",
     "value": "Perfect Match!",
     "default": "Perfect Match!",
     "max_length": 30
   }, {
     "id": "TXT_NEXT",
-    "label": "下一关按钮",
+    "label": "Next level button",
     "value": "Next Level",
     "default": "Next Level",
     "max_length": 20
   }, {
     "id": "TXT_POST",
-    "label": "投稿按钮",
+    "label": "Post button",
     "value": "Post My Play",
     "default": "Post My Play",
     "max_length": 20
   }],
   "images": [{
     "id": "IMG_TUBE_RED",
-    "label": "红色颜料管",
+    "label": "Red paint tube",
     "path": "./assets/tube_red.webp",
     "replaceable": true
   }, {
     "id": "IMG_TUBE_YELLOW",
-    "label": "黄色颜料管",
+    "label": "Yellow paint tube",
     "path": "./assets/tube_yellow.webp",
     "replaceable": true
   }, {
     "id": "IMG_TUBE_BLUE",
-    "label": "蓝色颜料管",
+    "label": "Blue paint tube",
     "path": "./assets/tube_blue.webp",
     "replaceable": true
   }, {
     "id": "IMG_TUBE_WHITE",
-    "label": "白色颜料管",
+    "label": "White paint tube",
     "path": "./assets/tube_white.webp",
     "replaceable": true
   }, {
     "id": "IMG_TUBE_BLACK",
-    "label": "黑色颜料管",
+    "label": "Black paint tube",
     "path": "./assets/tube_black.webp",
     "replaceable": true
   }],

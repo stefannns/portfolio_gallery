@@ -133,3 +133,27 @@ dialog .actions button{padding:9px 15px}
  nav.project-nav{height:auto;min-height:51px;flex-wrap:wrap;justify-content:flex-start;gap:0 16px;overflow:visible;padding-bottom:6px}
  nav.project-nav button{min-height:38px;flex:none}
 }
+
+.item img.bird-preview{object-fit:contain;background:linear-gradient(#8dc9e2,#eaf8f7);padding:3px}
+#downloads button{min-height:42px;color:var(--green);padding:8px}
+#covers-ja{gap:14px;overflow:auto;max-height:94dvh;align-items:center;padding:18px}
+#covers-ja>:not(img){width:100%;justify-content:space-between}
+#covers-ja .actions{gap:8px}
+#covers-ja select{flex:1;padding:9px 5px}
+#covers-ja img{flex:none;display:block;object-fit:contain;width:min(300px,100%);height:min(400px,54dvh);border-radius:10px}
+#covers-ja a{flex:1;padding:10px 4px;border-radius:9px;color:var(--green);background:var(--pale);font-size:13px}
+#covers-ja a:last-child{color:white;background:var(--green)}
+#covers-ja a:hover{filter:brightness(.94)}
+@media(max-width:460px){
+ #downloads button{font-size:12px;padding:8px 5px}
+ #downloads:has(button){gap:4px}
+ #downloads:has(button) a{padding:8px 3px}
+ #downloads:has(button) svg{display:none}
+ #covers-ja .actions button{padding:7px}
+}
+@media(max-width:400px){
+ #covers-ja{padding:14px}
+ #covers-ja .actions{gap:5px}
+ #covers-ja select{font-size:12px;padding:10px 1px}
+ #covers-ja .actions button{min-width:32px}
+}

@@ -134,7 +134,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "FLOAT_SPEED",
     "kind": "number",
-    "label": "悬浮动画速度",
+    "label": "浮遊アニメーションの速度",
     "value": 2.5,
     "default": 2.5,
     "min": 1,
@@ -143,39 +143,39 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "GAME_TITLE",
-    "label": "标题",
+    "label": "タイトル",
     "value": "着せ替え",
     "default": "着せ替え",
     "max_length": 20
   }],
   "images": [{
     "id": "BG_BASE",
-    "label": "原图(未穿)",
+    "label": "着せ替え前の画像",
     "path": "./assets/bg_base.webp",
     "replaceable": true
   }, {
     "id": "BG_A",
-    "label": "穿丝巾",
+    "label": "スカーフのみ着用",
     "path": "./assets/bg_a.webp",
     "replaceable": true
   }, {
     "id": "BG_B",
-    "label": "穿上衣",
+    "label": "トップスのみ着用",
     "path": "./assets/bg_b.webp",
     "replaceable": true
   }, {
     "id": "BG_AB",
-    "label": "穿丝巾和上衣",
+    "label": "スカーフとトップスを着用",
     "path": "./assets/bg_ab.webp",
     "replaceable": true
   }, {
     "id": "ITEM_A",
-    "label": "悬浮丝巾素材",
+    "label": "浮かぶスカーフの画像",
     "path": "./assets/item_a.webp",
     "replaceable": true
   }, {
     "id": "ITEM_B",
-    "label": "悬浮上衣素材",
+    "label": "浮かぶトップスの画像",
     "path": "./assets/item_b.webp",
     "replaceable": true
   }],

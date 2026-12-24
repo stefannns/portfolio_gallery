@@ -343,6 +343,7 @@ function PhotoPuzzleScene({
   resetCounter: i,
   difficulty: r,
   exportRef: s,
+  paused,
   showGuide: o
 }) {
   let a = React.useRef(null);
@@ -478,7 +479,7 @@ function PhotoPuzzleScene({
     W.observe(b);
     let G;
     let re = () => {
-      if (G = requestAnimationFrame(re), !c.current) return;
+      if (G = requestAnimationFrame(re), !c.current || paused.current) return;
       let ie = c.current;
       let be = performance.now();
       if (ie.isSnapping && ie.snapStartParams) {
@@ -610,9 +611,11 @@ function App() {
   let m = () => {
     phase === "playing" && p(!0);
   };
-  let [photoSource, setPhotoSource] = React.useState(null);
+  const [firstPicture, setFirstPicture] = React.useState(0);
+  const [choosing, setChoosing] = React.useState(false);
+  const paused = React.useRef(false);
+  const closeChoices = () => {paused.current = false; setChoosing(false);};
   let [notice, setNotice] = React.useState("");
-  let v = React.useRef(null);
   let S = React.useRef(null);
   React.useEffect(() => () => clearTimeout(S.current), []);
   let w = React.useRef(null);
@@ -665,20 +668,28 @@ function App() {
   }, []);
   let R = React.useRef(null);
   React.useEffect(() => {
-    if (phase === "playing") {
+    if (phase === "playing" && !choosing) {
       let D = performance.now() - o * 1000;
       R.current = setInterval(() => {
         a(Math.floor((performance.now() - D) / 1000));
       }, 1000);
     } else clearInterval(R.current);
     return () => clearInterval(R.current);
-  }, [phase, resetCount]);
-  let C = React.useMemo(() => settings ? [settings.BG_LEVEL_1, settings.BG_LEVEL_2, settings.BG_LEVEL_3].filter(Boolean) : [], [settings]);
+  }, [phase, resetCount, choosing]);
+  const photos = React.useMemo(() => settings ? [settings.BG_LEVEL_1, settings.BG_LEVEL_2, settings.BG_LEVEL_3].filter(Boolean) : [], [settings]);
+  const C = React.useMemo(() => photos.slice(firstPicture).concat(photos.slice(0, firstPicture)), [photos, firstPicture]);
+  const choosePicture = index => {
+    setFirstPicture(index);
+    closeChoices();
+    O();
+  };
   let O = async () => {
     enablePuzzleAudio().catch(() => {});
     playClick();
     setPhase("playing");
     setLevelIndex(0);
+    setNotice("");
+    p(false);
     a(0);
     setResetCount(D => D + 1);
   };
@@ -698,28 +709,26 @@ function App() {
     let P = D % 60;
     return `${I}:${P.toString().padStart(2, "0")}`;
   };
-  return <div className={"editorial-app"} data-state={phase} data-level={levelIndex + 1} style={{
+  return <div className={"editorial-app"} data-state={phase} data-level={levelIndex + 1} data-picture={C[levelIndex]} style={{
     "--tile": puzzleLevels[levelIndex].colour
-  }} onPointerDownCapture={m} onKeyDownCapture={m}>{(phase === "playing" || phase === "transition") && <PhotoPuzzleScene imgSrc={photoSource || C[levelIndex]} config={settings} onSnapComplete={L} resetCounter={u} difficulty={puzzleLevels[levelIndex]} exportRef={w} showGuide={phase === "playing" && levelIndex === 0 && !f && o < 6} key={levelIndex} />}{(phase === "playing" || phase === "transition") && <header className={"game-hud"}>{<div className={"level-progress"} aria-label={`写真 ${levelIndex + 1} / ${C.length}`}>{C.map((D, I) => <i className={I <= levelIndex ? "done" : ""} key={I} />)}</div>}{<time aria-label={"経過時間"}>{U(o)}</time>}</header>}{phase === "playing" && <footer className={"game-tools"}>{<button className={"icon-btn"} aria-label={"写真を選ぶ"} onClick={() => v.current.click()}>{<PuzzleToolIcon name={"photo"} />}</button>}{<button className={"icon-btn"} aria-label={"視点を戻す"} onClick={() => h(D => D + 1)}>{<PuzzleToolIcon name={"reset"} />}</button>}{<button className={"icon-btn"} aria-label={"画像を保存"} disabled={b} aria-busy={b} onClick={A}>{<PuzzleToolIcon name={"download"} />}</button>}</footer>}{phase === "transition" && <div className={"snap-feedback"} aria-label={"完成！"}>{<PuzzleToolIcon name={"check"} />}</div>}{phase === "idle" && <section className={"native-start"}>{<button aria-label={"パズルを始める"} onClick={O}>{"スタート"}</button>}</section>}{<input ref={v} type={"file"} accept={"image/*"} style={{
-      display: "none"
-    }} onChange={D => {
-      let I = D.target.files?.[0];
-      if (!I) return;
-      if (!I.type.startsWith("image/") || I.size > 20 * 1024 * 1024) {
-        setNotice("20MB未満の画像を選んでください。");
-        return;
-      }
-      let P = new FileReader();
-      P.onload = () => {
-        setPhotoSource(String(P.result));
-        setNotice("");
-        setLevelIndex(0);
-        a(0);
-        setResetCount(k => k + 1);
-        setPhase("playing");
-      };
-      P.readAsDataURL(I);
-    }} />}{notice && <p className={"upload-error"} role={"alert"}>{notice}</p>}{phase === "win" && <section className={"win-screen"}>{<div className={"win-gallery"}>{C.map((D, I) => <img src={photoSource || D} alt={`完成した写真 ${I + 1}`} key={I} />)}</div>}{<div className={"win-summary"}>{<PuzzleToolIcon name={"check"} />}{<time>{U(o)}</time>}</div>}{<button className={"icon-btn replay-btn"} aria-label={"もう一度"} onClick={O}>{<PuzzleToolIcon name={"reset"} />}</button>}</section>}</div>;
+  }} onPointerDownCapture={m} onKeyDownCapture={m}>{(phase === "playing" || phase === "transition") && <PhotoPuzzleScene imgSrc={C[levelIndex]} paused={paused} config={settings} onSnapComplete={L} resetCounter={u} difficulty={puzzleLevels[levelIndex]} exportRef={w} showGuide={phase === "playing" && levelIndex === 0 && !f && o < 6} key={resetCount + "-" + levelIndex} />}{(phase === "playing" || phase === "transition") && <header className={"game-hud"}>{<div className={"level-progress"} aria-label={`写真 ${levelIndex + 1} / ${C.length}`}>{C.map((D, I) => <i className={I <= levelIndex ? "done" : ""} key={I} />)}</div>}{<time aria-label={"経過時間"}>{U(o)}</time>}</header>}{phase === "playing" && !choosing && <footer className={"game-tools"}>{<button className={"icon-btn"} aria-label={"写真を選ぶ"} aria-haspopup="dialog" disabled={b} onClick={() => {paused.current = true; setChoosing(true);}}>{<PuzzleToolIcon name={"photo"} />}</button>}{<button className={"icon-btn"} aria-label={"視点を戻す"} onClick={() => h(D => D + 1)}>{<PuzzleToolIcon name={"reset"} />}</button>}{<button className={"icon-btn"} aria-label={"画像を保存"} disabled={b} aria-busy={b} onClick={A}>{<PuzzleToolIcon name={"download"} />}</button>}</footer>}{phase === "transition" && <div className={"snap-feedback"} aria-label={"完成！"}>{<PuzzleToolIcon name={"check"} />}</div>}{phase === "idle" && <section className={"native-start"}>{<button aria-label={"パズルを始める"} onClick={O}>{"スタート"}</button>}</section>}
+    {choosing && <div className="photo-choices" role="dialog" aria-modal="true" aria-labelledby="photo-title"
+      onKeyDown={event => {if (event.key === "Escape") closeChoices();}}
+      onClick={event => {if (event.target === event.currentTarget) closeChoices();}}>
+      <section className="photo-options">
+        <h2 id="photo-title">最初の写真を選ぶ</h2>
+        <p>写真を選ぶと、1枚目からやり直します。</p>
+        <div className="photo-list">
+          {photos.map((url, index) => <button className="photo-choice" key={index}
+            type="button" aria-pressed={firstPicture === index} onClick={() => choosePicture(index)}>
+            <img src={url} alt="" draggable={false} />
+            <span>{["ネコ", "ハト", "カピバラ"][index]}</span>
+          </button>)}
+        </div>
+        <button className="photo-back" type="button" autoFocus onClick={closeChoices}>戻る</button>
+      </section>
+    </div>}
+    {notice && <p className={"save-error"} role={"alert"}>{notice}</p>}{phase === "win" && <section className={"win-screen"}>{<div className={"win-gallery"}>{C.map((D, I) => <img src={D} alt={`完成した写真 ${I + 1}`} key={I} />)}</div>}{<div className={"win-summary"}>{<PuzzleToolIcon name={"check"} />}{<time>{U(o)}</time>}</div>}{<button className={"icon-btn replay-btn"} aria-label={"もう一度"} onClick={O}>{<PuzzleToolIcon name={"reset"} />}</button>}</section>}</div>;
 }
 function GameXk() {
   return <svg viewBox={"0 0 42 50"} aria-hidden={"true"}>{<path d={"M13 25V7c0-5 7-5 7 0v13c0-4 7-4 7 0v2c0-4 7-4 7 0v3c0-3 6-3 6 1v7c0 5-4 9-5 14H17c-1-5-4-8-7-12l-6-8c-3-4 2-8 5-5l4 3Z"} />}{<path className={"guide-fold"} d={"M20 21v8m7-6v7m7-4v6M18 41h16"} />}</svg>;
@@ -1214,7 +1223,21 @@ display:flex;align-items:center;justify-content:center;gap:12px}
 width:24px;height:24px}
 .replay-btn{
 align-self:center;border:1px solid #25251d;border-radius:50%;width:48px;height:48px;background:#f4f646}
-.upload-error{
+
+.photo-choices{position:absolute;inset:0;z-index:20;display:grid;place-items:center;padding:14px;background:#080a0dc4;overflow:auto;overscroll-behavior:contain}
+.photo-options{box-sizing:border-box;width:min(100%,430px);padding:clamp(12px,4cqw,20px);text-align:center;color:#25251d;background:#f7f5ec;border:1px solid #25251d;border-radius:0}
+.photo-options h2{margin:0 0 14px;font:700 clamp(17px,5cqw,22px)/1.25 Poppins,system-ui,sans-serif}
+.photo-options p{margin:-5px 0 16px;font:400 14px/1.45 Poppins,system-ui,sans-serif}
+.photo-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.photo-options button{font:600 clamp(12px,3.6cqw,15px)/1.3 Poppins,system-ui,sans-serif;touch-action:manipulation;color:inherit;cursor:pointer}
+.photo-choice{display:grid;align-content:start;min-width:0;gap:7px;padding:3px 3px 8px;box-sizing:border-box;background:transparent;border:2px solid transparent;border-radius:0}
+.photo-choice img{width:100%;height:clamp(68px,min(29cqw,32cqh),154px);object-fit:cover;display:block;border-radius:0;pointer-events:none}
+.photo-choice[aria-pressed=true]{border-color:#25251d}
+.photo-choice:focus-visible,.photo-back:focus-visible{outline:2px solid #25251d;outline-offset:2px}
+.photo-choice:active{transform:scale(.96)}
+.photo-back{margin-top:18px;padding:10px 22px;min-width:124px;min-height:44px;border:1px solid #25251d;border-radius:0;background:var(--tile);color:#25251d!important}
+
+.save-error{
 position:absolute;bottom:100px;left:30px;right:30px;margin:0;font-size:16px;background:#f7f5ec;z-index:8}
 .native-start{
 position:absolute;inset:0;display:grid;place-items:center}

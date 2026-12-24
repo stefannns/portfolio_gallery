@@ -154,16 +154,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-9-en.zip",
         "filename": "Playable-9-en.zip",
-        "bytes": 391078,
-        "sha256": "f64737311967df9b6172ea544bfad39fce9ab35451163d5c33b302e028c0a704",
+        "bytes": 391319,
+        "sha256": "97f22728e57be5c798d7262d8bc065e247a9a491eb0cddd002c98e0c99062f00",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-9-ja.zip",
         "filename": "Playable-9-ja.zip",
-        "bytes": 425905,
-        "sha256": "9bc8c9d309250f6223411846faf303773bc5a696fe1f4a4a7d8d54a47582906c",
+        "bytes": 426471,
+        "sha256": "50d8687bd1a618d9a83660bc888354d819533d3c3e2f29f6a450adb68ad0b9c0",
         "language": "ja",
         "format": "template-v1"
       }
@@ -936,16 +936,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-63-en.zip",
         "filename": "Playable-63-en.zip",
-        "bytes": 3991355,
-        "sha256": "2180979e8bbef1e80f590851dfd5f97e16a2e1499794ccae7e3d93142a23a5af",
+        "bytes": 3991881,
+        "sha256": "527379c740cd435406d93fc81da29ac6444b14aa6f6d3f39061db69c513c8188",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-63-ja.zip",
         "filename": "Playable-63-ja.zip",
-        "bytes": 4028682,
-        "sha256": "57c11bba717e74b64023e4c1466f82f2b41937a53dcb421d4637e41b7733cb4a",
+        "bytes": 4029519,
+        "sha256": "c8c1e9b6f98dca84aee635bccd8af11b017a9709fc057514a095d9731a5a446b",
         "language": "ja",
         "format": "template-v1"
       }
@@ -970,16 +970,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-64-en.zip",
         "filename": "Playable-64-en.zip",
-        "bytes": 1942499,
-        "sha256": "5f76d17b7bda0f3d10c1fce6b1b429018abe0e066cdd2857d3084c7b850bbeda",
+        "bytes": 1942481,
+        "sha256": "f2301f162dba8e64d67868fd66faa4e9d0392d8993b160afcc40cce83d6aa1fe",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-64-ja.zip",
         "filename": "Playable-64-ja.zip",
-        "bytes": 1969260,
-        "sha256": "45cd80510c3f9b8faf404febd8f4da4307f5e6ff78a63564c95082e4c8da7d59",
+        "bytes": 1969455,
+        "sha256": "793a4f3ed2d5977299aa84e37227676dca286ed5ac138121f5015e4aebbbb9a7",
         "language": "ja",
         "format": "template-v1"
       }
@@ -1004,16 +1004,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-65-en.zip",
         "filename": "Playable-65-en.zip",
-        "bytes": 3287189,
-        "sha256": "b4ec3b36d912127a80031b75dd64e1a0305f911788e2a2156a6c261f27a41c8a",
+        "bytes": 3287712,
+        "sha256": "9e041c2fed4b9e848a740760b97a6a5130bc921edc24b6225ecc1e1635b26f10",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-65-ja.zip",
         "filename": "Playable-65-ja.zip",
-        "bytes": 3314703,
-        "sha256": "404982cf092281d5ee3815f662410227e2ce70f4b561c05c69bc897c7bb18414",
+        "bytes": 3315350,
+        "sha256": "d3005e5d3b3e718691ed68ed7519e57950c3bfae1c87379a1f90691eb911038f",
         "language": "ja",
         "format": "template-v1"
       }
@@ -1038,16 +1038,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-66-en.zip",
         "filename": "Playable-66-en.zip",
-        "bytes": 2298877,
-        "sha256": "a0b6cc15a3b2fc7c675eef0a0bacbac206c90a9f7bb118b73ae8b307fadd95f0",
+        "bytes": 2299407,
+        "sha256": "76aa3ae0857fe6c86eece96db6bd33a5da52cab6b0f463c7ce0c126e15ca2ef7",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-66-ja.zip",
         "filename": "Playable-66-ja.zip",
-        "bytes": 2322985,
-        "sha256": "b94d45815d78f3a1eaf04dffb8bf4004dd0dcb99054d596222b82e3520a707ca",
+        "bytes": 2323721,
+        "sha256": "5f048e6781b0d219dd3b4b4a485752086f64b7df429063acfdc5165cb1ee07ee",
         "language": "ja",
         "format": "template-v1"
       }
@@ -1072,16 +1072,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-67-en.zip",
         "filename": "Playable-67-en.zip",
-        "bytes": 2359890,
-        "sha256": "448ba545babeceb2a0dc807b77f196a58342ac71229afc9ca6f1fe5b1d9e6f58",
+        "bytes": 2360385,
+        "sha256": "1496a0b4d3ce9cc36de08600e07ad3740e9dee87c88ccb3d3a8e2dabd3e5bc9c",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-67-ja.zip",
         "filename": "Playable-67-ja.zip",
-        "bytes": 2402567,
-        "sha256": "052d7aa7f331ef080239e13f72455d3d4768cd13d52abd35baa965ca0d89b6fa",
+        "bytes": 2403258,
+        "sha256": "430dd8e1299f3fff9c9571f38eb397a1881b2ddc2be0537d30926d80b75e3dda",
         "language": "ja",
         "format": "template-v1"
       }
@@ -1140,16 +1140,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-69-en.zip",
         "filename": "Playable-69-en.zip",
-        "bytes": 2874652,
-        "sha256": "db0eff1b98ce0be0e994b272664a9640e03cd2c2853a894803b867d4a9556fa6",
+        "bytes": 2875245,
+        "sha256": "8811342e9022f48f72d9823600e758274fabb4833d118176849043bf6625e25f",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-69-ja.zip",
         "filename": "Playable-69-ja.zip",
-        "bytes": 2903796,
-        "sha256": "6c434af1e8f6988e268ae6aafcac66b5c43bb4cc76b614c16ceebc67b42ecc00",
+        "bytes": 2904046,
+        "sha256": "1b4546b41a85f4258b43cadd326ce601a96b069beebd377f389d8903adc46851",
         "language": "ja",
         "format": "template-v1"
       }
@@ -1548,16 +1548,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-81-en.zip",
         "filename": "Playable-81-en.zip",
-        "bytes": 346265,
-        "sha256": "49a9aea434219884ddb65e4dc34927b8f345183788ebb846440179ef74aef516",
+        "bytes": 346677,
+        "sha256": "bef2ec73acef167dea0f74389ed5fd18320135d06321cd1a48587d2ea96765a7",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-81-ja.zip",
         "filename": "Playable-81-ja.zip",
-        "bytes": 418005,
-        "sha256": "1cc25641a6f58560e29ab31c445e831b9cc9e5e5041f2e368ace93594b10f6e6",
+        "bytes": 418799,
+        "sha256": "80bfbf941d1b97c8473a1a1b9e959d5c4ff2fbe37b07c019d83f8c779bf91367",
         "language": "ja",
         "format": "template-v1"
       }
@@ -1650,16 +1650,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-85-en.zip",
         "filename": "Playable-85-en.zip",
-        "bytes": 792895,
-        "sha256": "ca113f11f0b052e38c20e8bf28575c94633c3ff4143dfd82d9d70c449eadcbaa",
+        "bytes": 793970,
+        "sha256": "103a1bacb7df591059b72f8126396c9545c6a5fc500a78eae8ac82d105550270",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-85-ja.zip",
         "filename": "Playable-85-ja.zip",
-        "bytes": 866801,
-        "sha256": "b314b70e6d71e89d2529841a69f95f8299f194bf702969f8a8acf5735f0ccc33",
+        "bytes": 867874,
+        "sha256": "5061d86eeeaf015f247d752f3c70bf147ae9282f6a82975b0d64dbd858a33e12",
         "language": "ja",
         "format": "template-v1"
       }
@@ -2092,16 +2092,16 @@ window.PlayableGameDownloads = {
       "en": {
         "url": "/playablebatch1/translation/packs/Playable-87-en.zip",
         "filename": "Playable-87-en.zip",
-        "bytes": 989525,
-        "sha256": "7e53ccdc649e7a4463d63957df83dc54d9147842b126de5bdda97de43588b963",
+        "bytes": 989527,
+        "sha256": "9f083d69c25ed7faa76fecee72e8a03331f8c963f441d2af616102033d8fa0a0",
         "language": "en",
         "format": "template-v1"
       },
       "ja": {
         "url": "/playablebatch1/translation/packs/Playable-87-ja.zip",
         "filename": "Playable-87-ja.zip",
-        "bytes": 1033599,
-        "sha256": "ec9051f0a2796d8cbb95169c478e76d2c4836c468d967f558f935903f1bf890b",
+        "bytes": 1033849,
+        "sha256": "dda38ed431a5460d14b2c27968e2621311c6a407861a2963a8967320bab1fba8",
         "language": "ja",
         "format": "template-v1"
       }

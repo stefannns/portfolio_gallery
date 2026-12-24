@@ -136,7 +136,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "ITEM_SIZE",
     "kind": "number",
-    "label": "物品大小",
+    "label": "アイテムの大きさ",
     "value": 15,
     "default": 15,
     "min": 10,
@@ -145,45 +145,45 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "GAME_TITLE",
-    "label": "标题",
+    "label": "タイトル",
     "value": "隠れたアイテムを探そう！",
     "default": "隠れたアイテムを探そう！",
     "max_length": 30
   }, {
     "id": "SUCCESS_MSG",
-    "label": "成功提示",
+    "label": "クリア時のメッセージ",
     "value": "全部見つけた！",
     "default": "全部見つけた！",
     "max_length": 30
   }],
   "images": [{
     "id": "BG_MAIN",
-    "label": "主背景",
+    "label": "メイン背景",
     "path": "./assets/bg_main.webp",
     "replaceable": true
   }, {
     "id": "ITEM_1",
-    "label": "收集物1",
+    "label": "探すアイテム1",
     "path": "./assets/item_starfish.webp",
     "replaceable": true
   }, {
     "id": "ITEM_2",
-    "label": "收集物2",
+    "label": "探すアイテム2",
     "path": "./assets/item_shell.webp",
     "replaceable": true
   }, {
     "id": "ITEM_3",
-    "label": "收集物3",
+    "label": "探すアイテム3",
     "path": "./assets/item_coconut.webp",
     "replaceable": true
   }, {
     "id": "ITEM_4",
-    "label": "收集物4：树叶",
+    "label": "探すアイテム4（葉っぱ）",
     "path": "./assets/item_leaf.webp",
     "replaceable": true
   }, {
     "id": "ITEM_5",
-    "label": "收集物5：小鱼",
+    "label": "探すアイテム5（小魚）",
     "path": "./assets/item_fish.webp",
     "replaceable": true
   }],

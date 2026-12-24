@@ -33,14 +33,14 @@
     {
       "id": "GAME_TITLE",
       "value": "色さがし",
-      "label": "Game Title",
+      "label": "ゲームタイトル",
       "default": "色さがし",
       "max_length": 4
     },
     {
       "id": "BTN_RETRY",
       "value": "もう一度",
-      "label": "Btn Retry",
+      "label": "再挑戦ボタン",
       "default": "もう一度",
       "max_length": 4
     }

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-23-batch1-checkfix",
+  "version": "2026-12-24-playable-sync",
   "groups": [
     {
       "id": "all",
@@ -11,25 +11,25 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-All-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-All-EN-JA.zip",
-          "bytes": 440270001,
-          "sha256": "bac0aacdbb1b0d36ba87c1f81b60512e8cfcb54be6c61ec17468d4898dfc8343"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-All-EN-JA.zip",
+          "bytes": 449115668,
+          "sha256": "a8f9d88c7877340b7947fd7f323b264fe43b282d644be9d58726870e2b12e169"
         },
         {
           "language": "en",
           "label": "英文",
           "filename": "Playable-All-EN.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-All-EN.zip",
-          "bytes": 212365512,
-          "sha256": "56e8225e6a9e251708a0f8dce29ef77f48426a75eb6a1d0aa0422577541b548c"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-All-EN.zip",
+          "bytes": 214444501,
+          "sha256": "cf61e55f593957232bcabaa547936bfc98984d175a32485089d0a23f4f785e2a"
         },
         {
           "language": "ja",
           "label": "日文",
           "filename": "Playable-All-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-All-JA.zip",
-          "bytes": 227865889,
-          "sha256": "2231f05713b905debc62641ffa6ae0c77f1906df038554b39011652cab12795a"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-All-JA.zip",
+          "bytes": 234633137,
+          "sha256": "510ed9a61d7693263fe5413fdf9e158c06fa7abf03d84a869755f11bc535a16b"
         }
       ]
     },
@@ -75,25 +75,25 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-Published-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Published-EN-JA.zip",
-          "bytes": 150220499,
-          "sha256": "4387c9b09f88452b612bb7efa336b14c5917c44adc07722a5b47d5f82108c6b1"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Published-EN-JA.zip",
+          "bytes": 150221905,
+          "sha256": "b93b6f1f97291ca7e6f5616bbe1b4ab89ab0469257ff031bc366dd4f3e71f414"
         },
         {
           "language": "en",
           "label": "英文",
           "filename": "Playable-Published-EN.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Published-EN.zip",
-          "bytes": 72512506,
-          "sha256": "52cec8237727b0f71583ba4bcae438173c1b701b1f487a6212a2c0561057d46a"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Published-EN.zip",
+          "bytes": 72512067,
+          "sha256": "7d966853182ee5c0ff777a4a998724ed1554fd11942d207bdb5bc340fccb46d2"
         },
         {
           "language": "ja",
           "label": "日文",
           "filename": "Playable-Published-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Published-JA.zip",
-          "bytes": 77690549,
-          "sha256": "f742ac4d751121c63f5482a163f6f6f27ad756795b497cad8f5565dc725efc31"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Published-JA.zip",
+          "bytes": 77692394,
+          "sha256": "9f4d8ece7a114d571d5c304bb38d91678a923c6cc463ccc27375ce31cfd67fb6"
         }
       ]
     },
@@ -107,25 +107,25 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-Templates-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Templates-EN-JA.zip",
-          "bytes": 14982357,
-          "sha256": "ab8156b45cc386ac85f10969d89f8eb00ae897be39b5cf99fefbec9e2d32c348"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Templates-EN-JA.zip",
+          "bytes": 19695572,
+          "sha256": "8e022599c1e25b19c0f2bc32f14ad69754d36a54c28b58924aa9dd764df2101d"
         },
         {
           "language": "en",
           "label": "英文",
           "filename": "Playable-Templates-EN.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Templates-EN.zip",
-          "bytes": 7485679,
-          "sha256": "2a39608e85018b29927d4db52435bdf63c10a133971a33baf071f433a0612097"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Templates-EN.zip",
+          "bytes": 7487447,
+          "sha256": "dc6c9342700ea3c87021c67ef5e2913cad638cc368fe81471b24e557565c9558"
         },
         {
           "language": "ja",
           "label": "日文",
           "filename": "Playable-Templates-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Templates-JA.zip",
-          "bytes": 7495284,
-          "sha256": "0c974c10a5a402d26f153ca7a1ac34f7832d5b407a438f00fdd5d460274b348d"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Templates-JA.zip",
+          "bytes": 12206683,
+          "sha256": "dfca2818040614cb38f6d11e55a5439c08add922810dba8ce20ad35d55a082fe"
         }
       ]
     },
@@ -139,25 +139,25 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-Capsules-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Capsules-EN-JA.zip",
-          "bytes": 48147727,
-          "sha256": "003c2cf459fec3ff4a56c592748b969d1699e7986eeb5cedcb827840e5d41197"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Capsules-EN-JA.zip",
+          "bytes": 52314481,
+          "sha256": "fc42a393ccaba593596135a291a9bcc0197f1d8519eb3856c9d62206632c7ea0"
         },
         {
           "language": "en",
           "label": "英文",
           "filename": "Playable-Capsules-EN.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Capsules-EN.zip",
-          "bytes": 22038821,
-          "sha256": "849a4cf94864444129d771df1c4cd4b65280bfb759266eb481ea168c4048ac7b"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Capsules-EN.zip",
+          "bytes": 24124085,
+          "sha256": "89874f4e48cd85efe1b8c9c9623b17b5e4ea582b0fb00dd737b0093863a544d8"
         },
         {
           "language": "ja",
           "label": "日文",
           "filename": "Playable-Capsules-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Capsules-JA.zip",
-          "bytes": 26106036,
-          "sha256": "f8118c85b823c29eb8fb39e2b537c3e251c3034248f1de936e9ed8cfe806cc36"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Capsules-JA.zip",
+          "bytes": 28187658,
+          "sha256": "12a112e22336fba73e57c84dc80d9553e461f0d9fff20401bd97a058092b4aee"
         }
       ]
     },
@@ -203,25 +203,25 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-Flora-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Flora-EN-JA.zip",
-          "bytes": 201412504,
-          "sha256": "8517e955e357d9d12e64e8979d529563f0a14bf4abc656c9043b054b8842de3f"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Flora-EN-JA.zip",
+          "bytes": 201375588,
+          "sha256": "245980d6a7fde0c4d78fc21a5a23efc1e43ae3d72eef6fc54de6a35cbb1571c4"
         },
         {
           "language": "en",
           "label": "英文",
           "filename": "Playable-Flora-EN.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Flora-EN.zip",
-          "bytes": 98405998,
-          "sha256": "643827ec85afbd23eb14c54a3e93eac56d898a90c2b9588ca0111ee4d1d37da9"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Flora-EN.zip",
+          "bytes": 98398178,
+          "sha256": "ae8773997cc69135368b0546d332ab797dc129680f0a6bff9a4f21df97dda6bd"
         },
         {
           "language": "ja",
           "label": "日文",
           "filename": "Playable-Flora-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261223-checkfix/Playable-Flora-JA.zip",
-          "bytes": 102993010,
-          "sha256": "1822e99e0a093073b9812d5654aca77c085f9c4624c4ae876db9b38a35c1bd90"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Flora-JA.zip",
+          "bytes": 102964400,
+          "sha256": "b8b1920da5f70fef09769d5fcdb7c3abff678722647fe4f5a09a36728951e00c"
         }
       ]
     }

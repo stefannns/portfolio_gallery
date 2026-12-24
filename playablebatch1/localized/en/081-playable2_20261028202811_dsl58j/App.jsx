@@ -4,7 +4,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   "tweaks": [{
     "id": "WORLD_WIDTH",
     "kind": "number",
-    "label": "物理世界宽度",
+    "label": "Simulation width",
     "value": 360,
     "default": 360,
     "min": 320,
@@ -13,7 +13,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "WORLD_HEIGHT",
     "kind": "number",
-    "label": "物理世界高度",
+    "label": "Simulation height",
     "value": 780,
     "default": 780,
     "min": 680,
@@ -22,7 +22,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "GRAVITY",
     "kind": "number",
-    "label": "软冰淇淋重力",
+    "label": "Soft serve gravity",
     "value": 1,
     "default": 1,
     "min": 0.6,
@@ -31,7 +31,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "DROP_INTERVAL_MS",
     "kind": "number",
-    "label": "挤出间隔",
+    "label": "Dispensing interval (ms)",
     "value": 92,
     "default": 92,
     "min": 60,
@@ -40,7 +40,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "MAX_SEGMENTS",
     "kind": "number",
-    "label": "本轮最大挤出段数",
+    "label": "Maximum segments per round",
     "value": 42,
     "default": 42,
     "min": 24,
@@ -49,7 +49,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "CONE_TOP_Y",
     "kind": "number",
-    "label": "甜筒开口高度",
+    "label": "Cone opening height",
     "value": 360,
     "default": 360,
     "min": 300,
@@ -58,61 +58,61 @@ const PACKAGE_CONFIG_FALLBACK = {
   }],
   "texts": [{
     "id": "GAME_HINT",
-    "label": "开始提示",
+    "label": "Starting instructions",
     "value": "Hold and swirl",
     "default": "Hold and swirl",
     "max_length": 28
   }, {
     "id": "HEIGHT_LABEL",
-    "label": "高度单位",
+    "label": "Height unit",
     "value": "cm",
     "default": "cm",
     "max_length": 4
   }, {
     "id": "VANILLA",
-    "label": "香草",
+    "label": "Vanilla flavor label",
     "value": "Vanilla",
     "default": "Vanilla",
     "max_length": 12
   }, {
     "id": "CHOCOLATE",
-    "label": "巧克力",
+    "label": "Chocolate flavor label",
     "value": "Chocolate",
     "default": "Chocolate",
     "max_length": 12
   }, {
     "id": "STRAWBERRY",
-    "label": "草莓",
+    "label": "Strawberry flavor label",
     "value": "Strawberry",
     "default": "Strawberry",
     "max_length": 12
   }, {
     "id": "RESULT_TITLE",
-    "label": "结算标题",
+    "label": "Results title",
     "value": "Complete!",
     "default": "Complete!",
     "max_length": 20
   }, {
     "id": "RESULT_HEIGHT",
-    "label": "结算高度",
+    "label": "Final height label",
     "value": "Final height",
     "default": "Final height",
     "max_length": 20
   }, {
     "id": "PLAY_AGAIN",
-    "label": "再来一次",
+    "label": "Play again button",
     "value": "Play again",
     "default": "Play again",
     "max_length": 20
   }, {
     "id": "POST_PLAY",
-    "label": "投稿",
+    "label": "Post button",
     "value": "Post My Play",
     "default": "Post My Play",
     "max_length": 20
   }, {
     "id": "BEST_LABEL",
-    "label": "个人最佳文案",
+    "label": "Personal best label",
     "value": "Personal best",
     "default": "Personal best",
     "max_length": 24

@@ -4,7 +4,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   "tweaks": [{
     "id": "GRID_COLS",
     "kind": "number",
-    "label": "清洁网格列数",
+    "label": "Cleaning grid columns",
     "value": 14,
     "default": 14,
     "min": 8,
@@ -13,7 +13,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "GRID_ROWS",
     "kind": "number",
-    "label": "清洁网格行数",
+    "label": "Cleaning grid rows",
     "value": 20,
     "default": 20,
     "min": 12,
@@ -22,7 +22,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "CLEAN_GOAL",
     "kind": "number",
-    "label": "清洁完成阈值",
+    "label": "Cleaning threshold",
     "value": 0.92,
     "default": 0.92,
     "min": 0.8,
@@ -31,7 +31,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "BRUSH_POWER",
     "kind": "number",
-    "label": "刷洗力度",
+    "label": "Scrub power",
     "value": 0.22,
     "default": 0.22,
     "min": 0.08,
@@ -40,7 +40,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "RINSE_POWER",
     "kind": "number",
-    "label": "冲洗力度",
+    "label": "Water pressure",
     "value": 0.3,
     "default": 0.3,
     "min": 0.1,
@@ -49,7 +49,7 @@ const PACKAGE_CONFIG_FALLBACK = {
   }, {
     "id": "VACUUM_POWER",
     "kind": "number",
-    "label": "吸水力度",
+    "label": "Suction strength",
     "value": 0.32,
     "default": 0.32,
     "min": 0.12,
@@ -58,55 +58,55 @@ const PACKAGE_CONFIG_FALLBACK = {
   }],
   "texts": [{
     "id": "GAME_TITLE",
-    "label": "游戏标题",
+    "label": "Game title",
     "value": "Rug Restore",
     "default": "Rug Restore",
     "max_length": 20
   }, {
     "id": "GUIDE",
-    "label": "玩法引导",
+    "label": "How to play",
     "value": "Spray → Scrub → Rinse → Dry",
     "default": "Spray → Scrub → Rinse → Dry",
     "max_length": 32
   }, {
     "id": "COMPLETE",
-    "label": "完成文案",
+    "label": "Completion message",
     "value": "Satisfyingly clean!",
     "default": "Satisfyingly clean!",
     "max_length": 28
   }, {
     "id": "NEXT_ITEM",
-    "label": "下一件按钮",
+    "label": "Next item button",
     "value": "Next item",
     "default": "Next item",
     "max_length": 20
   }, {
     "id": "SPRAY",
-    "label": "喷雾瓶",
+    "label": "Spray tool",
     "value": "Spray",
     "default": "Spray",
     "max_length": 12
   }, {
     "id": "BRUSH",
-    "label": "手刷",
+    "label": "Scrub tool",
     "value": "Scrub",
     "default": "Scrub",
     "max_length": 12
   }, {
     "id": "RINSE",
-    "label": "水枪",
+    "label": "Rinse tool",
     "value": "Rinse",
     "default": "Rinse",
     "max_length": 12
   }, {
     "id": "VACUUM",
-    "label": "吸尘器",
+    "label": "Drying tool",
     "value": "Dry",
     "default": "Dry",
     "max_length": 12
   }, {
     "id": "CLEANED",
-    "label": "进度标签",
+    "label": "Level of cleanliness",
     "value": "CLEANED",
     "default": "CLEANED",
     "max_length": 12

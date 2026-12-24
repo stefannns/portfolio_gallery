@@ -1134,23 +1134,20 @@ function App() {
   let [paletteOpen, setPaletteOpen] = React.useState(!1);
   let [hostActive, setHostActive] = React.useState(!0);
   let [visible, setVisible] = React.useState(!document.hidden);
-  let [j, W] = React.useState(!1);
   let [A, b] = React.useState("");
   let [E, I] = React.useState(null);
-  let [V, M] = React.useState(!1);
   let [Z, we] = React.useState(null);
   let Ne = React.useRef(null);
-  let ne = React.useRef(null);
+  const originalPhoto = React.useRef(null);
   let se = React.useRef(null);
   let re = React.useRef({});
-  let $ = React.useRef(0);
   let mt = React.useRef(0);
   let $e = React.useRef(null);
   let kn = React.useRef(null);
   let wr = React.useRef(null);
   let be = React.useMemo(() => Jh(settings || {}), [settings]);
   let Mo = React.useMemo(() => themePalette(palette === "auto" ? o?.choice || "citrus" : palette, o), [palette, o]);
-  let G = useIdlePreview(be, phase === "idle" && visible && !j && !E && !Z && !paletteOpen);
+  let G = useIdlePreview(be, phase === "idle" && visible && !E && !Z && !paletteOpen);
   let K = React.useMemo(() => Lc(be, Vc[0].seed).steps[1].board, [be]);
   let ue = G;
   let ve = phase === "idle" && ue ? themePalette(ue.theme) : Mo;
@@ -1158,7 +1155,7 @@ function App() {
   let Ee = countRevealed(board);
   let gt = Math.round(Ee / (be.cols * be.rows - be.mines) * 100);
   let Sn = board.filter(L => L.isFlagged).length;
-  let it = !visible || !hostActive || j || !!E || !!Z;
+  let it = !visible || !hostActive || !!E || !!Z;
   re.current = {
     s: be,
     board: board,
@@ -1187,8 +1184,6 @@ function App() {
     clearInterval($e.current);
     $e.current = null;
     clearTimeout(kn.current);
-    $.current++;
-    W(!1);
     we(null);
     b("");
     let Q = createEmptyBoard(be);
@@ -1230,6 +1225,7 @@ function App() {
         let lt = await qv(oe.BG_PHOTO || "./assets/cat-photo.webp");
         let ct = Dc(lt);
         if (!L) return;
+        originalPhoto.current = lt;
         setSettings(oe);
         setPhoto(ct);
         s(tf(ct));
@@ -1330,9 +1326,6 @@ function App() {
     };
   }, [E, Z]);
   React.useEffect(() => {
-    if (Z) return () => URL.revokeObjectURL(Z.url);
-  }, [Z]);
-  React.useEffect(() => {
     if (!Ne.current) return;
     let L = Ne.current.getContext("2d");
     phase === "idle" && ue ? (ae.current || (ae.current = document.createElement("canvas"), ae.current.width = 1024, ae.current.height = 1024), of(L, ue, be, ae.current)) : drawBoard(L, {
@@ -1390,45 +1383,18 @@ function App() {
     let Q = se.current;
     Q && Math.hypot(L.clientX - Q.x, L.clientY - Q.y) > 10 && at();
   }
-  async function Uv(L) {
-    let Q = L.target.files?.[0];
-    if (L.target.value = "", !Q) return;
-    if (Q.size > 25 * 1024 * 1024) {
-      ro("Choose a photo smaller than 25 MB.");
-      return;
-    }
-    if (!/^image\/(jpeg|png|webp|avif|gif|bmp)$/.test(Q.type)) {
-      ro("Try a JPG, PNG or WebP photo.");
-      return;
-    }
-    let oe = ++$.current;
-    W(!0);
-    setPaletteOpen(!1);
+  function openPhotoCrop() {
+    if (!originalPhoto.current) return;
     at();
-    let lt = URL.createObjectURL(Q);
-    let ct = !1;
-    try {
-      let Lt = await qv(lt);
-      if (Lt.naturalWidth * Lt.naturalHeight > 64000000) throw new Error("This photo is too large. Try a smaller copy.");
-      if (oe !== $.current) return;
-      we({
-        image: Lt,
-        url: lt
-      });
-      ct = !0;
-    } catch (Lt) {
-      oe === $.current && ro(Lt.message || "Could not open that photo. Try another.");
-    } finally {
-      ct || URL.revokeObjectURL(lt);
-      oe === $.current && W(!1);
-    }
+    setPaletteOpen(false);
+    // Re-open the original configured picture, avoiding cumulative crop loss.
+    we({ image: originalPhoto.current });
   }
   function Gv(L) {
     try {
       let Q = Dv(Z.image, L);
       let oe = tf(Q);
       setPhoto(Q);
-      M(!0);
       s(oe);
       setPalette("auto");
       Wc.current(re.current.phase !== "idle");
@@ -1493,12 +1459,12 @@ function App() {
             xa(L.id, !0);
           }} onKeyDown={Q => {
             (Q.key === "Enter" || Q.key === " ") && !Q.repeat && (Q.preventDefault(), xa(L.id, Q.shiftKey));
-          }} key={L.id} />)}</div>}{it && phase === "playing" && <div className={"board-overlay"}>{<span>{j ? "Opening photo" : "Paused"}</span>}</div>}</div>}</section>}{phase !== "idle" && <div className={"bottom-ui"}>{<div className={"progress"} role={"status"}>{<div className={"track"}>{<i style={{
+          }} key={L.id} />)}</div>}{it && phase === "playing" && <div className={"board-overlay"}>{<span>{"Paused"}</span>}</div>}</div>}</section>}{phase !== "idle" && <div className={"bottom-ui"}>{<div className={"progress"} role={"status"}>{<div className={"track"}>{<i style={{
             width: `${phase === "idle" ? ue?.percent || 0 : gt}%`
           }} />}</div>}{<span>{Hv}</span>}</div>}{<footer className={"tools"}>{<button className={"icon flag-tool" + (S ? " on" : "")} aria-label={"Flag mode"} title={"Flag mode"} aria-pressed={S} disabled={phase !== "playing" || it} onClick={() => {
           v(!S);
           re.current.flagMode = !S;
-        }}>{<_a name={"flag"} />}</button>}{<button className={"icon"} aria-label={"Colour palette"} aria-expanded={paletteOpen} onClick={() => setPaletteOpen(L => !L)}>{<span className={"swatch-icon"} aria-hidden={"true"}>{<i />}{<i />}{<i />}{<i />}</span>}</button>}{<ToolButton name={"photo"} label={"Change photo"} disabled={j} onClick={() => ne.current.click()} />}{<ToolButton name={"restart"} label={phase === "won" || phase === "lost" ? "Play Again" : "Restart"} disabled={j || !!Z} onClick={() => $s(!0)} />}{<ToolButton name={"download"} label={"Save picture"} disabled={phase === "idle" || firstMove || j} onClick={$v} />}{<input ref={ne} type={"file"} accept={"image/jpeg,image/png,image/webp,image/avif,image/gif,image/bmp"} aria-label={"Upload photo"} onChange={Uv} />}{paletteOpen && <div className={"theme-pop"} role={"group"} aria-label={"Visual themes"}>{<div className={"swatches"}>{Object.values(ef).map(L => <button className={"colour-swatch"} aria-label={`${L.name} ${Mc[L.sprite].label} theme`} aria-pressed={palette === L.id} onClick={() => af(L.id)} style={{
+        }}>{<_a name={"flag"} />}</button>}{<button className={"icon"} aria-label={"Colour palette"} aria-expanded={paletteOpen} onClick={() => setPaletteOpen(L => !L)}>{<span className={"swatch-icon"} aria-hidden={"true"}>{<i />}{<i />}{<i />}{<i />}</span>}</button>}{<ToolButton name={"photo"} label={"Crop photo"} onClick={openPhotoCrop} />}{<ToolButton name={"restart"} label={phase === "won" || phase === "lost" ? "Play Again" : "Restart"} disabled={!!Z} onClick={() => $s(!0)} />}{<ToolButton name={"download"} label={"Save picture"} disabled={phase === "idle" || firstMove} onClick={$v} />}{paletteOpen && <div className={"theme-pop"} role={"group"} aria-label={"Visual themes"}>{<div className={"swatches"}>{Object.values(ef).map(L => <button className={"colour-swatch"} aria-label={`${L.name} ${Mc[L.sprite].label} theme`} aria-pressed={palette === L.id} onClick={() => af(L.id)} style={{
               "--swatch": L.tile,
               "--swatch-ink": L.ink,
               "--accent-one": L.number,
@@ -1700,8 +1666,6 @@ flex-shrink:0}
 flex:1;padding:10px 12px}
 .screen-reader{
 position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-input[type=file]{
-display:none}
 @keyframes turn{
 50%{
 transform:rotate(90deg)}

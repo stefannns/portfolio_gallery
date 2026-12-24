@@ -39,7 +39,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "BRUSH_SIZE",
     "kind": "number",
-    "label": "笔刷大小",
+    "label": "Brush size",
     "value": 60,
     "default": 60,
     "min": 20,
@@ -48,7 +48,7 @@ const DEFAULT_CONFIG = {
   }, {
     "id": "REVEAL_THRESHOLD",
     "kind": "number",
-    "label": "揭开阈值(%)",
+    "label": "Scratch coverage to reveal the full image (%)",
     "value": 60,
     "default": 60,
     "min": 30,
@@ -57,19 +57,19 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "HINT_TEXT",
-    "label": "提示文案",
+    "label": "Scratch instructions",
     "value": "SCRATCH TO REVEAL!",
     "default": "SCRATCH TO REVEAL!",
     "max_length": 30
   }],
   "images": [{
     "id": "ORIGINAL_IMG",
-    "label": "原图(顶层)",
+    "label": "Photo to scratch away",
     "path": "./assets/image_1.webp",
     "replaceable": true
   }, {
     "id": "COMIC_IMG",
-    "label": "漫画图(底层)",
+    "label": "Illustration underneath",
     "path": "./assets/material.webp",
     "replaceable": true
   }],

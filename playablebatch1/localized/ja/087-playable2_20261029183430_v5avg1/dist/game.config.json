@@ -3,7 +3,7 @@
     {
       "id": "GRID_COLS",
       "kind": "number",
-      "label": "清洁网格列数",
+      "label": "掃除エリアのマスの列数",
       "value": 14,
       "default": 14,
       "min": 8,
@@ -13,7 +13,7 @@
     {
       "id": "GRID_ROWS",
       "kind": "number",
-      "label": "清洁网格行数",
+      "label": "掃除エリアのマスの行数",
       "value": 20,
       "default": 20,
       "min": 12,
@@ -23,7 +23,7 @@
     {
       "id": "CLEAN_GOAL",
       "kind": "number",
-      "label": "清洁完成阈值",
+      "label": "掃除完了に必要なきれい度",
       "value": 0.92,
       "default": 0.92,
       "min": 0.8,
@@ -33,7 +33,7 @@
     {
       "id": "BRUSH_POWER",
       "kind": "number",
-      "label": "刷洗力度",
+      "label": "ブラシの強さ",
       "value": 0.22,
       "default": 0.22,
       "min": 0.08,
@@ -43,7 +43,7 @@
     {
       "id": "RINSE_POWER",
       "kind": "number",
-      "label": "冲洗力度",
+      "label": "すすぎの強さ",
       "value": 0.3,
       "default": 0.3,
       "min": 0.1,
@@ -53,7 +53,7 @@
     {
       "id": "VACUUM_POWER",
       "kind": "number",
-      "label": "吸水力度",
+      "label": "吸引力",
       "value": 0.32,
       "default": 0.32,
       "min": 0.12,
@@ -64,63 +64,63 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "游戏标题",
+      "label": "ゲームタイトル",
       "value": "カーペットのお手入れ",
       "default": "カーペットのお手入れ",
       "max_length": 20
     },
     {
       "id": "GUIDE",
-      "label": "玩法引导",
+      "label": "遊び方の説明",
       "value": "スプレー → こする → 流す → 乾かす",
       "default": "スプレー → こする → 流す → 乾かす",
       "max_length": 32
     },
     {
       "id": "COMPLETE",
-      "label": "完成文案",
+      "label": "完了時のメッセージ",
       "value": "すっきりきれい！",
       "default": "すっきりきれい！",
       "max_length": 28
     },
     {
       "id": "NEXT_ITEM",
-      "label": "下一件按钮",
+      "label": "次のアイテムへ進むボタン",
       "value": "次のアイテム",
       "default": "次のアイテム",
       "max_length": 20
     },
     {
       "id": "SPRAY",
-      "label": "喷雾瓶",
+      "label": "スプレーボトル",
       "value": "スプレー",
       "default": "スプレー",
       "max_length": 12
     },
     {
       "id": "BRUSH",
-      "label": "手刷",
+      "label": "手持ちブラシ",
       "value": "こする",
       "default": "こする",
       "max_length": 12
     },
     {
       "id": "RINSE",
-      "label": "水枪",
+      "label": "すすぎノズル",
       "value": "流す",
       "default": "流す",
       "max_length": 12
     },
     {
       "id": "VACUUM",
-      "label": "吸尘器",
+      "label": "吸引クリーナー",
       "value": "乾かす",
       "default": "乾かす",
       "max_length": 12
     },
     {
       "id": "CLEANED",
-      "label": "进度标签",
+      "label": "進捗の表示名",
       "value": "きれい度",
       "default": "きれい度",
       "max_length": 12

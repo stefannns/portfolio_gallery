@@ -132,7 +132,7 @@ function toggleFlag(t, e, n) {
 var ef = {
   citrus: {
     id: "citrus",
-    name: "Citrus",
+    name: "シトラス",
     tile: "#F4F646",
     ink: "#25251D",
     number: "#9FF6EA",
@@ -141,7 +141,7 @@ var ef = {
   },
   lilac: {
     id: "lilac",
-    name: "Lilac",
+    name: "ライラック",
     tile: "#E9B8F5",
     ink: "#30213D",
     number: "#64E7F5",
@@ -150,7 +150,7 @@ var ef = {
   },
   garden: {
     id: "garden",
-    name: "Garden",
+    name: "ガーデン",
     tile: "#BDEB8B",
     ink: "#173C2E",
     number: "#76F4E3",
@@ -159,7 +159,7 @@ var ef = {
   },
   lagoon: {
     id: "lagoon",
-    name: "Lagoon",
+    name: "ラグーン",
     tile: "#78DFD3",
     ink: "#153E3D",
     number: "#FCF29D",
@@ -168,7 +168,7 @@ var ef = {
   },
   cobalt: {
     id: "cobalt",
-    name: "Cobalt",
+    name: "コバルト",
     tile: "#96B9FF",
     ink: "#222E54",
     number: "#B8F6EC",
@@ -177,7 +177,7 @@ var ef = {
   },
   coral: {
     id: "coral",
-    name: "Coral",
+    name: "コーラル",
     tile: "#F9917E",
     ink: "#4A252B",
     number: "#B1F7E5",
@@ -186,7 +186,7 @@ var ef = {
   },
   peach: {
     id: "peach",
-    name: "Peach",
+    name: "ピーチ",
     tile: "#FFD094",
     ink: "#493221",
     number: "#B4F3F3",
@@ -195,7 +195,7 @@ var ef = {
   },
   rose: {
     id: "rose",
-    name: "Fleur",
+    name: "フルール",
     tile: "#BEA0FF",
     ink: "#302B42",
     number: "#FFF5DF",
@@ -209,7 +209,7 @@ var ef = {
   },
   orbit: {
     id: "orbit",
-    name: "Orbit",
+    name: "オービット",
     tile: "#CEEAFB",
     ink: "#101826",
     number: "#FFBE9B",
@@ -339,7 +339,7 @@ function Dc(t, e = 1024) {
 }
 var Mc = {
   duck: {
-    label: "Duck",
+    label: "アヒル",
     colours: {
       y: "#FFE05B",
       Y: "#FFF2A1",
@@ -348,12 +348,12 @@ var Mc = {
     pixels: ["....kkkk....", "...kyyyyk...", "..kyyyyyyk..", ".ooyykyyyk..", "koooyyyyyk..", ".kkkyyyykk..", "...kyyyyyykk", "..kyyyyyyyyyk", "..kyyyYyyyyyk", "...kyyYYYyyk", "....kkkkkkk.", ".....oo.oo.."]
   },
   alien: {
-    label: "Alien",
+    label: "宇宙人",
     colours: {},
     pixels: ["..k......k..", "...k....k...", "..kkkkkkkk..", ".kkkkkkkkkk.", "kkkkkkkkkkkk", "kkkLLkkLLkkk", "kkkkkkkkkkkk", "..kkkkkkkk..", "..k..kk..k..", ".k........k."]
   },
   apple: {
-    label: "Apple",
+    label: "リンゴ",
     colours: {
       r: "#F04F57",
       g: "#488448"
@@ -361,7 +361,7 @@ var Mc = {
     pixels: [".......gg...", ".....kgg....", ".....kg.....", "..kkk.kkk...", ".krrrkrrrk..", "krrrrrrrrrk.", "krWWrrrrrrk.", "krWrrrrrrrk.", "krrrrrrrrrk.", ".krrrrrrrk..", "..krrrrrk...", "...kk.kk...."]
   },
   fish: {
-    label: "Fish",
+    label: "魚",
     colours: {
       o: "#FF8C46",
       r: "#F06638"
@@ -369,7 +369,7 @@ var Mc = {
     pixels: ["........kk......", "......kkook.....", ".....koooook....", "k...kWWooWWok...", "kk.kWooooWWook..", "kokWoooooWWkWok.", "koWooooooWWook..", "kokWoooooWWook..", "kk.kWooooWWok...", "k...kWWooWWk....", ".....koooook....", "......kkook.....", "........kk......"]
   },
   rocket: {
-    label: "Rocket",
+    label: "ロケット",
     colours: {
       r: "#F57468",
       b: "#64C9E5",
@@ -379,7 +379,7 @@ var Mc = {
     pixels: [".....kk.....", "....krrk....", "...krrrrk...", "...kWWWWk...", "...kWkkWk...", "...kkbbkk...", "...kkbbkk...", "..kkWkkWkk..", ".krkWWWWkrk.", "krrkWWWWkrrk", "krrkWWWWkrrk", ".kkkWWWWkkk.", "....kkkk....", "....kyyk....", ".....ook....", ".....kk....."]
   },
   crab: {
-    label: "Crab",
+    label: "カニ",
     colours: {
       r: "#CF465D",
       R: "#F36E7B",
@@ -388,7 +388,7 @@ var Mc = {
     pixels: ["kk.k........k.kk", "kykk........kkyk", "krrk..k..k..krrk", ".krk.kWkkWk.krk.", "..krkkRrrRkkrk..", "...kRRRRRRRRk...", ".kkkRRRrrRRRkkk.", "k..krrrrrrrrk..k", "..kkrrrrrrrrkk..", ".k..kkkkkkkk..k.", "k..k........k..k", "..k..........k.."]
   },
   mushroom: {
-    label: "Mushroom",
+    label: "キノコ",
     colours: {
       r: "#EF6563",
       R: "#D94B57",
@@ -397,7 +397,7 @@ var Mc = {
     pixels: [".....kkkk.....", "...kkrrrrkk...", "..krrWWrrrrk..", ".krrrWWrrWWrk.", "krrWWrrrrWWrrk", "krWWWrrrrrrrrk", "krrrrrrWWrrrrk", "kRRRRRRRRRRRRk", ".kkkkkkkkkkkk.", "....kWWWWk....", "....kWkkWk....", "....kWWWWk....", "...kWyyyyWk...", "....kkkkkk...."]
   },
   flower: {
-    label: "Daisy",
+    label: "デイジー",
     colours: {
       y: "#FFD158",
       g: "#4F9A72",
@@ -406,7 +406,7 @@ var Mc = {
     pixels: [".....kkkk.....", "....kWWWWk....", "..kkkWWWWkkk..", ".kWWWkyykWWWk.", ".kWWkyyyykWWk.", "..kWkyyyykWk..", "..kWWkyykWWk..", "...kkWWWWkk...", ".....kkkk.....", "......gg......", "..kk..gg..kk..", "..kGk.gg.kGk..", "...kGkggkGk...", "....kggggk....", "......gg......"]
   },
   planet: {
-    label: "Ringed planet",
+    label: "輪のある惑星",
     colours: {
       y: "#FFD66B",
       Y: "#FFE9A3",
@@ -416,7 +416,7 @@ var Mc = {
     pixels: ["..................", "..................", "..................", ".......kkkk..kkkk.", ".....kkYYYYkkkrrr.", ".....kYYYYYYk..rr.", "....kYYYYYYYYkkr..", "....kyyyyyyyykr...", "...rkyyyyyyykr....", "..rkkyyyyyyRkk....", ".rr..kyykRkyk.....", ".RRRkkRRkyykk.....", ".kkkk..kkkk.......", "..................", "..................", ".................."]
   },
   flag: {
-    label: "Flag",
+    label: "旗",
     colours: {
       r: "#F4766D"
     },
@@ -611,7 +611,7 @@ function Ov(t) {
   n.fillRect(0, 0, 1080, 1350);
   n.fillStyle = t.p.ink;
   n.font = "700 36px Poppins, sans-serif";
-  Ev(n, t.title || "Photo Minesweeper", 60, 47, 740, 35) || n.fillText(t.title || "Photo Minesweeper", 60, 84, 740);
+  Ev(n, t.title || "写真でマインスイーパー", 60, 47, 740, 35) || n.fillText(t.title || "写真でマインスイーパー", 60, 84, 740);
   n.textAlign = "right";
   n.font = "28px monospace";
   n.fillText(formatTime(t.time), 1020, 84);
@@ -628,16 +628,16 @@ function Ov(t) {
   n.fillText(`${t.percent}%`, 60, 1184);
   n.textAlign = "right";
   n.font = "28px Poppins, sans-serif";
-  n.fillText(t.resultText || (t.phase === "won" ? "Picture complete" : t.phase === "lost" ? "Boom!" : "In progress"), 1020, 1184);
+  n.fillText(t.resultText || (t.phase === "won" ? "写真が完成！" : t.phase === "lost" ? "ドカン！" : "プレイ中"), 1020, 1184);
   n.textAlign = "left";
   n.fillStyle = t.p.ink + "25";
   n.fillRect(60, 1223, 960, 5);
   n.fillStyle = t.p.ink;
   n.fillRect(60, 1223, 960 * t.percent / 100, 5);
   n.font = "24px Poppins, sans-serif";
-  n.fillText("Revealed", 60, 1274);
+  n.fillText("開いたマスの割合", 60, 1274);
   n.textAlign = "right";
-  n.fillText(`${t.flags} / ${t.s.mines} flagged`, 1020, 1274);
+  n.fillText(`立てた旗 ${t.flags} / ${t.s.mines}`, 1020, 1274);
   return e;
 }
 function Rc(t, e, n) {
@@ -765,7 +765,7 @@ function PhotoCropDialog({
     (_.key === "+" || _.key === "=") && (_.preventDefault(), d(i.current.zoom + 0.1));
     _.key === "-" && (_.preventDefault(), d(i.current.zoom - 0.1));
   }
-  return <div className={"modal crop-modal"} role={"dialog"} aria-modal={"true"} aria-label={"Crop photo"}>{<div className={"crop-sheet"}>{<div className={"print-top"}>{<h2>{"Crop Photo"}</h2>}{<button className={"icon"} aria-label={"Reset crop"} onClick={() => l(to(t))}>{<svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} aria-hidden={"true"}>{<path d={"M4 11a8 8 0 1 1 2 6M4 4v7h7"} />}</svg>}</button>}</div>}{<div className={"crop-stage"}>{<div className={"crop-frame"} role={"img"} aria-label={"Photo crop preview. Drag to frame; pinch or use the zoom control."} tabIndex={"0"} data-zoom={r.zoom.toFixed(3)} data-crop={`${r.x.toFixed(2)},${r.y.toFixed(2)},${r.width.toFixed(2)},${r.height.toFixed(2)}`} onPointerDown={p} onPointerMove={h} onPointerUp={m} onPointerCancel={m} onLostPointerCapture={m} onKeyDown={x}>{<canvas ref={s} width={"1024"} height={"1024"} aria-hidden={"true"} />}{<div className={"crop-guides"} aria-hidden={"true"} />}</div>}</div>}{<div className={"crop-zoom"}>{<button className={"icon"} aria-label={"縮小"} disabled={r.zoom <= 1} onClick={() => d(r.zoom - 0.2)}>{"−"}</button>}{<input type={"range"} min={"1"} max={"5"} step={".01"} value={r.zoom} aria-label={"写真の拡大縮小"} onChange={_ => d(Number(_.target.value))} />}{<button className={"icon"} aria-label={"拡大"} disabled={r.zoom >= 5} onClick={() => d(r.zoom + 0.2)}>{"+"}</button>}{<output aria-live={"off"}>{Math.round(r.zoom * 100)}{"%"}</output>}</div>}{<div className={"print-actions"}>{<button onClick={e}>{"キャンセル"}</button>}{<button className={"primary"} onClick={() => n(i.current)}>{"この写真を使う"}</button>}</div>}</div>}</div>;
+  return <div className={"modal crop-modal"} role={"dialog"} aria-modal={"true"} aria-label={"写真の切り抜き"}>{<div className={"crop-sheet"}>{<div className={"print-top"}>{<h2>{"写真の切り抜き"}</h2>}{<button className={"icon"} aria-label={"切り抜き範囲をリセット"} onClick={() => l(to(t))}>{<svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} aria-hidden={"true"}>{<path d={"M4 11a8 8 0 1 1 2 6M4 4v7h7"} />}</svg>}</button>}</div>}{<div className={"crop-stage"}>{<div className={"crop-frame"} role={"img"} aria-label={"切り抜きプレビュー。ドラッグで位置を調整し、ピンチ操作かスライダーで拡大・縮小できます。"} tabIndex={"0"} data-zoom={r.zoom.toFixed(3)} data-crop={`${r.x.toFixed(2)},${r.y.toFixed(2)},${r.width.toFixed(2)},${r.height.toFixed(2)}`} onPointerDown={p} onPointerMove={h} onPointerUp={m} onPointerCancel={m} onLostPointerCapture={m} onKeyDown={x}>{<canvas ref={s} width={"1024"} height={"1024"} aria-hidden={"true"} />}{<div className={"crop-guides"} aria-hidden={"true"} />}</div>}</div>}{<div className={"crop-zoom"}>{<button className={"icon"} aria-label={"縮小"} disabled={r.zoom <= 1} onClick={() => d(r.zoom - 0.2)}>{"−"}</button>}{<input type={"range"} min={"1"} max={"5"} step={".01"} value={r.zoom} aria-label={"写真の拡大縮小"} onChange={_ => d(Number(_.target.value))} />}{<button className={"icon"} aria-label={"拡大"} disabled={r.zoom >= 5} onClick={() => d(r.zoom + 0.2)}>{"+"}</button>}{<output aria-live={"off"}>{Math.round(r.zoom * 100)}{"%"}</output>}</div>}{<div className={"print-actions"}>{<button onClick={e}>{"キャンセル"}</button>}{<button className={"primary"} onClick={() => n(i.current)}>{"この写真を使う"}</button>}</div>}</div>}</div>;
 }
 var Vc = Object.freeze([{
   id: "citrus-cat",
@@ -1134,23 +1134,20 @@ function App() {
   let [paletteOpen, setPaletteOpen] = React.useState(!1);
   let [hostActive, setHostActive] = React.useState(!0);
   let [visible, setVisible] = React.useState(!document.hidden);
-  let [j, W] = React.useState(!1);
   let [A, b] = React.useState("");
   let [E, I] = React.useState(null);
-  let [V, M] = React.useState(!1);
   let [Z, we] = React.useState(null);
   let Ne = React.useRef(null);
-  let ne = React.useRef(null);
+  const originalPhoto = React.useRef(null);
   let se = React.useRef(null);
   let re = React.useRef({});
-  let $ = React.useRef(0);
   let mt = React.useRef(0);
   let $e = React.useRef(null);
   let kn = React.useRef(null);
   let wr = React.useRef(null);
   let be = React.useMemo(() => Jh(settings || {}), [settings]);
   let Mo = React.useMemo(() => themePalette(palette === "auto" ? o?.choice || "citrus" : palette, o), [palette, o]);
-  let G = useIdlePreview(be, phase === "idle" && visible && !j && !E && !Z && !paletteOpen);
+  let G = useIdlePreview(be, phase === "idle" && visible && !E && !Z && !paletteOpen);
   let K = React.useMemo(() => Lc(be, Vc[0].seed).steps[1].board, [be]);
   let ue = G;
   let ve = phase === "idle" && ue ? themePalette(ue.theme) : Mo;
@@ -1158,7 +1155,7 @@ function App() {
   let Ee = countRevealed(board);
   let gt = Math.round(Ee / (be.cols * be.rows - be.mines) * 100);
   let Sn = board.filter(L => L.isFlagged).length;
-  let it = !visible || !hostActive || j || !!E || !!Z;
+  let it = !visible || !hostActive || !!E || !!Z;
   re.current = {
     s: be,
     board: board,
@@ -1187,8 +1184,6 @@ function App() {
     clearInterval($e.current);
     $e.current = null;
     clearTimeout(kn.current);
-    $.current++;
-    W(!1);
     we(null);
     b("");
     let Q = createEmptyBoard(be);
@@ -1230,6 +1225,7 @@ function App() {
         let lt = await qv(oe.BG_PHOTO || "./assets/cat-photo.webp");
         let ct = Dc(lt);
         if (!L) return;
+        originalPhoto.current = lt;
         setSettings(oe);
         setPhoto(ct);
         s(tf(ct));
@@ -1330,9 +1326,6 @@ function App() {
     };
   }, [E, Z]);
   React.useEffect(() => {
-    if (Z) return () => URL.revokeObjectURL(Z.url);
-  }, [Z]);
-  React.useEffect(() => {
     if (!Ne.current) return;
     let L = Ne.current.getContext("2d");
     phase === "idle" && ue ? (ae.current || (ae.current = document.createElement("canvas"), ae.current.width = 1024, ae.current.height = 1024), of(L, ue, be, ae.current)) : drawBoard(L, {
@@ -1390,45 +1383,18 @@ function App() {
     let Q = se.current;
     Q && Math.hypot(L.clientX - Q.x, L.clientY - Q.y) > 10 && at();
   }
-  async function Uv(L) {
-    let Q = L.target.files?.[0];
-    if (L.target.value = "", !Q) return;
-    if (Q.size > 25 * 1024 * 1024) {
-      ro("25MB未満の写真を選んでください。");
-      return;
-    }
-    if (!/^image\/(jpeg|png|webp|avif|gif|bmp)$/.test(Q.type)) {
-      ro("JPG、PNG、WebPの写真をお使いください。");
-      return;
-    }
-    let oe = ++$.current;
-    W(!0);
-    setPaletteOpen(!1);
+  function openPhotoCrop() {
+    if (!originalPhoto.current) return;
     at();
-    let lt = URL.createObjectURL(Q);
-    let ct = !1;
-    try {
-      let Lt = await qv(lt);
-      if (Lt.naturalWidth * Lt.naturalHeight > 64000000) throw new Error("写真が大きすぎます。小さい画像をお試しください。");
-      if (oe !== $.current) return;
-      we({
-        image: Lt,
-        url: lt
-      });
-      ct = !0;
-    } catch (Lt) {
-      oe === $.current && ro(Lt.message || "写真を開けませんでした。別の写真をお試しください。");
-    } finally {
-      ct || URL.revokeObjectURL(lt);
-      oe === $.current && W(!1);
-    }
+    setPaletteOpen(false);
+    // Re-open the original configured picture, avoiding cumulative crop loss.
+    we({ image: originalPhoto.current });
   }
   function Gv(L) {
     try {
       let Q = Dv(Z.image, L);
       let oe = tf(Q);
       setPhoto(Q);
-      M(!0);
       s(oe);
       setPalette("auto");
       Wc.current(re.current.phase !== "idle");
@@ -1487,18 +1453,18 @@ function App() {
   }} data-phase={phase} data-theme={ve.id} data-colour-mode={palette} data-demo-sample={phase === "idle" ? ue?.id : void 0} data-demo-step={phase === "idle" ? ue?.step : void 0} data-paused={it}>{phase !== "idle" && <div className={"hud"}>{<span className={"remaining"} aria-label={`${be.mines - lf} 個の地雷が残っています`}>{<_a name={"flag"} />}{String(be.mines - lf).padStart(2, "0")}</span>}{<span className={"time"}>{<span aria-label={"経過時間"}>{formatTime(Qv)}</span>}</span>}</div>}{<section className={"board-area"} aria-label={"写真の盤面"}>{<div className={"board" + (it && phase === "playing" ? " paused" : "")}>{phase === "idle" && <PhotoTitle text={settings.GAME_TITLE || "写真でマインスイーパー"} />}{<canvas ref={Ne} width={"1024"} height={"1024"} aria-hidden={"true"} />}{phase === "playing" && !it && <div className={"cells"} role={"group"} aria-label={"マインスイーパーの盤面"} style={{
           gridTemplateColumns: `repeat(${be.cols},1fr)`,
           gridTemplateRows: `repeat(${be.rows},1fr)`
-        }}>{board.map(L => <button className={"cell"} data-cell={L.id} aria-label={`マス ${L.id + 1}: ${L.isRevealed ? L.isMine ? "mine" : L.neighborMines + " 個の地雷が隣接" : L.isFlagged ? "flagged" : "covered"}`} onPointerDown={Q => jv(L.id, Q)} onPointerUp={Q => zv(L.id, Q)} onPointerMove={Bv} onPointerLeave={at} onPointerCancel={at} onContextMenu={Q => {
+        }}>{board.map(L => <button className={"cell"} data-cell={L.id} aria-label={`マス ${L.id + 1}: ${L.isRevealed ? L.isMine ? "地雷" : L.neighborMines + " 個の地雷が隣接" : L.isFlagged ? "旗あり" : "未開封"}`} onPointerDown={Q => jv(L.id, Q)} onPointerUp={Q => zv(L.id, Q)} onPointerMove={Bv} onPointerLeave={at} onPointerCancel={at} onContextMenu={Q => {
             Q.preventDefault();
             at();
             xa(L.id, !0);
           }} onKeyDown={Q => {
             (Q.key === "Enter" || Q.key === " ") && !Q.repeat && (Q.preventDefault(), xa(L.id, Q.shiftKey));
-          }} key={L.id} />)}</div>}{it && phase === "playing" && <div className={"board-overlay"}>{<span>{j ? "写真を開いています" : "一時停止中"}</span>}</div>}</div>}</section>}{phase !== "idle" && <div className={"bottom-ui"}>{<div className={"progress"} role={"status"}>{<div className={"track"}>{<i style={{
+          }} key={L.id} />)}</div>}{it && phase === "playing" && <div className={"board-overlay"}>{<span>{"一時停止中"}</span>}</div>}</div>}</section>}{phase !== "idle" && <div className={"bottom-ui"}>{<div className={"progress"} role={"status"}>{<div className={"track"}>{<i style={{
             width: `${phase === "idle" ? ue?.percent || 0 : gt}%`
           }} />}</div>}{<span>{Hv}</span>}</div>}{<footer className={"tools"}>{<button className={"icon flag-tool" + (S ? " on" : "")} aria-label={"旗モード"} title={"旗モード"} aria-pressed={S} disabled={phase !== "playing" || it} onClick={() => {
           v(!S);
           re.current.flagMode = !S;
-        }}>{<_a name={"flag"} />}</button>}{<button className={"icon"} aria-label={"カラーパレット"} aria-expanded={paletteOpen} onClick={() => setPaletteOpen(L => !L)}>{<span className={"swatch-icon"} aria-hidden={"true"}>{<i />}{<i />}{<i />}{<i />}</span>}</button>}{<ToolButton name={"photo"} label={"写真を変更"} disabled={j} onClick={() => ne.current.click()} />}{<ToolButton name={"restart"} label={phase === "won" || phase === "lost" ? "もう一度遊ぶ" : "やり直す"} disabled={j || !!Z} onClick={() => $s(!0)} />}{<ToolButton name={"download"} label={"画像を保存"} disabled={phase === "idle" || firstMove || j} onClick={$v} />}{<input ref={ne} type={"file"} accept={"image/jpeg,image/png,image/webp,image/avif,image/gif,image/bmp"} aria-label={"写真を選ぶ"} onChange={Uv} />}{paletteOpen && <div className={"theme-pop"} role={"group"} aria-label={"配色テーマ"}>{<div className={"swatches"}>{Object.values(ef).map(L => <button className={"colour-swatch"} aria-label={`${L.name} ${Mc[L.sprite].label} theme`} aria-pressed={palette === L.id} onClick={() => af(L.id)} style={{
+        }}>{<_a name={"flag"} />}</button>}{<button className={"icon"} aria-label={"カラーパレット"} aria-expanded={paletteOpen} onClick={() => setPaletteOpen(L => !L)}>{<span className={"swatch-icon"} aria-hidden={"true"}>{<i />}{<i />}{<i />}{<i />}</span>}</button>}{<ToolButton name={"photo"} label={"写真を切り抜く"} onClick={openPhotoCrop} />}{<ToolButton name={"restart"} label={phase === "won" || phase === "lost" ? "もう一度遊ぶ" : "やり直す"} disabled={!!Z} onClick={() => $s(!0)} />}{<ToolButton name={"download"} label={"画像を保存"} disabled={phase === "idle" || firstMove} onClick={$v} />}{paletteOpen && <div className={"theme-pop"} role={"group"} aria-label={"配色テーマ"}>{<div className={"swatches"}>{Object.values(ef).map(L => <button className={"colour-swatch"} aria-label={`${L.name}、${Mc[L.sprite].label}のテーマ`} aria-pressed={palette === L.id} onClick={() => af(L.id)} style={{
               "--swatch": L.tile,
               "--swatch-ink": L.ink,
               "--accent-one": L.number,
@@ -1700,8 +1666,6 @@ flex-shrink:0}
 flex:1;padding:10px 12px}
 .screen-reader{
 position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-input[type=file]{
-display:none}
 @keyframes turn{
 50%{
 transform:rotate(90deg)}

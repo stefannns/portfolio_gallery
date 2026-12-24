@@ -136,7 +136,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "COMFORT_SPEED_HAPPY",
     "kind": "number",
-    "label": "舒服区增长速度",
+    "label": "喜ぶ場所でのごきげん度の上昇速度",
     "value": 0.6,
     "default": 0.6,
     "min": 0.1,
@@ -145,7 +145,7 @@ const DEFAULT_CONFIG = {
   }, {
     "id": "COMFORT_SPEED_RESIST",
     "kind": "number",
-    "label": "敏感区减少速度",
+    "label": "苦手な場所でのごきげん度の低下速度",
     "value": -0.3,
     "default": -0.3,
     "min": -1,
@@ -154,7 +154,7 @@ const DEFAULT_CONFIG = {
   }, {
     "id": "COMFORT_MAX",
     "kind": "number",
-    "label": "目标舒适度",
+    "label": "目標のごきげん度",
     "value": 100,
     "default": 100,
     "min": 50,
@@ -163,40 +163,40 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "TXT_GUIDE",
-    "label": "引导文案",
+    "label": "操作ガイド",
     "value": "くしをドラッグしてとかそう",
     "default": "くしをドラッグしてとかそう",
     "max_length": 30
   }, {
     "id": "TXT_FINISH",
-    "label": "完成文案",
+    "label": "完了時のメッセージ",
     "value": "ごきげん100%！",
     "default": "ごきげん100%！",
     "max_length": 20
   }],
   "images": [{
     "id": "COMB",
-    "label": "梳子",
+    "label": "くし",
     "path": "./assets/comb.webp",
     "replaceable": true
   }, {
     "id": "PET_BASE",
-    "label": "宠物基础",
+    "label": "ペットの通常の表情",
     "path": "./assets/pet_base.webp",
     "replaceable": true
   }, {
     "id": "PET_HAPPY",
-    "label": "宠物开心",
+    "label": "ペットの喜ぶ表情",
     "path": "./assets/pet_happy.webp",
     "replaceable": true
   }, {
     "id": "PET_RESIST",
-    "label": "宠物抗拒",
+    "label": "ペットの嫌がる表情",
     "path": "./assets/pet_resist.webp",
     "replaceable": true
   }, {
     "id": "PET_FINISH",
-    "label": "宠物完成",
+    "label": "ブラッシング後のペット",
     "path": "./assets/pet_finish.webp",
     "replaceable": true
   }],

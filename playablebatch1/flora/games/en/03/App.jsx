@@ -132,19 +132,6 @@ function StampToolIcon({
       cy: "13",
       r: "4"
     })),
-    upload: React.createElement(React.Fragment, null, React.createElement("rect", {
-      x: "3",
-      y: "3",
-      width: "18",
-      height: "18",
-      rx: "3"
-    }), React.createElement("path", {
-      d: "m3 16 6-6 5 6 3-3 4 4"
-    }), React.createElement("circle", {
-      cx: "16",
-      cy: "8",
-      r: "1"
-    })),
     save: React.createElement(React.Fragment, null, React.createElement("path", {
       d: "M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"
     })),
@@ -2160,29 +2147,6 @@ function ph(e) {
     }
   };
 }
-async function fh(e, {
-  decode: t,
-  prepareFrame: n = () => {},
-  createURL: r,
-  revokeURL: o,
-  isCurrent: i = () => !0
-}) {
-  if (!e?.type?.startsWith("image/")) throw new Error("Please choose an image file.");
-  let l = r(e);
-  let a = !1;
-  let s = () => {
-    a || (a = !0, o(l));
-  };
-  try {
-    await Promise.all([t(l), n()]);
-    return i() ? {
-      url: l,
-      release: s
-    } : (s(), null);
-  } catch (u) {
-    throw s(), u;
-  }
-}
 async function hh(e, t, n) {
   return e ? (await n(e)) ? e.id === t.id ? e : t : null : t;
 }
@@ -2468,7 +2432,6 @@ function App() {
   let Cl = React.useRef(null);
   let Pl = React.useRef(0);
   let _u = React.useRef(!1);
-  let Nu = React.useRef(null);
   let jn = React.useRef(null);
   let Lu = React.useRef(null);
   let Rn = React.useRef(null);
@@ -2485,13 +2448,18 @@ function App() {
   let Ut = React.useRef(null);
   let Io = React.useRef(null);
   let gn = React.useRef(null);
-  let Tu = React.useRef(new Set());
   let Wt = React.useRef(!1);
   let zu = React.useRef(null);
   let vn = React.useRef(null);
   let Au = React.useRef({
     SAMPLE_PHOTO_2: "./assets/user-sample-coast.webp"
   });
+  // A small, offline set of existing photos for camera-free play.
+  const [samplePaths, setSamplePaths] = React.useState([Au.current.SAMPLE_PHOTO_2]);
+  const albumChoices = [
+    ...samplePaths.map((src, index) => ({ src, title: "Sample photo " + (index + 1) })),
+    ...Eg.filter(photo => photo.id === "train-window" || photo.id === "painted-tulips")
+  ].filter((photo, index, items) => items.findIndex(item => item.src === photo.src) === index);
   let Du = React.useRef(collectedStamps);
   Du.current = collectedStamps;
   St.current = vl;
@@ -2510,10 +2478,6 @@ function App() {
     if (g === "Download failed.") downloadNoticeTimer.current = setTimeout(() => {
       re.current && setMessage(v => v === "Download failed." ? "" : v);
     }, 2400);
-  };
-  let Ll = () => {
-    Tu.current.forEach(g => URL.revokeObjectURL(g));
-    Tu.current.clear();
   };
   let To = () => {
     dt.current++;
@@ -2626,6 +2590,7 @@ function App() {
     re.current = !0;
     fetch("./game.config.json").then(g => g.json()).then(g => {
       for (let C of [...(g.tweaks || []), ...(g.images || [])]) Au.current[C.id] = C.value ?? C.path;
+      if (re.current) setSamplePaths([Au.current.SAMPLE_PHOTO_2, Au.current.SAMPLE_PHOTO].filter(Boolean));
     }).catch(() => {});
     try {
       let g = JSON.parse(localStorage.getItem(fl + "profile") || "{}");
@@ -2659,7 +2624,6 @@ function App() {
       vn.current.cancel();
       Rn.current?.getTracks().forEach(g => g.stop());
       gn.current.close();
-      Ll();
     };
   }, []);
   React.useEffect(() => {
@@ -2705,7 +2669,6 @@ function App() {
   }, []);
   let Er = async () => {
     To();
-    Ll();
     let g = ++dt.current;
     if (yu(yh()), Rt.current.clear(), Sr.current = null, xu(null), ml(!1), Eo(!1), setBusy(!1), F.current = !1, Wt.current = !1, zo("camera"), vu === "camera") {
       requestAnimationFrame(() => {
@@ -2714,7 +2677,7 @@ function App() {
       return;
     }
     if (vu === "denied") {
-      ee("Camera unavailable. Upload a photo instead.");
+      ee("Camera unavailable. Choose a photo below.");
       Wt.current = !0;
       return;
     }
@@ -2736,7 +2699,7 @@ function App() {
       await jn.current.play();
       g === dt.current && jt.current === "camera" && (d(!0), ee(""));
     } catch {
-      g === dt.current && (Rn.current?.getTracks().forEach(C => C.stop()), Rn.current = null, Wt.current = !0, d(!1), ee("Camera unavailable. Upload a photo instead."));
+      g === dt.current && (Rn.current?.getTracks().forEach(C => C.stop()), Rn.current = null, Wt.current = !0, d(!1), ee("Camera unavailable. Choose a photo below."));
     }
   };
   let Do = () => Po ? Lu.current : jn.current;
@@ -2858,7 +2821,6 @@ function App() {
       caption: "",
       ...C
     };
-    Ll();
     zo("review");
   };
   let Nh = async () => {
@@ -2891,46 +2853,32 @@ function App() {
       }
     }
   };
-  let Lh = async g => {
-    if (!g || F.current) return;
-    if (No(), !g.type.startsWith("image/")) {
-      ee("Please choose an image file.");
-      return;
-    }
-    F.current = !0;
-    setBusy(!0);
-    let C = jt.current;
-    C === "camera" && To();
-    let L = ++dt.current;
+  async function selectAlbumPhoto(src) {
+    if (F.current || busy) return;
+    No();
+    F.current = true;
+    setBusy(true);
+    To();
+    const request = ++dt.current;
     ee("Opening photo…");
     try {
-      let T = await fh(g, {
-        decode: Ft,
-        prepareFrame: Ao,
-        createURL: A => URL.createObjectURL(A),
-        revokeURL: A => URL.revokeObjectURL(A),
-        isCurrent: () => L === dt.current && re.current
+      const [photo, frame] = await Promise.all([Ft(src), Ao()]);
+      if (!re.current || request !== dt.current) return;
+      await Uu(cl(photo, frame), {
+        fitRule: lh,
+        sourceWidth: photo.naturalWidth,
+        sourceHeight: photo.naturalHeight
       });
-      if (!T) return;
-      try {
-        let [A, te] = await Promise.all([Ft(T.url), Ao()]);
-        if (L !== dt.current || !re.current) return;
-        await Uu(cl(A, te), {
-          fitRule: lh,
-          sourceWidth: A.naturalWidth,
-          sourceHeight: A.naturalHeight
-        });
-      } finally {
-        T.release();
-      }
     } catch {
-      ee("This photo could not be opened. Choose another image.");
-      C === "camera" && (Wt.current = !0);
+      if (re.current && request === dt.current) {
+        Wt.current = true;
+        ee("Could not open this photo. Choose another.");
+      }
     } finally {
-      F.current = !1;
-      setBusy(!1);
+      F.current = false;
+      if (re.current) setBusy(false);
     }
-  };
+  }
   let Ih = () => {
     if (F.current || busy || !stampPreview) return;
     F.current = !0;
@@ -3233,11 +3181,7 @@ function App() {
     visibility: c ? "visible" : "hidden"
   };
   let $u = uu(n);
-  return <main className={"app " + screen} data-route={screen} data-entry={screen === "home" ? "standby" : "active"} data-dropping={de} data-active-stamp={J.current?.id || ""}>{<input ref={Nu} type={"file"} accept={"image/*"} aria-label={"Upload a photo"} hidden={!0} onChange={g => {
-      let C = g.target.files?.[0];
-      g.target.value = "";
-      Lh(C);
-    }} />}{screen === "home" && <section className={"home-layout"}>{Pe && <FloatingStamps activity={El} cutter={Pe} standby={!0} />}</section>}{["home", "camera"].includes(screen) && <StampMachine route={screen} showGuide={screen === "camera" && c && Ch} cutter={Pe} holeRef={Iu} onAction={screen === "home" ? Er : Nh} disabled={busy || !Pe || (screen === "home" ? !E : !c && !Wt.current)} resume={Wt.current && !c} />}{screen === "camera" && <React.Fragment>{<div className={"camera-view"} ref={kr} onPointerDown={g => {
+  return <main className={"app " + screen} data-route={screen} data-entry={screen === "home" ? "standby" : "active"} data-dropping={de} data-active-stamp={J.current?.id || ""}>{screen === "home" && <section className={"home-layout"}>{Pe && <FloatingStamps activity={El} cutter={Pe} standby={!0} />}</section>}{["home", "camera"].includes(screen) && <StampMachine route={screen} showGuide={screen === "camera" && c && Ch} cutter={Pe} holeRef={Iu} onAction={screen === "home" ? Er : Nh} disabled={busy || !Pe || (screen === "home" ? !E : !c && !Wt.current)} resume={Wt.current && !c} />}{screen === "camera" && <React.Fragment>{<div className={"camera-view"} ref={kr} onPointerDown={g => {
         c && (g.currentTarget.setPointerCapture(g.pointerId), Rt.current.set(g.pointerId, {
           x: g.clientX,
           y: g.clientY
@@ -3246,10 +3190,14 @@ function App() {
           Cr(St.current);
           d(!0);
           ee("");
-        }} onError={() => ee("The photo could not load. Choose another image.")} /> : <video ref={jn} className={"camera-source"} muted={!0} playsInline={!0} style={Vu} onLoadedMetadata={() => Cr(St.current)} onResize={() => Cr(St.current)} />}{<CameraInkPreview enabled={!1} source={Do} ready={c} pose={vl} activity={El} />}</div>}{<React.Fragment>{<div className={"camera-controls"}>{<button className={"upload"} aria-label={"Upload Photo"} disabled={busy} onClick={() => {
-            No();
-            Nu.current.click();
-          }}>{<StampToolIcon name={"upload"} />}</button>}</div>}{collectedStamps.length > 0 && <div className={"camera-collected"} aria-label={"Collected stamps"}>{collectedStamps.slice(-3).map((g, C) => <img key={g.id} src={g.dataURL} alt={"Collected stamp"} style={{
+        }} onError={() => ee("The photo could not load. Choose another image.")} /> : <video ref={jn} className={"camera-source"} muted={!0} playsInline={!0} style={Vu} onLoadedMetadata={() => Cr(St.current)} onResize={() => Cr(St.current)} />}{<CameraInkPreview enabled={!1} source={Do} ready={c} pose={vl} activity={El} />}</div>}{<React.Fragment><div className="camera-controls" role="group" aria-label="Choose a photo for your stamp">
+            {albumChoices.map(photo => (
+              <button key={photo.src} className="sample-photo" type="button" disabled={busy}
+                aria-label={photo.title} onClick={() => selectAlbumPhoto(photo.src)}>
+                <img src={photo.thumb || photo.src} alt="" />
+              </button>
+            ))}
+          </div>{collectedStamps.length > 0 && <div className={"camera-collected"} aria-label={"Collected stamps"}>{collectedStamps.slice(-3).map((g, C) => <img key={g.id} src={g.dataURL} alt={"Collected stamp"} style={{
             transform: `rotate(${[-14, 9, -5][C]}deg)`
           }} />)}</div>}</React.Fragment>}{hl && <span className={"qa-label"}>{vu === "camera" ? "Simulated camera · no device access" : "Camera denied simulation"}</span>}</React.Fragment>}{screen === "review" && <section className={"review-layout"}>{<div className={"review-photo"}>{<img src={stampPreview} alt={"Captured photo stamp"} />}</div>}{<div className={"review-actions"}>{<button className={"primary"} disabled={busy} onClick={Ih}>{"Next"}</button>}{<button className={"review-retake"} onClick={Er}>{"Retake"}</button>}</div>}</section>}{screen === "result" && <section className={"result-layout"}>{<div className={"result-art"}>{<img ref={Ml} src={stampPreview} className={de ? "hero-stamp pending" : "hero-stamp"} alt={"Your photo stamp"} />}</div>}{<div className={"result-side-tools"} role={"group"} aria-label={"Stamp tools"}>{<button className={"stamp-filter-toggle"} role={"switch"} aria-label={"Mono"} aria-checked={monochrome} disabled={busy || de} onClick={Dh}>{<span className={"tool-circle"}>{<StampToolIcon name={monochrome ? "check" : "stamp"} />}</span>}{<span>{"Mono"}</span>}</button>}{<button ref={h} aria-label={"Postcard"} disabled={busy || de} onClick={Oh}>{<span className={"tool-circle"}>{<StampToolIcon name={"postcard"} />}</span>}{<span>{"Postcard"}</span>}</button>}</div>}{<div className={"result-bottom"}>{<div className={"collection"} ref={_l} aria-label={"Your stamp collection"} data-count={collectedStamps.length}>{collectedStamps.map((g, C) => <button key={g.id} data-stamp-id={g.id} aria-label={"Open collected stamp " + (g.sequence || C + 1)} style={{
             "--tilt": [-12, 8, -4, 13, -7, 5][C % 6] + "deg"
@@ -3397,9 +3345,13 @@ cursor:grabbing}
 .camera-source{
 position:absolute;left:0;top:0;max-width:none;max-height:none;object-fit:fill;pointer-events:none}
 .camera-controls{
-position:absolute;left:max(30px,calc((100% - 330px)/2));right:max(30px,calc((100% - 330px)/2));bottom:calc(50px + env(safe-area-inset-bottom));height:49px;display:flex;justify-content:flex-end;z-index:4}
-.upload{
-width:49px;height:49px;background:#fffffff0;border:0;box-shadow:0 2px 8px #0001}
+position:absolute;right:max(14px,calc((100% - 330px)/2));bottom:calc(46px + env(safe-area-inset-bottom));display:flex;gap:6px;padding:5px;background:rgba(255,255,255,.94);box-shadow:0 2px 10px #0002;border-radius:15px;z-index:4;max-width:calc(100% - 120px);overflow-x:auto}
+.sample-photo{
+width:46px;height:46px;flex:none;border:0;border-radius:10px;padding:0;overflow:hidden}
+.sample-photo img{
+display:block;width:100%;height:100%;object-fit:cover}
+.sample-photo:focus-visible{
+outline-offset:1px}
 .camera-collected{
 position:absolute;bottom:calc(55px + env(safe-area-inset-bottom));left:max(30px,calc((100% - 330px)/2));width:min(92px,calc((100vw - 180px)/2));height:60px;display:flex;align-items:center;pointer-events:none;z-index:4}
 .camera-collected img{

@@ -314,7 +314,7 @@ function App() {
         INSTRUCTION: "タテ・ヨコになぞろう。順番は自由！",
         FOUND_LABEL: "発見",
         HINT: "ヒント",
-        CANCEL: 'Cancel',
+        CANCEL: '選択を取り消す',
         REPLAY: "もう一度",
         HINT_DURATION: 1600,
         REVEAL_DELAY: 1500,

@@ -1311,12 +1311,13 @@ function App() {
     [photoVersion, setPhotoVersion] = useState(0),
     [canMake, setCanMake] = useState(false),
     [guide, setGuide] = useState(true),
-    [uploaded, setUploaded] = useState(false),
+    [photoIndex, setPhotoIndex] = useState(0),
+    [choosing, setChoosing] = useState(false),
     [error, setError] = useState(''),
     [loading, setLoading] = useState(false),
     [cut, setCut] = useState(null);
-  const fileRef = useRef(null),
-    photoRef = useRef(null),
+  const photos = [cfg.HAMSTER_HONEY, cfg.HAMSTER_CARAMEL, cfg.HAMSTER_SILVER];
+  const photoRef = useRef(null),
     traceRef = useRef(null),
     canvasRef = useRef(null),
     points = useRef([]),
@@ -1327,7 +1328,7 @@ function App() {
     activeRef = useRef(feedActive),
     audioRef = useRef(null),
     buffers = useRef(new Map());
-  activeRef.current = feedActive;
+  activeRef.current = feedActive && !choosing;
   useEffect(() => {
     fetch('./game.config.json').then(r => r.json()).then(raw => setCfg({
       ...DEFAULTS,
@@ -1347,7 +1348,7 @@ function App() {
     setGuide(true);
     setError('');
   };
-  const loadPhoto = useCallback(async (url, isUpload) => {
+  const loadPhoto = useCallback(async (url, index) => {
     const job = ++loadJob.current;
     setLoading(true);
     setError('');
@@ -1367,18 +1368,18 @@ function App() {
       traceDrag.current = null;
       setCanMake(false);
       setGuide(true);
-      setUploaded(isUpload);
+      setPhotoIndex(index);
       setCut(null);
       setPhase('trace');
       setPhotoVersion(v => v + 1);
     } catch {
-      if (job === loadJob.current) setError("JPG、PNG、WebPの写真をお試しください。");
+      if (job === loadJob.current) setError("写真を開けませんでした。別の写真を選んでください。");
     } finally {
       if (job === loadJob.current) setLoading(false);
     }
   }, []);
   useEffect(() => {
-    if (!photoRef.current) loadPhoto(cfg.HAMSTER_HONEY, false);
+    loadPhoto(cfg.HAMSTER_HONEY, 0);
   }, [cfg.HAMSTER_HONEY, loadPhoto]);
   useEffect(() => () => {
     loadJob.current++;
@@ -1386,29 +1387,11 @@ function App() {
       audioRef.current?.close();
     } catch {}
   }, []);
-  const chooseFile = () => {
-    if (loading) return;
+  const closeChoices = () => setChoosing(false);
+  const choosePicture = index => {
     sound('tap');
-    fileRef.current.value = '';
-    fileRef.current.click();
-  };
-  const receiveFile = async event => {
-    const file = event.target.files?.[0];
-    if (!file) return;
-    if (!file.type.startsWith('image/')) {
-      setError("画像ファイルを選んでください。");
-      return;
-    }
-    if (file.size > 25 * 1024 * 1024) {
-      setError("25MB未満の写真を選んでください。");
-      return;
-    }
-    const url = URL.createObjectURL(file);
-    try {
-      await loadPhoto(url, true);
-    } finally {
-      URL.revokeObjectURL(url);
-    }
+    closeChoices();
+    if (index !== photoIndex || !photoRef.current) loadPhoto(photos[index], index);
   };
   const redraw = useCallback(() => {
     const canvas = traceRef.current,
@@ -1423,7 +1406,7 @@ function App() {
     const ctx = canvas.getContext('2d');
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
-    const fit = imageFit(width, height, photo, uploaded ? .5 : .57);
+    const fit = imageFit(width, height, photo, .57);
     ctx.drawImage(photo, fit.x, fit.y, fit.width, fit.height);
     if (window.PlayableIdlePreview.active) {
       const idle = window.PlayableIdlePreview,
@@ -1474,7 +1457,7 @@ function App() {
     ctx.arc(mapped[0].x, mapped[0].y, 5, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
-  }, [photoVersion, uploaded]);
+  }, [photoVersion]);
   useEffect(() => {
     if (phase !== 'trace' || !traceRef.current) return;
     const observer = new ResizeObserver(redraw);
@@ -1504,7 +1487,7 @@ function App() {
       photo = photoRef.current;
     if (!canvas || !photo) return null;
     const rect = canvas.getBoundingClientRect();
-    const fit = imageFit(rect.width, rect.height, photo, uploaded ? .5 : .57);
+    const fit = imageFit(rect.width, rect.height, photo, .57);
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
     return {
@@ -1520,7 +1503,7 @@ function App() {
     const rect = traceRef.current?.getBoundingClientRect(),
       photo = photoRef.current;
     if (!rect || !photo) return false;
-    const fit = imageFit(rect.width, rect.height, photo, uploaded ? .5 : .57),
+    const fit = imageFit(rect.width, rect.height, photo, .57),
       length = list.slice(1).reduce((sum, p, i) => sum + Math.hypot((p.u - list[i].u) * fit.width, (p.v - list[i].v) * fit.height), 0);
     return length >= cfg.TRACE_MIN_LENGTH;
   };
@@ -1954,20 +1937,34 @@ function App() {
     clearTrace();
   };
   const resetIcon = <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8a7 7 0 1 1-1 7M5 4v4h4" /></svg>;
-  const uploadIcon = <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15v5h14v-5M12 16V4m-4 4 4-4 4 4" /></svg>;
-  return <main className={'photo-toy phase-' + phase} data-stage={phase} data-photo-source={uploaded ? 'uploaded' : 'sample'}>
-    <input ref={fileRef} className="file-input" tabIndex={-1} aria-hidden="true" type="file" accept="image/*" aria-label="写真をアップロード" onChange={receiveFile} />
-    {guide && <div className="toy-guide">{phase === 'active' ? "ドラッグやピンチでぷにぷに" : uploaded ? "被写体の輪郭をなぞろう" : cfg.GUIDE_TEXT}</div>}
+  return <main className={'photo-toy phase-' + phase} data-stage={phase} data-photo-source={photos[photoIndex]}>
+    {guide && <div className="toy-guide">{phase === 'active' ? "ドラッグやピンチでぷにぷに" : cfg.GUIDE_TEXT}</div>}
     <div className="photo-zone">
       {phase === 'trace' ? <canvas key="trace" ref={traceRef} aria-label="描くかタップして被写体の輪郭をなぞろう" onPointerDown={traceDown} onPointerMove={traceMove} onPointerUp={traceEnd} onPointerCancel={traceEnd} onLostPointerCapture={traceEnd} /> : <canvas key="3d" ref={canvasRef} aria-label="写真の3Dスクイーズ。ドラッグや2本指のピンチで形を変えられます。" onPointerDown={squishDown} onPointerMove={squishMove} onPointerUp={squishEnd} onPointerCancel={squishEnd} onLostPointerCapture={squishEnd} />}
       {loading && <span className="load-state" role="status">写真を開いています…</span>}
     </div>
     {error && <div className="toy-error" role="alert">{error}</div>}
-    <div className="toy-controls">
+    {!choosing && <div className="toy-controls">
       <button className="utility" aria-label={phase === 'active' ? cfg.RESET_SHAPE_LABEL : cfg.RESET_LABEL} onClick={reset}>{resetIcon}<span>{phase === 'active' ? cfg.RESET_SHAPE_LABEL : cfg.RESET_LABEL}</span></button>
-      <button className="utility" aria-label={cfg.CHOOSE_LABEL} onClick={chooseFile} disabled={loading}>{uploadIcon}<span>{cfg.CHOOSE_LABEL}</span></button>
+      <button className="utility" aria-label={cfg.CHOOSE_LABEL} aria-haspopup="dialog" onClick={() => {sound("tap");setChoosing(true);}} disabled={loading}><img className="current-photo" src={photos[photoIndex]} alt="" draggable={false} /><span>{cfg.CHOOSE_LABEL}</span></button>
       {phase === 'trace' ? <button className="make-button" disabled={!canMake || loading} onClick={makeToy}>{cfg.CONFIRM_LABEL}</button> : <button className="make-button" onClick={traceAgain}>なぞり直す</button>}
-    </div>
+    </div>}
+    {choosing && <div className="photo-choices" role="dialog" aria-modal="true" aria-labelledby="photo-title"
+      onKeyDown={event => {if (event.key === "Escape") closeChoices();}}
+      onClick={event => {if (event.target === event.currentTarget) closeChoices();}}>
+      <section className="photo-options">
+        <h2 id="photo-title">{cfg.PICKER_TITLE}</h2>
+        
+        <div className="photo-list">
+          {photos.map((url, index) => <button className="photo-choice" key={index}
+            type="button" aria-pressed={photoIndex === index} onClick={() => choosePicture(index)}>
+            <img src={url} alt="" draggable={false} />
+            <span>{["ラグ", "ソファ", "窓辺"][index]}</span>
+          </button>)}
+        </div>
+        <button className="photo-back" type="button" autoFocus onClick={closeChoices}>{cfg.BACK_LABEL}</button>
+      </section>
+    </div>}
     <style>{BASE_CSS + CSS}</style>
   </main>;
 }
@@ -1975,7 +1972,22 @@ const CSS = `
 @font-face{font-family:Poppins;src:url('./assets/fonts/poppins/Poppins-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Poppins;src:url('./assets/fonts/poppins/Poppins-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
 *{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:#050607;color:#faf7ef;font-family:Poppins,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}button:disabled{cursor:default}
-.photo-toy{position:relative;width:100%;height:100%;overflow:hidden;background:#050607;container-type:size}.file-input{display:none}
+.photo-toy{position:relative;width:100%;height:100%;overflow:hidden;background:#050607;container-type:size}
+.current-photo{display:block;object-fit:cover;width:30px;height:30px;border-radius:50%;border:1px solid #f3d292}
+
+.photo-choices{position:absolute;inset:0;z-index:20;display:grid;place-items:center;padding:14px;background:#080a0dc4;overflow:auto;overscroll-behavior:contain}
+.photo-options{box-sizing:border-box;width:min(100%,430px);padding:clamp(12px,4cqw,20px);text-align:center;color:#faf7ef;background:#191b1f;border:1px solid #45474a;border-radius:20px}
+.photo-options h2{margin:0 0 14px;font:700 clamp(17px,5cqw,22px)/1.25 Poppins,system-ui,sans-serif}
+.photo-options p{margin:-5px 0 16px;font:400 14px/1.45 Poppins,system-ui,sans-serif}
+.photo-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.photo-options button{font:600 clamp(12px,3.6cqw,15px)/1.3 Poppins,system-ui,sans-serif;touch-action:manipulation;color:inherit;cursor:pointer}
+.photo-choice{display:grid;align-content:start;min-width:0;gap:7px;padding:3px 3px 8px;box-sizing:border-box;background:transparent;border:2px solid transparent;border-radius:10px}
+.photo-choice img{width:100%;height:clamp(68px,min(29cqw,32cqh),154px);object-fit:cover;display:block;border-radius:10px;pointer-events:none}
+.photo-choice[aria-pressed=true]{border-color:#f3d292}
+.photo-choice:focus-visible,.photo-back:focus-visible{outline:2px solid #faf7ef;outline-offset:2px}
+.photo-choice:active{transform:scale(.96)}
+.photo-back{margin-top:18px;padding:10px 22px;min-width:124px;min-height:44px;border:1px solid #25251d;border-radius:20px;background:#f3d292;color:#25251d!important}
+
 .toy-guide{position:absolute;z-index:3;left:30px;right:30px;top:12%;transform:translateY(-50%);text-align:center;font-size:18px;line-height:1.3;font-weight:700;pointer-events:none;animation:batchBreathe 2.6s ease-in-out infinite}.photo-zone{position:absolute;inset:0}.photo-zone canvas{display:block;width:100%;height:100%;touch-action:none;user-select:none}.phase-active .photo-zone{inset:0;background:radial-gradient(ellipse at 50% 70%,#1e2026 0%,#0d0f13 45%,#050607 76%)}.phase-trace .toy-guide{color:#fff;text-shadow:0 1px 3px #000,0 2px 12px #000}.phase-active .toy-guide{top:62px}
 .toy-controls{position:absolute;z-index:4;display:flex;align-items:center;justify-content:center;gap:8px;left:30px;right:30px;bottom:50px;min-height:46px}.utility{display:flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:0 10px;border-radius:24px;background:#191b1f;color:#eeeae2;border:1px solid #37383c;font-size:12px;white-space:nowrap}.utility svg{width:18px;height:18px;stroke:#f4d292;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.make-button{min-height:46px;min-width:94px;padding:0 17px;border-radius:24px;background:#f3d292;color:#27231c;font-size:14px;font-weight:700;white-space:nowrap}.make-button:disabled{opacity:.35}.phase-active .utility{width:46px;min-width:46px;padding:0}.phase-active .utility span{display:none}.phase-active .make-button{flex:1;min-width:120px}.utility:active,.make-button:not(:disabled):active{transform:scale(.96)}.toy-error{position:absolute;z-index:4;left:30px;right:30px;bottom:106px;text-align:center;color:#ffd9b0;font-size:14px;line-height:1.35;background:#101216e8;padding:8px 10px;border-radius:10px}.load-state{position:absolute;inset:0;display:grid;place-items:center;background:#080a0de8;font-size:15px}
 [data-feed-preview=true] .toy-controls{visibility:hidden}[data-feed-preview=true] .toy-guide{top:17%}@media(max-width:440px){.utility{width:46px;min-width:46px;padding:0}.utility span{display:none}.toy-controls{gap:12px}.make-button{flex:1;min-width:90px}}@media(max-height:520px){.phase-active .photo-zone{inset:0}.phase-active .toy-guide{top:53px}}`;

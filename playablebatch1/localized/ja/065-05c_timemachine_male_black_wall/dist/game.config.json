@@ -3,7 +3,7 @@
     {
       "id": "DEFAULT_INDEX",
       "kind": "number",
-      "label": "默认年龄索引",
+      "label": "初期表示する年齢のインデックス",
       "value": 7,
       "default": 7,
       "min": 0,
@@ -14,7 +14,7 @@
   "texts": [
     {
       "id": "TITLE",
-      "label": "标题",
+      "label": "タイトル",
       "value": "タイムマシン",
       "default": "タイムマシン",
       "max_length": 20
@@ -23,91 +23,91 @@
   "images": [
     {
       "id": "AGE_01",
-      "label": "1岁",
+      "label": "1歳",
       "path": "./assets/age_01.webp",
       "replaceable": true
     },
     {
       "id": "AGE_03",
-      "label": "3岁",
+      "label": "3歳",
       "path": "./assets/age_03.webp",
       "replaceable": true
     },
     {
       "id": "AGE_05",
-      "label": "5岁",
+      "label": "5歳",
       "path": "./assets/age_05.webp",
       "replaceable": true
     },
     {
       "id": "AGE_07",
-      "label": "7岁",
+      "label": "7歳",
       "path": "./assets/age_07.webp",
       "replaceable": true
     },
     {
       "id": "AGE_10",
-      "label": "10岁",
+      "label": "10歳",
       "path": "./assets/age_10.webp",
       "replaceable": true
     },
     {
       "id": "AGE_12",
-      "label": "12岁",
+      "label": "12歳",
       "path": "./assets/age_12.webp",
       "replaceable": true
     },
     {
       "id": "AGE_16",
-      "label": "16岁",
+      "label": "16歳",
       "path": "./assets/age_16.webp",
       "replaceable": true
     },
     {
       "id": "AGE_22",
-      "label": "22岁",
+      "label": "22歳",
       "path": "./assets/age_22.webp",
       "replaceable": true
     },
     {
       "id": "AGE_28",
-      "label": "28岁",
+      "label": "28歳",
       "path": "./assets/age_28.webp",
       "replaceable": true
     },
     {
       "id": "AGE_38",
-      "label": "38岁",
+      "label": "38歳",
       "path": "./assets/age_38.webp",
       "replaceable": true
     },
     {
       "id": "AGE_47",
-      "label": "47岁",
+      "label": "47歳",
       "path": "./assets/age_47.webp",
       "replaceable": true
     },
     {
       "id": "AGE_55",
-      "label": "55岁",
+      "label": "55歳",
       "path": "./assets/age_55.webp",
       "replaceable": true
     },
     {
       "id": "AGE_65",
-      "label": "65岁",
+      "label": "65歳",
       "path": "./assets/age_65_v2.webp",
       "replaceable": true
     },
     {
       "id": "AGE_75",
-      "label": "75岁",
+      "label": "75歳",
       "path": "./assets/age_75.webp",
       "replaceable": true
     },
     {
       "id": "AGE_85",
-      "label": "85岁",
+      "label": "85歳",
       "path": "./assets/age_85.webp",
       "replaceable": true
     }

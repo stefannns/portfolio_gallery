@@ -91,7 +91,9 @@ function filter(preferred){
   games.replaceChildren();mobile.replaceChildren();
   for(const r of filtered){
     const btn=make('button',null,'item');
-    const img=make('img');img.alt='';img.loading='lazy';img.src=(r.group==='flora'?'/playablebatch1/flora/thumb/':'/playablebatch1/translation/thumb/')+r.number+'.jpg';
+    const img=make('img');img.alt='';img.loading='lazy';if(['C04','C12','C22'].includes(r.number)){
+      img.className='bird-preview';img.src='/playablebatch1/translation/capsules/ja/'+r.number+'/dist/assets/bird.png';
+    }else img.src=(r.group==='flora'?'/playablebatch1/flora/thumb/':'/playablebatch1/translation/thumb/')+r.number+'.jpg';
     const wrap=make('span');
     wrap.append(make('b',r.zh||r.fields[0][2]),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
     const dot=make('i');dot.hidden=!changed(r);dot.title='已修改';
@@ -108,6 +110,37 @@ function filter(preferred){
   }
   $('.stage').hidden=false;$('.editor').hidden=false;
   select(filtered.find(r=>r.id===preferred)||filtered[0]);
+}
+// Only templates with an approved cover.gif have a direct assignment.
+const coverNumbers={T01:10,T02:15,T03:12,T04:13,T05:17,T06:14,T07:5,T08:9};
+const coverNames=["日常の選択", "ピクセルコレクション", "トーストメーカー", "ビーズアート", "友だちモグラたたき", "フラッピーフライト", "ジャンプゲーム", "スキー", "ピンボール", "神から微妙まで", "タイムマシン", "パズル", "Z世代絵文字クイズ", "ひみつのコーヒー", "3Dスクイーズ", "せっけんカット", "隠れた天職診断"];
+const coverRoot='/playablebatch1/translation/covers-ja/';
+function coverFile(n){return String(n).padStart(2,'0')+'.gif';}
+function showCovers(number){
+  const dlg=make('dialog');
+  dlg.id='covers-ja';dlg.setAttribute('aria-labelledby','covers-title');
+  const heading=make('div',null,'titlebar'),title=make('h2','日文封面 · 17 张 GIF'),close=make('button','关闭');
+  title.id='covers-title';close.onclick=()=>dlg.close();heading.append(title,close);
+  const image=make('img'),picker=make('select'),prev=make('button','‹'),next=make('button','›');
+  picker.setAttribute('aria-label','选择日文封面');picker.lang='ja';
+  prev.setAttribute('aria-label','上一张封面');next.setAttribute('aria-label','下一张封面');
+  coverNames.forEach((name,i)=>{
+    const n=i+1,match=Object.keys(coverNumbers).find(k=>coverNumbers[k]===n);
+    picker.add(new Option([match||String(n).padStart(2,'0'),name].filter(Boolean).join(' · '),n));
+  });
+  const controls=make('div',null,'actions'),links=make('div',null,'actions');
+  const single=make('a','下载当前 GIF'),all=make('a','下载全部 17 张 ZIP');
+  all.download='Playable-Template-Covers-JA.zip';all.href=coverRoot+all.download;
+  function update(n){
+    picker.value=n;image.alt=coverNames[n-1];image.src=coverRoot+coverFile(n);
+    single.href=image.src;single.download='Cover-JA-'+coverFile(n);
+  }
+  picker.onchange=()=>update(Number(picker.value));
+  prev.onclick=()=>update((picker.selectedIndex+coverNames.length-1)%coverNames.length+1);
+  next.onclick=()=>update((picker.selectedIndex+1)%coverNames.length+1);
+  controls.append(prev,picker,next);links.append(single,all);dlg.append(heading,controls,image,links);
+  dlg.onclose=()=>dlg.remove();
+  document.body.append(dlg);update(coverNumbers[number]||1);dlg.showModal();
 }
 function select(r){
   const idx=filtered.indexOf(r);
@@ -133,6 +166,12 @@ function select(r){
     link.append(['capsules','flora'].includes(group)?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP'));
     downloads.append(link);
   });
+  if(group==='capsules'){
+    const button=make('button',coverNumbers[r.number]?'日文封面':'封面图库');
+    button.title=coverNumbers[r.number]?'预览和下载本模板日文封面':'浏览全部 17 张日文封面';
+    button.setAttribute('aria-haspopup','dialog');
+    button.onclick=()=>showCovers(r.number);downloads.append(button);
+  }
   renderViews();renderFields();
 }
 function resize(){
@@ -259,8 +298,8 @@ function download(){
 }
 async function start(){
   const catalogs=await Promise.all([
-    '/playablebatch1/translation/catalog.json?v=unified-1',
-    '/playablebatch1/flora/catalog.json?v=unified-1'
+    '/playablebatch1/translation/catalog.json?v=sync-20261224',
+    '/playablebatch1/flora/catalog.json?v=sync-20261224'
   ].map(async url=>{
     const res=await fetch(url);if(!res.ok)throw Error('Catalog '+res.status);return res.json();
   }));

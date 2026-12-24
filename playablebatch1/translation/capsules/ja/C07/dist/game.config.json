@@ -65,7 +65,7 @@
   "images": [
     {
       "id": "PLAYER_AVATAR",
-      "label": "プレイヤーのアバター（ヘビの頭）",
+      "label": "列の先頭に表示するプレイヤー画像",
       "path": "./assets/player_head.webp",
       "replaceable": true
     }

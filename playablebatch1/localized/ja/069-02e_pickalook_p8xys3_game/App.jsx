@@ -136,7 +136,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "BRUSH_SIZE",
     "kind": "number",
-    "label": "笔刷大小",
+    "label": "ブラシの太さ",
     "value": 60,
     "default": 60,
     "min": 20,
@@ -145,7 +145,7 @@ const DEFAULT_CONFIG = {
   }, {
     "id": "REVEAL_THRESHOLD",
     "kind": "number",
-    "label": "揭开阈值(%)",
+    "label": "全面表示までの割合（%）",
     "value": 60,
     "default": 60,
     "min": 30,
@@ -154,19 +154,19 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "HINT_TEXT",
-    "label": "提示文案",
+    "label": "操作ガイド",
     "value": "こすって見てみよう！",
     "default": "こすって見てみよう！",
     "max_length": 30
   }],
   "images": [{
     "id": "ORIGINAL_IMG",
-    "label": "原图(顶层)",
+    "label": "表面の写真",
     "path": "./assets/image_1.webp",
     "replaceable": true
   }, {
     "id": "COMIC_IMG",
-    "label": "漫画图(底层)",
+    "label": "下に現れるイラスト",
     "path": "./assets/material.webp",
     "replaceable": true
   }],

@@ -136,7 +136,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "TOAST_DURATION",
     "kind": "number",
-    "label": "烤面包时长(ms)",
+    "label": "パンを焼く時間（ミリ秒）",
     "value": 2500,
     "default": 2500,
     "min": 1000,
@@ -145,29 +145,29 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "RESULT_TEXT",
-    "label": "结果文案",
+    "label": "結果メッセージ",
     "value": "こげた！",
     "default": "こげた！",
     "max_length": 20
   }],
   "images": [{
     "id": "TOASTER_IMG",
-    "label": "烤面包机",
+    "label": "トースター",
     "path": "./assets/toaster.webp",
     "replaceable": true
   }, {
     "id": "HANDLE_IMG",
-    "label": "手柄",
+    "label": "レバー",
     "path": "./assets/toaster_handle.webp",
     "replaceable": true
   }, {
     "id": "NORMAL_BREAD_IMG",
-    "label": "正常面包",
+    "label": "焦げていないパン",
     "path": "./assets/normal_bread.webp",
     "replaceable": true
   }, {
     "id": "BURNT_BREAD_IMG",
-    "label": "烤焦面包",
+    "label": "焦げたパン",
     "path": "./assets/burnt_bread.webp",
     "replaceable": true
   }],

@@ -39,7 +39,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "COMFORT_SPEED_HAPPY",
     "kind": "number",
-    "label": "舒服区增长速度",
+    "label": "Comfort gain in favorite spots",
     "value": 0.6,
     "default": 0.6,
     "min": 0.1,
@@ -48,7 +48,7 @@ const DEFAULT_CONFIG = {
   }, {
     "id": "COMFORT_SPEED_RESIST",
     "kind": "number",
-    "label": "敏感区减少速度",
+    "label": "Comfort loss in sensitive spots",
     "value": -0.3,
     "default": -0.3,
     "min": -1,
@@ -57,7 +57,7 @@ const DEFAULT_CONFIG = {
   }, {
     "id": "COMFORT_MAX",
     "kind": "number",
-    "label": "目标舒适度",
+    "label": "Target comfort level",
     "value": 100,
     "default": 100,
     "min": 50,
@@ -66,40 +66,40 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "TXT_GUIDE",
-    "label": "引导文案",
+    "label": "Grooming instructions",
     "value": "Drag comb to groom",
     "default": "Drag comb to groom",
     "max_length": 30
   }, {
     "id": "TXT_FINISH",
-    "label": "完成文案",
+    "label": "Completion message",
     "value": "Comfort 100%!",
     "default": "Comfort 100%!",
     "max_length": 20
   }],
   "images": [{
     "id": "COMB",
-    "label": "梳子",
+    "label": "Comb",
     "path": "./assets/comb.webp",
     "replaceable": true
   }, {
     "id": "PET_BASE",
-    "label": "宠物基础",
+    "label": "Pet at rest",
     "path": "./assets/pet_base.webp",
     "replaceable": true
   }, {
     "id": "PET_HAPPY",
-    "label": "宠物开心",
+    "label": "Happy pet",
     "path": "./assets/pet_happy.webp",
     "replaceable": true
   }, {
     "id": "PET_RESIST",
-    "label": "宠物抗拒",
+    "label": "Pet resisting the comb",
     "path": "./assets/pet_resist.webp",
     "replaceable": true
   }, {
     "id": "PET_FINISH",
-    "label": "宠物完成",
+    "label": "Pet after grooming",
     "path": "./assets/pet_finish.webp",
     "replaceable": true
   }],

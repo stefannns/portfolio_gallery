@@ -38,7 +38,7 @@ const DEFAULT_CONFIG = {
   "tweaks": [{
     "id": "DEFAULT_INDEX",
     "kind": "number",
-    "label": "默认年龄索引",
+    "label": "Starting age index",
     "value": 7,
     "default": 7,
     "min": 0,
@@ -47,84 +47,84 @@ const DEFAULT_CONFIG = {
   }],
   "texts": [{
     "id": "TITLE",
-    "label": "标题",
+    "label": "Game title",
     "value": "TIME MACHINE",
     "default": "TIME MACHINE",
     "max_length": 20
   }],
   "images": [{
     "id": "AGE_01",
-    "label": "1岁",
+    "label": "Age 1",
     "path": "./assets/age_01.webp",
     "replaceable": true
   }, {
     "id": "AGE_03",
-    "label": "3岁",
+    "label": "Age 3",
     "path": "./assets/age_03.webp",
     "replaceable": true
   }, {
     "id": "AGE_05",
-    "label": "5岁",
+    "label": "Age 5",
     "path": "./assets/age_05.webp",
     "replaceable": true
   }, {
     "id": "AGE_07",
-    "label": "7岁",
+    "label": "Age 7",
     "path": "./assets/age_07.webp",
     "replaceable": true
   }, {
     "id": "AGE_10",
-    "label": "10岁",
+    "label": "Age 10",
     "path": "./assets/age_10.webp",
     "replaceable": true
   }, {
     "id": "AGE_12",
-    "label": "12岁",
+    "label": "Age 12",
     "path": "./assets/age_12.webp",
     "replaceable": true
   }, {
     "id": "AGE_16",
-    "label": "16岁",
+    "label": "Age 16",
     "path": "./assets/age_16.webp",
     "replaceable": true
   }, {
     "id": "AGE_22",
-    "label": "22岁",
+    "label": "Age 22",
     "path": "./assets/age_22.webp",
     "replaceable": true
   }, {
     "id": "AGE_28",
-    "label": "28岁",
+    "label": "Age 28",
     "path": "./assets/age_28.webp",
     "replaceable": true
   }, {
     "id": "AGE_38",
-    "label": "38岁",
+    "label": "Age 38",
     "path": "./assets/age_38.webp",
     "replaceable": true
   }, {
     "id": "AGE_47",
-    "label": "47岁",
+    "label": "Age 47",
     "path": "./assets/age_47.webp",
     "replaceable": true
   }, {
     "id": "AGE_55",
-    "label": "55岁",
+    "label": "Age 55",
     "path": "./assets/age_55.webp",
     "replaceable": true
   }, {
     "id": "AGE_65",
-    "label": "65岁",
+    "label": "Age 65",
     "path": "./assets/age_65_v2.webp",
     "replaceable": true
   }, {
     "id": "AGE_75",
-    "label": "75岁",
+    "label": "Age 75",
     "path": "./assets/age_75.webp",
     "replaceable": true
   }, {
     "id": "AGE_85",
-    "label": "85岁",
+    "label": "Age 85",
     "path": "./assets/age_85.webp",
     "replaceable": true
   }],

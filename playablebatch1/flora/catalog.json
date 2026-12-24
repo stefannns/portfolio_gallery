@@ -311,6 +311,12 @@
         "Creation toolbar",
         "Music",
         "音楽"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -1372,12 +1378,6 @@
         "集めた切手"
       ],
       [
-        "copy.2951",
-        "Interface",
-        "Upload Photo",
-        "写真を選ぶ"
-      ],
-      [
         "copy.2948",
         "Interface",
         "The photo could not load. Choose another image.",
@@ -1392,8 +1392,8 @@
       [
         "copy.2943",
         "Interface",
-        "Upload a photo",
-        "写真をアップロード"
+        "Choose a photo for your stamp",
+        "切手にする写真を選ぶ"
       ],
       [
         "copy.2934",
@@ -1434,20 +1434,14 @@
       [
         "copy.2919",
         "Interface",
-        "This photo could not be opened. Choose another image.",
-        "この写真を開けません。別の画像を選んでください。"
+        "Could not open this photo. Choose another.",
+        "写真を開けませんでした。別の写真を選んでください。"
       ],
       [
         "copy.2918",
         "Interface",
         "Opening photo…",
-        "写真を開いています…"
-      ],
-      [
-        "copy.2845",
-        "Interface",
-        "Please choose an image file.",
-        "画像ファイルを選んでください。"
+        "写真を読み込み中…"
       ],
       [
         "copy.2917",
@@ -1458,8 +1452,8 @@
       [
         "copy.2911",
         "Interface",
-        "Camera unavailable. Upload a photo instead.",
-        "カメラを使えません。代わりに写真を選んでください。"
+        "Camera unavailable. Choose a photo below.",
+        "カメラを使えません。下の写真から選んでください。"
       ],
       [
         "copy.2913",
@@ -1904,6 +1898,12 @@
         "Interface",
         "Me",
         "自分"
+      ],
+      [
+        "copy.sample",
+        "画面文案",
+        "Sample photo ",
+        "サンプル写真"
       ]
     ]
   },
@@ -2249,6 +2249,42 @@
         "Accessibility",
         "{name}, {n} percent",
         "{name}、{n}パーセント"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
+      ],
+      [
+        "config.texts.CATEGORY_0.label",
+        "CATEGORY_0",
+        "Category 1",
+        "カテゴリ 1"
+      ],
+      [
+        "config.texts.CATEGORY_1.label",
+        "CATEGORY_1",
+        "Category 2",
+        "カテゴリ 2"
+      ],
+      [
+        "config.texts.CATEGORY_2.label",
+        "CATEGORY_2",
+        "Category 3",
+        "カテゴリ 3"
+      ],
+      [
+        "config.texts.CATEGORY_3.label",
+        "CATEGORY_3",
+        "Category 4",
+        "カテゴリ 4"
+      ],
+      [
+        "config.images.PART_20.label",
+        "PART_20",
+        "Face",
+        "顔"
       ]
     ]
   },
@@ -2396,6 +2432,12 @@
         "Interface",
         "ASCII Kaleidoscope",
         "文字の万華鏡"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -3116,6 +3158,12 @@
         "Interface",
         "right {n}",
         "右足の穴{n}"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -3581,6 +3629,12 @@
         "Interface",
         "Player",
         "プレイヤー"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -6410,6 +6464,12 @@
         "Interface",
         "Question",
         "質問"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -8999,6 +9059,12 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -9755,6 +9821,12 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -10595,6 +10667,18 @@
         "画面文案 53",
         "pts",
         "点"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game Title",
+        "ゲームタイトル"
+      ],
+      [
+        "config.texts.BTN_RETRY.label",
+        "BTN_RETRY",
+        "Btn Retry",
+        "再挑戦ボタン"
       ]
     ]
   },
@@ -10850,6 +10934,12 @@
         "画面文案 39",
         "There it is!",
         "ここだよ！"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -13346,6 +13436,12 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "source.serving",
+        "画面文案",
+        "A golden pancake with butter and a little maple syrup on a ceramic plate",
+        "陶器のお皿にのった、バターとメープルシロップを添えたきつね色のパンケーキ"
       ]
     ]
   },
@@ -13517,6 +13613,12 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -13702,15 +13804,9 @@
         "画像を保存できませんでした。"
       ],
       [
-        "source.line28",
-        "画面文案 28",
-        "Choose an image under 20 MB.",
-        "20MB未満の画像を選んでください。"
-      ],
-      [
         "source.line29",
         "画面文案 29",
-        "Choose your photo",
+        "Choose a photo",
         "写真を選ぶ"
       ],
       [
@@ -13838,6 +13934,42 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "source.start.0",
+        "画面文案",
+        "Choose a starting photo",
+        "最初の写真を選ぶ"
+      ],
+      [
+        "source.start.1",
+        "画面文案",
+        "Start over with this photo, then solve the other two.",
+        "写真を選ぶと、1枚目からやり直します。"
+      ],
+      [
+        "source.start.2",
+        "画面文案",
+        "Cat",
+        "ネコ"
+      ],
+      [
+        "source.start.3",
+        "画面文案",
+        "Pigeon",
+        "ハト"
+      ],
+      [
+        "source.start.4",
+        "画面文案",
+        "Capybara",
+        "カピバラ"
+      ],
+      [
+        "source.start.5",
+        "画面文案",
+        "Back",
+        "戻る"
       ]
     ]
   },
@@ -15080,6 +15212,30 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
+      ],
+      [
+        "config.tweaks.ROUND_SPEED_0.label",
+        "ROUND_SPEED_0",
+        "Speed 1",
+        "速さ 1"
+      ],
+      [
+        "config.tweaks.ROUND_SPEED_1.label",
+        "ROUND_SPEED_1",
+        "Speed 2",
+        "速さ 2"
+      ],
+      [
+        "config.tweaks.ROUND_SPEED_2.label",
+        "ROUND_SPEED_2",
+        "Speed 3",
+        "速さ 3"
       ]
     ]
   },
@@ -15910,34 +16066,10 @@
         "写真を読み込めませんでした。ページを再読み込みしてください。"
       ],
       [
-        "source.line24",
-        "画面文案 24",
-        "This photo is too large. Try a smaller copy.",
-        "写真が大きすぎます。小さい画像をお試しください。"
-      ],
-      [
-        "source.line25",
-        "画面文案 25",
-        "Could not open that photo. Try another.",
-        "写真を開けませんでした。別の写真をお試しください。"
-      ],
-      [
         "source.line26",
         "画面文案 26",
         "Your current photo minesweeper artwork",
         "現在のマインスイーパーの作品"
-      ],
-      [
-        "source.line27",
-        "画面文案 27",
-        "Choose a photo smaller than 25 MB.",
-        "25MB未満の写真を選んでください。"
-      ],
-      [
-        "source.line28",
-        "画面文案 28",
-        "Try a JPG, PNG or WebP photo.",
-        "JPG、PNG、WebPの写真をお使いください。"
       ],
       [
         "source.line29",
@@ -15988,12 +16120,6 @@
         "カラーパレット"
       ],
       [
-        "source.line37",
-        "画面文案 37",
-        "Opening photo",
-        "写真を開いています"
-      ],
-      [
         "source.line38",
         "画面文案 38",
         "Visual themes",
@@ -16018,22 +16144,10 @@
         "経過時間"
       ],
       [
-        "source.line42",
-        "画面文案 42",
-        "Change photo",
-        "写真を変更"
-      ],
-      [
         "source.line43",
         "画面文案 43",
         "Save picture",
         "画像を保存"
-      ],
-      [
-        "source.line44",
-        "画面文案 44",
-        "Upload photo",
-        "写真を選ぶ"
       ],
       [
         "source.line45",
@@ -16160,6 +16274,120 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "source.theme.0",
+        "画面文案",
+        "Citrus",
+        "シトラス"
+      ],
+      [
+        "source.theme.1",
+        "画面文案",
+        "Lilac",
+        "ライラック"
+      ],
+      [
+        "source.theme.2",
+        "画面文案",
+        "Garden",
+        "ガーデン"
+      ],
+      [
+        "source.theme.3",
+        "画面文案",
+        "Lagoon",
+        "ラグーン"
+      ],
+      [
+        "source.theme.4",
+        "画面文案",
+        "Cobalt",
+        "コバルト"
+      ],
+      [
+        "source.theme.5",
+        "画面文案",
+        "Coral",
+        "コーラル"
+      ],
+      [
+        "source.theme.6",
+        "画面文案",
+        "Peach",
+        "ピーチ"
+      ],
+      [
+        "source.theme.7",
+        "画面文案",
+        "Fleur",
+        "フルール"
+      ],
+      [
+        "source.theme.8",
+        "画面文案",
+        "Orbit",
+        "オービット"
+      ],
+      [
+        "source.theme.9",
+        "画面文案",
+        "Duck",
+        "アヒル"
+      ],
+      [
+        "source.theme.10",
+        "画面文案",
+        "Alien",
+        "宇宙人"
+      ],
+      [
+        "source.theme.11",
+        "画面文案",
+        "Apple",
+        "リンゴ"
+      ],
+      [
+        "source.theme.12",
+        "画面文案",
+        "Fish",
+        "魚"
+      ],
+      [
+        "source.theme.13",
+        "画面文案",
+        "Rocket",
+        "ロケット"
+      ],
+      [
+        "source.theme.14",
+        "画面文案",
+        "Crab",
+        "カニ"
+      ],
+      [
+        "source.theme.15",
+        "画面文案",
+        "Mushroom",
+        "キノコ"
+      ],
+      [
+        "source.theme.16",
+        "画面文案",
+        "Daisy",
+        "デイジー"
+      ],
+      [
+        "source.theme.17",
+        "画面文案",
+        "Ringed planet",
+        "輪のある惑星"
+      ],
+      [
+        "source.theme.18",
+        "画面文案",
+        "Flag",
+        "旗"
       ]
     ]
   },
@@ -17036,6 +17264,12 @@
         "资源加载失败",
         "Retry images",
         "画像を再読み込み"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -17399,6 +17633,12 @@
         "制作状态",
         "Pizza ready",
         "焼き上がり"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -18431,6 +18671,12 @@
         "界面文案 75",
         "Save Menu",
         "メニューを保存"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -19208,6 +19454,12 @@
         "标题第二行",
         "Animal",
         "動物"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },
@@ -19475,6 +19727,12 @@
         "界面文案 42",
         "Canyon Park",
         "渓谷公園"
+      ],
+      [
+        "config.texts.GAME_TITLE.label",
+        "GAME_TITLE",
+        "Game title",
+        "タイトル"
       ]
     ]
   },

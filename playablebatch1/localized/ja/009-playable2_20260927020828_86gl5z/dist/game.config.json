@@ -3,7 +3,7 @@
     {
       "id": "MATCH_THRESHOLD",
       "kind": "number",
-      "label": "匹配成功阈值(%)",
+      "label": "クリアに必要な一致度（%）",
       "value": 90,
       "default": 90,
       "min": 50,
@@ -14,42 +14,42 @@
   "texts": [
     {
       "id": "TXT_LEVEL",
-      "label": "关卡文案",
+      "label": "レベルの表示名",
       "value": "レベル",
       "default": "レベル",
       "max_length": 15
     },
     {
       "id": "TXT_TARGET",
-      "label": "目标颜色文案",
+      "label": "お題の色の表示名",
       "value": "お題の色",
       "default": "お題の色",
       "max_length": 25
     },
     {
       "id": "TXT_MATCH",
-      "label": "匹配进度文案",
+      "label": "一致度の表示名",
       "value": "一致度",
       "default": "一致度",
       "max_length": 15
     },
     {
       "id": "TXT_SUCCESS_MSG",
-      "label": "过关提示语",
+      "label": "クリア時のメッセージ",
       "value": "ぴったりの色！",
       "default": "ぴったりの色！",
       "max_length": 30
     },
     {
       "id": "TXT_NEXT",
-      "label": "下一关按钮",
+      "label": "次のレベルへ進むボタン",
       "value": "次のレベル",
       "default": "次のレベル",
       "max_length": 20
     },
     {
       "id": "TXT_POST",
-      "label": "投稿按钮",
+      "label": "シェアボタン",
       "value": "シェア",
       "default": "シェア",
       "max_length": 20
@@ -58,31 +58,31 @@
   "images": [
     {
       "id": "IMG_TUBE_RED",
-      "label": "红色颜料管",
+      "label": "赤の絵の具チューブ",
       "path": "./assets/tube_red.webp",
       "replaceable": true
     },
     {
       "id": "IMG_TUBE_YELLOW",
-      "label": "黄色颜料管",
+      "label": "黄色の絵の具チューブ",
       "path": "./assets/tube_yellow.webp",
       "replaceable": true
     },
     {
       "id": "IMG_TUBE_BLUE",
-      "label": "蓝色颜料管",
+      "label": "青の絵の具チューブ",
       "path": "./assets/tube_blue.webp",
       "replaceable": true
     },
     {
       "id": "IMG_TUBE_WHITE",
-      "label": "白色颜料管",
+      "label": "白の絵の具チューブ",
       "path": "./assets/tube_white.webp",
       "replaceable": true
     },
     {
       "id": "IMG_TUBE_BLACK",
-      "label": "黑色颜料管",
+      "label": "黒の絵の具チューブ",
       "path": "./assets/tube_black.webp",
       "replaceable": true
     }

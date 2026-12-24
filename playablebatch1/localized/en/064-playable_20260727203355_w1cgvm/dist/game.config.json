@@ -3,7 +3,7 @@
     {
       "id": "FLOAT_SPEED",
       "kind": "number",
-      "label": "悬浮动画速度",
+      "label": "Floating animation speed",
       "value": 2.5,
       "default": 2.5,
       "min": 1,
@@ -14,7 +14,7 @@
   "texts": [
     {
       "id": "GAME_TITLE",
-      "label": "标题",
+      "label": "Game title",
       "value": "Pick a Look",
       "default": "Pick a Look",
       "max_length": 20
@@ -23,37 +23,37 @@
   "images": [
     {
       "id": "BG_BASE",
-      "label": "原图(未穿)",
+      "label": "Original outfit",
       "path": "./assets/bg_base.webp",
       "replaceable": true
     },
     {
       "id": "BG_A",
-      "label": "穿丝巾",
+      "label": "Outfit with scarf",
       "path": "./assets/bg_a.webp",
       "replaceable": true
     },
     {
       "id": "BG_B",
-      "label": "穿上衣",
+      "label": "Outfit with jacket",
       "path": "./assets/bg_b.webp",
       "replaceable": true
     },
     {
       "id": "BG_AB",
-      "label": "穿丝巾和上衣",
+      "label": "Outfit with scarf and jacket",
       "path": "./assets/bg_ab.webp",
       "replaceable": true
     },
     {
       "id": "ITEM_A",
-      "label": "悬浮丝巾素材",
+      "label": "Floating scarf",
       "path": "./assets/item_a.webp",
       "replaceable": true
     },
     {
       "id": "ITEM_B",
-      "label": "悬浮上衣素材",
+      "label": "Floating jacket",
       "path": "./assets/item_b.webp",
       "replaceable": true
     }
