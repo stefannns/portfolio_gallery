@@ -8,7 +8,7 @@ const make = (tag, text, klass) => {
   return n;
 };
 const languages=['en','ja'], labels=['English','日本語'];
-const groups={topics:'话题作品',published:'已上线作品',ink:'Ink 模板',capsules:'胶囊与模板',flora:'冷启动-flora'};
+const groups={topics:'话题作品',published:'已上线冷启动-1',ink:'Ink 模板',capsules:'胶囊与模板',flora:'已上线冷启动-2'};
 const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板',template:'模板',capsule:'胶囊',creative:'创意与 DIY',quiz:'测评与问答',puzzle:'益智',action:'挑战',social:'好友互动',surprise:'惊喜'};
 const compact=matchMedia('(max-width:740px)');
 let data=[],filtered=[],current=null,group,mode='copy',language='en';

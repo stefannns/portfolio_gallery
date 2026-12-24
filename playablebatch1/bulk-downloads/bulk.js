@@ -44,7 +44,7 @@
 
   function row(group) {
     const all = group.id === 'all';
-    const title = all ? '全部作品' : group.id === 'flora' ? '冷启动-flora' : group.title;
+    const title = all ? '全部作品' : group.title;
     const item = element('div', '', 'bulk-row');
     item.dataset.bulkGroup = group.id;
     item.setAttribute('role', 'group');

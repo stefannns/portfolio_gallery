@@ -8,7 +8,7 @@ const make = (tag, text, klass) => {
   return n;
 };
 const languages=['en','ja'], labels=['English','日本語'];
-const groups={flora:'冷启动-flora'};
+const groups={flora:'已上线冷启动-2'};
 const sections={"creative": "创意与 DIY", "quiz": "测评与问答", "puzzle": "益智", "action": "挑战", "social": "好友互动", "surprise": "惊喜"};
 const compact=matchMedia('(max-width:740px)');
 let data=[],filtered=[],current=null,group,mode='copy',language='en';
@@ -57,7 +57,7 @@ function showGroup(name,id){
     current=null;filtered=[];setLink();
     $('#views').replaceChildren();
     $('main').hidden=true;$('#notice').hidden=false;
-    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>冷启动-flora 英日作品</h2><p>作品正在整理，完成后可在这里试玩和下载。</p>';
+    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>已上线冷启动-2 英日作品</h2><p>作品正在整理，完成后可在这里试玩和下载。</p>';
     return;
   }
   $('#notice').hidden=true;$('main').hidden=false;
