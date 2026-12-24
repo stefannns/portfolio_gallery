@@ -69,14 +69,14 @@ window.PlayableLocalizedGames = {
       "name": "Color Match",
       "entry": "/playablebatch1/localized/en/009-playable2_20260927020828_86gl5z/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/009-playable2_20260927020828_86gl5z.png",
-      "revision": "7dcdf249e8f1",
+      "revision": "fdae1cf4a6d1",
       "coverRevision": "ce23d57d877e"
     },
     "ja": {
       "name": "色あわせ",
       "entry": "/playablebatch1/localized/ja/009-playable2_20260927020828_86gl5z/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/009-playable2_20260927020828_86gl5z.png",
-      "revision": "17bb0cc4953e",
+      "revision": "c3179a65877f",
       "coverRevision": "d6ea2d2b0d79"
     }
   },
@@ -597,14 +597,14 @@ window.PlayableLocalizedGames = {
       "name": "Groom Me",
       "entry": "/playablebatch1/localized/en/063-01_petme_9gw00a_game/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/063-01_petme_9gw00a_game.png",
-      "revision": "1c7b1101ba04",
+      "revision": "188142a15eed",
       "coverRevision": "20c46f3d0f60"
     },
     "ja": {
       "name": "ブラッシング",
       "entry": "/playablebatch1/localized/ja/063-01_petme_9gw00a_game/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/063-01_petme_9gw00a_game.png",
-      "revision": "f3d2e8605179",
+      "revision": "f991dc3eec57",
       "coverRevision": "20c46f3d0f60"
     }
   },
@@ -613,14 +613,14 @@ window.PlayableLocalizedGames = {
       "name": "Pick a Look",
       "entry": "/playablebatch1/localized/en/064-playable_20260727203355_w1cgvm/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/064-playable_20260727203355_w1cgvm.png",
-      "revision": "3db81d813317",
+      "revision": "a36a839ffd13",
       "coverRevision": "5e6711d16f89"
     },
     "ja": {
       "name": "着せ替え",
       "entry": "/playablebatch1/localized/ja/064-playable_20260727203355_w1cgvm/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/064-playable_20260727203355_w1cgvm.png",
-      "revision": "d2cf1c7e2d6a",
+      "revision": "a59c97a3dd7d",
       "coverRevision": "5e6711d16f89"
     }
   },
@@ -629,14 +629,14 @@ window.PlayableLocalizedGames = {
       "name": "Time Machine",
       "entry": "/playablebatch1/localized/en/065-05c_timemachine_male_black_wall/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/065-05c_timemachine_male_black_wall.png",
-      "revision": "0abf2f6021d1",
+      "revision": "f7d8e9ffe0d5",
       "coverRevision": "36dcc137d000"
     },
     "ja": {
       "name": "タイムマシン",
       "entry": "/playablebatch1/localized/ja/065-05c_timemachine_male_black_wall/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/065-05c_timemachine_male_black_wall.png",
-      "revision": "47cfe1e5dafe",
+      "revision": "eee8c53c2e58",
       "coverRevision": "ac1bf83353a7"
     }
   },
@@ -645,14 +645,14 @@ window.PlayableLocalizedGames = {
       "name": "Toaster",
       "entry": "/playablebatch1/localized/en/066-mianbao/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/066-mianbao.png",
-      "revision": "b93b4f3aea6c",
+      "revision": "31d817ac6606",
       "coverRevision": "81564e05e206"
     },
     "ja": {
       "name": "トースター",
       "entry": "/playablebatch1/localized/ja/066-mianbao/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/066-mianbao.png",
-      "revision": "7b3ea22dbc54",
+      "revision": "42407a5c33b6",
       "coverRevision": "602abf05f802"
     }
   },
@@ -661,14 +661,14 @@ window.PlayableLocalizedGames = {
       "name": "Hidden Objects",
       "entry": "/playablebatch1/localized/en/067-playable_20260807211217_q9i9d6/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/067-playable_20260807211217_q9i9d6.png",
-      "revision": "cde6bbb95960",
+      "revision": "df2ba50dec42",
       "coverRevision": "6576cb2a6d06"
     },
     "ja": {
       "name": "かくれんぼアイテム",
       "entry": "/playablebatch1/localized/ja/067-playable_20260807211217_q9i9d6/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/067-playable_20260807211217_q9i9d6.png",
-      "revision": "bffa015cda81",
+      "revision": "9452a348f0ba",
       "coverRevision": "6576cb2a6d06"
     }
   },
@@ -693,14 +693,14 @@ window.PlayableLocalizedGames = {
       "name": "Scratch to Reveal",
       "entry": "/playablebatch1/localized/en/069-02e_pickalook_p8xys3_game/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/069-02e_pickalook_p8xys3_game.png",
-      "revision": "2e2872b0fa02",
+      "revision": "db5804f0ee6a",
       "coverRevision": "a711e604626d"
     },
     "ja": {
       "name": "こすって発見",
       "entry": "/playablebatch1/localized/ja/069-02e_pickalook_p8xys3_game/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/069-02e_pickalook_p8xys3_game.png",
-      "revision": "7ffbb389aa1c",
+      "revision": "55e7337a05d0",
       "coverRevision": "a711e604626d"
     }
   },
@@ -901,14 +901,14 @@ window.PlayableLocalizedGames = {
       "name": "Photo Squishy",
       "entry": "/playablebatch1/localized/en/085-playable2_20261028202811_ke0xpl/dist/game.html",
       "cover": "/playablebatch1/localized-covers/en/085-playable2_20261028202811_ke0xpl.png",
-      "revision": "d1a767e75d7a",
+      "revision": "47fd7041f888",
       "coverRevision": "67234f404abc"
     },
     "ja": {
       "name": "フォトスクイーズ",
       "entry": "/playablebatch1/localized/ja/085-playable2_20261028202811_ke0xpl/dist/game.html",
       "cover": "/playablebatch1/localized-covers/ja/085-playable2_20261028202811_ke0xpl.png",
-      "revision": "91d49051263c",
+      "revision": "a01ba8140b39",
       "coverRevision": "7effd98b52fc"
     }
   },
