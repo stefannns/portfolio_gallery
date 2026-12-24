@@ -1,0 +1,120 @@
+{
+  "tweaks": [
+    {
+      "id": "BASE_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 13,
+      "default": 13,
+      "min": 7,
+      "max": 21,
+      "step": 1
+    },
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Maximum ball speed",
+      "value": 4.2,
+      "default": 4.2,
+      "min": 1,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range in radians",
+      "value": 0.35,
+      "default": 0.35,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "スマホを傾けて、ボールを出口まで導こう。",
+      "default": "スマホを傾けて、ボールを出口まで導こう。",
+      "max_length": 80
+    },
+    {
+      "id": "LEVEL",
+      "label": "Level label",
+      "value": "レベル",
+      "default": "レベル",
+      "max_length": 12
+    },
+    {
+      "id": "SCORE",
+      "label": "Score label",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 12
+    },
+    {
+      "id": "ENABLE",
+      "label": "Permission button",
+      "value": "傾き操作をオン",
+      "default": "傾き操作をオン",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 24
+    },
+    {
+      "id": "NEED_PERMISSION",
+      "label": "Permission explanation",
+      "value": "傾き操作を許可して遊ぼう。",
+      "default": "傾き操作を許可して遊ぼう。",
+      "max_length": 60
+    },
+    {
+      "id": "DENIED",
+      "label": "Denied explanation",
+      "value": "傾き操作が許可されていません。許可してからもう一度試してください。",
+      "default": "傾き操作が許可されていません。許可してからもう一度試してください。",
+      "max_length": 90
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Unavailable explanation",
+      "value": "この端末では傾き操作を使えません。",
+      "default": "この端末では傾き操作を使えません。",
+      "max_length": 80
+    },
+    {
+      "id": "CLEAR",
+      "label": "Clear feedback",
+      "value": "ナイス！",
+      "default": "ナイス！",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122141532223786907",
+    "version_id": "122141532223951599",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

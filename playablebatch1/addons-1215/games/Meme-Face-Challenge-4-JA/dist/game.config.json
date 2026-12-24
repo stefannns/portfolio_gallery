@@ -1,0 +1,142 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "ミーム表情チャレンジ",
+      "default": "ミーム表情チャレンジ",
+      "max_length": 32
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "お手本の表情をまねして、写真を撮ろう！",
+      "default": "お手本の表情をまねして、写真を撮ろう！",
+      "max_length": 45
+    },
+    {
+      "id": "CAMERA",
+      "label": "Camera button",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 24
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。もう一度試してください。",
+      "default": "カメラを使えません。もう一度試してください。",
+      "max_length": 60
+    },
+    {
+      "id": "SNAP",
+      "label": "Capture button",
+      "value": "写真を撮る！",
+      "default": "写真を撮る！",
+      "max_length": 20
+    },
+    {
+      "id": "NEXT",
+      "label": "Next button",
+      "value": "次の表情へ",
+      "default": "次の表情へ",
+      "max_length": 20
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay button",
+      "value": "もう一度挑戦",
+      "default": "もう一度挑戦",
+      "max_length": 25
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection title",
+      "value": "あなたの表情対決！",
+      "default": "あなたの表情対決！",
+      "max_length": 30
+    },
+    {
+      "id": "MEME_LABEL",
+      "label": "Meme label",
+      "value": "お手本",
+      "default": "お手本",
+      "max_length": 20
+    },
+    {
+      "id": "YOU_LABEL",
+      "label": "Selfie label",
+      "value": "あなた",
+      "default": "あなた",
+      "max_length": 20
+    },
+    {
+      "id": "REVEAL",
+      "label": "Reveal title",
+      "value": "ばっちり！",
+      "default": "ばっちり！",
+      "max_length": 25
+    },
+    {
+      "id": "LAST",
+      "label": "Latest label",
+      "value": "今撮った写真",
+      "default": "今撮った写真",
+      "max_length": 25
+    }
+  ],
+  "images": [
+    {
+      "id": "FALLBACK_1",
+      "label": "Example face 1",
+      "path": "./assets/fallback1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FALLBACK_2",
+      "label": "Example face 2",
+      "path": "./assets/fallback2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "FALLBACK_3",
+      "label": "Example face 3",
+      "path": "./assets/fallback3.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

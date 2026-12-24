@@ -1,0 +1,131 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "ミーム表情チャレンジ",
+      "default": "ミーム表情チャレンジ",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "お手本の表情をまねして、写真を撮ろう！",
+      "default": "お手本の表情をまねして、写真を撮ろう！",
+      "max_length": 45
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 24
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Fallback",
+      "value": "サンプル画像で遊ぶ",
+      "default": "サンプル画像で遊ぶ",
+      "max_length": 24
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。もう一度試すか、サンプル画像で遊んでください。",
+      "default": "カメラを使えません。もう一度試すか、サンプル画像で遊んでください。",
+      "max_length": 65
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "次の表情へ",
+      "default": "次の表情へ",
+      "max_length": 20
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "写真一覧を見る",
+      "default": "写真一覧を見る",
+      "max_length": 24
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection",
+      "value": "表情コレクション",
+      "default": "表情コレクション",
+      "max_length": 30
+    },
+    {
+      "id": "MEME",
+      "label": "Meme",
+      "value": "お手本",
+      "default": "お手本",
+      "max_length": 12
+    },
+    {
+      "id": "YOU",
+      "label": "You",
+      "value": "あなた",
+      "default": "あなた",
+      "max_length": 12
+    },
+    {
+      "id": "LOOK",
+      "label": "Comparison",
+      "value": "うまくまねできた？",
+      "default": "うまくまねできた？",
+      "max_length": 20
+    },
+    {
+      "id": "STANDIN",
+      "label": "Stand-in",
+      "value": "サンプル画像",
+      "default": "サンプル画像",
+      "max_length": 16
+    },
+    {
+      "id": "MISSING",
+      "label": "Missing image",
+      "value": "お手本を表示できません",
+      "default": "お手本を表示できません",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

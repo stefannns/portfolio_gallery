@@ -62,3 +62,7 @@ kitchen-src/public/
 !/playablebatch1/translation/capsules/**/dist/**
 !/playablebatch1/flora/games/**/dist/
 !/playablebatch1/flora/games/**/dist/**
+
+# Japanese addons runtime builds
+!/playablebatch1/addons-1215/games/*-JA/dist/
+!/playablebatch1/addons-1215/games/*-JA/dist/**

@@ -1,0 +1,107 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_SECONDS",
+      "kind": "number",
+      "label": "Round length",
+      "value": 30,
+      "default": 30,
+      "min": 5,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "MISMATCH_DELAY",
+      "kind": "number",
+      "label": "Mismatch delay",
+      "value": 850,
+      "default": 850,
+      "min": 300,
+      "max": 2000,
+      "step": 50
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "ミーム神経衰弱",
+      "default": "ミーム神経衰弱",
+      "max_length": 24
+    },
+    {
+      "id": "HINT",
+      "label": "Hint",
+      "value": "2枚ずつめくって、同じ絵をそろえよう。",
+      "default": "2枚ずつめくって、同じ絵をそろえよう。",
+      "max_length": 50
+    },
+    {
+      "id": "WIN",
+      "label": "Win message",
+      "value": "ぴったり！",
+      "default": "ぴったり！",
+      "max_length": 30
+    },
+    {
+      "id": "LOSE",
+      "label": "Loss message",
+      "value": "時間切れ！",
+      "default": "時間切れ！",
+      "max_length": 30
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "FALLBACK_1",
+      "label": "Meme 1 fallback",
+      "path": "./assets/fallback1.png",
+      "replaceable": true
+    },
+    {
+      "id": "FALLBACK_2",
+      "label": "Meme 2 fallback",
+      "path": "./assets/fallback2.png",
+      "replaceable": true
+    },
+    {
+      "id": "FALLBACK_3",
+      "label": "Meme 3 fallback",
+      "path": "./assets/fallback3.png",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

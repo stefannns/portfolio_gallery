@@ -1,0 +1,131 @@
+{
+  "tweaks": [
+    {
+      "id": "BLOW_SPEED",
+      "kind": "number",
+      "label": "Blow speed",
+      "value": 0.27,
+      "default": 0.27,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "id": "HOLD_SECONDS",
+      "kind": "number",
+      "label": "Settle time",
+      "value": 0.8,
+      "default": 0.8,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.1
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Microphone threshold (raw RMS)",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.01,
+      "max": 0.2,
+      "step": 0.001
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "息を吹くか長押し。輪郭で止めよう。",
+      "default": "息を吹くか長押し。輪郭で止めよう。",
+      "max_length": 70
+    },
+    {
+      "id": "ENABLE_MIC",
+      "label": "Enable microphone",
+      "value": "マイクをオン",
+      "default": "マイクをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY_MIC",
+      "label": "Retry microphone",
+      "value": "もう一度マイクをオン",
+      "default": "もう一度マイクをオン",
+      "max_length": 30
+    },
+    {
+      "id": "MIC_ERROR",
+      "label": "Microphone unavailable",
+      "value": "息で遊ぶにはマイクが必要です。下のボタンの長押しでも遊べます。",
+      "default": "息で遊ぶにはマイクが必要です。下のボタンの長押しでも遊べます。",
+      "max_length": 80
+    },
+    {
+      "id": "HOLD_BLOW",
+      "label": "Alternative input",
+      "value": "長押しでも吹けるよ",
+      "default": "長押しでも吹けるよ",
+      "max_length": 30
+    },
+    {
+      "id": "TARGET",
+      "label": "Target feedback",
+      "value": "ぴったり！そのまま待とう",
+      "default": "ぴったり！そのまま待とう",
+      "max_length": 30
+    },
+    {
+      "id": "COOLING",
+      "label": "Cooling feedback",
+      "value": "きれいな形になった！",
+      "default": "きれいな形になった！",
+      "max_length": 30
+    },
+    {
+      "id": "BROKEN",
+      "label": "Broken",
+      "value": "ちょっと吹きすぎたね",
+      "default": "ちょっと吹きすぎたね",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "この花瓶にもう一度挑戦",
+      "default": "この花瓶にもう一度挑戦",
+      "max_length": 40
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "すてきなコレクション",
+      "default": "すてきなコレクション",
+      "max_length": 40
+    },
+    {
+      "id": "WIN_SUB",
+      "label": "Win description",
+      "value": "あなたが作った3つの花瓶。",
+      "default": "あなたが作った3つの花瓶。",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "もう一度作る",
+      "default": "もう一度作る",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122510542891291190",
+    "version_id": "122510542891307532",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

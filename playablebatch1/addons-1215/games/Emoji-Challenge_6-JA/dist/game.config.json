@@ -1,0 +1,79 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "表情チャレンジ",
+      "default": "表情チャレンジ",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "絵文字の表情をまねして、写真を撮ろう。",
+      "default": "絵文字の表情をまねして、写真を撮ろう。",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Camera button",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 30
+    },
+    {
+      "id": "NO_CAMERA",
+      "label": "Camera error",
+      "value": "カメラを使えません。カメラのアクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。カメラのアクセス許可を確認して、もう一度試してください。",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "撮り直す",
+      "default": "撮り直す",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "これでOK！",
+      "default": "これでOK！",
+      "max_length": 25
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "ばっちりできた！",
+      "default": "ばっちりできた！",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Result instruction",
+      "value": "スワイプして表情を見てみよう",
+      "default": "スワイプして表情を見てみよう",
+      "max_length": 50
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121777784136996421",
+    "version_id": "121777784137154510",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

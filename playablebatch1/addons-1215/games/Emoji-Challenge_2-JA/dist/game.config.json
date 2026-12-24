@@ -1,0 +1,128 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "絵文字表情チャレンジ",
+      "default": "絵文字表情チャレンジ",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "絵文字の表情をまねして、写真を撮ろう！",
+      "default": "絵文字の表情をまねして、写真を撮ろう！",
+      "max_length": 40
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 30
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Camera unavailable",
+      "value": "カメラを使えません。カメラのアクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。カメラのアクセス許可を確認して、もう一度試してください。",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "撮り直す",
+      "default": "撮り直す",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "この写真にする",
+      "default": "この写真にする",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Results title",
+      "value": "あなたの表情コレクション！",
+      "default": "あなたの表情コレクション！",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Results instruction",
+      "value": "写真をタップすると撮り直せます",
+      "default": "写真をタップすると撮り直せます",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "PAUSED",
+      "label": "Camera paused",
+      "value": "カメラは一時停止中です。タップして再開してください。",
+      "default": "カメラは一時停止中です。タップして再開してください。",
+      "max_length": 80
+    },
+    {
+      "id": "DENIED",
+      "label": "Camera denied",
+      "value": "カメラへのアクセスが許可されていません。許可してからもう一度試してください。",
+      "default": "カメラへのアクセスが許可されていません。許可してからもう一度試してください。",
+      "max_length": 100
+    },
+    {
+      "id": "NOT_FOUND",
+      "label": "No camera",
+      "value": "この端末にカメラが見つかりません。",
+      "default": "この端末にカメラが見つかりません。",
+      "max_length": 80
+    },
+    {
+      "id": "NOT_READY",
+      "label": "Camera not ready",
+      "value": "カメラの準備ができていません。もう一度試してください。",
+      "default": "カメラの準備ができていません。もう一度試してください。",
+      "max_length": 80
+    },
+    {
+      "id": "CAPTURE_FAILED",
+      "label": "Capture failed",
+      "value": "写真を撮れませんでした。もう一度試してください。",
+      "default": "写真を撮れませんでした。もう一度試してください。",
+      "max_length": 80
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "起動中…",
+      "default": "起動中…",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776262682616669",
+    "version_id": "121776262682698594",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

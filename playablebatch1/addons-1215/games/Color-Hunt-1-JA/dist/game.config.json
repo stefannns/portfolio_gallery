@@ -1,0 +1,135 @@
+{
+  "tweaks": [
+    {
+      "id": "MATCH_PERCENT",
+      "kind": "number",
+      "label": "Minimum matching pixel fraction",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "DELTA_E",
+      "kind": "number",
+      "label": "CIE76 threshold",
+      "value": 25,
+      "default": 25,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "色さがし",
+      "default": "色さがし",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "探す色のものを画面の中央に合わせて、写真を撮ろう。",
+      "default": "探す色のものを画面の中央に合わせて、写真を撮ろう。",
+      "max_length": 100
+    },
+    {
+      "id": "FILL",
+      "label": "Sampling hint",
+      "value": "探す色で枠いっぱいにしよう",
+      "default": "探す色で枠いっぱいにしよう",
+      "max_length": 50
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 30
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Fallback",
+      "value": "写真を選んで遊ぶ",
+      "default": "写真を選んで遊ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "max_length": 80
+    },
+    {
+      "id": "NEXT",
+      "label": "Next round",
+      "value": "次の色へ",
+      "default": "次の色へ",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "スコアを見る",
+      "default": "スコアを見る",
+      "max_length": 30
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct",
+      "value": "見つけた！",
+      "default": "見つけた！",
+      "max_length": 30
+    },
+    {
+      "id": "INCORRECT",
+      "label": "Incorrect",
+      "value": "おしい！",
+      "default": "おしい！",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "色さがし完了！",
+      "default": "色さがし完了！",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_SUB",
+      "label": "Result subtitle",
+      "value": "見つけた色",
+      "default": "見つけた色",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121773089737920480",
+    "version_id": "121773089737763369",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

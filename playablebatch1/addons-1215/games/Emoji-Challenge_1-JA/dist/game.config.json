@@ -1,0 +1,100 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "表情をまねして写真を撮り、5枚そろえよう！",
+      "default": "表情をまねして写真を撮り、5枚そろえよう！",
+      "max_length": 60
+    },
+    {
+      "id": "OPEN_CAMERA",
+      "label": "Open camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_PLACEHOLDER",
+      "label": "Camera prompt",
+      "value": "ここに顔が映ります",
+      "default": "ここに顔が映ります",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "max_length": 80
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 30
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "撮り直す",
+      "default": "撮り直す",
+      "max_length": 30
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "これでOK！",
+      "default": "これでOK！",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "ばっちりできた！",
+      "default": "ばっちりできた！",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Result hint",
+      "value": "スワイプして写真を見てみよう",
+      "default": "スワイプして写真を見てみよう",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 30
+    },
+    {
+      "id": "SHUTTER",
+      "label": "Shutter accessibility label",
+      "value": "写真を撮る",
+      "default": "写真を撮る",
+      "max_length": 30
+    },
+    {
+      "id": "EMOJIS",
+      "label": "Emoji sequence",
+      "value": "😀 😮 😜 😢 😠",
+      "default": "😀 😮 😜 😢 😠",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121775690025939226",
+    "version_id": "121775690025916939",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

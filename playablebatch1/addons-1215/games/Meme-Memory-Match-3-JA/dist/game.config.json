@@ -1,0 +1,82 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_SECONDS",
+      "kind": "number",
+      "label": "Round duration",
+      "value": 30,
+      "default": 30,
+      "min": 5,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "MISMATCH_DELAY",
+      "kind": "number",
+      "label": "Mismatch reveal time",
+      "value": 850,
+      "default": 850,
+      "min": 300,
+      "max": 2000,
+      "step": 50
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "ミーム神経衰弱",
+      "default": "ミーム神経衰弱",
+      "max_length": 24
+    },
+    {
+      "id": "HINT",
+      "label": "Hint",
+      "value": "カードを2枚ずつめくって、ペアを見つけよう。",
+      "default": "カードを2枚ずつめくって、ペアを見つけよう。",
+      "max_length": 50
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "全部見つけた！",
+      "default": "全部見つけた！",
+      "max_length": 35
+    },
+    {
+      "id": "LOSE",
+      "label": "Lose",
+      "value": "時間切れ！",
+      "default": "時間切れ！",
+      "max_length": 35
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

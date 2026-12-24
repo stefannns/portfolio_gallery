@@ -1,0 +1,92 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Shots",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "POINTS_PER_BALL",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "SCRATCH_PENALTY",
+      "kind": "number",
+      "label": "Cue ball penalty",
+      "value": 20,
+      "default": 20,
+      "min": 0,
+      "max": 100,
+      "step": 10
+    },
+    {
+      "id": "BALL_DRAG",
+      "kind": "number",
+      "label": "Rolling resistance",
+      "value": 0.05,
+      "default": 0.05,
+      "min": 0.02,
+      "max": 0.1,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "テーブルを準備中…",
+      "default": "テーブルを準備中…",
+      "max_length": 50
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "手球から後ろに引いて、狙いと強さを決めよう。離すとショット！",
+      "default": "手球から後ろに引いて、狙いと強さを決めよう。離すとショット！",
+      "max_length": 100
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "ゲーム終了",
+      "default": "ゲーム終了",
+      "max_length": 30
+    },
+    {
+      "id": "POCKETED",
+      "label": "Pocketed",
+      "value": "個のボールをポケットへ",
+      "default": "個のボールをポケットへ",
+      "max_length": 30
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay accessibility",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "120716577351142936",
+    "version_id": "120716577351327702",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

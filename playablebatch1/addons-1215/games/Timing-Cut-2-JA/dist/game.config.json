@@ -1,0 +1,102 @@
+{
+  "tweaks": [
+    {
+      "id": "KNIFE_SPEED",
+      "kind": "number",
+      "label": "Knife speed",
+      "value": 0.36,
+      "default": 0.36,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "食べもの半分こ",
+      "default": "食べもの半分こ",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "タップでナイフを止めて、できるだけ同じ大きさに分けよう。",
+      "default": "タップでナイフを止めて、できるだけ同じ大きさに分けよう。",
+      "max_length": 90
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "次の食べものへ",
+      "default": "次の食べものへ",
+      "max_length": 30
+    },
+    {
+      "id": "RESULTS",
+      "label": "Results",
+      "value": "結果を見る",
+      "default": "結果を見る",
+      "max_length": 30
+    },
+    {
+      "id": "TOTAL",
+      "label": "Total",
+      "value": "合計スコア",
+      "default": "合計スコア",
+      "max_length": 30
+    },
+    {
+      "id": "PIZZA",
+      "label": "Pizza",
+      "value": "ピザ",
+      "default": "ピザ",
+      "max_length": 30
+    },
+    {
+      "id": "CAKE",
+      "label": "Cake",
+      "value": "ケーキ",
+      "default": "ケーキ",
+      "max_length": 30
+    },
+    {
+      "id": "WATERMELON",
+      "label": "Watermelon",
+      "value": "スイカ",
+      "default": "スイカ",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "FOOD_PIZZA",
+      "label": "Pizza",
+      "path": "./assets/pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "FOOD_CAKE",
+      "label": "Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    },
+    {
+      "id": "FOOD_WATERMELON",
+      "label": "Watermelon",
+      "path": "./assets/watermelon.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121774727504585563",
+    "version_id": "121774727504510029",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

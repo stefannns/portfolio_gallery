@@ -1,0 +1,162 @@
+{
+  "tweaks": [
+    {
+      "id": "EXPANSION_SPEED",
+      "kind": "number",
+      "label": "Expansion speed",
+      "value": 0.32,
+      "default": 0.32,
+      "min": 0.1,
+      "max": 0.6,
+      "step": 0.01
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Blow threshold (raw RMS)",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.02,
+      "max": 0.15,
+      "step": 0.001
+    },
+    {
+      "id": "QUIET_TIME",
+      "kind": "number",
+      "label": "Quiet time",
+      "value": 0.7,
+      "default": 0.7,
+      "min": 0.3,
+      "max": 2,
+      "step": 0.1
+    },
+    {
+      "id": "TARGET_TOLERANCE",
+      "kind": "number",
+      "label": "Target tolerance",
+      "value": 0.05,
+      "default": 0.05,
+      "min": 0.02,
+      "max": 0.1,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "息を吹くか長押し。輪郭で止めよう。",
+      "default": "息を吹くか長押し。輪郭で止めよう。",
+      "max_length": 100
+    },
+    {
+      "id": "MIC_BUTTON",
+      "label": "Microphone button",
+      "value": "マイクをオン",
+      "default": "マイクをオン",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_RETRY",
+      "label": "Microphone retry",
+      "value": "もう一度マイクをオン",
+      "default": "もう一度マイクをオン",
+      "max_length": 40
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Alternative input",
+      "value": "長押しで吹く",
+      "default": "長押しで吹く",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_ERROR",
+      "label": "Microphone error",
+      "value": "マイクを使えません。もう一度試すか、長押しで遊んでください。",
+      "default": "マイクを使えません。もう一度試すか、長押しで遊んでください。",
+      "max_length": 100
+    },
+    {
+      "id": "NEAR",
+      "label": "Near target",
+      "value": "ぴったり！そのまま待とう",
+      "default": "ぴったり！そのまま待とう",
+      "max_length": 60
+    },
+    {
+      "id": "COOLING",
+      "label": "Cooling",
+      "value": "きれいにできた！",
+      "default": "きれいにできた！",
+      "max_length": 40
+    },
+    {
+      "id": "BROKEN",
+      "label": "Broken",
+      "value": "ガラスが割れちゃった",
+      "default": "ガラスが割れちゃった",
+      "max_length": 40
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "あなただけのコレクションが完成。",
+      "default": "あなただけのコレクションが完成。",
+      "max_length": 60
+    },
+    {
+      "id": "WIN_DETAIL",
+      "label": "Win detail",
+      "value": "すてきな花瓶が3つそろいました。",
+      "default": "すてきな花瓶が3つそろいました。",
+      "max_length": 60
+    },
+    {
+      "id": "REMAKE",
+      "label": "Remake",
+      "value": "もう一度作る",
+      "default": "もう一度作る",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_ONE",
+      "label": "First vase",
+      "value": "丸い花瓶",
+      "default": "丸い花瓶",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_TWO",
+      "label": "Second vase",
+      "value": "細長い花瓶",
+      "default": "細長い花瓶",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_THREE",
+      "label": "Third vase",
+      "value": "肩の張った花瓶",
+      "default": "肩の張った花瓶",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122505512515555694",
+    "version_id": "122505512515550429",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

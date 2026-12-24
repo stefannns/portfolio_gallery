@@ -1,0 +1,96 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Maximum shots",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "POINTS_PER_BALL",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 1000,
+      "step": 10
+    },
+    {
+      "id": "SHOT_POWER",
+      "kind": "number",
+      "label": "Shot power",
+      "value": 0.14,
+      "default": 0.14,
+      "min": 0.05,
+      "max": 0.22,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Aim guide",
+      "value": "手球から後ろに引いて狙いを定め、離してショットしよう。",
+      "default": "手球から後ろに引いて狙いを定め、離してショットしよう。",
+      "max_length": 100
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "友だちを読み込み中…",
+      "default": "友だちを読み込み中…",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT",
+      "label": "Result heading",
+      "value": "ゲーム終了",
+      "default": "ゲーム終了",
+      "max_length": 40
+    },
+    {
+      "id": "POCKETED",
+      "label": "Pocketed label",
+      "value": "ポケットに入れた数",
+      "default": "ポケットに入れた数",
+      "max_length": 30
+    },
+    {
+      "id": "NO_BALLS",
+      "label": "No pocketed balls",
+      "value": "まだボールが入っていません",
+      "default": "まだボールが入っていません",
+      "max_length": 40
+    },
+    {
+      "id": "SCRATCH",
+      "label": "Cue scratched",
+      "value": "手球がポケットに入った！",
+      "default": "手球がポケットに入った！",
+      "max_length": 40
+    },
+    {
+      "id": "RETURNED",
+      "label": "Cue returned",
+      "value": "手球を戻しました",
+      "default": "手球を戻しました",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "120715267327453344",
+    "version_id": "120715267327473200",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

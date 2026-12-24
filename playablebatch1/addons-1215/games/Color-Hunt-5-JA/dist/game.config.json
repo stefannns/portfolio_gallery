@@ -1,0 +1,194 @@
+{
+  "tweaks": [
+    {
+      "id": "HUE_TOLERANCE",
+      "kind": "number",
+      "label": "Hue tolerance",
+      "value": 20,
+      "default": 20,
+      "min": 5,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "MIN_SATURATION",
+      "kind": "number",
+      "label": "Minimum saturation",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MIN_BRIGHTNESS",
+      "kind": "number",
+      "label": "Minimum brightness",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "色さがし",
+      "default": "色さがし",
+      "max_length": 30
+    },
+    {
+      "id": "INSTRUCTION",
+      "label": "Instruction",
+      "value": "この色を探して、画面の中央に合わせよう。",
+      "default": "この色を探して、画面の中央に合わせよう。",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "カメラを起動中…",
+      "default": "カメラを起動中…",
+      "max_length": 30
+    },
+    {
+      "id": "POINTS",
+      "label": "Points",
+      "value": "点",
+      "default": "点",
+      "max_length": 10
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 30
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Alternative",
+      "value": "写真を選んでも遊べます",
+      "default": "写真を選んでも遊べます",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "max_length": 80
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct",
+      "value": "ぴったり！",
+      "default": "ぴったり！",
+      "max_length": 30
+    },
+    {
+      "id": "WRONG",
+      "label": "Wrong",
+      "value": "おしい！",
+      "default": "おしい！",
+      "max_length": 30
+    },
+    {
+      "id": "DETECTED",
+      "label": "Detected",
+      "value": "見つかった色",
+      "default": "見つかった色",
+      "max_length": 20
+    },
+    {
+      "id": "TARGET",
+      "label": "Target",
+      "value": "探す色",
+      "default": "探す色",
+      "max_length": 20
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "次の色へ",
+      "default": "次の色へ",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "結果を見る",
+      "default": "結果を見る",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final result",
+      "value": "色さがし完了！",
+      "default": "色さがし完了！",
+      "max_length": 30
+    },
+    {
+      "id": "SCORE",
+      "label": "Final score",
+      "value": "見つけた色",
+      "default": "見つけた色",
+      "max_length": 30
+    },
+    {
+      "id": "RED",
+      "label": "Red",
+      "value": "赤",
+      "default": "赤",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue",
+      "value": "青",
+      "default": "青",
+      "max_length": 20
+    },
+    {
+      "id": "YELLOW",
+      "label": "Yellow",
+      "value": "黄色",
+      "default": "黄色",
+      "max_length": 20
+    },
+    {
+      "id": "GREEN",
+      "label": "Green",
+      "value": "緑",
+      "default": "緑",
+      "max_length": 20
+    },
+    {
+      "id": "PURPLE",
+      "label": "Purple",
+      "value": "紫",
+      "default": "紫",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121775420214775370",
+    "version_id": "121775420214774663",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

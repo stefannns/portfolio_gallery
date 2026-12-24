@@ -1,0 +1,102 @@
+{
+  "tweaks": [
+    {
+      "id": "KNIFE_SPEED",
+      "kind": "number",
+      "label": "Knife speed",
+      "value": 0.25,
+      "default": 0.25,
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "タップでナイフを止めて、半分こしよう。",
+      "default": "タップでナイフを止めて、半分こしよう。",
+      "max_length": 80
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "次へ",
+      "default": "次へ",
+      "max_length": 20
+    },
+    {
+      "id": "RESULTS",
+      "label": "Results",
+      "value": "結果",
+      "default": "結果",
+      "max_length": 20
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Play again",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 30
+    },
+    {
+      "id": "AVERAGE",
+      "label": "Average score",
+      "value": "平均スコア",
+      "default": "平均スコア",
+      "max_length": 30
+    },
+    {
+      "id": "PIZZA",
+      "label": "Pizza",
+      "value": "ピザ",
+      "default": "ピザ",
+      "max_length": 20
+    },
+    {
+      "id": "PANCAKE",
+      "label": "Pancake",
+      "value": "パンケーキ",
+      "default": "パンケーキ",
+      "max_length": 20
+    },
+    {
+      "id": "CAKE",
+      "label": "Cake",
+      "value": "ケーキ",
+      "default": "ケーキ",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "PIZZA_IMAGE",
+      "label": "Pizza",
+      "path": "./assets/pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "PANCAKE_IMAGE",
+      "label": "Pancake",
+      "path": "./assets/pancake.png",
+      "replaceable": true
+    },
+    {
+      "id": "CAKE_IMAGE",
+      "label": "Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776294550902123",
+    "version_id": "121776294551039122",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

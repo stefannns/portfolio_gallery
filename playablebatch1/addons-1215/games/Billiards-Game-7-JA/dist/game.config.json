@@ -1,0 +1,96 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Shots per game",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "BALL_POINTS",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "SCRATCH_PENALTY",
+      "kind": "number",
+      "label": "Cue ball penalty",
+      "value": 50,
+      "default": 50,
+      "min": 0,
+      "max": 200,
+      "step": 10
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "手球から後ろに引いて、離すとショット！",
+      "default": "手球から後ろに引いて、離すとショット！",
+      "max_length": 90
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "テーブルを準備中…",
+      "default": "テーブルを準備中…",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "最終スコア",
+      "default": "最終スコア",
+      "max_length": 40
+    },
+    {
+      "id": "POCKETED",
+      "label": "Pocketed label",
+      "value": "ポケットに入れた数",
+      "default": "ポケットに入れた数",
+      "max_length": 30
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 30
+    },
+    {
+      "id": "SCRATCH",
+      "label": "Scratch feedback",
+      "value": "手球が入っちゃった！",
+      "default": "手球が入っちゃった！",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "FELT",
+      "label": "Felt texture",
+      "path": "./assets/felt_clean.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121793972757968962",
+    "version_id": "121793972758087266",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

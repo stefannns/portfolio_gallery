@@ -1,0 +1,100 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "絵文字セルフィー",
+      "default": "絵文字セルフィー",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "絵文字の表情をまねして、写真を撮ろう。",
+      "default": "絵文字の表情をまねして、写真を撮ろう。",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_HINT",
+      "label": "Camera hint",
+      "value": "ここに撮った写真が表示されます",
+      "default": "ここに撮った写真が表示されます",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "max_length": 80
+    },
+    {
+      "id": "SNAP",
+      "label": "Snap",
+      "value": "写真を撮る",
+      "default": "写真を撮る",
+      "max_length": 30
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "撮り直す",
+      "default": "撮り直す",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "この写真にする",
+      "default": "この写真にする",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "あなたの表情アルバム！",
+      "default": "あなたの表情アルバム！",
+      "max_length": 40
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 20
+    },
+    {
+      "id": "LOADING",
+      "label": "Camera loading",
+      "value": "カメラを起動中…",
+      "default": "カメラを起動中…",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121777277670536858",
+    "version_id": "121777277670555425",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

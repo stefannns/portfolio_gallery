@@ -1,0 +1,82 @@
+{
+  "tweaks": [
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 3.8,
+      "default": 3.8,
+      "min": 1,
+      "max": 7,
+      "step": 0.1
+    },
+    {
+      "id": "START_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 11,
+      "default": 11,
+      "min": 6,
+      "max": 15,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "LEVEL",
+      "label": "Level label",
+      "value": "レベル",
+      "default": "レベル",
+      "max_length": 16
+    },
+    {
+      "id": "SCORE",
+      "label": "Score label",
+      "value": "スコア",
+      "default": "スコア",
+      "max_length": 16
+    },
+    {
+      "id": "HINT",
+      "label": "Tilt instruction",
+      "value": "スマホを傾けて、ボールを出口まで導こう。",
+      "default": "スマホを傾けて、ボールを出口まで導こう。",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Permission button",
+      "value": "傾き操作をオン",
+      "default": "傾き操作をオン",
+      "max_length": 25
+    },
+    {
+      "id": "RETRY",
+      "label": "Permission retry",
+      "value": "傾き操作を許可してください。タップして再試行できます。",
+      "default": "傾き操作を許可してください。タップして再試行できます。",
+      "max_length": 60
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122132802652571979",
+    "version_id": "122132802652384425",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

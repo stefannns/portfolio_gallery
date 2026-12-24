@@ -1,0 +1,89 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_SECONDS",
+      "kind": "number",
+      "label": "Round length",
+      "value": 30,
+      "default": 30,
+      "min": 5,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "MISMATCH_DELAY",
+      "kind": "number",
+      "label": "Mismatch reveal duration",
+      "value": 900,
+      "default": 900,
+      "min": 300,
+      "max": 3000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "ミーム神経衰弱",
+      "default": "ミーム神経衰弱",
+      "max_length": 30
+    },
+    {
+      "id": "HINT",
+      "label": "Instructions",
+      "value": "時間内にカードを2枚ずつめくって、同じ絵をそろえよう。",
+      "default": "時間内にカードを2枚ずつめくって、同じ絵をそろえよう。",
+      "max_length": 90
+    },
+    {
+      "id": "WIN",
+      "label": "Win message",
+      "value": "全部そろった！",
+      "default": "全部そろった！",
+      "max_length": 40
+    },
+    {
+      "id": "LOSE",
+      "label": "Lose message",
+      "value": "時間切れ！",
+      "default": "時間切れ！",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "FALLBACK_1",
+      "label": "First fallback sticker",
+      "path": "./assets/fallback1.png",
+      "replaceable": true
+    },
+    {
+      "id": "FALLBACK_2",
+      "label": "Second fallback sticker",
+      "path": "./assets/fallback2.png",
+      "replaceable": true
+    },
+    {
+      "id": "FALLBACK_3",
+      "label": "Third fallback sticker",
+      "path": "./assets/fallback3.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

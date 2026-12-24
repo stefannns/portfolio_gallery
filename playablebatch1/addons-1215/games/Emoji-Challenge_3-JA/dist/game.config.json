@@ -1,0 +1,79 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "絵文字の表情をまねして写真を撮り、1枚ずつ確定しよう。",
+      "default": "絵文字の表情をまねして写真を撮り、1枚ずつ確定しよう。",
+      "max_length": 100
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "撮り直す",
+      "default": "撮り直す",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "これにする",
+      "default": "これにする",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "あなたの絵文字ショット",
+      "default": "あなたの絵文字ショット",
+      "max_length": 50
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "カメラを起動中…",
+      "default": "カメラを起動中…",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776674995262355",
+    "version_id": "121776674995322237",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

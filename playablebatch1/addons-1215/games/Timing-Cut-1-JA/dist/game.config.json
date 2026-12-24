@@ -1,0 +1,116 @@
+{
+  "tweaks": [
+    {
+      "id": "KNIFE_SPEED",
+      "kind": "number",
+      "label": "Knife speed",
+      "value": 0.3,
+      "default": 0.3,
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "食べもの半分こ",
+      "default": "食べもの半分こ",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "タップでナイフを止めて、半分こしよう。",
+      "default": "タップでナイフを止めて、半分こしよう。",
+      "max_length": 70
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "友だちを探しています…",
+      "default": "友だちを探しています…",
+      "max_length": 40
+    },
+    {
+      "id": "CONTINUE",
+      "label": "Continue",
+      "value": "次へ",
+      "default": "次へ",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "半分この結果",
+      "default": "半分この結果",
+      "max_length": 30
+    },
+    {
+      "id": "AVERAGE",
+      "label": "Average label",
+      "value": "平均スコア",
+      "default": "平均スコア",
+      "max_length": 30
+    },
+    {
+      "id": "POINTS",
+      "label": "Points",
+      "value": "点",
+      "default": "点",
+      "max_length": 12
+    },
+    {
+      "id": "PIZZA",
+      "label": "Pizza",
+      "value": "ピザ",
+      "default": "ピザ",
+      "max_length": 20
+    },
+    {
+      "id": "SANDWICH",
+      "label": "Sandwich",
+      "value": "サンドイッチ",
+      "default": "サンドイッチ",
+      "max_length": 20
+    },
+    {
+      "id": "CHOCOLATE",
+      "label": "Chocolate",
+      "value": "チョコレート",
+      "default": "チョコレート",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "PIZZA_IMG",
+      "label": "Pizza image",
+      "path": "./assets/pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "SANDWICH_IMG",
+      "label": "Sandwich image",
+      "path": "./assets/sandwich.png",
+      "replaceable": true
+    },
+    {
+      "id": "CHOCOLATE_IMG",
+      "label": "Chocolate image",
+      "path": "./assets/chocolate.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121774027420696403",
+    "version_id": "121774027420480559",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

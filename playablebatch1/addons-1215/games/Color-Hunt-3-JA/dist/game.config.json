@@ -1,0 +1,170 @@
+{
+  "tweaks": [
+    {
+      "id": "COLOR_THRESHOLD",
+      "kind": "number",
+      "label": "Color difference threshold",
+      "value": 30,
+      "default": 30,
+      "min": 5,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "id": "FEEDBACK_MS",
+      "kind": "number",
+      "label": "Feedback duration (ms)",
+      "value": 1300,
+      "default": 1300,
+      "min": 500,
+      "max": 4000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "色さがし",
+      "default": "色さがし",
+      "max_length": 30
+    },
+    {
+      "id": "COLOR_RED",
+      "label": "Red target",
+      "value": "赤",
+      "default": "赤",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_YELLOW",
+      "label": "Yellow target",
+      "value": "黄色",
+      "default": "黄色",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_GREEN",
+      "label": "Green target",
+      "value": "緑",
+      "default": "緑",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_BLUE",
+      "label": "Blue target",
+      "value": "青",
+      "default": "青",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_PURPLE",
+      "label": "Purple target",
+      "value": "紫",
+      "default": "紫",
+      "max_length": 20
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "カメラを起動中…",
+      "default": "カメラを起動中…",
+      "max_length": 30
+    },
+    {
+      "id": "SHUTTER",
+      "label": "Shutter accessibility label",
+      "value": "写真を撮る",
+      "default": "写真を撮る",
+      "max_length": 30
+    },
+    {
+      "id": "TARGET",
+      "label": "Target label",
+      "value": "この色を探そう",
+      "default": "この色を探そう",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "同じ色で枠いっぱいにしよう",
+      "default": "同じ色で枠いっぱいにしよう",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度カメラを起動",
+      "default": "もう一度カメラを起動",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "default": "カメラを使えません。アクセス許可を確認して、もう一度試してください。",
+      "max_length": 100
+    },
+    {
+      "id": "CAPTURE_ERROR",
+      "label": "Capture error",
+      "value": "写真を撮れませんでした。もう一度試してください。",
+      "default": "写真を撮れませんでした。もう一度試してください。",
+      "max_length": 100
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct feedback",
+      "value": "同じ色だ！",
+      "default": "同じ色だ！",
+      "max_length": 30
+    },
+    {
+      "id": "WRONG",
+      "label": "Incorrect feedback",
+      "value": "おしい！",
+      "default": "おしい！",
+      "max_length": 30
+    },
+    {
+      "id": "DETECTED",
+      "label": "Detected color",
+      "value": "見つかった色",
+      "default": "見つかった色",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final score",
+      "value": "最終スコア",
+      "default": "最終スコア",
+      "max_length": 30
+    },
+    {
+      "id": "AGAIN",
+      "label": "Restart accessibility label",
+      "value": "もう一度遊ぶ",
+      "default": "もう一度遊ぶ",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121774804453057171",
+    "version_id": "121774804453048860",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "tweaks": [
+    {
+      "id": "RIDE_SECONDS",
+      "kind": "number",
+      "label": "Ride duration",
+      "value": 40,
+      "default": 40,
+      "min": 8,
+      "max": 90,
+      "step": 1
+    },
+    {
+      "id": "RIDE_SPEED",
+      "kind": "number",
+      "label": "Ride speed",
+      "value": 7.5,
+      "default": 7.5,
+      "min": 4,
+      "max": 15,
+      "step": 0.5
+    },
+    {
+      "id": "DWELL_SECONDS",
+      "kind": "number",
+      "label": "Coin gaze time",
+      "value": 0.55,
+      "default": 0.55,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.05
+    },
+    {
+      "id": "TILT_SENSITIVITY",
+      "kind": "number",
+      "label": "Tilt sensitivity",
+      "value": 1.25,
+      "default": 1.25,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "スマホを傾けて、照準をコインに合わせて待とう",
+      "default": "スマホを傾けて、照準をコインに合わせて待とう",
+      "max_length": 50
+    },
+    {
+      "id": "ENABLE_MOTION",
+      "label": "Motion access",
+      "value": "傾き操作をオン",
+      "default": "傾き操作をオン",
+      "max_length": 24
+    },
+    {
+      "id": "FINISH_TITLE",
+      "label": "Finish title",
+      "value": "ライド終了！",
+      "default": "ライド終了！",
+      "max_length": 24
+    },
+    {
+      "id": "FINISH_SCORE",
+      "label": "Score label",
+      "value": "集めたコイン",
+      "default": "集めたコイン",
+      "max_length": 24
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

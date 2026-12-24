@@ -1,0 +1,79 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "絵文字の表情をまねして写真を撮り、使う写真を決めよう。",
+      "default": "絵文字の表情をまねして写真を撮り、使う写真を決めよう。",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 24
+    },
+    {
+      "id": "STANDIN",
+      "label": "Fallback",
+      "value": "サンプル画像で遊ぶ",
+      "default": "サンプル画像で遊ぶ",
+      "max_length": 24
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "撮り直す",
+      "default": "撮り直す",
+      "max_length": 24
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "これにする",
+      "default": "これにする",
+      "max_length": 24
+    },
+    {
+      "id": "RESULT",
+      "label": "Results title",
+      "value": "あなたの表情コレクション！",
+      "default": "あなたの表情コレクション！",
+      "max_length": 30
+    },
+    {
+      "id": "SWIPE",
+      "label": "Results guide",
+      "value": "スワイプして全部見てみよう",
+      "default": "スワイプして全部見てみよう",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Replay",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 24
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776749964367698",
+    "version_id": "121776749964294414",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

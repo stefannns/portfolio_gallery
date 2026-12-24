@@ -1,0 +1,145 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "ミーム表情チャレンジ",
+      "default": "ミーム表情チャレンジ",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "お手本の表情をまねして、写真を撮ろう。",
+      "default": "お手本の表情をまねして、写真を撮ろう。",
+      "max_length": 60
+    },
+    {
+      "id": "MEME",
+      "label": "Meme label",
+      "value": "お手本",
+      "default": "お手本",
+      "max_length": 20
+    },
+    {
+      "id": "YOU",
+      "label": "Selfie label",
+      "value": "あなた",
+      "default": "あなた",
+      "max_length": 20
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "カメラをオン",
+      "default": "カメラをオン",
+      "max_length": 30
+    },
+    {
+      "id": "TAKE",
+      "label": "Take photo",
+      "value": "写真を撮る",
+      "default": "写真を撮る",
+      "max_length": 30
+    },
+    {
+      "id": "NEXT",
+      "label": "Next meme",
+      "value": "次のお手本へ",
+      "default": "次のお手本へ",
+      "max_length": 30
+    },
+    {
+      "id": "VIEW",
+      "label": "View collection",
+      "value": "写真一覧を見る",
+      "default": "写真一覧を見る",
+      "max_length": 30
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection title",
+      "value": "あなたの表情コレクション！",
+      "default": "あなたの表情コレクション！",
+      "max_length": 40
+    },
+    {
+      "id": "AGAIN",
+      "label": "Restart",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "もう一度試す",
+      "default": "もう一度試す",
+      "max_length": 20
+    },
+    {
+      "id": "IMAGE_ERROR",
+      "label": "Image failure",
+      "value": "お手本の画像を読み込めませんでした。",
+      "default": "お手本の画像を読み込めませんでした。",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera failure",
+      "value": "カメラを使えません。もう一度試すか、写真を選んでください。",
+      "default": "カメラを使えません。もう一度試すか、写真を選んでください。",
+      "max_length": 80
+    },
+    {
+      "id": "CHOOSE",
+      "label": "Choose selfie",
+      "value": "写真を選ぶ",
+      "default": "写真を選ぶ",
+      "max_length": 40
+    },
+    {
+      "id": "PREPARE",
+      "label": "Camera preparation",
+      "value": "カメラのプレビュー",
+      "default": "カメラのプレビュー",
+      "max_length": 40
+    },
+    {
+      "id": "READY",
+      "label": "Camera ready",
+      "value": "準備ができたらどうぞ！",
+      "default": "準備ができたらどうぞ！",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": false
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

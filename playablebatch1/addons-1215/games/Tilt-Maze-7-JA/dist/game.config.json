@@ -1,0 +1,96 @@
+{
+  "tweaks": [
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 3.2,
+      "default": 3.2,
+      "min": 1,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range (radians)",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.15,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "FIRST_SIZE",
+      "kind": "number",
+      "label": "First maze size",
+      "value": 4,
+      "default": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "スマホを傾けて、ボールを出口まで導こう。",
+      "default": "スマホを傾けて、ボールを出口まで導こう。",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable tilt",
+      "value": "傾き操作をオン",
+      "default": "傾き操作をオン",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry tilt",
+      "value": "傾き操作を再試行",
+      "default": "傾き操作を再試行",
+      "max_length": 30
+    },
+    {
+      "id": "WAITING",
+      "label": "Waiting for tilt",
+      "value": "傾き操作をオンにして遊ぼう。",
+      "default": "傾き操作をオンにして遊ぼう。",
+      "max_length": 50
+    },
+    {
+      "id": "DENIED",
+      "label": "Permission denied",
+      "value": "傾き操作が許可されていません。もう一度試してください。",
+      "default": "傾き操作が許可されていません。もう一度試してください。",
+      "max_length": 70
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Sensor unavailable",
+      "value": "傾き操作を使えません。もう一度試すか、矢印キーで遊んでください。",
+      "default": "傾き操作を使えません。もう一度試すか、矢印キーで遊んでください。",
+      "max_length": 80
+    },
+    {
+      "id": "SUCCESS",
+      "label": "Level feedback",
+      "value": "ナイス！",
+      "default": "ナイス！",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122139608015456931",
+    "version_id": "122139608015596427",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "tweaks": [
+    {
+      "id": "BLOW_THRESHOLD",
+      "kind": "number",
+      "label": "Blow threshold (raw RMS)",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.01,
+      "max": 0.15,
+      "step": 0.001
+    },
+    {
+      "id": "RELEASE_THRESHOLD",
+      "kind": "number",
+      "label": "Release threshold (raw RMS)",
+      "value": 0.01,
+      "default": 0.01,
+      "min": 0.005,
+      "max": 0.05,
+      "step": 0.001
+    },
+    {
+      "id": "GROWTH_RATE",
+      "kind": "number",
+      "label": "Inflation speed",
+      "value": 0.38,
+      "default": 0.38,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "STOP_DELAY",
+      "kind": "number",
+      "label": "Settle time (seconds)",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.1
+    },
+    {
+      "id": "ROUND_ONE_MIN",
+      "kind": "number",
+      "label": "Round one minimum",
+      "value": 0.94,
+      "default": 0.94,
+      "min": 0.8,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_ONE_MAX",
+      "kind": "number",
+      "label": "Round one maximum",
+      "value": 1.06,
+      "default": 1.06,
+      "min": 1,
+      "max": 1.1,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_ONE_BREAK",
+      "kind": "number",
+      "label": "Round one break point",
+      "value": 1.08,
+      "default": 1.08,
+      "min": 1.01,
+      "max": 1.2,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_TWO_MIN",
+      "kind": "number",
+      "label": "Round two minimum",
+      "value": 0.96,
+      "default": 0.96,
+      "min": 0.8,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_TWO_MAX",
+      "kind": "number",
+      "label": "Round two maximum",
+      "value": 1.04,
+      "default": 1.04,
+      "min": 1,
+      "max": 1.1,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_TWO_BREAK",
+      "kind": "number",
+      "label": "Round two break point",
+      "value": 1.06,
+      "default": 1.06,
+      "min": 1.01,
+      "max": 1.2,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_THREE_MIN",
+      "kind": "number",
+      "label": "Round three minimum",
+      "value": 0.97,
+      "default": 0.97,
+      "min": 0.8,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_THREE_MAX",
+      "kind": "number",
+      "label": "Round three maximum",
+      "value": 1.03,
+      "default": 1.03,
+      "min": 1,
+      "max": 1.1,
+      "step": 0.01
+    },
+    {
+      "id": "ROUND_THREE_BREAK",
+      "kind": "number",
+      "label": "Round three break point",
+      "value": 1.05,
+      "default": 1.05,
+      "min": 1.01,
+      "max": 1.2,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "吹きガラス",
+      "default": "吹きガラス",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "息を吹くか長押し。輪郭で止めよう。",
+      "default": "息を吹くか長押し。輪郭で止めよう。",
+      "max_length": 70
+    },
+    {
+      "id": "WARNING",
+      "label": "Warning",
+      "value": "ふくらませすぎるとガラスが割れるよ。",
+      "default": "ふくらませすぎるとガラスが割れるよ。",
+      "max_length": 70
+    },
+    {
+      "id": "MIC_PROMPT",
+      "label": "Microphone prompt",
+      "value": "マイクに息を吹いてガラスを形作ろう",
+      "default": "マイクに息を吹いてガラスを形作ろう",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Microphone button",
+      "value": "マイクをオン",
+      "default": "マイクをオン",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_ERROR",
+      "label": "Microphone error",
+      "value": "マイクを使えません。もう一度試してください。",
+      "default": "マイクを使えません。もう一度試してください。",
+      "max_length": 60
+    },
+    {
+      "id": "RETRY_MIC",
+      "label": "Retry microphone",
+      "value": "もう一度マイクをオン",
+      "default": "もう一度マイクをオン",
+      "max_length": 40
+    },
+    {
+      "id": "READY",
+      "label": "Ready",
+      "value": "マイクに向かってやさしく息を吹こう",
+      "default": "マイクに向かってやさしく息を吹こう",
+      "max_length": 60
+    },
+    {
+      "id": "CLOSE",
+      "label": "Near target",
+      "value": "吹くのをやめよう",
+      "default": "吹くのをやめよう",
+      "max_length": 40
+    },
+    {
+      "id": "COOLING",
+      "label": "Cooling",
+      "value": "きれいな形になった！",
+      "default": "きれいな形になった！",
+      "max_length": 40
+    },
+    {
+      "id": "BROKEN",
+      "label": "Failure",
+      "value": "ガラスが割れちゃった",
+      "default": "ガラスが割れちゃった",
+      "max_length": 40
+    },
+    {
+      "id": "FAIL_DETAIL",
+      "label": "Failure detail",
+      "value": "ひと息ついて、同じ形にもう一度挑戦しよう。",
+      "default": "ひと息ついて、同じ形にもう一度挑戦しよう。",
+      "max_length": 70
+    },
+    {
+      "id": "WIN",
+      "label": "Victory",
+      "value": "すてきな花瓶が3つ完成！",
+      "default": "すてきな花瓶が3つ完成！",
+      "max_length": 50
+    },
+    {
+      "id": "WIN_DETAIL",
+      "label": "Victory detail",
+      "value": "コレクションがそろいました。",
+      "default": "コレクションがそろいました。",
+      "max_length": 60
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "もう一度",
+      "default": "もう一度",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "最初から",
+      "default": "最初から",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122512878287997378",
+    "version_id": "122512878288103670",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "ja",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}
