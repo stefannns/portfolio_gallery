@@ -1,0 +1,110 @@
+{
+  "tweaks": [
+    {
+      "id": "ROUND_SECONDS",
+      "kind": "number",
+      "label": "Round duration",
+      "value": 30,
+      "default": 30,
+      "min": 5,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "MISMATCH_DELAY",
+      "kind": "number",
+      "label": "Mismatch delay",
+      "value": 900,
+      "default": 900,
+      "min": 300,
+      "max": 2500,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Meme Memory Match",
+      "default": "Meme Memory Match",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Flip two cards to find matching pairs before time runs out.",
+      "default": "Flip two cards to find matching pairs before time runs out.",
+      "max_length": 100
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Loading memes…",
+      "default": "Loading memes…",
+      "max_length": 30
+    },
+    {
+      "id": "LOAD_ERROR",
+      "label": "Load error",
+      "value": "Couldn’t load the memes.",
+      "default": "Couldn’t load the memes.",
+      "max_length": 50
+    },
+    {
+      "id": "RELOAD",
+      "label": "Reload",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 30
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "You found them all!",
+      "default": "You found them all!",
+      "max_length": 40
+    },
+    {
+      "id": "LOSE",
+      "label": "Lose",
+      "value": "Time’s up!",
+      "default": "Time’s up!",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

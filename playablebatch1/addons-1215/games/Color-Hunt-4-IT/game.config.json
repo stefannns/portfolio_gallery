@@ -1,0 +1,161 @@
+{
+  "tweaks": [
+    {
+      "id": "MATCH_PERCENT",
+      "kind": "number",
+      "label": "Matching pixels (%)",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "MAX_DELTA_E",
+      "kind": "number",
+      "label": "Maximum color difference",
+      "value": 25,
+      "default": 25,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Caccia al colore",
+      "default": "Caccia al colore",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Riempi l'inquadratura con il colore richiesto",
+      "default": "Riempi l'inquadratura con il colore richiesto",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera unavailable",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "MATCH",
+      "label": "Correct result",
+      "value": "Il colore corrisponde!",
+      "default": "Il colore corrisponde!",
+      "max_length": 30
+    },
+    {
+      "id": "MISS",
+      "label": "Incorrect result",
+      "value": "Non proprio",
+      "default": "Non proprio",
+      "max_length": 30
+    },
+    {
+      "id": "NEXT",
+      "label": "Next color",
+      "value": "Prossimo colore",
+      "default": "Prossimo colore",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "See score",
+      "value": "Vedi punteggio",
+      "default": "Vedi punteggio",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final result",
+      "value": "Caccia completata",
+      "default": "Caccia completata",
+      "max_length": 30
+    },
+    {
+      "id": "RED",
+      "label": "Red",
+      "value": "Rosso",
+      "default": "Rosso",
+      "max_length": 20
+    },
+    {
+      "id": "ORANGE",
+      "label": "Orange",
+      "value": "Arancione",
+      "default": "Arancione",
+      "max_length": 20
+    },
+    {
+      "id": "YELLOW",
+      "label": "Yellow",
+      "value": "Giallo",
+      "default": "Giallo",
+      "max_length": 20
+    },
+    {
+      "id": "GREEN",
+      "label": "Green",
+      "value": "Verde",
+      "default": "Verde",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue",
+      "value": "Blu",
+      "default": "Blu",
+      "max_length": 20
+    },
+    {
+      "id": "PURPLE",
+      "label": "Purple",
+      "value": "Viola",
+      "default": "Viola",
+      "max_length": 20
+    },
+    {
+      "id": "PINK",
+      "label": "Pink",
+      "value": "Rosa",
+      "default": "Rosa",
+      "max_length": 20
+    },
+    {
+      "id": "CYAN",
+      "label": "Cyan",
+      "value": "Ciano",
+      "default": "Ciano",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

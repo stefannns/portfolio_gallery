@@ -1,0 +1,99 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Maximum shots",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "POINTS_PER_BALL",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "SHOT_POWER",
+      "kind": "number",
+      "label": "Shot power",
+      "value": 0.12,
+      "default": 0.12,
+      "min": 0.05,
+      "max": 0.2,
+      "step": 0.01
+    },
+    {
+      "id": "BALL_FRICTION",
+      "kind": "number",
+      "label": "Ball drag",
+      "value": 0.025,
+      "default": 0.025,
+      "min": 0.01,
+      "max": 0.06,
+      "step": 0.005
+    }
+  ],
+  "texts": [
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Finding your friends…",
+      "default": "Finding your friends…",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Drag back to shoot • Pocket friends to score",
+      "default": "Drag back to shoot • Pocket friends to score",
+      "max_length": 60
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Game over",
+      "default": "Game over",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_SCORE",
+      "label": "Score label",
+      "value": "FINAL SCORE",
+      "default": "FINAL SCORE",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_POCKETED",
+      "label": "Pocketed label",
+      "value": "balls pocketed",
+      "default": "balls pocketed",
+      "max_length": 30
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Replay",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "120721869967301881",
+    "version_id": "120721869967256615",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

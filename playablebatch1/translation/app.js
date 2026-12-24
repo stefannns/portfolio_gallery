@@ -61,6 +61,7 @@ function setLink(){
 }
 function showGroup(name,id){
   group=name;
+  const addonsLink=$('#addons-preview');if(addonsLink)addonsLink.hidden=group!=='capsules';
   $$('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===group));
   $('#search').value='';
   const rows=data.filter(r=>r.group===group);

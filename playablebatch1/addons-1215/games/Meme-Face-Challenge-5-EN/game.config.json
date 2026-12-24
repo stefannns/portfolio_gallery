@@ -1,0 +1,131 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "MEME FACE CHALLENGE",
+      "default": "MEME FACE CHALLENGE",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Copy the face, then snap a selfie!",
+      "default": "Copy the face, then snap a selfie!",
+      "max_length": 45
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try camera again",
+      "default": "Try camera again",
+      "max_length": 24
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Fallback",
+      "value": "Use a stand-in",
+      "default": "Use a stand-in",
+      "max_length": 24
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Camera unavailable. Try again or use a stand-in.",
+      "default": "Camera unavailable. Try again or use a stand-in.",
+      "max_length": 65
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Next face",
+      "default": "Next face",
+      "max_length": 20
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "See my collection",
+      "default": "See my collection",
+      "max_length": 24
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection",
+      "value": "THE FACE COLLECTION",
+      "default": "THE FACE COLLECTION",
+      "max_length": 30
+    },
+    {
+      "id": "MEME",
+      "label": "Meme",
+      "value": "MEME",
+      "default": "MEME",
+      "max_length": 12
+    },
+    {
+      "id": "YOU",
+      "label": "You",
+      "value": "YOU",
+      "default": "YOU",
+      "max_length": 12
+    },
+    {
+      "id": "LOOK",
+      "label": "Comparison",
+      "value": "NAILED IT?",
+      "default": "NAILED IT?",
+      "max_length": 20
+    },
+    {
+      "id": "STANDIN",
+      "label": "Stand-in",
+      "value": "Stand-in",
+      "default": "Stand-in",
+      "max_length": 16
+    },
+    {
+      "id": "MISSING",
+      "label": "Missing image",
+      "value": "Meme unavailable",
+      "default": "Meme unavailable",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

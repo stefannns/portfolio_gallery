@@ -1,0 +1,96 @@
+{
+  "tweaks": [
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 3.2,
+      "default": 3.2,
+      "min": 1,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range (radians)",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.15,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "FIRST_SIZE",
+      "kind": "number",
+      "label": "First maze size",
+      "value": 4,
+      "default": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Tilt your device to guide the ball to the exit.",
+      "default": "Tilt your device to guide the ball to the exit.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable tilt",
+      "value": "Enable tilt",
+      "default": "Enable tilt",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry tilt",
+      "value": "Retry tilt",
+      "default": "Retry tilt",
+      "max_length": 30
+    },
+    {
+      "id": "WAITING",
+      "label": "Waiting for tilt",
+      "value": "Enable tilt to play.",
+      "default": "Enable tilt to play.",
+      "max_length": 50
+    },
+    {
+      "id": "DENIED",
+      "label": "Permission denied",
+      "value": "Tilt permission denied. Try again.",
+      "default": "Tilt permission denied. Try again.",
+      "max_length": 70
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Sensor unavailable",
+      "value": "Tilt unavailable. Try again or use arrow keys.",
+      "default": "Tilt unavailable. Try again or use arrow keys.",
+      "max_length": 80
+    },
+    {
+      "id": "SUCCESS",
+      "label": "Level feedback",
+      "value": "NICE!",
+      "default": "NICE!",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122139608015456931",
+    "version_id": "122139608015596427",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

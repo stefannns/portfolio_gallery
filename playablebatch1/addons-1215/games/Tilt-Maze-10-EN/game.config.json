@@ -1,0 +1,120 @@
+{
+  "tweaks": [
+    {
+      "id": "BASE_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 13,
+      "default": 13,
+      "min": 7,
+      "max": 21,
+      "step": 1
+    },
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Maximum ball speed",
+      "value": 4.2,
+      "default": 4.2,
+      "min": 1,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range in radians",
+      "value": 0.35,
+      "default": 0.35,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tilt your phone to guide the ball to the exit.",
+      "default": "Tilt your phone to guide the ball to the exit.",
+      "max_length": 80
+    },
+    {
+      "id": "LEVEL",
+      "label": "Level label",
+      "value": "LEVEL",
+      "default": "LEVEL",
+      "max_length": 12
+    },
+    {
+      "id": "SCORE",
+      "label": "Score label",
+      "value": "SCORE",
+      "default": "SCORE",
+      "max_length": 12
+    },
+    {
+      "id": "ENABLE",
+      "label": "Permission button",
+      "value": "Enable tilt",
+      "default": "Enable tilt",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 24
+    },
+    {
+      "id": "NEED_PERMISSION",
+      "label": "Permission explanation",
+      "value": "Allow motion access to play.",
+      "default": "Allow motion access to play.",
+      "max_length": 60
+    },
+    {
+      "id": "DENIED",
+      "label": "Denied explanation",
+      "value": "Motion access was denied. Please allow it and try again.",
+      "default": "Motion access was denied. Please allow it and try again.",
+      "max_length": 90
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Unavailable explanation",
+      "value": "Tilt is unavailable on this device.",
+      "default": "Tilt is unavailable on this device.",
+      "max_length": 80
+    },
+    {
+      "id": "CLEAR",
+      "label": "Clear feedback",
+      "value": "NICE!",
+      "default": "NICE!",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122141532223786907",
+    "version_id": "122141532223951599",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

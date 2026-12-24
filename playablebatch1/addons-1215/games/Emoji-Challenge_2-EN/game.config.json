@@ -1,0 +1,128 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Emoji Expression Challenge",
+      "default": "Emoji Expression Challenge",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Copy the emoji, snap & confirm!",
+      "default": "Copy the emoji, snap & confirm!",
+      "max_length": 40
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try camera again",
+      "default": "Try camera again",
+      "max_length": 30
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Camera unavailable",
+      "value": "Camera unavailable. Check your camera permissions and try again.",
+      "default": "Camera unavailable. Check your camera permissions and try again.",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Retake",
+      "default": "Retake",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Use photo",
+      "default": "Use photo",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Results title",
+      "value": "Your expressions!",
+      "default": "Your expressions!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Results instruction",
+      "value": "Tap a photo to retake it",
+      "default": "Tap a photo to retake it",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 20
+    },
+    {
+      "id": "PAUSED",
+      "label": "Camera paused",
+      "value": "Camera paused. Tap to enable it again.",
+      "default": "Camera paused. Tap to enable it again.",
+      "max_length": 80
+    },
+    {
+      "id": "DENIED",
+      "label": "Camera denied",
+      "value": "Camera access was denied. Allow camera access and try again.",
+      "default": "Camera access was denied. Allow camera access and try again.",
+      "max_length": 100
+    },
+    {
+      "id": "NOT_FOUND",
+      "label": "No camera",
+      "value": "No camera was found on this device.",
+      "default": "No camera was found on this device.",
+      "max_length": 80
+    },
+    {
+      "id": "NOT_READY",
+      "label": "Camera not ready",
+      "value": "Camera is not ready yet. Please try again.",
+      "default": "Camera is not ready yet. Please try again.",
+      "max_length": 80
+    },
+    {
+      "id": "CAPTURE_FAILED",
+      "label": "Capture failed",
+      "value": "Could not take a photo. Please try again.",
+      "default": "Could not take a photo. Please try again.",
+      "max_length": 80
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Opening…",
+      "default": "Opening…",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776262682616669",
+    "version_id": "121776262682698594",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

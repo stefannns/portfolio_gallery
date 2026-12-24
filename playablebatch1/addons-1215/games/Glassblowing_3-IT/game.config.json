@@ -1,0 +1,129 @@
+{
+  "tweaks": [
+    {
+      "id": "BLOW_SPEED",
+      "kind": "number",
+      "label": "Blow speed",
+      "value": 0.27,
+      "default": 0.27,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "id": "HOLD_SECONDS",
+      "kind": "number",
+      "label": "Settle time",
+      "value": 0.8,
+      "default": 0.8,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.1
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Microphone threshold (raw RMS)",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.01,
+      "max": 0.2,
+      "step": 0.001
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Soffia o tieni premuto. Fermati al contorno.",
+      "default": "Soffia o tieni premuto. Fermati al contorno.",
+      "max_length": 70
+    },
+    {
+      "id": "ENABLE_MIC",
+      "label": "Enable microphone",
+      "value": "Attiva microfono",
+      "default": "Attiva microfono",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY_MIC",
+      "label": "Retry microphone",
+      "value": "Riprova con il microfono",
+      "default": "Riprova con il microfono",
+      "max_length": 30
+    },
+    {
+      "id": "MIC_ERROR",
+      "label": "Microphone unavailable",
+      "value": "Per soffiare serve il microfono. Puoi anche tenere premuto qui sotto.",
+      "default": "Per soffiare serve il microfono. Puoi anche tenere premuto qui sotto.",
+      "max_length": 80
+    },
+    {
+      "id": "HOLD_BLOW",
+      "label": "Alternative input",
+      "value": "Tieni premuto per soffiare",
+      "default": "Tieni premuto per soffiare",
+      "max_length": 30
+    },
+    {
+      "id": "TARGET",
+      "label": "Target feedback",
+      "value": "Perfetto. Smetti di soffiare.",
+      "default": "Perfetto. Smetti di soffiare.",
+      "max_length": 30
+    },
+    {
+      "id": "COOLING",
+      "label": "Cooling feedback",
+      "value": "Una forma perfetta",
+      "default": "Una forma perfetta",
+      "max_length": 30
+    },
+    {
+      "id": "BROKEN",
+      "label": "Broken",
+      "value": "Un po' troppa aria",
+      "default": "Un po' troppa aria",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Riprova questo vaso",
+      "default": "Riprova questo vaso",
+      "max_length": 40
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "Una splendida collezione",
+      "default": "Una splendida collezione",
+      "max_length": 40
+    },
+    {
+      "id": "WIN_SUB",
+      "label": "Win description",
+      "value": "Tre vasi fatti da te.",
+      "default": "Tre vasi fatti da te.",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Creali di nuovo",
+      "default": "Creali di nuovo",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

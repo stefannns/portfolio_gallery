@@ -1,0 +1,77 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita l'emoji, scatta un selfie e conferma ogni foto.",
+      "default": "Imita l'emoji, scatta un selfie e conferma ogni foto.",
+      "max_length": 100
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Rifai la foto",
+      "default": "Rifai la foto",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Conferma",
+      "default": "Conferma",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "I tuoi momenti emoji",
+      "default": "I tuoi momenti emoji",
+      "max_length": 50
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Avvio della fotocamera…",
+      "default": "Avvio della fotocamera…",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

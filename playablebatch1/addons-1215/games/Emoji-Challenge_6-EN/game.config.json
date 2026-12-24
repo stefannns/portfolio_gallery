@@ -1,0 +1,79 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Emoji Challenge",
+      "default": "Emoji Challenge",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Mimic the emoji, then take a selfie.",
+      "default": "Mimic the emoji, then take a selfie.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Camera button",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try camera again",
+      "default": "Try camera again",
+      "max_length": 30
+    },
+    {
+      "id": "NO_CAMERA",
+      "label": "Camera error",
+      "value": "Camera unavailable. Check your camera permissions and try again.",
+      "default": "Camera unavailable. Check your camera permissions and try again.",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Retake",
+      "default": "Retake",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Looks good!",
+      "default": "Looks good!",
+      "max_length": 25
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "You nailed it!",
+      "default": "You nailed it!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Result instruction",
+      "value": "Swipe to see your expressions",
+      "default": "Swipe to see your expressions",
+      "max_length": 50
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121777784136996421",
+    "version_id": "121777784137154510",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

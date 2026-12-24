@@ -1,0 +1,77 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Sfida delle emoji",
+      "default": "Sfida delle emoji",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Imita l'emoji, poi scatta un selfie.",
+      "default": "Imita l'emoji, poi scatta un selfie.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Camera button",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "NO_CAMERA",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Rifai la foto",
+      "default": "Rifai la foto",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Va benissimo!",
+      "default": "Va benissimo!",
+      "max_length": 25
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "Espressioni perfette!",
+      "default": "Espressioni perfette!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Result instruction",
+      "value": "Scorri per vedere le tue espressioni",
+      "default": "Scorri per vedere le tue espressioni",
+      "max_length": 50
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

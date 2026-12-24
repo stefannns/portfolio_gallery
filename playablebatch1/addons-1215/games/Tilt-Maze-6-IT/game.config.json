@@ -1,0 +1,90 @@
+{
+  "tweaks": [
+    {
+      "id": "START_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 7,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 11,
+      "default": 11,
+      "min": 7,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range in radians",
+      "value": 0.34,
+      "default": 0.34,
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Maximum ball speed",
+      "value": 2.35,
+      "default": 2.35,
+      "min": 1,
+      "max": 5,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Inclina per guidare la pallina all'uscita.",
+      "default": "Inclina per guidare la pallina all'uscita.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Permission button",
+      "value": "Attiva Tilt",
+      "default": "Attiva Tilt",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "Riprova Tilt",
+      "default": "Riprova Tilt",
+      "max_length": 30
+    },
+    {
+      "id": "DENIED",
+      "label": "Permission denied",
+      "value": "Accesso a Tilt negato.",
+      "default": "Accesso a Tilt negato.",
+      "max_length": 50
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Unsupported device",
+      "value": "Tilt non disponibile su questo dispositivo.",
+      "default": "Tilt non disponibile su questo dispositivo.",
+      "max_length": 60
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

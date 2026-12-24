@@ -1,0 +1,133 @@
+{
+  "tweaks": [
+    {
+      "id": "MATCH_PERCENT",
+      "kind": "number",
+      "label": "Minimum matching pixel fraction",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "DELTA_E",
+      "kind": "number",
+      "label": "CIE76 threshold",
+      "value": 25,
+      "default": 25,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "CACCIA AL COLORE",
+      "default": "CACCIA AL COLORE",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Inquadra al centro un oggetto del colore richiesto e scatta una foto.",
+      "default": "Inquadra al centro un oggetto del colore richiesto e scatta una foto.",
+      "max_length": 100
+    },
+    {
+      "id": "FILL",
+      "label": "Sampling hint",
+      "value": "Riempi l'inquadratura con il colore",
+      "default": "Riempi l'inquadratura con il colore",
+      "max_length": 50
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Fallback",
+      "value": "Oppure scegli una foto",
+      "default": "Oppure scegli una foto",
+      "max_length": 40
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 80
+    },
+    {
+      "id": "NEXT",
+      "label": "Next round",
+      "value": "Prossimo colore",
+      "default": "Prossimo colore",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "Vedi punteggio",
+      "default": "Vedi punteggio",
+      "max_length": 30
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct",
+      "value": "Colore trovato!",
+      "default": "Colore trovato!",
+      "max_length": 30
+    },
+    {
+      "id": "INCORRECT",
+      "label": "Incorrect",
+      "value": "Non proprio",
+      "default": "Non proprio",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Caccia completata",
+      "default": "Caccia completata",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_SUB",
+      "label": "Result subtitle",
+      "value": "colori trovati",
+      "default": "colori trovati",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Gioca ancora",
+      "default": "Gioca ancora",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

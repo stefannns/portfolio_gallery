@@ -1,0 +1,131 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "SFIDA DELLE FACCE MEME",
+      "default": "SFIDA DELLE FACCE MEME",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita l'espressione, poi scatta un selfie!",
+      "default": "Imita l'espressione, poi scatta un selfie!",
+      "max_length": 45
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 24
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Fallback",
+      "value": "Usa una foto di esempio",
+      "default": "Usa una foto di esempio",
+      "max_length": 24
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Riprova o usa un'immagine di esempio.",
+      "default": "Fotocamera non disponibile. Riprova o usa un'immagine di esempio.",
+      "max_length": 65
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Prossima espressione",
+      "default": "Prossima espressione",
+      "max_length": 20
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "Vedi la mia collezione",
+      "default": "Vedi la mia collezione",
+      "max_length": 24
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection",
+      "value": "LA COLLEZIONE DI FACCE",
+      "default": "LA COLLEZIONE DI FACCE",
+      "max_length": 30
+    },
+    {
+      "id": "MEME",
+      "label": "Meme",
+      "value": "MEME",
+      "default": "MEME",
+      "max_length": 12
+    },
+    {
+      "id": "YOU",
+      "label": "You",
+      "value": "TU",
+      "default": "TU",
+      "max_length": 12
+    },
+    {
+      "id": "LOOK",
+      "label": "Comparison",
+      "value": "COM'È VENUTA?",
+      "default": "COM'È VENUTA?",
+      "max_length": 20
+    },
+    {
+      "id": "STANDIN",
+      "label": "Stand-in",
+      "value": "Foto di esempio",
+      "default": "Foto di esempio",
+      "max_length": 16
+    },
+    {
+      "id": "MISSING",
+      "label": "Missing image",
+      "value": "Meme non disponibile",
+      "default": "Meme non disponibile",
+      "max_length": 24
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

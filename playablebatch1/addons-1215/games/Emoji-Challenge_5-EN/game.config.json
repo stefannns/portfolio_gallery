@@ -1,0 +1,100 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Emoji Selfie",
+      "default": "Emoji Selfie",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Mimic each emoji, then snap a selfie.",
+      "default": "Mimic each emoji, then snap a selfie.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try camera again",
+      "default": "Try camera again",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_HINT",
+      "label": "Camera hint",
+      "value": "Your selfie will appear here",
+      "default": "Your selfie will appear here",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "Camera unavailable. Check access and try again.",
+      "default": "Camera unavailable. Check access and try again.",
+      "max_length": 80
+    },
+    {
+      "id": "SNAP",
+      "label": "Snap",
+      "value": "Snap selfie",
+      "default": "Snap selfie",
+      "max_length": 30
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Retake",
+      "default": "Retake",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Use photo",
+      "default": "Use photo",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "Your emoji album!",
+      "default": "Your emoji album!",
+      "max_length": 40
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 20
+    },
+    {
+      "id": "LOADING",
+      "label": "Camera loading",
+      "value": "Opening camera…",
+      "default": "Opening camera…",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121777277670536858",
+    "version_id": "121777277670555425",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

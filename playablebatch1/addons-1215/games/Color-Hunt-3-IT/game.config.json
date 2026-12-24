@@ -1,0 +1,168 @@
+{
+  "tweaks": [
+    {
+      "id": "COLOR_THRESHOLD",
+      "kind": "number",
+      "label": "Color difference threshold",
+      "value": 30,
+      "default": 30,
+      "min": 5,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "id": "FEEDBACK_MS",
+      "kind": "number",
+      "label": "Feedback duration (ms)",
+      "value": 1300,
+      "default": 1300,
+      "min": 500,
+      "max": 4000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Caccia al colore",
+      "default": "Caccia al colore",
+      "max_length": 30
+    },
+    {
+      "id": "COLOR_RED",
+      "label": "Red target",
+      "value": "Rosso",
+      "default": "Rosso",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_YELLOW",
+      "label": "Yellow target",
+      "value": "Giallo",
+      "default": "Giallo",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_GREEN",
+      "label": "Green target",
+      "value": "Verde",
+      "default": "Verde",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_BLUE",
+      "label": "Blue target",
+      "value": "Blu",
+      "default": "Blu",
+      "max_length": 20
+    },
+    {
+      "id": "COLOR_PURPLE",
+      "label": "Purple target",
+      "value": "Viola",
+      "default": "Viola",
+      "max_length": 20
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Avvio della fotocamera…",
+      "default": "Avvio della fotocamera…",
+      "max_length": 30
+    },
+    {
+      "id": "SHUTTER",
+      "label": "Shutter accessibility label",
+      "value": "Scatta foto",
+      "default": "Scatta foto",
+      "max_length": 30
+    },
+    {
+      "id": "TARGET",
+      "label": "Target label",
+      "value": "TROVA QUESTO COLORE",
+      "default": "TROVA QUESTO COLORE",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Riempi l'inquadratura con quel colore",
+      "default": "Riempi l'inquadratura con quel colore",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "CAPTURE_ERROR",
+      "label": "Capture error",
+      "value": "Scatto non riuscito. Riprova.",
+      "default": "Scatto non riuscito. Riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct feedback",
+      "value": "Corrisponde!",
+      "default": "Corrisponde!",
+      "max_length": 30
+    },
+    {
+      "id": "WRONG",
+      "label": "Incorrect feedback",
+      "value": "Non proprio",
+      "default": "Non proprio",
+      "max_length": 30
+    },
+    {
+      "id": "DETECTED",
+      "label": "Detected color",
+      "value": "RILEVATO",
+      "default": "RILEVATO",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final score",
+      "value": "Il tuo punteggio finale",
+      "default": "Il tuo punteggio finale",
+      "max_length": 30
+    },
+    {
+      "id": "AGAIN",
+      "label": "Restart accessibility label",
+      "value": "Gioca ancora",
+      "default": "Gioca ancora",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "tweaks": [
+    {
+      "id": "RIDE_SECONDS",
+      "kind": "number",
+      "label": "Ride duration",
+      "value": 45,
+      "default": 45,
+      "min": 5,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "HOLD_SECONDS",
+      "kind": "number",
+      "label": "Coin hold time",
+      "value": 0.65,
+      "default": 0.65,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Tilt to look around · Hold on coins",
+      "default": "Tilt to look around · Hold on coins",
+      "max_length": 50
+    },
+    {
+      "id": "MOTION",
+      "label": "Motion permission",
+      "value": "Enable motion",
+      "default": "Enable motion",
+      "max_length": 24
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish title",
+      "value": "Ride complete!",
+      "default": "Ride complete!",
+      "max_length": 30
+    },
+    {
+      "id": "SCORE",
+      "label": "Score label",
+      "value": "COINS COLLECTED",
+      "default": "COINS COLLECTED",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "119197752092843007",
+    "version_id": "119197752092927494",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -4,6 +4,7 @@
   const isEnglish = new URLSearchParams(location.search).get('ui') === 'en';
   const copy = {
     '翻译工作台': 'Translation workbench',
+    '新胶囊日语版 · 56': 'New Japanese capsules · 56',
     '返回 Playable lab': 'Back to Playable lab',
     '翻译项目': 'Translation collections',
     '话题作品': 'Topic games',

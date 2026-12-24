@@ -1,0 +1,98 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Selfie emoji",
+      "default": "Selfie emoji",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita ogni emoji, poi scatta un selfie.",
+      "default": "Imita ogni emoji, poi scatta un selfie.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_HINT",
+      "label": "Camera hint",
+      "value": "Il tuo selfie apparirà qui",
+      "default": "Il tuo selfie apparirà qui",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 80
+    },
+    {
+      "id": "SNAP",
+      "label": "Snap",
+      "value": "Scatta un selfie",
+      "default": "Scatta un selfie",
+      "max_length": 30
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Rifai la foto",
+      "default": "Rifai la foto",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Usa foto",
+      "default": "Usa foto",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "Il tuo album di emoji!",
+      "default": "Il tuo album di emoji!",
+      "max_length": 40
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 20
+    },
+    {
+      "id": "LOADING",
+      "label": "Camera loading",
+      "value": "Avvio della fotocamera…",
+      "default": "Avvio della fotocamera…",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

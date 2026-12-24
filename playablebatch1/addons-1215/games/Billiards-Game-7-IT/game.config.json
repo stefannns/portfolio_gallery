@@ -1,0 +1,94 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Shots per game",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "BALL_POINTS",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 500,
+      "step": 10
+    },
+    {
+      "id": "SCRATCH_PENALTY",
+      "kind": "number",
+      "label": "Cue ball penalty",
+      "value": 50,
+      "default": 50,
+      "min": 0,
+      "max": 200,
+      "step": 10
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Trascina la bilia bianca indietro, poi rilascia.",
+      "default": "Trascina la bilia bianca indietro, poi rilascia.",
+      "max_length": 90
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Preparazione del tavolo…",
+      "default": "Preparazione del tavolo…",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "Punteggio finale",
+      "default": "Punteggio finale",
+      "max_length": 40
+    },
+    {
+      "id": "POCKETED",
+      "label": "Pocketed label",
+      "value": "Bilie imbucate",
+      "default": "Bilie imbucate",
+      "max_length": 30
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay",
+      "value": "Gioca ancora",
+      "default": "Gioca ancora",
+      "max_length": 30
+    },
+    {
+      "id": "SCRATCH",
+      "label": "Scratch feedback",
+      "value": "Fallo",
+      "default": "Fallo",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "FELT",
+      "label": "Felt texture",
+      "path": "./assets/felt_clean.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

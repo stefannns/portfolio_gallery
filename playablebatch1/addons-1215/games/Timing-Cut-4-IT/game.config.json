@@ -1,0 +1,72 @@
+{
+  "tweaks": [
+    {
+      "id": "SWEEP_SECONDS",
+      "kind": "number",
+      "label": "Sweep duration",
+      "value": 3,
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tocca per fermare il coltello. Fai parti uguali.",
+      "default": "Tocca per fermare il coltello. Fai parti uguali.",
+      "max_length": 70
+    },
+    {
+      "id": "CONTINUE",
+      "label": "Continue",
+      "value": "Continua",
+      "default": "Continua",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Tutto diviso!",
+      "default": "Tutto diviso!",
+      "max_length": 30
+    },
+    {
+      "id": "AVERAGE",
+      "label": "Average label",
+      "value": "PUNTEGGIO MEDIO",
+      "default": "PUNTEGGIO MEDIO",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "PIZZA",
+      "label": "Pizza",
+      "path": "./assets/pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "CAKE",
+      "label": "Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    },
+    {
+      "id": "MUFFIN",
+      "label": "Muffin",
+      "path": "./assets/muffin.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "tweaks": [
+    {
+      "id": "KNIFE_SPEED",
+      "kind": "number",
+      "label": "Knife speed",
+      "value": 0.25,
+      "default": 0.25,
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Tap to stop the knife and split the food evenly.",
+      "default": "Tap to stop the knife and split the food evenly.",
+      "max_length": 80
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Next",
+      "default": "Next",
+      "max_length": 20
+    },
+    {
+      "id": "RESULTS",
+      "label": "Results",
+      "value": "Results",
+      "default": "Results",
+      "max_length": 20
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Play again",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 30
+    },
+    {
+      "id": "AVERAGE",
+      "label": "Average score",
+      "value": "Average score",
+      "default": "Average score",
+      "max_length": 30
+    },
+    {
+      "id": "PIZZA",
+      "label": "Pizza",
+      "value": "Pizza",
+      "default": "Pizza",
+      "max_length": 20
+    },
+    {
+      "id": "PANCAKE",
+      "label": "Pancake",
+      "value": "Pancake",
+      "default": "Pancake",
+      "max_length": 20
+    },
+    {
+      "id": "CAKE",
+      "label": "Cake",
+      "value": "Cake",
+      "default": "Cake",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "PIZZA_IMAGE",
+      "label": "Pizza",
+      "path": "./assets/pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "PANCAKE_IMAGE",
+      "label": "Pancake",
+      "path": "./assets/pancake.png",
+      "replaceable": true
+    },
+    {
+      "id": "CAKE_IMAGE",
+      "label": "Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776294550902123",
+    "version_id": "121776294551039122",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "tweaks": [
+    {
+      "id": "RIDE_SECONDS",
+      "kind": "number",
+      "label": "Ride duration",
+      "value": 40,
+      "default": 40,
+      "min": 10,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "SPEED",
+      "kind": "number",
+      "label": "Ride speed",
+      "value": 7,
+      "default": 7,
+      "min": 3,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "HOLD_SECONDS",
+      "kind": "number",
+      "label": "Coin hold time",
+      "value": 0.45,
+      "default": 0.45,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Inclina per guardarti intorno e mira alle monete",
+      "default": "Inclina per guardarti intorno e mira alle monete",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Motion permission",
+      "value": "Attiva movimento",
+      "default": "Attiva movimento",
+      "max_length": 30
+    },
+    {
+      "id": "FINISHED",
+      "label": "Result title",
+      "value": "Corsa completata!",
+      "default": "Corsa completata!",
+      "max_length": 30
+    },
+    {
+      "id": "COINS",
+      "label": "Score unit",
+      "value": "monete raccolte",
+      "default": "monete raccolte",
+      "max_length": 30
+    },
+    {
+      "id": "REPLAY",
+      "label": "Replay accessibility label",
+      "value": "Un altro giro",
+      "default": "Un altro giro",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

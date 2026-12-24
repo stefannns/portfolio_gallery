@@ -1,0 +1,97 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Maximum shots",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "POINTS_PER_BALL",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "SHOT_POWER",
+      "kind": "number",
+      "label": "Shot power",
+      "value": 0.12,
+      "default": 0.12,
+      "min": 0.05,
+      "max": 0.2,
+      "step": 0.01
+    },
+    {
+      "id": "BALL_FRICTION",
+      "kind": "number",
+      "label": "Ball drag",
+      "value": 0.025,
+      "default": 0.025,
+      "min": 0.01,
+      "max": 0.06,
+      "step": 0.005
+    }
+  ],
+  "texts": [
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Ricerca dei tuoi amici…",
+      "default": "Ricerca dei tuoi amici…",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Trascina e rilascia • Imbuca gli amici",
+      "default": "Trascina e rilascia • Imbuca gli amici",
+      "max_length": 60
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Partita finita",
+      "default": "Partita finita",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_SCORE",
+      "label": "Score label",
+      "value": "PUNTEGGIO FINALE",
+      "default": "PUNTEGGIO FINALE",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_POCKETED",
+      "label": "Pocketed label",
+      "value": "bilie imbucate",
+      "default": "bilie imbucate",
+      "max_length": 30
+    },
+    {
+      "id": "PLAY_AGAIN",
+      "label": "Replay",
+      "value": "Gioca ancora",
+      "default": "Gioca ancora",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

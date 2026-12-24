@@ -1,0 +1,192 @@
+{
+  "tweaks": [
+    {
+      "id": "HUE_TOLERANCE",
+      "kind": "number",
+      "label": "Hue tolerance",
+      "value": 20,
+      "default": 20,
+      "min": 5,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "MIN_SATURATION",
+      "kind": "number",
+      "label": "Minimum saturation",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MIN_BRIGHTNESS",
+      "kind": "number",
+      "label": "Minimum brightness",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Caccia al colore",
+      "default": "Caccia al colore",
+      "max_length": 30
+    },
+    {
+      "id": "INSTRUCTION",
+      "label": "Instruction",
+      "value": "Trova questo colore e inquadralo al centro.",
+      "default": "Trova questo colore e inquadralo al centro.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Avvio della fotocamera…",
+      "default": "Avvio della fotocamera…",
+      "max_length": 30
+    },
+    {
+      "id": "POINTS",
+      "label": "Points",
+      "value": "pt",
+      "default": "pt",
+      "max_length": 10
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Alternative",
+      "value": "Oppure scegli una foto",
+      "default": "Oppure scegli una foto",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 80
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct",
+      "value": "Ottima corrispondenza!",
+      "default": "Ottima corrispondenza!",
+      "max_length": 30
+    },
+    {
+      "id": "WRONG",
+      "label": "Wrong",
+      "value": "Non proprio!",
+      "default": "Non proprio!",
+      "max_length": 30
+    },
+    {
+      "id": "DETECTED",
+      "label": "Detected",
+      "value": "Rilevato",
+      "default": "Rilevato",
+      "max_length": 20
+    },
+    {
+      "id": "TARGET",
+      "label": "Target",
+      "value": "Obiettivo",
+      "default": "Obiettivo",
+      "max_length": 20
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Prossimo colore",
+      "default": "Prossimo colore",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "Vedi risultati",
+      "default": "Vedi risultati",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final result",
+      "value": "Caccia completata!",
+      "default": "Caccia completata!",
+      "max_length": 30
+    },
+    {
+      "id": "SCORE",
+      "label": "Final score",
+      "value": "colori abbinati",
+      "default": "colori abbinati",
+      "max_length": 30
+    },
+    {
+      "id": "RED",
+      "label": "Red",
+      "value": "Rosso",
+      "default": "Rosso",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue",
+      "value": "Blu",
+      "default": "Blu",
+      "max_length": 20
+    },
+    {
+      "id": "YELLOW",
+      "label": "Yellow",
+      "value": "Giallo",
+      "default": "Giallo",
+      "max_length": 20
+    },
+    {
+      "id": "GREEN",
+      "label": "Green",
+      "value": "Verde",
+      "default": "Verde",
+      "max_length": 20
+    },
+    {
+      "id": "PURPLE",
+      "label": "Purple",
+      "value": "Viola",
+      "default": "Viola",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

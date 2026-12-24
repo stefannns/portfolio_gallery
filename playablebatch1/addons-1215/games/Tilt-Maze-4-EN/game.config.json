@@ -1,0 +1,82 @@
+{
+  "tweaks": [
+    {
+      "id": "START_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 11,
+      "default": 11,
+      "min": 5,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 2.5,
+      "default": 2.5,
+      "min": 1,
+      "max": 5,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tilt your device to guide the ball to the exit.",
+      "default": "Tilt your device to guide the ball to the exit.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable tilt",
+      "value": "ENABLE TILT",
+      "default": "ENABLE TILT",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry tilt",
+      "value": "RETRY TILT",
+      "default": "RETRY TILT",
+      "max_length": 30
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Unavailable message",
+      "value": "Tilt unavailable. Retry or use arrow keys.",
+      "default": "Tilt unavailable. Retry or use arrow keys.",
+      "max_length": 80
+    },
+    {
+      "id": "WAITING",
+      "label": "Waiting message",
+      "value": "Waiting for motion…",
+      "default": "Waiting for motion…",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122133458767517388",
+    "version_id": "122133458767417504",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

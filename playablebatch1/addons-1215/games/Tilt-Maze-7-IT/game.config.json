@@ -1,0 +1,94 @@
+{
+  "tweaks": [
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 3.2,
+      "default": 3.2,
+      "min": 1,
+      "max": 8,
+      "step": 0.1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range (radians)",
+      "value": 0.4,
+      "default": 0.4,
+      "min": 0.15,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "FIRST_SIZE",
+      "kind": "number",
+      "label": "First maze size",
+      "value": 4,
+      "default": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Inclina per guidare la pallina all'uscita.",
+      "default": "Inclina per guidare la pallina all'uscita.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable tilt",
+      "value": "Attiva Tilt",
+      "default": "Attiva Tilt",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry tilt",
+      "value": "Riprova Tilt",
+      "default": "Riprova Tilt",
+      "max_length": 30
+    },
+    {
+      "id": "WAITING",
+      "label": "Waiting for tilt",
+      "value": "Attiva Tilt per giocare.",
+      "default": "Attiva Tilt per giocare.",
+      "max_length": 50
+    },
+    {
+      "id": "DENIED",
+      "label": "Permission denied",
+      "value": "Permesso per Tilt negato. Riprova.",
+      "default": "Permesso per Tilt negato. Riprova.",
+      "max_length": 70
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Sensor unavailable",
+      "value": "Tilt non disponibile. Riprova o usa le frecce.",
+      "default": "Tilt non disponibile. Riprova o usa le frecce.",
+      "max_length": 80
+    },
+    {
+      "id": "SUCCESS",
+      "label": "Level feedback",
+      "value": "OTTIMO!",
+      "default": "OTTIMO!",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "tweaks": [
+    {
+      "id": "BLOW_SPEED",
+      "kind": "number",
+      "label": "Inflation speed",
+      "value": 0.45,
+      "default": 0.45,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Microphone RMS threshold",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.01,
+      "max": 0.2,
+      "step": 0.001
+    },
+    {
+      "id": "TARGET_MIN",
+      "kind": "number",
+      "label": "Target lower bound",
+      "value": 0.65,
+      "default": 0.65,
+      "min": 0.4,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "id": "TARGET_MAX",
+      "kind": "number",
+      "label": "Target upper bound",
+      "value": 0.85,
+      "default": 0.85,
+      "min": 0.7,
+      "max": 0.95,
+      "step": 0.01
+    },
+    {
+      "id": "BURST_AT",
+      "kind": "number",
+      "label": "Burst threshold",
+      "value": 1,
+      "default": 1,
+      "min": 0.9,
+      "max": 1.3,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Soffia o tieni premuto. Fermati al contorno.",
+      "default": "Soffia o tieni premuto. Fermati al contorno.",
+      "max_length": 50
+    },
+    {
+      "id": "MIC",
+      "label": "Microphone button",
+      "value": "Attiva microfono",
+      "default": "Attiva microfono",
+      "max_length": 30
+    },
+    {
+      "id": "HOLD",
+      "label": "Fallback control",
+      "value": "Tieni premuto per soffiare",
+      "default": "Tieni premuto per soffiare",
+      "max_length": 30
+    },
+    {
+      "id": "LISTENING",
+      "label": "Microphone active",
+      "value": "Microfono acceso",
+      "default": "Microfono acceso",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY_MIC",
+      "label": "Fallback hint",
+      "value": "Senza microfono: tieni premuto",
+      "default": "Senza microfono: tieni premuto",
+      "max_length": 40
+    },
+    {
+      "id": "EARLY",
+      "label": "Early release",
+      "value": "Ancora un po'…",
+      "default": "Ancora un po'…",
+      "max_length": 30
+    },
+    {
+      "id": "BREAK",
+      "label": "Break",
+      "value": "Troppo! Riprova",
+      "default": "Troppo! Riprova",
+      "max_length": 30
+    },
+    {
+      "id": "DONE",
+      "label": "Finished",
+      "value": "Un ottimo lavoro",
+      "default": "Un ottimo lavoro",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart accessibility",
+      "value": "Gioca ancora",
+      "default": "Gioca ancora",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

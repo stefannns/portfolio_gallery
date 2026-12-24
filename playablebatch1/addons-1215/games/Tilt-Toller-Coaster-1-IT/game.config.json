@@ -1,0 +1,83 @@
+{
+  "tweaks": [
+    {
+      "id": "TRACK_LENGTH",
+      "kind": "number",
+      "label": "Ride length",
+      "value": 360,
+      "default": 360,
+      "min": 60,
+      "max": 600,
+      "step": 10
+    },
+    {
+      "id": "RIDE_SPEED",
+      "kind": "number",
+      "label": "Ride speed",
+      "value": 18,
+      "default": 18,
+      "min": 5,
+      "max": 35,
+      "step": 1
+    },
+    {
+      "id": "LOOK_SENSITIVITY",
+      "kind": "number",
+      "label": "Tilt sensitivity",
+      "value": 1.5,
+      "default": 1.5,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1
+    },
+    {
+      "id": "COIN_HOLD",
+      "kind": "number",
+      "label": "Coin hold seconds",
+      "value": 0.3,
+      "default": 0.3,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Inclina o trascina per guardare le monete",
+      "default": "Inclina o trascina per guardare le monete",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE_MOTION",
+      "label": "Motion permission",
+      "value": "Attiva movimento",
+      "default": "Attiva movimento",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Corsa completata!",
+      "default": "Corsa completata!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_SCORE",
+      "label": "Result label",
+      "value": "MONETE RACCOLTE",
+      "default": "MONETE RACCOLTE",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

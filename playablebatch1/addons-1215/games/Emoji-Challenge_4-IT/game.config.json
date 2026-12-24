@@ -1,0 +1,77 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita l'emoji, scatta un selfie e conferma la foto.",
+      "default": "Imita l'emoji, scatta un selfie e conferma la foto.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 24
+    },
+    {
+      "id": "STANDIN",
+      "label": "Fallback",
+      "value": "Usa una foto di esempio",
+      "default": "Usa una foto di esempio",
+      "max_length": 24
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Rifai la foto",
+      "default": "Rifai la foto",
+      "max_length": 24
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Va benissimo",
+      "default": "Va benissimo",
+      "max_length": 24
+    },
+    {
+      "id": "RESULT",
+      "label": "Results title",
+      "value": "Le tue espressioni!",
+      "default": "Le tue espressioni!",
+      "max_length": 30
+    },
+    {
+      "id": "SWIPE",
+      "label": "Results guide",
+      "value": "Scorri per vederle tutte",
+      "default": "Scorri per vederle tutte",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Replay",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 24
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

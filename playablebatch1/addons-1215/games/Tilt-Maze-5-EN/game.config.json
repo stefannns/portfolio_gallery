@@ -1,0 +1,92 @@
+{
+  "tweaks": [
+    {
+      "id": "START_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 7,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 11,
+      "default": 11,
+      "min": 7,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 3.3,
+      "default": 3.3,
+      "min": 1,
+      "max": 6,
+      "step": 0.1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt sensitivity in radians",
+      "value": 0.32,
+      "default": 0.32,
+      "min": 0.15,
+      "max": 0.8,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tilt your device to guide the ball to the exit.",
+      "default": "Tilt your device to guide the ball to the exit.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable tilt",
+      "value": "Enable tilt",
+      "default": "Enable tilt",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry tilt",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 30
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Sensor unavailable",
+      "value": "Tilt unavailable. Please try again.",
+      "default": "Tilt unavailable. Please try again.",
+      "max_length": 80
+    },
+    {
+      "id": "WAITING",
+      "label": "Sensor waiting",
+      "value": "Hold your device steady to calibrate.",
+      "default": "Hold your device steady to calibrate.",
+      "max_length": 80
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121804255853466996",
+    "version_id": "121804255853500406",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

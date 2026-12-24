@@ -1,0 +1,94 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Maximum shots",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "POINTS_PER_BALL",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 1000,
+      "step": 10
+    },
+    {
+      "id": "SHOT_POWER",
+      "kind": "number",
+      "label": "Shot power",
+      "value": 0.14,
+      "default": 0.14,
+      "min": 0.05,
+      "max": 0.22,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Aim guide",
+      "value": "Trascina indietro dalla bilia bianca e rilascia.",
+      "default": "Trascina indietro dalla bilia bianca e rilascia.",
+      "max_length": 100
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Caricamento degli amici…",
+      "default": "Caricamento degli amici…",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT",
+      "label": "Result heading",
+      "value": "Partita finita",
+      "default": "Partita finita",
+      "max_length": 40
+    },
+    {
+      "id": "POCKETED",
+      "label": "Pocketed label",
+      "value": "Bilie imbucate",
+      "default": "Bilie imbucate",
+      "max_length": 30
+    },
+    {
+      "id": "NO_BALLS",
+      "label": "No pocketed balls",
+      "value": "Non hai ancora imbucato bilie",
+      "default": "Non hai ancora imbucato bilie",
+      "max_length": 40
+    },
+    {
+      "id": "SCRATCH",
+      "label": "Cue scratched",
+      "value": "Bilia bianca in buca",
+      "default": "Bilia bianca in buca",
+      "max_length": 40
+    },
+    {
+      "id": "RETURNED",
+      "label": "Cue returned",
+      "value": "Bilia bianca riposizionata",
+      "default": "Bilia bianca riposizionata",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

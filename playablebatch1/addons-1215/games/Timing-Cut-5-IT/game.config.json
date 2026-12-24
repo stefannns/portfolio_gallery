@@ -1,0 +1,117 @@
+{
+  "tweaks": [
+    {
+      "id": "KNIFE_CYCLE_SECONDS",
+      "kind": "number",
+      "label": "Knife sweep time",
+      "value": 2.8,
+      "default": 2.8,
+      "min": 1,
+      "max": 6,
+      "step": 0.1
+    },
+    {
+      "id": "FRIEND_TIMEOUT_MS",
+      "kind": "number",
+      "label": "Friend loading timeout",
+      "value": 2500,
+      "default": 2500,
+      "min": 500,
+      "max": 5000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Dividi il cibo",
+      "default": "Dividi il cibo",
+      "max_length": 30
+    },
+    {
+      "id": "HINT",
+      "label": "Instruction",
+      "value": "Tocca per fermare il coltello. Fai parti uguali.",
+      "default": "Tocca per fermare il coltello. Fai parti uguali.",
+      "max_length": 70
+    },
+    {
+      "id": "NEXT",
+      "label": "Next round",
+      "value": "Turno successivo",
+      "default": "Turno successivo",
+      "max_length": 24
+    },
+    {
+      "id": "RESULT_BUTTON",
+      "label": "See results",
+      "value": "Vedi risultati",
+      "default": "Vedi risultati",
+      "max_length": 24
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Una divisione equa?",
+      "default": "Una divisione equa?",
+      "max_length": 30
+    },
+    {
+      "id": "TOTAL",
+      "label": "Total",
+      "value": "PUNTEGGIO TOTALE",
+      "default": "PUNTEGGIO TOTALE",
+      "max_length": 24
+    },
+    {
+      "id": "CAKE",
+      "label": "Cake",
+      "value": "Torta",
+      "default": "Torta",
+      "max_length": 20
+    },
+    {
+      "id": "BROWNIE",
+      "label": "Brownie",
+      "value": "Brownie",
+      "default": "Brownie",
+      "max_length": 20
+    },
+    {
+      "id": "SANDWICH",
+      "label": "Sandwich",
+      "value": "Panino",
+      "default": "Panino",
+      "max_length": 20
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG_CAKE",
+      "label": "Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_BROWNIE",
+      "label": "Brownie",
+      "path": "./assets/brownie.png",
+      "replaceable": true
+    },
+    {
+      "id": "IMG_SANDWICH",
+      "label": "Sandwich",
+      "path": "./assets/sandwich.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "tweaks": [
+    {
+      "id": "HUE_TOLERANCE",
+      "kind": "number",
+      "label": "Hue tolerance",
+      "value": 20,
+      "default": 20,
+      "min": 1,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "MIN_SATURATION",
+      "kind": "number",
+      "label": "Minimum saturation",
+      "value": 0.35,
+      "default": 0.35,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MIN_BRIGHTNESS",
+      "kind": "number",
+      "label": "Minimum brightness",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MATCH_THRESHOLD",
+      "kind": "number",
+      "label": "Match threshold",
+      "value": 0.5,
+      "default": 0.5,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "POINTS",
+      "kind": "number",
+      "label": "Points per match",
+      "value": 10,
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "COLOR HUNT",
+      "default": "COLOR HUNT",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Center the color, then take a photo.",
+      "default": "Center the color, then take a photo.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try camera again",
+      "default": "Try camera again",
+      "max_length": 30
+    },
+    {
+      "id": "DENIED",
+      "label": "Permission error",
+      "value": "Camera access was denied. Allow it in your device settings, then try again.",
+      "default": "Camera access was denied. Allow it in your device settings, then try again.",
+      "max_length": 120
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Camera error",
+      "value": "Camera unavailable. Check your camera and try again.",
+      "default": "Camera unavailable. Check your camera and try again.",
+      "max_length": 120
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct",
+      "value": "Color found!",
+      "default": "Color found!",
+      "max_length": 30
+    },
+    {
+      "id": "WRONG",
+      "label": "Incorrect",
+      "value": "Not quite!",
+      "default": "Not quite!",
+      "max_length": 30
+    },
+    {
+      "id": "NEXT",
+      "label": "Next round",
+      "value": "Next color",
+      "default": "Next color",
+      "max_length": 30
+    },
+    {
+      "id": "RESULTS",
+      "label": "Show results",
+      "value": "See results",
+      "default": "See results",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "Final result",
+      "value": "Hunt complete",
+      "default": "Hunt complete",
+      "max_length": 30
+    },
+    {
+      "id": "AGAIN",
+      "label": "Restart",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 30
+    },
+    {
+      "id": "FOUND",
+      "label": "Correct count",
+      "value": "colors found",
+      "default": "colors found",
+      "max_length": 30
+    },
+    {
+      "id": "RED",
+      "label": "Red",
+      "value": "Red",
+      "default": "Red",
+      "max_length": 20
+    },
+    {
+      "id": "YELLOW",
+      "label": "Yellow",
+      "value": "Yellow",
+      "default": "Yellow",
+      "max_length": 20
+    },
+    {
+      "id": "GREEN",
+      "label": "Green",
+      "value": "Green",
+      "default": "Green",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue",
+      "value": "Blue",
+      "default": "Blue",
+      "max_length": 20
+    },
+    {
+      "id": "PURPLE",
+      "label": "Purple",
+      "value": "Purple",
+      "default": "Purple",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121773640970079489",
+    "version_id": "121773640969899909",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

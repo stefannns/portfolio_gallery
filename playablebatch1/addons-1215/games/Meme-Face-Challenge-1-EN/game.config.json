@@ -1,0 +1,145 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Meme Face Challenge",
+      "default": "Meme Face Challenge",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Mimic the meme, then take a selfie.",
+      "default": "Mimic the meme, then take a selfie.",
+      "max_length": 60
+    },
+    {
+      "id": "MEME",
+      "label": "Meme label",
+      "value": "MEME",
+      "default": "MEME",
+      "max_length": 20
+    },
+    {
+      "id": "YOU",
+      "label": "Selfie label",
+      "value": "YOU",
+      "default": "YOU",
+      "max_length": 20
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "TAKE",
+      "label": "Take photo",
+      "value": "Take photo",
+      "default": "Take photo",
+      "max_length": 30
+    },
+    {
+      "id": "NEXT",
+      "label": "Next meme",
+      "value": "Next meme",
+      "default": "Next meme",
+      "max_length": 30
+    },
+    {
+      "id": "VIEW",
+      "label": "View collection",
+      "value": "View collection",
+      "default": "View collection",
+      "max_length": 30
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection title",
+      "value": "Your meme faces!",
+      "default": "Your meme faces!",
+      "max_length": 40
+    },
+    {
+      "id": "AGAIN",
+      "label": "Restart",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Retry",
+      "default": "Retry",
+      "max_length": 20
+    },
+    {
+      "id": "IMAGE_ERROR",
+      "label": "Image failure",
+      "value": "Meme couldn't load.",
+      "default": "Meme couldn't load.",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera failure",
+      "value": "Camera unavailable. Try again or choose a selfie.",
+      "default": "Camera unavailable. Try again or choose a selfie.",
+      "max_length": 80
+    },
+    {
+      "id": "CHOOSE",
+      "label": "Choose selfie",
+      "value": "Choose a selfie",
+      "default": "Choose a selfie",
+      "max_length": 40
+    },
+    {
+      "id": "PREPARE",
+      "label": "Camera preparation",
+      "value": "Your camera preview",
+      "default": "Your camera preview",
+      "max_length": 40
+    },
+    {
+      "id": "READY",
+      "label": "Camera ready",
+      "value": "Ready when you are!",
+      "default": "Ready when you are!",
+      "max_length": 40
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": false
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita il meme e scatta un selfie.",
+      "default": "Imita il meme e scatta un selfie.",
+      "max_length": 50
+    },
+    {
+      "id": "CAMERA",
+      "label": "Camera button",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 30
+    },
+    {
+      "id": "NEXT",
+      "label": "Next button",
+      "value": "Prossimo meme",
+      "default": "Prossimo meme",
+      "max_length": 30
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection button",
+      "value": "Vedile tutte e tre",
+      "default": "Vedile tutte e tre",
+      "max_length": 30
+    },
+    {
+      "id": "COLLECTION_TITLE",
+      "label": "Collection title",
+      "value": "Le tue facce meme",
+      "default": "Le tue facce meme",
+      "max_length": 30
+    },
+    {
+      "id": "MEME_LABEL",
+      "label": "Meme label",
+      "value": "MEME",
+      "default": "MEME",
+      "max_length": 15
+    },
+    {
+      "id": "YOU_LABEL",
+      "label": "Selfie label",
+      "value": "TU",
+      "default": "TU",
+      "max_length": 15
+    }
+  ],
+  "images": [
+    {
+      "id": "FALLBACK_1",
+      "label": "Fallback meme 1",
+      "path": "./assets/fallback1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FALLBACK_2",
+      "label": "Fallback meme 2",
+      "path": "./assets/fallback2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "FALLBACK_3",
+      "label": "Fallback meme 3",
+      "path": "./assets/fallback3.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": false
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": false
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

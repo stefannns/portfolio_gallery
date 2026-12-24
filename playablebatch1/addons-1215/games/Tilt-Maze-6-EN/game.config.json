@@ -1,0 +1,92 @@
+{
+  "tweaks": [
+    {
+      "id": "START_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 7,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 11,
+      "default": 11,
+      "min": 7,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "TILT_RANGE",
+      "kind": "number",
+      "label": "Tilt range in radians",
+      "value": 0.34,
+      "default": 0.34,
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Maximum ball speed",
+      "value": 2.35,
+      "default": 2.35,
+      "min": 1,
+      "max": 5,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tilt your device to guide the ball to the exit.",
+      "default": "Tilt your device to guide the ball to the exit.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Permission button",
+      "value": "Enable tilt",
+      "default": "Enable tilt",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry button",
+      "value": "Retry tilt",
+      "default": "Retry tilt",
+      "max_length": 30
+    },
+    {
+      "id": "DENIED",
+      "label": "Permission denied",
+      "value": "Tilt access was denied.",
+      "default": "Tilt access was denied.",
+      "max_length": 50
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Unsupported device",
+      "value": "Tilt is unavailable on this device.",
+      "default": "Tilt is unavailable on this device.",
+      "max_length": 60
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121806258616835788",
+    "version_id": "121806258616704422",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

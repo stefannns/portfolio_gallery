@@ -1,0 +1,74 @@
+{
+  "tweaks": [
+    {
+      "id": "SWEEP_SECONDS",
+      "kind": "number",
+      "label": "Sweep duration",
+      "value": 3,
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Tap to stop the knife and split the food evenly.",
+      "default": "Tap to stop the knife and split the food evenly.",
+      "max_length": 70
+    },
+    {
+      "id": "CONTINUE",
+      "label": "Continue",
+      "value": "Continue",
+      "default": "Continue",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "All split!",
+      "default": "All split!",
+      "max_length": 30
+    },
+    {
+      "id": "AVERAGE",
+      "label": "Average label",
+      "value": "AVERAGE SCORE",
+      "default": "AVERAGE SCORE",
+      "max_length": 30
+    }
+  ],
+  "images": [
+    {
+      "id": "PIZZA",
+      "label": "Pizza",
+      "path": "./assets/pizza.png",
+      "replaceable": true
+    },
+    {
+      "id": "CAKE",
+      "label": "Cake",
+      "path": "./assets/cake.png",
+      "replaceable": true
+    },
+    {
+      "id": "MUFFIN",
+      "label": "Muffin",
+      "path": "./assets/muffin.png",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776712265970811",
+    "version_id": "121776712265947474",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

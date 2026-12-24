@@ -1,0 +1,80 @@
+{
+  "tweaks": [
+    {
+      "id": "START_SIZE",
+      "kind": "number",
+      "label": "Starting maze size",
+      "value": 5,
+      "default": 5,
+      "min": 4,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "id": "MAX_SIZE",
+      "kind": "number",
+      "label": "Maximum maze size",
+      "value": 11,
+      "default": 11,
+      "min": 5,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "BALL_SPEED",
+      "kind": "number",
+      "label": "Ball speed",
+      "value": 2.5,
+      "default": 2.5,
+      "min": 1,
+      "max": 5,
+      "step": 0.1
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Inclina per guidare la pallina all'uscita.",
+      "default": "Inclina per guidare la pallina all'uscita.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable tilt",
+      "value": "ATTIVA TILT",
+      "default": "ATTIVA TILT",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry tilt",
+      "value": "RIPROVA TILT",
+      "default": "RIPROVA TILT",
+      "max_length": 30
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Unavailable message",
+      "value": "Tilt non disponibile. Riprova o usa le frecce.",
+      "default": "Tilt non disponibile. Riprova o usa le frecce.",
+      "max_length": 80
+    },
+    {
+      "id": "WAITING",
+      "label": "Waiting message",
+      "value": "In attesa di movimento…",
+      "default": "In attesa di movimento…",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

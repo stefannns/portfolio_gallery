@@ -1,0 +1,79 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Mimic the emoji, take a selfie, and confirm each shot.",
+      "default": "Mimic the emoji, take a selfie, and confirm each shot.",
+      "max_length": 100
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Camera unavailable. Please check access and try again.",
+      "default": "Camera unavailable. Please check access and try again.",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Retake",
+      "default": "Retake",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Confirm",
+      "default": "Confirm",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT",
+      "label": "Result title",
+      "value": "Your emoji moments",
+      "default": "Your emoji moments",
+      "max_length": 50
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Opening camera…",
+      "default": "Opening camera…",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776674995262355",
+    "version_id": "121776674995322237",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

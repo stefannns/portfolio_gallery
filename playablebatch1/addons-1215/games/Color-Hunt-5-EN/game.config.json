@@ -1,0 +1,194 @@
+{
+  "tweaks": [
+    {
+      "id": "HUE_TOLERANCE",
+      "kind": "number",
+      "label": "Hue tolerance",
+      "value": 20,
+      "default": 20,
+      "min": 5,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "MIN_SATURATION",
+      "kind": "number",
+      "label": "Minimum saturation",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "MIN_BRIGHTNESS",
+      "kind": "number",
+      "label": "Minimum brightness",
+      "value": 0.2,
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Color Hunt",
+      "default": "Color Hunt",
+      "max_length": 30
+    },
+    {
+      "id": "INSTRUCTION",
+      "label": "Instruction",
+      "value": "Find this color and frame it in the center.",
+      "default": "Find this color and frame it in the center.",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Opening camera…",
+      "default": "Opening camera…",
+      "max_length": 30
+    },
+    {
+      "id": "POINTS",
+      "label": "Points",
+      "value": "pts",
+      "default": "pts",
+      "max_length": 10
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Try camera again",
+      "default": "Try camera again",
+      "max_length": 30
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Alternative",
+      "value": "Or choose a photo",
+      "default": "Or choose a photo",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera error",
+      "value": "Camera unavailable. Check access and try again.",
+      "default": "Camera unavailable. Check access and try again.",
+      "max_length": 80
+    },
+    {
+      "id": "CORRECT",
+      "label": "Correct",
+      "value": "Nice match!",
+      "default": "Nice match!",
+      "max_length": 30
+    },
+    {
+      "id": "WRONG",
+      "label": "Wrong",
+      "value": "Not quite!",
+      "default": "Not quite!",
+      "max_length": 30
+    },
+    {
+      "id": "DETECTED",
+      "label": "Detected",
+      "value": "Detected",
+      "default": "Detected",
+      "max_length": 20
+    },
+    {
+      "id": "TARGET",
+      "label": "Target",
+      "value": "Target",
+      "default": "Target",
+      "max_length": 20
+    },
+    {
+      "id": "NEXT",
+      "label": "Next",
+      "value": "Next color",
+      "default": "Next color",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish",
+      "value": "See results",
+      "default": "See results",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final result",
+      "value": "Hunt complete!",
+      "default": "Hunt complete!",
+      "max_length": 30
+    },
+    {
+      "id": "SCORE",
+      "label": "Final score",
+      "value": "colors matched",
+      "default": "colors matched",
+      "max_length": 30
+    },
+    {
+      "id": "RED",
+      "label": "Red",
+      "value": "Red",
+      "default": "Red",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue",
+      "value": "Blue",
+      "default": "Blue",
+      "max_length": 20
+    },
+    {
+      "id": "YELLOW",
+      "label": "Yellow",
+      "value": "Yellow",
+      "default": "Yellow",
+      "max_length": 20
+    },
+    {
+      "id": "GREEN",
+      "label": "Green",
+      "value": "Green",
+      "default": "Green",
+      "max_length": 20
+    },
+    {
+      "id": "PURPLE",
+      "label": "Purple",
+      "value": "Purple",
+      "default": "Purple",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121775420214775370",
+    "version_id": "121775420214774663",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

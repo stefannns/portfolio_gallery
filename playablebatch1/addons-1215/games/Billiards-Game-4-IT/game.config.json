@@ -1,0 +1,80 @@
+{
+  "tweaks": [
+    {
+      "id": "MAX_SHOTS",
+      "kind": "number",
+      "label": "Maximum shots",
+      "value": 12,
+      "default": 12,
+      "min": 1,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "POINTS_PER_BALL",
+      "kind": "number",
+      "label": "Points per ball",
+      "value": 100,
+      "default": 100,
+      "min": 10,
+      "max": 1000,
+      "step": 10
+    },
+    {
+      "id": "SHOT_POWER",
+      "kind": "number",
+      "label": "Shot power",
+      "value": 0.12,
+      "default": 0.12,
+      "min": 0.04,
+      "max": 0.2,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Tira indietro la bianca, poi rilascia.",
+      "default": "Tira indietro la bianca, poi rilascia.",
+      "max_length": 80
+    },
+    {
+      "id": "LOADING",
+      "label": "Loading",
+      "value": "Preparazione del tavolo…",
+      "default": "Preparazione del tavolo…",
+      "max_length": 40
+    },
+    {
+      "id": "FINAL",
+      "label": "Final score",
+      "value": "Punteggio finale",
+      "default": "Punteggio finale",
+      "max_length": 30
+    },
+    {
+      "id": "POCKETED",
+      "label": "Pocketed",
+      "value": "Amici imbucati",
+      "default": "Amici imbucati",
+      "max_length": 30
+    },
+    {
+      "id": "NONE",
+      "label": "Empty result",
+      "value": "Non hai ancora imbucato bilie",
+      "default": "Non hai ancora imbucato bilie",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "friends_group_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

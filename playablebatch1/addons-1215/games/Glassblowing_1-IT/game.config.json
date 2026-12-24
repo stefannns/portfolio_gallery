@@ -1,0 +1,160 @@
+{
+  "tweaks": [
+    {
+      "id": "EXPANSION_SPEED",
+      "kind": "number",
+      "label": "Expansion speed",
+      "value": 0.32,
+      "default": 0.32,
+      "min": 0.1,
+      "max": 0.6,
+      "step": 0.01
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Blow threshold (raw RMS)",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.02,
+      "max": 0.15,
+      "step": 0.001
+    },
+    {
+      "id": "QUIET_TIME",
+      "kind": "number",
+      "label": "Quiet time",
+      "value": 0.7,
+      "default": 0.7,
+      "min": 0.3,
+      "max": 2,
+      "step": 0.1
+    },
+    {
+      "id": "TARGET_TOLERANCE",
+      "kind": "number",
+      "label": "Target tolerance",
+      "value": 0.05,
+      "default": 0.05,
+      "min": 0.02,
+      "max": 0.1,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Soffia o tieni premuto. Fermati al contorno.",
+      "default": "Soffia o tieni premuto. Fermati al contorno.",
+      "max_length": 100
+    },
+    {
+      "id": "MIC_BUTTON",
+      "label": "Microphone button",
+      "value": "Attiva microfono",
+      "default": "Attiva microfono",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_RETRY",
+      "label": "Microphone retry",
+      "value": "Riprova microfono",
+      "default": "Riprova microfono",
+      "max_length": 40
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Alternative input",
+      "value": "Tieni premuto per soffiare",
+      "default": "Tieni premuto per soffiare",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_ERROR",
+      "label": "Microphone error",
+      "value": "Microfono non disponibile. Riprova o tieni premuto per soffiare.",
+      "default": "Microfono non disponibile. Riprova o tieni premuto per soffiare.",
+      "max_length": 100
+    },
+    {
+      "id": "NEAR",
+      "label": "Near target",
+      "value": "Misura perfetta: smetti di soffiare",
+      "default": "Misura perfetta: smetti di soffiare",
+      "max_length": 60
+    },
+    {
+      "id": "COOLING",
+      "label": "Cooling",
+      "value": "Un ottimo lavoro",
+      "default": "Un ottimo lavoro",
+      "max_length": 40
+    },
+    {
+      "id": "BROKEN",
+      "label": "Broken",
+      "value": "Il vetro si è frantumato",
+      "default": "Il vetro si è frantumato",
+      "max_length": 40
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "Una collezione fatta da te.",
+      "default": "Una collezione fatta da te.",
+      "max_length": 60
+    },
+    {
+      "id": "WIN_DETAIL",
+      "label": "Win detail",
+      "value": "Tre splendidi vasi completati.",
+      "default": "Tre splendidi vasi completati.",
+      "max_length": 60
+    },
+    {
+      "id": "REMAKE",
+      "label": "Remake",
+      "value": "Creali di nuovo",
+      "default": "Creali di nuovo",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_ONE",
+      "label": "First vase",
+      "value": "Il vaso tondo",
+      "default": "Il vaso tondo",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_TWO",
+      "label": "Second vase",
+      "value": "Il vaso slanciato",
+      "default": "Il vaso slanciato",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_THREE",
+      "label": "Third vase",
+      "value": "Il vaso a spalla larga",
+      "default": "Il vaso a spalla larga",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

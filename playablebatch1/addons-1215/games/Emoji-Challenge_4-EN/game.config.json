@@ -1,0 +1,79 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Mimic the emoji, take a selfie, and confirm your photo.",
+      "default": "Mimic the emoji, take a selfie, and confirm your photo.",
+      "max_length": 80
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 24
+    },
+    {
+      "id": "STANDIN",
+      "label": "Fallback",
+      "value": "Use a stand-in",
+      "default": "Use a stand-in",
+      "max_length": 24
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Retake",
+      "default": "Retake",
+      "max_length": 24
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Looks good",
+      "default": "Looks good",
+      "max_length": 24
+    },
+    {
+      "id": "RESULT",
+      "label": "Results title",
+      "value": "Your expressions!",
+      "default": "Your expressions!",
+      "max_length": 30
+    },
+    {
+      "id": "SWIPE",
+      "label": "Results guide",
+      "value": "Swipe to see them all",
+      "default": "Swipe to see them all",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Replay",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 24
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121776749964367698",
+    "version_id": "121776749964294414",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

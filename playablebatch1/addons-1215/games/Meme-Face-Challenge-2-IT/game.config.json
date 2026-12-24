@@ -1,0 +1,114 @@
+{
+  "tweaks": [
+    {
+      "id": "FINAL_REVEAL_MS",
+      "kind": "number",
+      "label": "Final reveal pause",
+      "value": 1800,
+      "default": 1800,
+      "min": 1000,
+      "max": 5000,
+      "step": 100
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Sfida delle facce meme",
+      "default": "Sfida delle facce meme",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita il meme e scatta un selfie.",
+      "default": "Imita il meme e scatta un selfie.",
+      "max_length": 45
+    },
+    {
+      "id": "ENABLE",
+      "label": "Camera entry",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 24
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 24
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "NEXT",
+      "label": "Next meme",
+      "value": "Prossimo meme",
+      "default": "Prossimo meme",
+      "max_length": 24
+    },
+    {
+      "id": "COLLECTION",
+      "label": "Collection title",
+      "value": "La tua collezione di meme!",
+      "default": "La tua collezione di meme!",
+      "max_length": 30
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Riprova la sfida",
+      "default": "Riprova la sfida",
+      "max_length": 24
+    },
+    {
+      "id": "MEME_LABEL",
+      "label": "Meme label",
+      "value": "MEME",
+      "default": "MEME",
+      "max_length": 10
+    },
+    {
+      "id": "YOU_LABEL",
+      "label": "Selfie label",
+      "value": "TU",
+      "default": "TU",
+      "max_length": 10
+    }
+  ],
+  "images": [
+    {
+      "id": "MEME_1",
+      "label": "Meme 1",
+      "path": "./assets/meme_1.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_2",
+      "label": "Meme 2",
+      "path": "./assets/meme_2.webp",
+      "replaceable": true
+    },
+    {
+      "id": "MEME_3",
+      "label": "Meme 3",
+      "path": "./assets/meme_3.webp",
+      "replaceable": true
+    }
+  ],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

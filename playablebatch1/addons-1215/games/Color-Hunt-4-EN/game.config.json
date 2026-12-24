@@ -1,0 +1,163 @@
+{
+  "tweaks": [
+    {
+      "id": "MATCH_PERCENT",
+      "kind": "number",
+      "label": "Matching pixels (%)",
+      "value": 60,
+      "default": 60,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "MAX_DELTA_E",
+      "kind": "number",
+      "label": "Maximum color difference",
+      "value": 25,
+      "default": 25,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Color Hunt",
+      "default": "Color Hunt",
+      "max_length": 30
+    },
+    {
+      "id": "GUIDE",
+      "label": "Instruction",
+      "value": "Fill the frame with the target color",
+      "default": "Fill the frame with the target color",
+      "max_length": 60
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Enable camera",
+      "default": "Enable camera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Retry camera",
+      "default": "Retry camera",
+      "max_length": 30
+    },
+    {
+      "id": "ERROR",
+      "label": "Camera unavailable",
+      "value": "Camera unavailable. Check your permissions and try again.",
+      "default": "Camera unavailable. Check your permissions and try again.",
+      "max_length": 100
+    },
+    {
+      "id": "MATCH",
+      "label": "Correct result",
+      "value": "It’s a match!",
+      "default": "It’s a match!",
+      "max_length": 30
+    },
+    {
+      "id": "MISS",
+      "label": "Incorrect result",
+      "value": "Not quite",
+      "default": "Not quite",
+      "max_length": 30
+    },
+    {
+      "id": "NEXT",
+      "label": "Next color",
+      "value": "Next color",
+      "default": "Next color",
+      "max_length": 30
+    },
+    {
+      "id": "FINISH",
+      "label": "See score",
+      "value": "See score",
+      "default": "See score",
+      "max_length": 30
+    },
+    {
+      "id": "FINAL",
+      "label": "Final result",
+      "value": "Hunt complete",
+      "default": "Hunt complete",
+      "max_length": 30
+    },
+    {
+      "id": "RED",
+      "label": "Red",
+      "value": "Red",
+      "default": "Red",
+      "max_length": 20
+    },
+    {
+      "id": "ORANGE",
+      "label": "Orange",
+      "value": "Orange",
+      "default": "Orange",
+      "max_length": 20
+    },
+    {
+      "id": "YELLOW",
+      "label": "Yellow",
+      "value": "Yellow",
+      "default": "Yellow",
+      "max_length": 20
+    },
+    {
+      "id": "GREEN",
+      "label": "Green",
+      "value": "Green",
+      "default": "Green",
+      "max_length": 20
+    },
+    {
+      "id": "BLUE",
+      "label": "Blue",
+      "value": "Blue",
+      "default": "Blue",
+      "max_length": 20
+    },
+    {
+      "id": "PURPLE",
+      "label": "Purple",
+      "value": "Purple",
+      "default": "Purple",
+      "max_length": 20
+    },
+    {
+      "id": "PINK",
+      "label": "Pink",
+      "value": "Pink",
+      "default": "Pink",
+      "max_length": 20
+    },
+    {
+      "id": "CYAN",
+      "label": "Cyan",
+      "value": "Cyan",
+      "default": "Cyan",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121774845515308977",
+    "version_id": "121774845515415701",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

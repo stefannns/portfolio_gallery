@@ -1,0 +1,126 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "TITLE",
+      "label": "Title",
+      "value": "Sfida delle espressioni",
+      "default": "Sfida delle espressioni",
+      "max_length": 40
+    },
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita l'emoji, scatta e conferma!",
+      "default": "Imita l'emoji, scatta e conferma!",
+      "max_length": 40
+    },
+    {
+      "id": "ENABLE",
+      "label": "Enable camera",
+      "value": "Attiva fotocamera",
+      "default": "Attiva fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry camera",
+      "value": "Riprova fotocamera",
+      "default": "Riprova fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "UNAVAILABLE",
+      "label": "Camera unavailable",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Rifai la foto",
+      "default": "Rifai la foto",
+      "max_length": 20
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Usa foto",
+      "default": "Usa foto",
+      "max_length": 20
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Results title",
+      "value": "Le tue espressioni!",
+      "default": "Le tue espressioni!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Results instruction",
+      "value": "Tocca una foto per rifarla",
+      "default": "Tocca una foto per rifarla",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 20
+    },
+    {
+      "id": "PAUSED",
+      "label": "Camera paused",
+      "value": "Fotocamera in pausa. Tocca per riattivarla.",
+      "default": "Fotocamera in pausa. Tocca per riattivarla.",
+      "max_length": 80
+    },
+    {
+      "id": "DENIED",
+      "label": "Camera denied",
+      "value": "Accesso negato. Consenti l'uso della fotocamera e riprova.",
+      "default": "Accesso negato. Consenti l'uso della fotocamera e riprova.",
+      "max_length": 100
+    },
+    {
+      "id": "NOT_FOUND",
+      "label": "No camera",
+      "value": "Nessuna fotocamera trovata su questo dispositivo.",
+      "default": "Nessuna fotocamera trovata su questo dispositivo.",
+      "max_length": 80
+    },
+    {
+      "id": "NOT_READY",
+      "label": "Camera not ready",
+      "value": "La fotocamera non è ancora pronta. Riprova.",
+      "default": "La fotocamera non è ancora pronta. Riprova.",
+      "max_length": 80
+    },
+    {
+      "id": "CAPTURE_FAILED",
+      "label": "Capture failed",
+      "value": "Impossibile scattare la foto. Riprova.",
+      "default": "Impossibile scattare la foto. Riprova.",
+      "max_length": 80
+    },
+    {
+      "id": "OPENING",
+      "label": "Opening camera",
+      "value": "Avvio…",
+      "default": "Avvio…",
+      "max_length": 20
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

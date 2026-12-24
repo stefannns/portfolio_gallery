@@ -1,0 +1,98 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Imita, scatta e conferma tutte e cinque!",
+      "default": "Imita, scatta e conferma tutte e cinque!",
+      "max_length": 60
+    },
+    {
+      "id": "OPEN_CAMERA",
+      "label": "Open camera",
+      "value": "Apri fotocamera",
+      "default": "Apri fotocamera",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_PLACEHOLDER",
+      "label": "Camera prompt",
+      "value": "Inquadra qui il tuo viso",
+      "default": "Inquadra qui il tuo viso",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "default": "Fotocamera non disponibile. Controlla i permessi e riprova.",
+      "max_length": 80
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Riprova",
+      "default": "Riprova",
+      "max_length": 30
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Rifai la foto",
+      "default": "Rifai la foto",
+      "max_length": 30
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Va benissimo!",
+      "default": "Va benissimo!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "Espressioni perfette!",
+      "default": "Espressioni perfette!",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Result hint",
+      "value": "Scorri per vedere le tue espressioni",
+      "default": "Scorri per vedere le tue espressioni",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Gioca ancora",
+      "default": "Gioca ancora",
+      "max_length": 30
+    },
+    {
+      "id": "SHUTTER",
+      "label": "Shutter accessibility label",
+      "value": "Scatta foto",
+      "default": "Scatta foto",
+      "max_length": 30
+    },
+    {
+      "id": "EMOJIS",
+      "label": "Emoji sequence",
+      "value": "😀 😮 😜 😢 😠",
+      "default": "😀 😮 😜 😢 😠",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

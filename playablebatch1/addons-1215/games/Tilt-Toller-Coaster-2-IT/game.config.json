@@ -1,0 +1,63 @@
+{
+  "tweaks": [
+    {
+      "id": "RIDE_SECONDS",
+      "kind": "number",
+      "label": "Ride duration",
+      "value": 45,
+      "default": 45,
+      "min": 5,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "HOLD_SECONDS",
+      "kind": "number",
+      "label": "Coin hold time",
+      "value": 0.65,
+      "default": 0.65,
+      "min": 0.2,
+      "max": 2,
+      "step": 0.05
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Inclina e mantieni la mira sulle monete",
+      "default": "Inclina e mantieni la mira sulle monete",
+      "max_length": 50
+    },
+    {
+      "id": "MOTION",
+      "label": "Motion permission",
+      "value": "Attiva movimento",
+      "default": "Attiva movimento",
+      "max_length": 24
+    },
+    {
+      "id": "FINISH",
+      "label": "Finish title",
+      "value": "Corsa completata!",
+      "default": "Corsa completata!",
+      "max_length": 30
+    },
+    {
+      "id": "SCORE",
+      "label": "Score label",
+      "value": "MONETE RACCOLTE",
+      "default": "MONETE RACCOLTE",
+      "max_length": 30
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "it",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

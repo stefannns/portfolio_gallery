@@ -1,0 +1,100 @@
+{
+  "tweaks": [],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Mimic, snap, and confirm all five!",
+      "default": "Mimic, snap, and confirm all five!",
+      "max_length": 60
+    },
+    {
+      "id": "OPEN_CAMERA",
+      "label": "Open camera",
+      "value": "Open camera",
+      "default": "Open camera",
+      "max_length": 30
+    },
+    {
+      "id": "CAMERA_PLACEHOLDER",
+      "label": "Camera prompt",
+      "value": "Your face goes here",
+      "default": "Your face goes here",
+      "max_length": 40
+    },
+    {
+      "id": "CAMERA_ERROR",
+      "label": "Camera error",
+      "value": "Camera unavailable. Check permissions and try again.",
+      "default": "Camera unavailable. Check permissions and try again.",
+      "max_length": 80
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 30
+    },
+    {
+      "id": "RETAKE",
+      "label": "Retake",
+      "value": "Retake",
+      "default": "Retake",
+      "max_length": 30
+    },
+    {
+      "id": "CONFIRM",
+      "label": "Confirm",
+      "value": "Looks good!",
+      "default": "Looks good!",
+      "max_length": 30
+    },
+    {
+      "id": "RESULT_TITLE",
+      "label": "Result title",
+      "value": "You nailed it!",
+      "default": "You nailed it!",
+      "max_length": 40
+    },
+    {
+      "id": "RESULT_HINT",
+      "label": "Result hint",
+      "value": "Swipe to see your faces",
+      "default": "Swipe to see your faces",
+      "max_length": 40
+    },
+    {
+      "id": "RESTART",
+      "label": "Restart",
+      "value": "Play again",
+      "default": "Play again",
+      "max_length": 30
+    },
+    {
+      "id": "SHUTTER",
+      "label": "Shutter accessibility label",
+      "value": "Take photo",
+      "default": "Take photo",
+      "max_length": 30
+    },
+    {
+      "id": "EMOJIS",
+      "label": "Emoji sequence",
+      "value": "😀 😮 😜 😢 😠",
+      "default": "😀 😮 😜 😢 😠",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "121775690025939226",
+    "version_id": "121775690025916939",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}

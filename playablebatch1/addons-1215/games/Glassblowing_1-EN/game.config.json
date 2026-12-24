@@ -1,0 +1,162 @@
+{
+  "tweaks": [
+    {
+      "id": "EXPANSION_SPEED",
+      "kind": "number",
+      "label": "Expansion speed",
+      "value": 0.32,
+      "default": 0.32,
+      "min": 0.1,
+      "max": 0.6,
+      "step": 0.01
+    },
+    {
+      "id": "MIC_THRESHOLD",
+      "kind": "number",
+      "label": "Blow threshold (raw RMS)",
+      "value": 0.016,
+      "default": 0.016,
+      "min": 0.02,
+      "max": 0.15,
+      "step": 0.001
+    },
+    {
+      "id": "QUIET_TIME",
+      "kind": "number",
+      "label": "Quiet time",
+      "value": 0.7,
+      "default": 0.7,
+      "min": 0.3,
+      "max": 2,
+      "step": 0.1
+    },
+    {
+      "id": "TARGET_TOLERANCE",
+      "kind": "number",
+      "label": "Target tolerance",
+      "value": 0.05,
+      "default": 0.05,
+      "min": 0.02,
+      "max": 0.1,
+      "step": 0.01
+    }
+  ],
+  "texts": [
+    {
+      "id": "GUIDE",
+      "label": "Guide",
+      "value": "Blow or press and hold. Stop inside the outline.",
+      "default": "Blow or press and hold. Stop inside the outline.",
+      "max_length": 100
+    },
+    {
+      "id": "MIC_BUTTON",
+      "label": "Microphone button",
+      "value": "Enable microphone",
+      "default": "Enable microphone",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_RETRY",
+      "label": "Microphone retry",
+      "value": "Retry microphone",
+      "default": "Retry microphone",
+      "max_length": 40
+    },
+    {
+      "id": "FALLBACK",
+      "label": "Alternative input",
+      "value": "Hold to blow",
+      "default": "Hold to blow",
+      "max_length": 40
+    },
+    {
+      "id": "MIC_ERROR",
+      "label": "Microphone error",
+      "value": "Microphone unavailable. Retry or hold to blow.",
+      "default": "Microphone unavailable. Retry or hold to blow.",
+      "max_length": 100
+    },
+    {
+      "id": "NEAR",
+      "label": "Near target",
+      "value": "Perfect size — hold still",
+      "default": "Perfect size — hold still",
+      "max_length": 60
+    },
+    {
+      "id": "COOLING",
+      "label": "Cooling",
+      "value": "Beautifully made",
+      "default": "Beautifully made",
+      "max_length": 40
+    },
+    {
+      "id": "BROKEN",
+      "label": "Broken",
+      "value": "The glass shattered",
+      "default": "The glass shattered",
+      "max_length": 40
+    },
+    {
+      "id": "WIN",
+      "label": "Win",
+      "value": "A collection, made by you.",
+      "default": "A collection, made by you.",
+      "max_length": 60
+    },
+    {
+      "id": "WIN_DETAIL",
+      "label": "Win detail",
+      "value": "Three beautiful vases, complete.",
+      "default": "Three beautiful vases, complete.",
+      "max_length": 60
+    },
+    {
+      "id": "REMAKE",
+      "label": "Remake",
+      "value": "Make them again",
+      "default": "Make them again",
+      "max_length": 40
+    },
+    {
+      "id": "RETRY",
+      "label": "Retry",
+      "value": "Try again",
+      "default": "Try again",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_ONE",
+      "label": "First vase",
+      "value": "The round vase",
+      "default": "The round vase",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_TWO",
+      "label": "Second vase",
+      "value": "The slender vase",
+      "default": "The slender vase",
+      "max_length": 40
+    },
+    {
+      "id": "VESSEL_THREE",
+      "label": "Third vase",
+      "value": "The shoulder vase",
+      "default": "The shoulder vase",
+      "max_length": 40
+    }
+  ],
+  "images": [],
+  "config_version": "2.0",
+  "playable": {
+    "post_id": "122505512515555694",
+    "version_id": "122505512515550429",
+    "runtime_target": "h5",
+    "h5_playstyle_type": "general_game",
+    "content_locale": "en",
+    "min_capability_level": 1,
+    "full_capability_level": 1
+  }
+}
