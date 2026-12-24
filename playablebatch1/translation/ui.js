@@ -4,7 +4,6 @@
   const isEnglish = new URLSearchParams(location.search).get('ui') === 'en';
   const copy = {
     '翻译工作台': 'Translation workbench',
-    '新胶囊日语版 · 56': 'New Japanese capsules · 56',
     '返回 Playable lab': 'Back to Playable lab',
     '翻译项目': 'Translation collections',
     '话题作品': 'Topic games',
@@ -32,6 +31,7 @@
     '下载游戏包': 'Download game packages',
     '试玩和 ZIP 使用原包文案，校对稿请导出 CSV': 'Previews and ZIPs use the packaged copy. Export CSV to share your edits.',
     '含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV': 'Includes editable source, playable files, an asset list and a check script. Export CSV to share edits.',
+    '画面文案已同步至英日试玩，可导出 CSV 校对。': 'The English and Japanese previews include the translated on-screen copy. Export CSV to review it.',
     '英日对照': 'English / Japanese',
     '还原本作': 'Reset edits',
     '作品文案': 'Game copy',

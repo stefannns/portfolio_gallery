@@ -61,7 +61,6 @@ function setLink(){
 }
 function showGroup(name,id){
   group=name;
-  const addonsLink=$('#addons-preview');if(addonsLink)addonsLink.hidden=group!=='capsules';
   $$('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===group));
   $('#search').value='';
   const rows=data.filter(r=>r.group===group);
@@ -91,7 +90,9 @@ function filter(preferred){
   games.replaceChildren();mobile.replaceChildren();
   for(const r of filtered){
     const btn=make('button',null,'item');
-    const img=make('img');img.alt='';img.loading='lazy';if(['C04','C12','C22'].includes(r.number)){
+    const img=make('img');img.alt='';img.loading='lazy';if(r.thumbnail){
+      img.src=r.thumbnail;
+    }else if(['C04','C12','C22'].includes(r.number)){
       img.className='bird-preview';img.src='/playablebatch1/translation/capsules/ja/'+r.number+'/dist/assets/bird.png';
     }else img.src=(r.group==='flora'?'/playablebatch1/flora/thumb/':'/playablebatch1/translation/thumb/')+r.number+'.jpg';
     const wrap=make('span');
@@ -152,13 +153,14 @@ function select(r){
   if(current===r){setLink();return;}
   current=r;mode='copy';setLink();
   $('#title').textContent=r.fields[0][2];
-  $('.caption').textContent=t(['capsules','flora'].includes(r.group)?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV');
+  $('.caption').textContent=t(r.collection==='addons-1215'?'画面文案已同步至英日试玩，可导出 CSV 校对。':['capsules','flora'].includes(r.group)?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV');
   $('#subtitle').textContent=(r.group==='ink'?t('基础模板'):'#'+r.number+' · '+(sections[r.section]||r.section)+(!ui.isEnglish&&r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
   const downloads=$('#downloads');
   downloads.replaceChildren();
   languages.forEach((lang,i)=>{
+    if(r.downloads&&!r.downloads[i])return;
     const link=make('a');
-    link.href=group==='flora'?'/playablebatch1/flora/packs/Flora-'+r.number+'-'+lang+'.zip':group==='ink'?'/playablebatch1/translation/ink/Magical-Ink-'+lang+'.zip':'/playablebatch1/translation/packs/Playable-'+r.number+'-'+lang+'.zip';
+    link.href=r.downloads?.[i]||(group==='flora'?'/playablebatch1/flora/packs/Flora-'+r.number+'-'+lang+'.zip':group==='ink'?'/playablebatch1/translation/ink/Magical-Ink-'+lang+'.zip':'/playablebatch1/translation/packs/Playable-'+r.number+'-'+lang+'.zip');
     link.download=link.href.split('/').pop();
     if(group==='capsules')link.download=link.download.replace('.zip','-source.zip');
     link.title=r.fields[0][i+2]+' · '+labels[i]+(['capsules','flora'].includes(group)?' · '+t('下载完整源码和运行包'):' ZIP');
@@ -166,7 +168,7 @@ function select(r){
     link.append(t(['capsules','flora'].includes(group)?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP')));
     downloads.append(link);
   });
-  if(group==='capsules'){
+  if(group==='capsules'&&r.collection!=='addons-1215'){
     const button=make('button',t(coverNumbers[r.number]?'日文封面':'封面图库'));
     button.title=t(coverNumbers[r.number]?'预览和下载本模板日文封面':'浏览全部 17 张日文封面');
     button.setAttribute('aria-haspopup','dialog');
@@ -177,10 +179,12 @@ function select(r){
 function resize(){
   const box=$('#views'),n=box.children.length;
   if(!n||!box.clientWidth)return;
-  const w=Math.max(1,Math.floor(Math.min(420,(box.clientWidth-(n-1)*parseFloat(getComputedStyle(box).gap))/n,(box.clientHeight-39)*.6)));
+  const [baseWidth,baseHeight]=current?.viewport||[360,600];
+  const w=Math.max(1,Math.floor(Math.min(420,(box.clientWidth-(n-1)*parseFloat(getComputedStyle(box).gap))/n,(box.clientHeight-39)*baseWidth/baseHeight)));
   $$('.frame').forEach(el=>{
-    el.style.width=w+'px';el.style.height=(w*600/360)+'px';
-    el.firstChild.style.transform='scale('+w/360+')';
+    el.style.width=w+'px';el.style.height=(w*baseHeight/baseWidth)+'px';
+    el.firstChild.style.width=baseWidth+'px';el.firstChild.style.height=baseHeight+'px';
+    el.firstChild.style.transform='scale('+w/baseWidth+')';
   });
 }
 // The packaged games start in silent feed preview mode inside a frame.
@@ -236,6 +240,7 @@ function renderViews(){
     bar.append(link);
     const frame=make('div',null,'frame'),game=make('iframe');
     connectGame(game);
+    game.allow='camera; microphone; accelerometer; gyroscope';
     game.title=labels[i]+' · '+current.fields[0][i+2];game.src=src;
     frame.append(game);div.append(bar,frame);views.append(div);
   });
@@ -298,7 +303,7 @@ function download(){
 }
 async function start(){
   const catalogs=await Promise.all([
-    '/playablebatch1/translation/catalog.json?v=sync-20261224',
+    '/playablebatch1/translation/catalog.json?v=merged-capsules-20261224',
     '/playablebatch1/flora/catalog.json?v=sync-20261224'
   ].map(async url=>{
     const res=await fetch(url);if(!res.ok)throw Error('Catalog '+res.status);return res.json();
