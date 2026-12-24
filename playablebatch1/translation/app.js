@@ -8,8 +8,7 @@ const make = (tag, text, klass) => {
   return n;
 };
 const languages=['en','ja'], labels=['English','日本語'];
-const groups={topics:'话题作品',published:'已上线冷启动-1',ink:'Ink 模板',capsules:'胶囊与模板',flora:'已上线冷启动-2'};
-const sections={pets:'宠物',magic:'魔法特效',batch1:'Batch 1',batch2:'Batch 2',batch3:'Batch 3',ink:'基础模板',template:'模板',capsule:'胶囊',creative:'创意与 DIY',quiz:'测评与问答',puzzle:'益智',action:'挑战',social:'好友互动',surprise:'惊喜'};
+const ui=window.TranslationUI, {t,groups,sections}=ui;
 const compact=matchMedia('(max-width:740px)');
 let data=[],filtered=[],current=null,group,mode='copy',language='en';
 const storageKeys={translation:'playable.translation.drafts.20261222',flora:'playable.flora.drafts.20261223'};
@@ -29,8 +28,8 @@ const value=(r,f,i)=>drafts.get(key(r,f,i))??f[2+i];
 const changed=r=>r.fields.some(f=>languages.some((_,i)=>drafts.has(key(r,f,i))));
 function status(){
   $('#reset').disabled=!changed(current);
-  $('#state').textContent=!saved?'无法保存到浏览器，请在关闭前导出 CSV。':drafts.size?
-    '已在此浏览器保存 '+drafts.size+' 处修改 · 导出 CSV 可分享校对稿':'修改仅保存在此浏览器，可导出 CSV。';
+  $('#state').textContent=!saved?t('无法保存到浏览器，请在关闭前导出 CSV。'):drafts.size?
+    t('已在此浏览器保存 {count} 处修改 · 导出 CSV 可分享校对稿',{count:drafts.size}):t('修改仅保存在此浏览器，可导出 CSV。');
   const item=$('.item[aria-current=true]');
   if(item)item.querySelector('i').hidden=!changed(current);
 }
@@ -66,7 +65,7 @@ function showGroup(name,id){
   $('#search').value='';
   const rows=data.filter(r=>r.group===group);
   const picker=$('#section');
-  picker.replaceChildren(new Option('全部分类 · '+rows.length,''));
+  picker.replaceChildren(new Option(t('全部分类')+' · '+rows.length,''));
   for(const section of new Set(rows.map(x=>x.section))){
     picker.add(new Option((sections[section]||section)+' · '+rows.filter(r=>r.section===section).length,section));
   }
@@ -74,7 +73,7 @@ function showGroup(name,id){
     current=null;filtered=[];setLink();
     $('#views').replaceChildren();
     $('main').hidden=true;$('#notice').hidden=false;
-    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>胶囊与模板</h2><p>暂时无法获取清单，请刷新重试。</p>';
+    $('#notice').innerHTML='<svg viewBox="0 0 24 24"><path d="M3 7h6l2-3h4l2 3h4v13H3zM3 13h5l2 3h4l2-3h5"/></svg><h2>'+t('胶囊与模板')+'</h2><p>'+t('暂时无法获取清单，请刷新重试。')+'</p>';
     return;
   }
   $('#notice').hidden=true;$('main').hidden=false;
@@ -95,16 +94,16 @@ function filter(preferred){
       img.className='bird-preview';img.src='/playablebatch1/translation/capsules/ja/'+r.number+'/dist/assets/bird.png';
     }else img.src=(r.group==='flora'?'/playablebatch1/flora/thumb/':'/playablebatch1/translation/thumb/')+r.number+'.jpg';
     const wrap=make('span');
-    wrap.append(make('b',r.zh||r.fields[0][2]),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
-    const dot=make('i');dot.hidden=!changed(r);dot.title='已修改';
+    wrap.append(make('b',ui.isEnglish?r.fields[0][2]:(r.zh||r.fields[0][2])),make('small',(r.group==='ink'?'':'#'+r.number+' · ')+r.fields[0][3]));
+    const dot=make('i');dot.hidden=!changed(r);dot.title=t('已修改');
     btn.append(img,wrap,dot);
     btn.onclick=()=>select(r); games.append(btn);
-    mobile.add(new Option((r.group==='ink'?'':'#'+r.number+' ')+(r.zh||r.fields[0][2]),r.id));
+    mobile.add(new Option((r.group==='ink'?'':'#'+r.number+' ')+(ui.isEnglish?r.fields[0][2]:(r.zh||r.fields[0][2])),r.id));
   }
   mobile.disabled=!filtered.length;
   $('#empty').hidden=!!filtered.length;
   if(!filtered.length){
-    mobile.add(new Option('没有匹配的作品',''));
+    mobile.add(new Option(t('没有匹配的作品'),''));
     current=null;$('#views').replaceChildren();$('.stage').hidden=true;$('.editor').hidden=true;
     return;
   }
@@ -119,17 +118,17 @@ function coverFile(n){return String(n).padStart(2,'0')+'.gif';}
 function showCovers(number){
   const dlg=make('dialog');
   dlg.id='covers-ja';dlg.setAttribute('aria-labelledby','covers-title');
-  const heading=make('div',null,'titlebar'),title=make('h2','日文封面 · 17 张 GIF'),close=make('button','关闭');
+  const heading=make('div',null,'titlebar'),title=make('h2',t('日文封面 · 17 张 GIF')),close=make('button',t('关闭'));
   title.id='covers-title';close.onclick=()=>dlg.close();heading.append(title,close);
   const image=make('img'),picker=make('select'),prev=make('button','‹'),next=make('button','›');
-  picker.setAttribute('aria-label','选择日文封面');picker.lang='ja';
-  prev.setAttribute('aria-label','上一张封面');next.setAttribute('aria-label','下一张封面');
+  picker.setAttribute('aria-label',t('选择日文封面'));picker.lang='ja';
+  prev.setAttribute('aria-label',t('上一张封面'));next.setAttribute('aria-label',t('下一张封面'));
   coverNames.forEach((name,i)=>{
     const n=i+1,match=Object.keys(coverNumbers).find(k=>coverNumbers[k]===n);
     picker.add(new Option([match||String(n).padStart(2,'0'),name].filter(Boolean).join(' · '),n));
   });
   const controls=make('div',null,'actions'),links=make('div',null,'actions');
-  const single=make('a','下载当前 GIF'),all=make('a','下载全部 17 张 ZIP');
+  const single=make('a',t('下载当前 GIF')),all=make('a',t('下载全部 17 张 ZIP'));
   all.download='Playable-Template-Covers-JA.zip';all.href=coverRoot+all.download;
   function update(n){
     picker.value=n;image.alt=coverNames[n-1];image.src=coverRoot+coverFile(n);
@@ -152,8 +151,8 @@ function select(r){
   if(current===r){setLink();return;}
   current=r;mode='copy';setLink();
   $('#title').textContent=r.fields[0][2];
-  $('.caption').textContent=['capsules','flora'].includes(r.group)?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV';
-  $('#subtitle').textContent=(r.group==='ink'?'基础模板':'#'+r.number+' · '+(sections[r.section]||r.section)+(r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
+  $('.caption').textContent=t(['capsules','flora'].includes(r.group)?'含可编辑源码、运行文件、资源清单和检查脚本 · 校对稿请导出 CSV':'试玩和 ZIP 使用原包文案，校对稿请导出 CSV');
+  $('#subtitle').textContent=(r.group==='ink'?t('基础模板'):'#'+r.number+' · '+(sections[r.section]||r.section)+(!ui.isEnglish&&r.zh?' · '+r.zh:''))+' · '+r.fields[0][3];
   const downloads=$('#downloads');
   downloads.replaceChildren();
   languages.forEach((lang,i)=>{
@@ -161,14 +160,14 @@ function select(r){
     link.href=group==='flora'?'/playablebatch1/flora/packs/Flora-'+r.number+'-'+lang+'.zip':group==='ink'?'/playablebatch1/translation/ink/Magical-Ink-'+lang+'.zip':'/playablebatch1/translation/packs/Playable-'+r.number+'-'+lang+'.zip';
     link.download=link.href.split('/').pop();
     if(group==='capsules')link.download=link.download.replace('.zip','-source.zip');
-    link.title=r.fields[0][i+2]+' · '+labels[i]+(['capsules','flora'].includes(group)?' · 下载完整源码和运行包':' ZIP');
+    link.title=r.fields[0][i+2]+' · '+labels[i]+(['capsules','flora'].includes(group)?' · '+t('下载完整源码和运行包'):' ZIP');
     link.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
-    link.append(['capsules','flora'].includes(group)?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP'));
+    link.append(t(['capsules','flora'].includes(group)?(i?'日语源码 ZIP':'英文源码 ZIP'):(i?'下载日语版 ZIP':'下载英文版 ZIP')));
     downloads.append(link);
   });
   if(group==='capsules'){
-    const button=make('button',coverNumbers[r.number]?'日文封面':'封面图库');
-    button.title=coverNumbers[r.number]?'预览和下载本模板日文封面':'浏览全部 17 张日文封面';
+    const button=make('button',t(coverNumbers[r.number]?'日文封面':'封面图库'));
+    button.title=t(coverNumbers[r.number]?'预览和下载本模板日文封面':'浏览全部 17 张日文封面');
     button.setAttribute('aria-haspopup','dialog');
     button.onclick=()=>showCovers(r.number);downloads.append(button);
   }
@@ -231,7 +230,7 @@ function renderViews(){
   current.entries.forEach((src,i)=>{
     if(compact.matches&&language!==languages[i])return;
     const div=make('div',null,'view'),bar=make('div',labels[i],'bar'),link=make('a');
-    link.target='_blank';link.rel='noopener';link.href=src;link.title='新窗口试玩 · '+labels[i];
+    link.target='_blank';link.rel='noopener';link.href=src;link.title=t('新窗口试玩')+' · '+labels[i];link.setAttribute('aria-label',link.title);link.dataset.label=t('新窗口试玩');
     link.innerHTML='<svg viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L9 15m1-10H4v15h15v-6"/></svg>';
     bar.append(link);
     const frame=make('div',null,'frame'),game=make('iframe');
@@ -252,12 +251,12 @@ function renderFields(){
     b.hidden=!count;b.setAttribute('aria-pressed',b.dataset.mode===mode);
   });
   for(const f of current.fields.filter(f=>category(f)===mode)){
-    const field=make('div',null,'field'),heading=make('h3',f[1]);
+    const field=make('div',null,'field'),heading=make('h3',ui.fieldLabel(f[1]));
     heading.title=f[0];field.append(heading);
     languages.forEach((lang,i)=>{
       const label=make('label'),area=make('textarea');
       area.rows=1;area.lang=lang;area.spellcheck=false;area.value=value(current,f,i);
-      area.setAttribute('aria-label',f[1]+' · '+labels[i]);
+      area.setAttribute('aria-label',ui.fieldLabel(f[1])+' · '+labels[i]);
       const k=key(current,f,i);
       area.classList.toggle('changed',drafts.has(k));
       area.oninput=()=>{
@@ -272,20 +271,20 @@ function renderFields(){
 }
 function exportDialog(){
   const scope=$('#scope');scope.replaceChildren();
-  if(current)scope.add(new Option('当前作品 · '+current.fields[0][2],'current'));
-  if(filtered.length>1)scope.add(new Option('当前列表 · '+filtered.length+' 款','filtered'));
-  scope.add(new Option('全部作品与模板 · '+data.length+' 项','all'));
-  if(drafts.size)scope.add(new Option('仅修改过的字段','changed'));
+  if(current)scope.add(new Option(t('当前作品')+' · '+current.fields[0][2],'current'));
+  if(filtered.length>1)scope.add(new Option(t('当前列表')+' · '+filtered.length+(ui.isEnglish?' games':' 款'),'filtered'));
+  scope.add(new Option(t('全部作品与模板')+' · '+data.length+(ui.isEnglish?' items':' 项'),'all'));
+  if(drafts.size)scope.add(new Option(t('仅修改过的字段'),'changed'));
   $('#options').showModal();
 }
 function download(){
   const scope=$('#scope').value;
   const rows=scope==='current'?[current]:scope==='filtered'?filtered:data;
-  const csv=[['Group','Section','Number','ID','Field','Label','English','日本語','English draft','日本語 校正','Edited']];
+  const csv=[['Group','Section','Number','ID','Field','Label','English',ui.isEnglish?'Japanese':'日本語','English draft',ui.isEnglish?'Japanese draft':'日本語 校正','Edited']];
   for(const r of rows)for(const f of r.fields){
     const dirty=languages.some((_,i)=>drafts.has(key(r,f,i)));
     if(scope==='changed'&&!dirty)continue;
-    csv.push([groups[r.group],sections[r.section],r.number,r.id,...f,value(r,f,0),value(r,f,1),dirty?'yes':'no']);
+    csv.push([groups[r.group],sections[r.section],r.number,r.id,f[0],ui.fieldLabel(f[1]),f[2],f[3],value(r,f,0),value(r,f,1),dirty?'yes':'no']);
   }
   function quote(v){
     const s=String(v);
@@ -315,7 +314,7 @@ async function start(){
   $('#next').onclick=()=>select(filtered[filtered.indexOf(current)+1]);
   $('#restart').onclick=renderViews;
   $('#reset').onclick=()=>{
-    if(!confirm('清除这款作品的全部本地修改，恢复英日原文？'))return;
+    if(!confirm(t('清除这款作品的全部本地修改，恢复英日原文？')))return;
     for(const f of current.fields)languages.forEach((_,i)=>drafts.delete(key(current,f,i)));
     save();renderFields();
   };
@@ -332,5 +331,5 @@ async function start(){
   route();
 }
 start().catch(error=>{
-  console.error(error);$('#notice').hidden=false;$('#notice').textContent='翻译清单加载失败，请刷新重试。';
+  console.error(error);$('#notice').hidden=false;$('#notice').textContent=t('翻译清单加载失败，请刷新重试。');
 });

@@ -6,64 +6,66 @@
 <meta name="robots" content="noindex">
 <base href="/playablebatch1/translation/">
 <title>翻译工作台 · Playable lab</title>
-<link rel="stylesheet" href="./style.css?v=sync-20261224">
+<link rel="stylesheet" href="./style.css?v=english-20261224">
 <link rel="stylesheet" href="/playablebatch1/bulk-downloads/bulk.css?v=1">
-<script defer src="/playablebatch1/bulk-downloads/bulk.js?v=groups-20261224"></script>
-<script defer src="./app.js?v=groups-20261224"></script>
+<script defer src="./ui.js?v=english-20261224"></script>
+<script defer src="/playablebatch1/bulk-downloads/bulk.js?v=english-20261224"></script>
+<script defer src="./app.js?v=english-20261224"></script>
 </head>
 <body>
 <header>
-  <div class="brand"><a href="/playablebatch1/" title="返回 Playable lab" aria-label="返回 Playable lab"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>Playable lab</a><span>/</span><h1>翻译工作台</h1></div>
-  <nav class="project-nav" aria-label="翻译项目">
-    <button data-group="topics">话题作品 <small>23</small></button>
-    <button data-group="published">已上线冷启动-1 <small>99</small></button>
-    <button data-group="ink">Ink 模板</button>
-    <button data-group="capsules">胶囊与模板 <small>30</small></button>
-    <button data-group="flora">已上线冷启动-2 <small>45</small></button>
+  <div class="brand"><a href="/playablebatch1/" title="返回 Playable lab" aria-label="返回 Playable lab" data-ui-attributes="aria-label,title"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>Playable lab</a><span>/</span><h1 data-ui-text="翻译工作台">翻译工作台</h1></div>
+  <nav class="project-nav" aria-label="翻译项目" data-ui-attributes="aria-label">
+    <button data-group="topics"><span data-ui-text="话题作品">话题作品</span> <small>23</small></button>
+    <button data-group="published"><span data-ui-text="已上线冷启动-1">已上线冷启动-1</span> <small>99</small></button>
+    <button data-group="ink"><span data-ui-text="Ink 模板">Ink 模板</span></button>
+    <button data-group="capsules"><span data-ui-text="胶囊与模板">胶囊与模板</span> <small>30</small></button>
+    <button data-group="flora"><span data-ui-text="已上线冷启动-2">已上线冷启动-2</span> <small>45</small></button>
   </nav>
   <div class="header-actions">
-    <button id="bulk-download" type="button" aria-haspopup="dialog" aria-controls="bulk-dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M5 13H3v7h18v-7h-2"/></svg>批量下载</button>
-    <button id="export" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3H5v18h14V9zm0 0v6h6M9 13h6m-6 4h6"/></svg>导出 CSV</button>
+    <label class="ui-language"><span class="sr-only">Interface language / 界面语言</span><select id="ui-language" aria-label="Interface language / 界面语言"><option value="zh">中文</option><option value="en">English</option></select></label>
+    <button id="bulk-download" type="button" aria-haspopup="dialog" aria-controls="bulk-dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M5 13H3v7h18v-7h-2"/></svg><span data-ui-text="批量下载">批量下载</span></button>
+    <button id="export" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3H5v18h14V9zm0 0v6h6M9 13h6m-6 4h6"/></svg><span data-ui-text="导出 CSV">导出 CSV</span></button>
   </div>
 </header>
-<div id="notice" role="status">正在加载翻译清单…</div>
+<div id="notice" role="status"><span data-ui-text="正在加载翻译清单…">正在加载翻译清单…</span></div>
 <main hidden>
   <aside>
     <div class="tools">
-      <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="搜索编号或中英日名称" aria-label="搜索作品"></label>
-      <select id="section" aria-label="筛选分类"></select>
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="搜索编号或中英日名称" aria-label="搜索作品" data-ui-attributes="aria-label,placeholder"></label>
+      <select id="section" aria-label="筛选分类" data-ui-attributes="aria-label"></select>
     </div>
-    <div id="games" aria-label="作品目录"></div>
-    <select id="mobile" aria-label="选择作品"></select>
+    <div id="games" aria-label="作品目录" data-ui-attributes="aria-label"></div>
+    <select id="mobile" aria-label="选择作品" data-ui-attributes="aria-label"></select>
   </aside>
-  <div hidden id="empty">没有匹配的作品<button id="clear">清除筛选</button></div>
-  <section class="stage" aria-label="英日试玩">
+  <div hidden id="empty"><span data-ui-text="没有匹配的作品">没有匹配的作品</span><button id="clear"><span data-ui-text="清除筛选">清除筛选</span></button></div>
+  <section class="stage" aria-label="英日试玩" data-ui-attributes="aria-label">
     <div class="titlebar">
       <div><h2 id="title"></h2><div id="subtitle" lang="ja"></div></div>
       <div class="actions">
-        <button id="prev" title="上一款"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
-        <button id="restart" title="重新试玩"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
-        <button id="next" title="下一款"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        <button id="prev" aria-label="上一款" title="上一款" data-ui-attributes="aria-label,title"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button id="restart" aria-label="重新试玩" title="重新试玩" data-ui-attributes="aria-label,title"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+        <button id="next" aria-label="下一款" title="下一款" data-ui-attributes="aria-label,title"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
       </div>
     </div>
-    <div class="language" role="group" aria-label="试玩语言"><button data-lang="en">English</button><button data-lang="ja">日本語</button></div>
+    <div class="language" role="group" aria-label="试玩语言" data-ui-attributes="aria-label"><button data-lang="en">English</button><button data-lang="ja">日本語</button></div>
     <div id="views"></div>
-    <div id="downloads" aria-label="下载游戏包"></div>
-    <div class="caption">试玩和 ZIP 使用原包文案，校对稿请导出 CSV</div>
+    <div id="downloads" aria-label="下载游戏包" data-ui-attributes="aria-label"></div>
+    <div class="caption"><span data-ui-text="试玩和 ZIP 使用原包文案，校对稿请导出 CSV">试玩和 ZIP 使用原包文案，校对稿请导出 CSV</span></div>
   </section>
   <section class="editor">
-    <div class="edithead"><h2>英日对照</h2><button id="reset" disabled>还原本作</button></div>
-    <div id="tabs"><button data-mode="copy">作品文案</button><button data-mode="labels">配置标签</button><button data-mode="source">其他文案</button></div>
+    <div class="edithead"><h2><span data-ui-text="英日对照">英日对照</span></h2><button id="reset" disabled><span data-ui-text="还原本作">还原本作</span></button></div>
+    <div id="tabs"><button data-mode="copy"><span data-ui-text="作品文案">作品文案</span></button><button data-mode="labels"><span data-ui-text="配置标签">配置标签</span></button><button data-mode="source"><span data-ui-text="其他文案">其他文案</span></button></div>
     <div id="fields"></div>
     <div id="state" role="status"></div>
   </section>
 </main>
 <dialog id="options">
  <form method="dialog">
-  <h2>导出翻译表</h2>
-  <p>CSV 包含英日原文、校对稿和字段标识。草稿仅保存在当前浏览器。</p>
-  <select id="scope" aria-label="导出范围"></select>
-  <div class="actions"><button value="cancel">取消</button><button class="primary" value="download">下载 CSV</button></div>
+  <h2><span data-ui-text="导出翻译表">导出翻译表</span></h2>
+  <p><span data-ui-text="CSV 包含英日原文、校对稿和字段标识。草稿仅保存在当前浏览器。">CSV 包含英日原文、校对稿和字段标识。草稿仅保存在当前浏览器。</span></p>
+  <select id="scope" aria-label="导出范围" data-ui-attributes="aria-label"></select>
+  <div class="actions"><button value="cancel"><span data-ui-text="取消">取消</span></button><button class="primary" value="download"><span data-ui-text="下载 CSV">下载 CSV</span></button></div>
  </form>
 </dialog>
 </body>

@@ -1,8 +1,10 @@
 (() => {
   'use strict';
+  const ui = window.TranslationUI;
+  const t = ui?.t || (text => text);
   const trigger = document.getElementById('bulk-download');
   const manifestURL = new URL('./manifest.json', document.currentScript.src);
-  const languages = [['en-ja', '英日双语'], ['en', '英语'], ['ja', '日语']];
+  const languages = [['en-ja', t('英日双语')], ['en', t('英语')], ['ja', t('日语')]];
   const groups = ['all', 'topics', 'published', 'templates', 'capsules', 'ink', 'flora'];
   const dialog = document.createElement('dialog');
   dialog.id = 'bulk-dialog';
@@ -11,10 +13,10 @@
   dialog.innerHTML = `
     <div class="bulk-heading">
       <div>
-        <h2 id="bulk-title">批量下载</h2>
-        <p id="bulk-note">选择语言下载 ZIP。校对稿请单独导出 CSV。</p>
+        <h2 id="bulk-title">${t('批量下载')}</h2>
+        <p id="bulk-note">${t('选择语言下载 ZIP。校对稿请单独导出 CSV。')}</p>
       </div>
-      <button id="bulk-close" type="button" aria-label="关闭批量下载" autofocus>
+      <button id="bulk-close" type="button" aria-label="${t('关闭批量下载')}" autofocus>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
@@ -44,13 +46,13 @@
 
   function row(group) {
     const all = group.id === 'all';
-    const title = all ? '全部作品' : group.title;
+    const title = all ? t('全部作品') : t(group.title);
     const item = element('div', '', 'bulk-row');
     item.dataset.bulkGroup = group.id;
     item.setAttribute('role', 'group');
     item.setAttribute('aria-label', title);
     const name = element('div', '', 'bulk-name');
-    name.append(element('strong', title), element('span', group.games + ' 款'));
+    name.append(element('strong', title), element('span', group.games + (ui?.isEnglish ? (group.games === 1 ? ' game' : ' games') : ' 款')));
     item.append(name);
     for (const [lang, label] of languages) {
       const file = group.archives.find(a => a.language === lang);
@@ -60,7 +62,7 @@
       link.href = url.href;
       link.download = file.filename;
       link.dataset.bulkLang = lang;
-      link.setAttribute('aria-label', '下载' + title + ' · ' + label + '，' + size(file.bytes));
+      link.setAttribute('aria-label', (ui?.isEnglish ? 'Download ' : '下载') + title + ' · ' + label + ', ' + size(file.bytes));
       if (url.origin !== location.origin) {
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
@@ -77,7 +79,7 @@
     if (pending || list.childElementCount) return;
     pending = true;
     status.hidden = false;
-    status.textContent = '正在加载下载列表…';
+    status.textContent = t('正在加载下载列表…');
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
@@ -85,16 +87,16 @@
       if (!response.ok) throw Error('Manifest unavailable');
       const data = await response.json();
       const items = groups.map(id => row(data.groups.find(group => group.id === id)));
-      list.replaceChildren(items[0], element('h3', '按项目下载'), ...items.slice(1));
+      list.replaceChildren(items[0], element('h3', t('按项目下载')), ...items.slice(1));
       status.hidden = true;
     } catch {
-      const retry = element('button', '重新加载');
+      const retry = element('button', t('重新加载'));
       retry.type = 'button';
       retry.addEventListener('click', () => {
         closer.focus();
         load();
       });
-      status.replaceChildren(element('p', '下载列表加载失败，请稍后重试。'), retry);
+      status.replaceChildren(element('p', t('下载列表加载失败，请稍后重试。')), retry);
     } finally {
       clearTimeout(timeout);
       pending = false;
