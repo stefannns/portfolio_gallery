@@ -1,0 +1,185 @@
+@font-face{font-family:Fredoka;src:url(./fonts/fredoka-latin-variable.ttf) format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(./fonts/nunito-latin-variable.ttf) format('truetype');font-weight:200 1000;font-display:swap}
+html:root{--pond-serif:Fredoka,'Trebuchet MS',sans-serif;--cream:#fff4df;--honey:#ffe097;--gossamer:#c3c9ff38;font-family:Nunito,'Avenir Next',sans-serif;background:#101733;color:var(--cream);font-weight:550}
+#space-sky,#solar-system{position:fixed;inset:0;pointer-events:none;overflow:hidden;user-select:none}
+#space-sky{background:radial-gradient(ellipse at 53% 44%,#2a326a,#101533 77%)}
+#space-sky canvas,#solar-system canvas{display:block;position:absolute;width:100%;height:100%;left:0;top:0}
+#solar-system{opacity:1}
+.pond-contact,.space-hero .sound,.copy-feedback{background:#14193194;color:var(--cream);border:1px solid #e7e4ff30;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);box-shadow:inset 0 1px 0 #ffffff0a}
+.pond-contact{top:max(21px,3.4vh);left:clamp(24px,2.5vw,48px);padding:1px 3px}
+.pond-contact .experience-trigger{font-weight:500;font-size:16px;letter-spacing:.005em}
+.pond-contact .experience-trigger::before{border-color:var(--gossamer)}
+.pond-contact :is(a,button):hover,.space-hero .sound:hover{background-color:#cec9ff1c}
+.space-hero .sound{position:absolute;top:max(21px,3.4vh);right:clamp(24px,2.5vw,48px);border-radius:50%;margin:0;width:46px;height:46px;transition:background-color .2s;z-index:2}
+.space-hero .sound svg{width:23px;stroke-width:1.8}
+.space-hero .water-view{display:block;width:100%;height:100%;outline-offset:-6px;cursor:pointer;border:none;padding:0;z-index:1}
+.sculpted .space-hero:not([data-story]) .water-view[data-sowing]{cursor:none}
+.space-hero .water-view:focus-visible{outline:2px dashed var(--honey)}
+.space-hero h1{top:43%;font:700 min(12vw,19vh)/1 Fredoka,sans-serif;letter-spacing:-.035em}
+.sculpted h1{opacity:0}
+.space-hero #pond-hint{top:var(--cue-y,62%);font:450 clamp(18px,1.55vw,24px)/1.3 Fredoka,sans-serif;letter-spacing:.01em;text-shadow:0 2px 9px #11122d;color:#ffefd8;transition:opacity .29s ease;z-index:2}
+.space-hero #pond-hint::before{display:none}
+.space-hero #pond-hint span{animation:none}
+.space-hero[data-story] #pond-hint{opacity:0;transition-duration:.12s}
+.space-hero .scroll-cue{opacity:var(--cue-alpha,1);font:500 17px/1.3 Fredoka,sans-serif;gap:4px;text-shadow:0 2px 6px #14102c;color:var(--cream);letter-spacing:.014em}
+.space-hero .scroll-cue svg{stroke-width:2.2;filter:none;width:62px;opacity:.87}
+@media (hover:hover){.space-hero .scroll-cue:hover{color:var(--honey)}}
+@media (prefers-reduced-motion:no-preference){
+  .space-hero #pond-hint span{animation:float-ink 3.2s ease-in-out infinite}
+  @keyframes float-ink{0%,100%{opacity:.76}50%{opacity:1}}
+}
+@media(pointer:coarse){.space-hero .touch-copy{display:inline-block}.space-hero .mouse-copy{display:none}}
+@media(pointer:fine){.space-hero .touch-copy{display:none}.space-hero .mouse-copy{display:inline-block}}
+
+/* Keep the same navigation and project layout across the two experiments. */
+#portfolio{--foam:#fff3df;--pale:#e1e2f5;--reed:var(--honey);background:linear-gradient(transparent,#090e2426 15rem,#090e2459)}
+#portfolio .work-intro,#portfolio .work-copy,#portfolio .resume,#experience-panel{color:var(--cream);text-shadow:0 2px 7px #0b102669}
+#portfolio .work-intro::before,#portfolio .work-copy::before,#portfolio .resume-columns>div::before{content:none}
+#portfolio .work-heading,#portfolio .resume-head h2{font-family:Fredoka,sans-serif;font-weight:600;letter-spacing:-.018em;line-height:1.13}
+#work-heading{display:flex;align-items:center;min-height:1.13em}
+#work-heading img{display:block;width:min(6.6em,62cqw);height:auto;filter:drop-shadow(0 3px 5px #0b0c2d61)}
+#portfolio .waterline,#experience-panel .waterline{display:none}
+#portfolio .work-list:not(#all-project-list) .work-piece,#portfolio #resume,#experience-panel{
+ background:linear-gradient(125deg,#36396399,#171a3b99 61%,#24244899);border:1px solid var(--gossamer);
+ box-shadow:inset 0 1px 1px #fff4e20c,0 16px 54px #0a0c211a;
+ backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+}
+#portfolio .work-list:not(#all-project-list) .work-piece:hover{border-color:#c1caf45e}
+#experience-panel{--panel-top:calc(max(21px,3.4vh) + 60px);background:#171d3cef;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+#portfolio .work-piece figure{background:#0d1027}
+#portfolio .work-piece h3,#portfolio .resume-columns h3,.experience-head h2,.experience-body h3{font-weight:550;letter-spacing:-.01em}
+#portfolio .work-piece .work-type,.experience-head p,.experience-body .job header p,.experience-detail dt{color:var(--honey);font-weight:700}
+#portfolio .work-piece .work-type{font-size:14px}
+#portfolio .work-piece p{font-weight:500}
+#portfolio a,#portfolio button,#portfolio summary{font-weight:500;text-shadow:none;text-decoration-color:#ffdf9585}
+#portfolio a:hover,#portfolio button:hover,#portfolio summary:hover,#experience-panel .experience-close:hover{color:var(--honey)}
+#portfolio .work-actions a{color:var(--honey);font:500 17px Fredoka,sans-serif;text-decoration:none}
+#portfolio .project-details-toggle{font-size:17px}
+#portfolio :is(.project-workbench select,.project-workflow iframe,.workbench-images img){color:var(--cream);background-color:#171935}
+#portfolio .project-workbench select{border-color:var(--gossamer)}
+#portfolio .about-role-copy,#experience-panel .about-role-copy,#experience-panel :is(.job,.experience-head,.experience-close,.experience-detail){border-color:var(--gossamer);color:#e2e1f5}
+#experience-panel :is(h3,.job-role){color:var(--cream)}
+#experience-panel .experience-body{scrollbar-color:#a8a9e695 transparent}
+#portfolio .work-end a{font:500 18px Fredoka,sans-serif}
+#portfolio .work-end{margin-bottom:18px}
+@media (min-width:701px) and (min-height:501px){
+ .experience-head h2{font-size:clamp(21px,2.1vw,33px)}
+ .experience-head{padding-inline:clamp(15px,2.14vw,31px)}
+}
+#portfolio .project-details-body{border-color:var(--gossamer)}
+@media (max-width:700px), (max-width:940px) and (max-height:500px){
+ .pond-contact{top:max(13px,env(safe-area-inset-top));left:var(--phone-x);right:var(--phone-right);padding:0 2px}
+ .pond-contact .experience-trigger{font-size:15px}
+ .space-hero .sound{top:auto;right:var(--phone-right);bottom:var(--phone-bottom);width:44px;height:44px}
+ .space-hero .scroll-cue{font-size:16px}
+ .space-hero #pond-hint{font-size:18px}
+ .space-hero h1{font-size:min(17vw,22vh)}
+ #portfolio .work-actions{column-gap:16px}
+ #portfolio :is(.work-actions a,.project-details-toggle){font-size:16px}
+ #portfolio .work-piece .work-type{font-size:13px}
+ body:has(#experience-panel[open]) #solar-system{opacity:0}
+}
+@media(prefers-contrast:more),(prefers-reduced-transparency:reduce){
+ #portfolio .work-list:not(#all-project-list) .work-piece,#portfolio #resume,#experience-panel,.pond-contact{background:#111631}
+}
+
+/* The scene is visible between projects and through the frosted edge. */
+@media (min-width:941px){
+ #portfolio{padding-inline:clamp(68px,8.6vw,154px)}
+}
+@media(max-width:760px){
+ #portfolio{padding-top:calc(var(--phone-top,16px) + 82px)}
+ #portfolio .work-intro{margin-bottom:30px}
+ #portfolio .work-list{gap:clamp(55px,16vw,78px)}
+}
+
+
+/* Measure the actual reading space after the work experience dock opens. */
+#portfolio .work-inner{container:showcase / inline-size}
+#portfolio .work-list{align-items:start}
+#portfolio .tile{
+  grid-template-columns:minmax(0,1fr);grid-template-areas:"media" "intro";
+  gap:0;align-content:start;padding:0;border-radius:25px;overflow:clip;
+  transition:border-color .24s,box-shadow .24s;
+}
+#portfolio .tile>figure{border-radius:0;isolation:isolate}
+#portfolio .tile>figure :is(img,video){aspect-ratio:16/9;object-fit:cover}
+#portfolio .tile>figure video.playing-portrait{height:auto}
+#portfolio .tile.film-open>figure video,#portfolio .tile[data-id=smarttester]>figure img{object-fit:contain}
+#portfolio .tile[data-id=smarttester]>figure{background:#f8faf7}
+#portfolio .tile>figure a{display:block}
+#portfolio .tile>figure .play-film{
+  position:absolute;inset:0;background:none;padding:0;border:0;cursor:pointer;
+  width:100%;height:100%;color:var(--cream);outline-offset:-5px;
+}
+#portfolio .play-film svg{
+  position:absolute;right:16px;top:16px;width:42px;height:42px;border-radius:50%;
+  background:#10142c80;border:1px solid #fff4db75;box-shadow:0 3px 15px #05042230;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  transition:background .19s,transform .23s;
+}
+#portfolio .play-film:is(:hover,:focus-visible) svg{transform:scale(1.08);background:#1a1838c9}
+#portfolio .tile .work-copy{padding:18px 21px 12px;position:relative}
+#portfolio .tile h3{margin:0;font-size:clamp(24px,2.4vw,31px);line-height:1.18}
+#portfolio .tile-blurb{margin-top:10px}
+#portfolio .tile-blurb .work-type{margin-bottom:4px;color:var(--honey)}
+#portfolio .tile-blurb a{display:inline-flex;align-items:center;min-height:36px;color:var(--honey);text-decoration:none;font:500 17px var(--pond-serif);margin-top:5px}
+#portfolio .tile-blurb a:hover{text-decoration:underline}
+#portfolio .tile .work-actions{margin-top:3px}
+#portfolio .tile .project-details-toggle{font-size:16px}
+#portfolio .tile .project-details-body{padding:19px 0 23px;margin:0 21px}
+#portfolio #all-projects{margin-top:clamp(22px,3.5vw,46px)}
+#portfolio #all-projects>summary{margin-bottom:clamp(22px,3.5vw,46px)}
+#portfolio #resume{margin-top:clamp(24px,3.8vw,52px)}
+#portfolio #all-project-list .tile>figure{border-radius:20px}
+#portfolio #all-project-list>.tile{margin-top:0}
+#portfolio #all-project-list .work-copy{padding-inline:3px}
+@container showcase (min-width:790px){
+  #portfolio .work-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,2.7cqw,34px)}
+  #portfolio .work-list>.tile:only-child,#portfolio .work-list>.tile:last-child:nth-child(odd){
+    grid-column:1/-1;width:calc((100% - clamp(22px,2.7cqw,34px)) / 2);justify-self:center;
+  }
+  #portfolio .tile h3{font-size:clamp(21px,2.37cqw,28px)}
+}
+@media(hover:hover) and (pointer:fine){
+  @container showcase (min-width:790px){
+    #portfolio .tile .work-copy{
+      display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+      padding:10px clamp(16px,1.95cqw,24px);gap:0 12px;
+    }
+    #portfolio .tile .work-actions{margin:0;grid-area:1/2}
+    #portfolio .tile h3{grid-area:1/1}
+    #portfolio .tile .project-details-toggle{color:#deddf3;font-size:clamp(14px,1.46cqw,16px)}
+    #portfolio .tile .project-details-toggle:hover{color:var(--cream)}
+    #portfolio .tile-blurb{
+      font-size:clamp(14px,1.38cqw,16px);grid-column:1/-1;margin:3px 0 10px;
+      text-wrap:pretty;
+    }
+    #portfolio .tile-blurb p{line-height:1.42;font-size:inherit;color:#faf7ff}
+    #portfolio .tile-blurb .work-type{margin-bottom:5px;font-size:.92em}
+    #portfolio .tile-blurb a{font-size:1.04em}
+    /* The preview lifts over the lower edge of the poster. A real click
+       on Details moves it into the drawer so it never obscures a film. */
+    #portfolio .tile:not(:has([aria-expanded=true])) .tile-blurb{
+      position:absolute;bottom:100%;inset-inline:0;margin:0;grid-column:auto;
+      padding:44px clamp(16px,1.95cqw,24px) 14px;
+      background:linear-gradient(to top,#121634fc,#131834ea 56%,#121731b8 78%,transparent);
+      pointer-events:none;opacity:0;transform:translateY(14px);
+      transition:opacity .19s ease,transform .24s cubic-bezier(.22,.78,.25,1);
+    }
+    #portfolio .tile:not(.film-open):not(:has([aria-expanded=true])):is(:hover,:has(:focus-visible)) .tile-blurb{
+      opacity:1;transform:translateY(0);
+    }
+    #portfolio .tile:is(:hover,:has(:focus-visible)) .tile-blurb a{pointer-events:auto}
+    #portfolio .tile.film-open:not(:has([aria-expanded=true])) .tile-blurb{display:none}
+    #portfolio .tile:has([aria-expanded=true]) .tile-blurb{animation:read-more .23s ease-out}
+    #portfolio #all-project-list .tile:not(:has([aria-expanded=true])) .tile-blurb{border-radius:0 0 20px 20px}
+  }
+}
+@keyframes read-more{from{opacity:.4;transform:translateY(-5px)}to{opacity:1;transform:none}}
+@media(max-width:760px){
+  #portfolio .tile .work-copy{padding:16px 16px 8px}
+  #portfolio .tile .project-details-body{margin-inline:16px}
+  #portfolio .tile>figure .play-film svg{top:12px;right:12px;width:39px;height:39px}
+  #portfolio .tile-blurb a{min-height:44px;margin-top:1px}
+}

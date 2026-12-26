@@ -2,22 +2,24 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Stefan Sun’s interactive portfolio of games, creative AI tools and experiments.">
-<meta name="theme-color" content="#275251"><title>Stefan Sun</title>
-<link rel="preload" href="/pond/koi/fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="icon" href="/space/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#101733"><title>Stefan Sun · Space</title>
+<link rel="preload" href="/space/fonts/fredoka-latin-variable.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/pond/koi/pond.css?v=evoforge-2">
 <link rel="stylesheet" href="/pond/koi/experience.css?v=tide-1">
 <link rel="stylesheet" href="/pond/koi/project-details.css?v=stable-expand-1">
 <link rel="stylesheet" href="/pond/koi/phone.css?v=tide-1">
-<link rel="stylesheet" href="/pond/koi/pellet-tray.css?v=meniscus-2">
+<link rel="stylesheet" href="/space/space.css">
 <script type="importmap">{"imports":{"three":"/pond/vendor/three/build/three.module.js"}}</script>
 <link rel="modulepreload" href="/pond/vendor/three/build/three.core.js">
 <link rel="modulepreload" href="/pond/vendor/three/build/three.module.js">
 <script type="module" src="/pond/koi/experience.js?v=tide-1"></script>
 <script type="module" src="/pond/koi/contact.js"></script>
-<script type="module" id="pond-engine" src="/pond/koi/pond.js?v=tide-1"></script>
-<script type="module" src="/pond/koi/portfolio.js?v=birdwatcher-play-1"></script>
+<script type="module" src="/space/stage.js"></script>
+<script type="module" src="/space/tiles.js"></script>
 <script type="module" src="/pond/koi/stages.mjs?v=tide-1"></script>
-</head><body><div id="pond-surface" aria-hidden="true"></div>
+</head><body><div id="space-sky" aria-hidden="true"><canvas id="dust"></canvas><canvas id="aura"></canvas></div>
+<div id="solar-system" aria-hidden="true"></div>
 <nav class="pond-contact" aria-label="Contact and work experience">
   <button type="button" data-copy-email="stefansun19@outlook.com" aria-label="Copy Stefan’s email address" title="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></button>
   <a href="https://www.linkedin.com/in/stefan-sun-71030032b/" target="_blank" rel="noopener noreferrer" aria-label="Stefan on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.8 10.6v5.6m0-9v.3m4 8.7v-5.6m0 2.4a2.3 2.3 0 0 1 4.6 0v3.2"/></svg></a>
@@ -70,59 +72,24 @@
     </section>
   </div>
 </dialog>
-<main><section id="pond" class="pond-hero" aria-label="Koi pond">
-<div id="pond-loading" hidden>
-  <div class="pond-loading-mark" aria-hidden="true"><i class="pond-water-ring"></i><i class="pond-glass-track"><i class="pond-glass-fill"></i></i></div>
-  <p role="status">Loading the pond</p>
-</div>
-<script>
-// Show the first paint without waiting for the module graph. The overlay lives
-// in the hero so links and the rest of the portfolio remain available.
-(()=>{
-  const cover=document.getElementById('pond-loading'),hero=cover.parentElement;
-  const atPond=!location.hash||location.hash==='#pond';
-  let deadline,cleanup,done=!atPond;
-  function remove(){cover.hidden=true;hero.removeAttribute('data-opening');clearTimeout(cleanup);}
-  function finish(state){
-    clearTimeout(deadline);
-    const note=document.getElementById('unavailable');
-    if(note){note.hidden=state==='ready';if(!note.hidden)note.textContent=state==='slow'?'The pond is still loading. You can explore Recent work below.':'The interactive pond is unavailable. Explore Recent work below.';}
-    if(done)return;
-    done=true;document.removeEventListener('pond:progress',progress);
-    if(state!=='ready'||matchMedia('(prefers-reduced-motion:reduce)').matches){remove();return;}
-    cover.style.setProperty('--filled',1);hero.dataset.opening='reveal';
-    cover.addEventListener('transitionend',e=>{if(e.target===cover)remove();});
-    cleanup=setTimeout(remove,600);
-  }
-  function progress(e){cover.style.setProperty('--filled',e.detail);}
-  document.addEventListener('pond:ready',()=>finish('ready'),{once:true});
-  document.addEventListener('pond:unavailable',()=>finish('error'),{once:true});
-  document.getElementById('pond-engine').addEventListener('error',()=>finish('error'),{once:true});
-  if(!atPond)return;
-  document.addEventListener('pond:progress',progress);
-  hero.dataset.opening='pending';cover.hidden=false;
-  deadline=setTimeout(()=>finish('slow'),15000);
-})();
-</script>
-<div class="water-view" tabindex="0" role="group" aria-label="Interactive koi pond" aria-describedby="pond-help"></div>
-<h1>Stefan Sun</h1>
-<p id="pond-hint" aria-hidden="true"><span class="mouse-copy">click to drop</span><span class="touch-copy">tap to drop</span></p>
-<p id="unavailable" hidden>This pond needs WebGL. Choose Recent work below to explore my projects.</p>
-<footer>
-<button class="sound" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4l5-4v12l-5-4H4z"/><g class="waves"><path d="M16 9c2 2 2 4 0 6M18.5 6.5c3.7 3.1 3.7 7.9 0 11"/></g><path class="slash" d="m16 10 5 5m0-5-5 5"/></svg></button>
-<a class="scroll-cue" href="#portfolio">Recent work<svg viewBox="0 0 76 16" aria-hidden="true"><path d="m3 3 35 10L73 3"/></svg></a>
-<button class="drawer-toggle" aria-expanded="false" aria-controls="feed-drawer" aria-label="Choose pellets, Random selected"><span class="current-icon" data-feed-art="random" aria-hidden="true"></span><span>Pellets</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 10 4-4 4 4"/></svg></button>
-</footer>
-<aside id="feed-drawer" aria-labelledby="drawer-title" hidden><div class="drawer-head"><h2 id="drawer-title">Pellets</h2><button class="dismiss" aria-label="Close pellet choices">×</button></div><div class="choices" role="group" aria-label="Choose fish food"></div></aside>
-<p class="sr" id="pond-help">Click or tap the water to drop a random pellet. Open Pellets to choose a kind. With the pond focused, use arrow keys to aim and Space to drop. Press 0 for Random or 1 through 7 for a specific pellet.</p><p class="sr" id="status" role="status"></p>
+<main>
+<section id="pond" class="pond-hero space-hero" aria-label="Plant a planet">
+  <h1>Stefan Sun</h1>
+  <button type="button" class="water-view" aria-label="Grow a planet" aria-describedby="space-help"></button>
+  <p id="pond-hint" aria-hidden="true"><span class="mouse-copy">click to grow a planet</span><span class="touch-copy">tap to grow a planet</span></p>
+  <p class="sr" id="space-help">Click or tap where you want a planet to grow, or press Enter or Space to grow one in the middle. A capybara, cat and dachshund will arrive in flying saucers. Plant again to see a different world.</p>
+  <p class="sr" id="space-status" role="status"></p>
+  <div id="feed-drawer" hidden></div>
+  <button class="sound" aria-label="Mute music and sound effects" aria-pressed="false" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><g class="waves"><path d="M16.5 8.5a5.3 5.3 0 0 1 0 7M19 5.5a9 9 0 0 1 0 13"/></g><path class="slash" d="m17 9 5 6m-5 0 5-6"/></svg></button>
+  <footer><a class="scroll-cue" href="#portfolio">Recent work<svg viewBox="0 0 62 15" aria-hidden="true"><path d="m8 3 23 8 23-8"/></svg></a></footer>
 </section>
 <section id="portfolio" aria-labelledby="work-heading" tabindex="-1">
-  <div class="work-inner"><div class="work-intro"><h2 class="work-heading" id="work-heading">Recent work</h2></div>
-  <div class="work-list" id="work-list"></div>
-  <section class="work-section" id="ai-games" aria-labelledby="ai-heading">
-    <div class="work-intro"><h2 class="work-heading" id="ai-heading">AI &amp; Games</h2></div>
-    <div class="work-list" id="ai-list"></div>
-  </section>
+  <div class="work-inner">
+  <div class="work-intro"><h2 class="work-heading" id="work-heading">
+    <img src="/space/recent-work.webp" width="1280" height="181" alt="Recent work">
+  </h2></div>
+  <div class="work-list" id="work-list"
+       data-featured="evoforge smarttester birdwatcher dead-on-paper seed-squad pixel-racer"></div>
   <details class="work-section" id="all-projects">
     <summary aria-controls="all-project-list"><span class="catalog-show">See all projects</span><span class="catalog-hide">Show less</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg></summary>
     <div class="work-list" id="all-project-list" role="region" aria-label="Additional projects"></div>
@@ -140,5 +107,5 @@
       <div class="about-education"><h3>Education</h3><p>University of Southern California<br>School of Cinematic Arts</p><p>BFA in Game Development and Interactive Design<br>Minor in AI Applications · Expected May 2027</p></div>
     </div>
   </section>
-  <footer class="work-end"><a href="#pond">Back to pond ↑</a></footer></div>
+  <footer class="work-end"><a href="#pond">Back to space ↑</a></footer></div>
 </section></main></body></html>
