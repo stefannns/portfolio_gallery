@@ -1,7 +1,7 @@
 // Move playback into the top layer, keeping the tile's size and reading position.
 // Only local durations are known at build time. Never fetch films to time them.
 const lengths={'evoforge':30,'pixel-racer':33,'birdwatcher':53,'dead-on-paper':81,
-  'seed-squad':23,'skybridge-siege':49,'h3-otome':54};
+  'seed-squad':23,'smarttester':36,'skybridge-siege':49,'h3-otome':54};
 const time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 const el=(tag,text)=>{const n=document.createElement(tag);if(text)n.textContent=text;return n};
 

@@ -18,7 +18,7 @@ export const sections={
       alt:'Pineapple, orange and corn leap down a sunny farm path toward a turquoise slime, a shell beetle and a leaf moth.',link:'https://farmtd.vercel.app/',label:'Play Seed Squad'}
   ],
   ai:[
-    {id:'smarttester',title:'Smarttester',type:'AI playtest analysis',cover:'smarttester-product-tour.webp',
+    {id:'smarttester',title:'Smarttester',type:'AI playtest analysis',video:true,videoLabel:'Smarttester trailer',cover:'smarttester-product-tour.webp',
       intro:'I built a desktop playtest recorder and a web app that uses Gemini to find where players struggle. Each finding links back to the moment it happened.',
       alt:'Smarttester’s “From a playtest to a plan” product tour, with a Sunny Orchard playtest open in the recorder.',link:'https://smarttester.vercel.app/',label:'Open Smarttester'},
     {id:'skybridge-siege',title:'Skybridge Siege',type:'Gesture-controlled spellcasting',video:'/videos/skybridge-siege-demo.mp4',

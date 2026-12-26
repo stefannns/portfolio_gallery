@@ -42,6 +42,7 @@ kitchen-src/public/
 !/videos/pixel-racer-demo.mp4
 !/videos/birdwatcher-demo.mp4
 !/space/previews/*.mp4
+!/pond/assets/videos/smarttester.mp4
 
 # Skybridge Siege uses these animation clips during play.
 !/skybridge-siege/assets/**/*.mp4
