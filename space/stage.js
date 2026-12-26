@@ -8,34 +8,30 @@ import {fleet} from './fleet.js';
 import {belt,makeSeed,growWorld} from './planets.js';
 import {sky,halo} from './sky.js';
 import {effects} from './effects.js';
-import {soundEffects} from './sound.js';
+import {phoneLayout} from '../pond/koi/phone-layout.mjs';
 
 const {sin,cos,min,max,PI}=Math;
 const hero=document.querySelector('.space-hero');
 const host=document.querySelector('#solar-system');
 const view=hero.querySelector('.water-view');
-const hint=hero.querySelector('#pond-hint');
 const status=hero.querySelector('#space-status');
-const sound=hero.querySelector('.sound');
 const reduced=matchMedia('(prefers-reduced-motion:reduce)');
-const grow=t=>1+(t-1)**2*(2.69*(t-1)+1.69);
 const stillTime=1.55;
 
-async function start(){
-  const forms=loadForms();
+export async function start({foley,connectPlant,available,backgroundStill}){
   const screen=renderer(host);
+  const forms=loadForms();
   const background=sky();
   const root=group(screen.scene);
-  const foley=soundEffects(sound);
   const seed=makeSeed(root);
   const shared=group(screen.scene);
   const distant=[0,3,2,1].map(i=>growWorld(shared,i,true));
   const rings=belt(shared);
-  const ships=crew.map(args=>saucer(shared,...args));
+  const ships=[];
   const backdrop=scenery(root,distant,rings);
   const fly=fleet(ships,distant);
   const browse=workSky(distant,rings,ships);
-  await Promise.all([forms,lightCrew(ships)]);
+  await forms;
   const fx=effects(host,root);
   const sign=nameplate(root);
   // The detailed surface and its fracture data are prepared only once.
@@ -46,7 +42,19 @@ async function start(){
     globes[i]=g;
     return g;
   }
+  const idle=window.requestIdleCallback||((fn)=>setTimeout(fn,65));
   let workReflow=false;
+  function prepareCrew(){
+    if(ships.length)return;
+    for(const args of crew)ships.push(saucer(shared,...args));
+    lightCrew(ships).then(()=>{workReflow=true;});
+  }
+  function prepareNext(){
+    const index=iteration%4;
+    if(!globes[index])idle(()=>{
+      if(!globes[index]&&!play&&scrollY<innerHeight)build(index);
+    });
+  }
   new ResizeObserver(()=>{workReflow=true}).observe(document.getElementById('portfolio'));
   let w,h,offset,cueY=-1,dirty=true,directionX=0,directionY=0,lookX=0,lookY=0;
   function size(){
@@ -58,12 +66,8 @@ async function start(){
   new ResizeObserver(()=>{dirty=true}).observe(host);
   let play=null,iteration=0,reply=null,wasSeen=true;
   const phase=(t,at,end)=>smooth(at,end,t);
-  function plant(event){
-    const v=view.getBoundingClientRect();
-    const x=event.detail?clamp((event.clientX-v.left)/v.width):.5;
-    const y=event.detail?clamp((event.clientY-v.top)/v.height):.5;
-    if(scrollY>v.height*.24)return;
-    foley.plant();
+  function plant(point){
+    const x=clamp(point.x),y=clamp(point.y);
     if(play){
       reply={at:performance.now(),x,y};
       play.pulse=play.t;
@@ -75,21 +79,16 @@ async function start(){
     hero.dataset.story='plant';
     status.textContent='A seed is growing into '+world.label+'.';
   }
-  view.addEventListener('click',plant);
-  window.addEventListener('keydown',e=>{
-    if(!['Enter',' '].includes(e.key)||e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||
-       e.target!==document.body||scrollY>8||document.querySelector('dialog[open]'))return;
-    e.preventDefault();if(!e.repeat)view.click();
-  },{capture:true});
   // The hand is empty once a seed is planted. Touch needs no hover pose.
-  let cursor=null,lean=0;
+  let cursor=null,lean=0,pointerDirty=false;
   function leave(){
-    cursor=null;lean=0;
+    pointerDirty=!!cursor;cursor=null;lean=0;
     delete view.dataset.sowing;
     directionX=directionY=0;
   }
   view.addEventListener('pointermove',e=>{
-    if(e.pointerType!=='mouse')return;
+    if(e.pointerType!=='mouse'||scrollY>h*.24)return;
+    pointerDirty=true;
     const rect=view.getBoundingClientRect();
     if(!cursor)cursor={x:e.clientX,y:e.clientY};
     lean=clamp(.5+(e.clientX-cursor.x)*.02)*1.2-.6;
@@ -112,12 +111,13 @@ async function start(){
     if(hero.dataset.story!==state){
       hero.dataset.story=state;
       if(state==='arrive')status.textContent='A capybara, a cat and a dachshund are flying in.';
-      if(state==='burst')status.textContent='The planet explodes into spinning fragments.';
+      if(state==='burst')status.textContent=reduced.matches?'The planet explodes into spinning fragments.':'The planet bursts, scattering the letters of Stefan Sun before they fly back together.';
     }
     if(t>=7.08){
       play.world.world.visible=false;
       play=null;
       delete hero.dataset.story;
+      prepareNext();
       status.textContent='Click or tap to grow another world.';
     }
   }
@@ -130,21 +130,44 @@ async function start(){
     shared.position.set(0,0,0);
     browse(w,h,reduced.matches?stillTime:elapsed,lastScroll,background.ctx,reduced.matches);
   }
+  // Don't run the GPU beneath a movie or a full-screen viewer.
+  const panel=document.getElementById('experience-panel');
+  let covered=false,contextLost=false;
+  function checkVisibility(){
+    const next=!!(document.fullscreenElement||document.querySelector('dialog:modal')||(phoneLayout.matches&&panel.open));
+    if(covered&&!next)workReflow=dirty=true;
+    covered=next;
+  }
+  new MutationObserver(checkVisibility).observe(document.body,{attributes:true,attributeFilter:['open'],subtree:true});
+  phoneLayout.addEventListener('change',checkVisibility);
+  document.addEventListener('fullscreenchange',checkVisibility);
+  checkVisibility();
+  screen.gl.domElement.addEventListener('webglcontextlost',event=>{
+    event.preventDefault();contextLost=true;host.hidden=true;available(false);leave();
+  });
+  screen.gl.domElement.addEventListener('webglcontextrestored',()=>{
+    contextLost=host.hidden=false;available(true);dirty=true;
+    document.documentElement.classList.add('sculpted');
+  });
   function animate(now){
     advanceStage?.(now);
+    if(contextLost||covered){last=now;requestAnimationFrame(animate);return}
     if(!dirty&&now>last&&now-last<14&&scrollY===lastScroll){requestAnimationFrame(animate);return}
     const dt=min(.10,max(0,(now-last)/1000));
     last=now;
     const resized=dirty;
     if(dirty)size();
-    const still=reduced.matches;
+    const still=backgroundStill();
     const drift=still?0:1;
-    elapsed+=dt;
-    const t=still?stillTime:elapsed;
+    if(!still)elapsed+=dt;
+    // Pause holds the current positions. Only reduced motion changes the choreography.
+    const t=reduced.matches?stillTime:elapsed;
     const scroll=max(0,scrollY);
     const crossing=scroll/h;
     const seen=crossing<1;
     const lift=scroll+h*.705*smooth(.54,1,crossing);
+    if((!seen||crossing>.005||play?.t>=2)&&!ships.length)prepareCrew();
+    if(scroll!==lastScroll||resized)hero.toggleAttribute('data-away',scroll>h*.24);
     const a=still?1:1-Math.exp(-dt*6.2);
     const left=hero.getBoundingClientRect().left;
     const reflow=offset!==left;
@@ -155,7 +178,9 @@ async function start(){
     const portrait=smooth(1.285,1.19,ratio);
     const narrow=smooth(1.19,.614,ratio);
     const unit=min(h,W/.926);
-    lookX=mix(lookX,directionX*drift,a);lookY=mix(lookY,directionY*drift,a);
+    if(!still||reduced.matches){
+      lookX=mix(lookX,directionX*drift,a);lookY=mix(lookY,directionY*drift,a);
+    }
     tickStory(dt);
     const age=play?.t??-1;
     const open=phase(age,0,.718)*(1-phase(age,6.19,7.064));
@@ -179,7 +204,8 @@ async function start(){
       lastScroll=scroll;wasSeen=false;wasQuiet=still;
       requestAnimationFrame(animate);return;
     }
-    if(still&&wasSeen&&!active&&!lastActive&&!resized&&!reflow&&scroll===lastScroll&&wasQuiet&&!cursor&&!seed.visible){requestAnimationFrame(animate);return}
+    if(still&&wasSeen&&!active&&!lastActive&&!resized&&!reflow&&scroll===lastScroll&&wasQuiet&&!pointerDirty){requestAnimationFrame(animate);return}
+    pointerDirty=false;
     root.visible=rings.visible=true;
     for(const p of distant)p.world.visible=true;
     lastScroll=scroll;lastActive=active;wasSeen=true;wasQuiet=still;
@@ -198,14 +224,14 @@ async function start(){
     const cy=play?play.y*h:h/2;
     const radius=min(h*.196,W*.233,344);
     const titleWidth=min(W*extent(.528,.848-.116*(1-narrow)),h*.985);
-    backdrop({w:W,h,left:offset,x:lookX,y:lookY,t,scroll:lift,quiet:still,portrait,
+    backdrop({w:W,h,left:offset,x:lookX,y:lookY,t,scroll:lift,quiet:reduced.matches,portrait,
       bg,cx,cy,radius,open,titleWidth});
     sign.title.scale.setScalar(titleWidth/sign.width);
     sign.title.position.set(mid,h*.555,-31);
-    sign.update(still?-1:age-5.3,cx,h-cy,radius);
+    sign.update(reduced.matches?-1:age-5.3,cx,h-cy,radius,W,h,play?.index);
 
     const seedSize=min(18,max(12,unit*.018));
-    const labelY=Math.round(h*.445+titleWidth*.078+min(58,max(30,h*.06)));
+    const labelY=Math.round(h*.445+titleWidth*.078+min(32,max(14,h*.032)));
     if(cueY!==labelY){
       hero.style.setProperty('--cue-y',labelY+'px');cueY=labelY;
     }
@@ -236,36 +262,32 @@ async function start(){
         // planted planet in front of the title regardless of its size.
         world.world.position.set(cx+shake*cos(age*91),h-cy+shake*sin(age*73),524);
         world.world.scale.set(r*(1+.034*sin(4*PI*s)),r*(1-.065*sin(4*PI*s)),r);
-        world.update(age,still);
+        world.update(age,reduced.matches);
         if(age<5.3){
           halo(bg,cx,cy-lift,r*1.915,'#6dcaff',.452);
           halo(bg,cx,cy-lift,r*1.752,'#ffaf43',.64*squirm);
         }
       }
       if(age<.57)fx.ripple(cx,cy,61*unit/780,age);
-      fx.burst(cx,cy,radius,age-5.3,world.chips,still);
+      fx.burst(cx,cy,radius,age-5.3,world.chips,reduced.matches);
     }
     if(reply){
       const d=(now-reply.at)/1000;
       if(d>.575)reply=null;
       else fx.ripple(offset+W*reply.x,reply.y*h,unit*.073,d);
     }
-    fly({left:offset,titleWidth,w:W,h,cx,cy,radius,age,t,quiet:still,fx,sky:bg,scroll:lift,shock:shock*drift,orbitRadius});
+    fly({left:offset,titleWidth,w:W,h,cx,cy,radius,age,t,quiet:reduced.matches,fx,sky:bg,scroll:lift,shock:shock*drift,orbitRadius});
     screen.draw(crossing>.005?drawWork:null);
     requestAnimationFrame(animate);
   }
   let lastScroll=-1,lastActive=false,wasQuiet=false,lastSkyFrame=0;
+  connectPlant(plant);
   animate(last);
   document.documentElement.classList.add('sculpted');
-  const idle=window.requestIdleCallback||((fn)=>setTimeout(fn,70));
-  function prepare(i){
-    idle(()=>{if(!globes[i])build(i);if(i<3)prepare(i+1)});
-  }
-  prepare(0);
+  document.documentElement.classList.remove('plant-pending');
+  // Leave the first paint free of work on offscreen actors and future worlds.
+  requestAnimationFrame(()=>idle(()=>{
+    prepareCrew();
+    prepareNext();
+  }));
 }
-start().catch(error=>{
-  console.error('Space scene could not start',error);
-  host.hidden=view.hidden=sound.hidden=true;
-  document.documentElement.classList.remove('sculpted');
-  hint.textContent='Explore recent work below';
-});

@@ -115,6 +115,10 @@ export function scenery(root,worlds,rings){
       }
       // The ice world grazes the fold. Let it round the left edge
       // as the section title moves up through its former position.
+      if(j===3 && X-size*1.35<nav.right+10 && Y-size*1.35<nav.bottom+10){
+        X=Math.min(left+w-size*1.42,Math.max(X,nav.right+size*1.4+10));
+        if(X-size*1.35<nav.right)Y=Math.max(Y,nav.bottom+size*1.35+7);
+      }
       if(j===2){
         const leave=smooth(0,.462,scroll/h);
         X-=(X+size*1.7)*leave;

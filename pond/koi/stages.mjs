@@ -37,7 +37,7 @@ export function installStages(win,doc){
     arrivalSign=Math.sign(delta);
     function finish(){
       scroll(position(el));if(link&&win.location.hash!=='#'+el.id)win.history.pushState(null,'','#'+el.id);
-      if(shouldFocus){const target=el===pond?view:el;if(!target.hasAttribute('tabindex'))target.tabIndex=-1;target.focus({preventScroll:true});}
+      if(shouldFocus){const target=el===pond&&!view.hidden?view:el;if(!target.hasAttribute('tabindex'))target.tabIndex=-1;target.focus({preventScroll:true});}
       flight=null;frame=0;landed=clock();
     }
     if(reduced.matches||Math.abs(delta)<2){finish();return;}
@@ -72,6 +72,7 @@ export function installStages(win,doc){
   win.addEventListener('touchstart',e=>{
     touch=null;coastDir=0;
     if(e.touches.length!==1||outside(e.target))return;
+    if(flight)stop();
     const f=e.touches[0];touch={x:f.clientX,y:f.clientY,start:y(),sign:0,used:false,native:false};
   },{passive:true});
   win.addEventListener('touchmove',e=>{
@@ -80,10 +81,9 @@ export function installStages(win,doc){
     if(c.used){if(e.cancelable)e.preventDefault();return;}
     if(Math.abs(dx)>8&&Math.abs(dx)>1.2*Math.abs(dy)){touch=null;return;}
     if(Math.abs(dy)<2||Math.abs(dy)<1.15*Math.abs(dx))return;
-    const hero=c.start<position(recent)-3;
-    c.sign=hero?1:-Math.sign(dy);
+    c.sign=-Math.sign(dy);
     if(c.native)return;
-    const dest=hero?recent:destination(c.sign,approach(),c.start);
+    const dest=destination(c.sign,approach(),c.start);
     if(!dest||!e.cancelable){c.native=true;return;}
     e.preventDefault();if(Math.abs(dy)>=14){c.used=true;go(dest);}
   },{passive:false});
@@ -108,7 +108,7 @@ export function installStages(win,doc){
   win.addEventListener('scroll',coast,{passive:true});
   win.addEventListener('keydown',e=>{
     if(['Escape','Home','End','Tab'].includes(e.key)){stop();return;}
-    if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||outside(e.target))return;
+    if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||outside(e.target)||doc.querySelector('dialog:modal'))return;
     if(e.target.closest?.('a,button,summary,video,audio')&&(e.key===' '||e.target.closest?.('video,audio')&&!['PageDown','PageUp'].includes(e.key)))return;
     const down=e.key==='PageDown'||(!e.shiftKey&&(e.key==='ArrowDown'||e.key===' '));
     const up=e.key==='PageUp'||e.key==='ArrowUp'||(e.shiftKey&&e.key===' ');if(!down&&!up)return;

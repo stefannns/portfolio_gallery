@@ -3,6 +3,7 @@ import {detailReveal} from './detail-reveal.mjs?v=tide-1';
 // Give each role its own notes. Opening a later role never removes content above it.
 export function installRoleDetails(panel){
   const dock=panel.querySelector('.experience-body'),list=document.querySelector('.about-jobs');
+  const canHover=matchMedia('(any-hover:hover)');
   const aboutButtons=new Map([...list.querySelectorAll('button')].map(b=>[b.dataset.roleDetails,b]));
   const dockRows=[],aboutRows=[];
   function bind(button,notes,id,summary){
@@ -24,7 +25,7 @@ export function installRoleDetails(panel){
   }
   function group(host,rows,scroller){
     const buttons=new Map(rows.map(row=>[row.button,row]));
-    let timer,lastX,lastY,inside=false;
+    let timer,lastX,lastY,inside=false,hovered;
     function clear(){clearTimeout(timer);}
     function release(){
       clear();if(inside)return;
@@ -39,12 +40,19 @@ export function installRoleDetails(panel){
     }
     function later(){clear();timer=setTimeout(release,145);}
     host.addEventListener('pointermove',e=>{
-      if(e.pointerType!=='mouse'||e.buttons||!matchMedia('(any-hover:hover)').matches)return;
+      if(e.pointerType!=='mouse'||e.buttons||!canHover.matches)return;
       if(e.clientX===lastX&&e.clientY===lastY)return;
-      lastX=e.clientX;lastY=e.clientY;inside=true;clear();
-      const row=buttons.get(e.target.closest('button[data-role-details]'));if(row)row.show();
+      lastX=e.clientX;lastY=e.clientY;inside=true;
+      const row=buttons.get(e.target.closest('button[data-role-details]'));
+      if(hovered===row)return;
+      hovered=row;clear();
+      // Crossing the first jobs on the way to a later one shouldn't move
+      // the destination. A deliberate hover previews the notes once per visit.
+      if(row&&!row.open())timer=setTimeout(()=>{
+        if(row.button.matches(':hover')&&!document.querySelector('dialog:modal'))row.show();
+      },115);
     },{passive:true});
-    host.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){inside=false;lastX=lastY=undefined;later();}});
+    host.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){inside=false;hovered=lastX=lastY=undefined;later();}});
     for(const r of rows){
       r.button.addEventListener('focus',()=>{if(r.button.matches(':focus-visible')){clear();r.focused=true;r.show();}});
       r.button.addEventListener('blur',()=>{r.focused=false;if(!inside)later();});
@@ -58,7 +66,7 @@ export function installRoleDetails(panel){
     if(!entry.isIntersecting&&entry.boundingClientRect.top>0)about.close(true);
   });left.observe(document.querySelector('#resume'));
   document.addEventListener('keydown',e=>{
-    if(e.key!=='Escape')return;
+    if(e.key!=='Escape'||e.defaultPrevented||document.querySelector('dialog:modal,.copy-feedback[data-manual]'))return;
     const active=panel.open?side:about;
     if(active.isOpen()){e.preventDefault();e.stopPropagation();active.close();}
   },true);

@@ -1,9 +1,27 @@
 .pond-contact .experience-trigger{position:relative;width:auto;padding:0 17px 0 16px;white-space:nowrap;font:400 15px/1.2 var(--pond-serif)}
 .experience-trigger::before{content:"";position:absolute;inset:13px auto 13px 0;border-left:1px solid #fff8e84d}
+.pond-contact :is(button,a),.experience-close,.job-open,.about-jobs button{touch-action:manipulation}
+.pond-contact .copy-feedback[data-manual]{
+  width:258px;padding:10px 14px 12px;background:#123833fa;user-select:auto;
+  box-shadow:0 8px 22px #04082133;
+}
+#space-sky~.pond-contact .copy-feedback[data-manual]{background:#171d3cf7}
+.copy-feedback input{
+  display:block;width:100%;margin-top:5px;padding:6px 0 0;
+  font:inherit;font-size:16px;font-weight:600;
+  background:none;color:inherit;border:0;border-top:1px solid #ffffff38;
+  user-select:all;-webkit-user-select:all;
+}
+.copy-feedback input::selection{background:var(--honey,#ffebbe);color:#101733}
+@media(prefers-reduced-motion:reduce){.copy-feedback{transition:none}}
 html{
   --panel-left:max(12px,env(safe-area-inset-left),3vw);
   --panel-top:calc(max(10px,env(safe-area-inset-top),2vh) + 54px);
   --panel-width:clamp(266px,31vw,450px);
+}
+body:has(#space-sky){
+  --panel-left:max(clamp(24px,2.5vw,48px),env(safe-area-inset-left));
+  --panel-width:clamp(295px,31vw,450px);
 }
 /* The document keeps scrolling normally. Only its reading column makes room
    for the dock; the water canvas and contact bar stay in place. */
@@ -45,17 +63,17 @@ html[data-dock-reflow]{overflow-anchor:none}
 .experience-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:16px 14px;border-bottom:1px solid #d6e6cd3d}
 .experience-head p{font-size:.8rem;letter-spacing:.035em;color:#c2d9c3}
 .experience-head h2{font:400 clamp(26px,4vw,38px)/1.18 var(--pond-serif);letter-spacing:-.025em;margin-top:2px}
-.experience-close{display:grid;place-items:center;border:1px solid #c9dfc64d;border-radius:50%;width:44px;height:44px;color:inherit}
+.experience-close{display:grid;flex:none;place-items:center;border:1px solid #c9dfc64d;border-radius:50%;width:44px;height:44px;color:inherit}
 .experience-close:hover{background:#ffffff18}
 .experience-close svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
-.experience-body{min-height:0;overflow:auto;overflow-anchor:none;scrollbar-gutter:stable;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c0d9cc80 transparent;padding-bottom:12px;font-size:15px;line-height:1.55}
+.experience-body{min-height:0;overflow:auto;overflow-anchor:none;scrollbar-gutter:stable;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c0d9cc80 transparent;padding-bottom:12px;font-size:15px;line-height:1.55;container:jobs / inline-size;scroll-padding-block:12px}
 .experience-body:focus-visible{outline-offset:-3px}
 .experience-body>article,.experience-detail{padding-block:19px;border-bottom:1px solid #d6e6cd30}
 .experience-body>:last-child{border-bottom:0}
 .job header{display:flex;align-items:baseline;justify-content:space-between;gap:2px 12px;flex-wrap:wrap}
 .experience-body h3{margin:0;font:400 23px/1.25 var(--pond-serif)}
 .job header p{font-size:13px;color:#c2d9c3;font-variant-numeric:tabular-nums}
-.job .job-role{margin:3px 0 10px;font-weight:600}
+.job .job-role{margin:3px 0 0;font-weight:600;text-wrap:pretty}
 .job h4{margin:12px 0 2px;font-weight:600;font-size:14px;color:#c6dec6}
 .job h4+p,.job-role+p,.experience-detail{color:#e1ebe2}
 .experience-detail h3{color:#f5f6e9;margin-bottom:8px}
@@ -65,7 +83,14 @@ html[data-dock-reflow]{overflow-anchor:none}
 .experience-detail dt,.experience-detail strong{font-weight:600}
 .experience-detail dd{margin:0}
 .experience-detail ul{padding:0;list-style:none}.experience-detail li+li{margin-top:6px}
-@media(max-width:460px){.experience-detail dl{grid-template-columns:1fr;gap:0}.experience-detail dd+dt{margin-top:7px}}
+@container jobs (max-width:335px){
+  .experience-detail dl{grid-template-columns:1fr;gap:0}
+  .experience-detail dd+dt{margin-top:7px}
+  .experience-body>article,.experience-detail{padding-block:15px}
+}
+@container jobs (max-width:275px){
+  .job header{flex-direction:column}
+}
 @media(prefers-reduced-transparency:reduce),(prefers-contrast:more){
   #experience-panel{background:#123a37;border:1px solid #cee6d7;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:none}
   #experience-panel .waterline{display:none}
@@ -73,12 +98,12 @@ html[data-dock-reflow]{overflow-anchor:none}
 .about-jobs{list-style:none;margin:0;padding:0}
 .about-jobs li+li{margin-top:6px}
 .about-jobs button,.job-open{position:relative;display:block;width:100%;text-align:left;color:inherit}
-.about-jobs button{padding:5px 27px 6px 0;border-radius:5px;text-shadow:inherit}
+.about-jobs button{padding:5px 27px 6px 0;border-radius:5px;text-shadow:inherit;scroll-margin-top:calc(var(--panel-top) + 12px)}
 .about-jobs button>span{display:block;margin-top:3px;color:var(--pale);font-size:14px;line-height:1.4}
 .about-jobs button::after,.job-open::after{content:"";position:absolute;right:7px;top:50%;width:7px;height:7px;border:solid currentColor;border-width:1px 1px 0 0;transform:translateY(-50%) rotate(45deg);opacity:.65}
 .about-jobs button:is(:hover,:focus-visible,[aria-expanded=true]),.job-summary:has(.job-open:is(:hover,:focus-visible,[aria-expanded=true])){background:#d9ffec10}
-.job-summary{position:relative;padding-right:26px}
-.job .job-open{position:absolute;inset:0;padding:0;border-radius:4px}
+.job-summary{position:relative;padding:5px 32px 5px 8px;margin:-5px -8px;border-radius:9px}
+.job .job-open{position:absolute;inset:0;padding:0;border-radius:inherit}
 
 .about-jobs button::after,.job-open::after{transition:transform .16s ease-out}
 .about-jobs button[aria-expanded=true]::after,.job-open[aria-expanded=true]::after{transform:translateY(-65%) rotate(135deg);opacity:1}

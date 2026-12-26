@@ -3,11 +3,18 @@
 export function soundEffects(control){
   let context,master,noise,muted=false;
   let music;
+  function reflect(){
+    control.setAttribute('aria-pressed',String(muted));
+    control.title=(muted?'Unmute':'Mute')+' music and sound effects';
+    control.setAttribute('aria-label',control.title);
+  }
+  try{muted=localStorage.getItem('space-muted')==='true';}catch{}
+  reflect();
   function levels(){
     if(!master)return;
     const now=context.currentTime;
-    const preview=[...document.querySelectorAll('#portfolio video')].some(v=>!v.paused&&!v.ended);
-    master.gain.setTargetAtTime(muted||document.hidden?0:.42,now,.023);
+    const preview=[...document.querySelectorAll('.film-dialog video')].some(v=>!v.paused&&!v.ended);
+    master.gain.setTargetAtTime(muted||document.hidden||preview?0:.42,now,.023);
     music.gain.setTargetAtTime(preview?0:.61,now,preview?.076:.37);
   }
   // Defer the soundtrack until the first plant or unmute. A single decoded
@@ -25,7 +32,7 @@ export function soundEffects(control){
     if(muted)return;
     if(!context){
       if(!window.AudioContext)return;
-      context=new AudioContext();
+      try{context=new AudioContext();}catch{return;}
       master=context.createGain();
       master.connect(context.destination);
       music=context.createGain();
@@ -57,13 +64,13 @@ export function soundEffects(control){
   }
   control.addEventListener('click',()=>{
     muted=!muted;
-    control.setAttribute('aria-pressed',String(muted));
-    control.setAttribute('aria-label',(muted?'Unmute':'Mute')+' music and sound effects');
+    reflect();
+    try{localStorage.setItem('space-muted',String(muted));}catch{}
     levels();enable();sweep(488,804,.15,.12);
   });
   document.addEventListener('visibilitychange',levels);
   for(const event of ['play','pause','ended','emptied']){
-    document.addEventListener(event,e=>{if(e.target.matches?.('#portfolio video'))levels()},true);
+    document.addEventListener(event,e=>{if(e.target.matches?.('.film-dialog video'))levels()},true);
   }
   const cues=[
     [.47,()=>sweep(250,82,.23,.31)],

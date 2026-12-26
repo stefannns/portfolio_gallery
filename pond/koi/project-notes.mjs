@@ -16,11 +16,11 @@ export const projectNotes={
     "notes": [
       [
         "Design",
-        "Five talisman weapons cover distinct combat roles: Flow, Cloud Pierce, Petal, Blast and Impact. Raised terraces and connected routes keep movement central, while rewards between waves let the player adapt their loadout."
+        "Flow, Cloud Pierce, Petal, Blast and Impact each give the player a different way to fight. Connected terraces let players change routes mid-wave and try new weapon combinations between waves."
       ],
       [
         "AI production and development tools",
-        "I used AI tools for code and art direction, Tripo for custom enemies and the first-person arm, and Blender to prepare rigs and animation. Dev Studio and Fulu Studio let me tune combat, waves, materials and weapon effects against live previews. The game uses Three.js, TypeScript and Rapier."
+        "I used AI tools for code and art direction. I built the first-person arm with Tripo and Blender, and used live previews in Dev Studio and Fulu Studio to tune waves, materials and weapon effects. The game runs on Three.js, TypeScript and Rapier."
       ]
     ],
     "gallery": [
@@ -50,7 +50,7 @@ export const projectNotes={
       },
       {
         "title": "AI 3D and Rigging",
-        "caption": "From a Tripo-generated first-person arm to a working talisman throw: I compared hand designs, refined the rig, and timed the fingers, release and recovery.",
+        "caption": "I compared generated hand designs and adjusted the arm rig to get the timing of the throw right, from the first finger movement through release and recovery.",
         "images": [
           {
             "src": "./assets/details/dao-arena/jade-scholar-arm.webp",
@@ -152,7 +152,7 @@ export const projectNotes={
       ],
       [
         "Character pipeline",
-        "I built a character-generation pipeline that produces a new character in under 4 minutes. It connects AI-generated artwork and animation with transparent sprite sheets and consistent sizing for Phaser, helping me expand the cast while keeping its visual style consistent."
+        "The pipeline assembles generated animation frames into transparent sprite sheets and sizes them consistently for Phaser. That keeps the fighters in scale as I add to the cast."
       ]
     ],
     "gallery": [
@@ -232,11 +232,11 @@ export const projectNotes={
     "notes": [
       [
         "Design",
-        "The design centers on meaningful choices, narrative pacing, and keeping a character recognizable from scene to scene."
+        "A choice can change what happens next, but the person facing you still needs to look familiar. I focused on keeping characters recognizable and the pauses between scenes short."
       ],
       [
         "Real-time story scenes",
-        "I integrated Reactor AI’s FastH3 API with a scene queue: while one clip plays, the next prepares in the background. Character references and the previous clip’s final frame help maintain continuity."
+        "I connected Reactor AI’s FastH3 API to a queue that prepares a scene while the current clip plays. Each generation uses the character references and the previous clip’s final frame."
       ]
     ],
     "workflow": {
@@ -255,11 +255,11 @@ export const projectNotes={
     "notes": [
       [
         "Design",
-        "The local recorder captures footage, commentary and inputs, then uploads them to the online analysis and review workspace. A shared timeline and clickable evidence let designers inspect what happened before deciding what to change."
+        "The recorder syncs gameplay footage, commentary and inputs on a single timeline. A designer can jump to a report timestamp and compare what a player said with what they actually clicked."
       ],
       [
         "AI workflow",
-        "Local code prepares scenes and short audio windows. Gemini transcribes, reviews sampled video, can request closer visual detail, then consolidates the report. Artifact IDs, source ranges and timestamps are checked before findings are saved."
+        "I split the recording into scenes and short audio clips for Gemini to review. Gemini transcribes the clips and reviews sampled frames. It can request a closer look before writing a finding. The app checks timestamps against the original recording before saving the report."
       ]
     ],
     "workflow": {
@@ -356,11 +356,11 @@ export const projectNotes={
     "notes": [
       [
         "Design",
-        "A road-detection neural network analyzes each video frame in real time and maps the road into 3D space to position the car. A separate system estimates the scene’s lighting and applies matching light and shadow to the car. Steering responds immediately because the car is rendered over the video, rather than generated with it."
+        "I map the detected road into 3D to position the car. Another system estimates the light in the scene and matches the car’s lighting and shadow to it. The car renders locally over the video, so steering responds immediately."
       ],
       [
         "One day, and what comes next",
-        "Road detection and lighting are still rough in this one-day prototype. I also tried live MiniMax FastH3 streaming, but it drifted after about 15 seconds because of the single-segment length. If live generation becomes fast and consistent enough, it could support infinite custom maps generated in real time."
+        "Road detection and lighting still need tuning. I also tested live MiniMax FastH3 video. The road started drifting after about 15 seconds, at the end of a segment. If the road stays consistent across segments, the map could keep growing as you drive."
       ]
     ]
   },
@@ -368,11 +368,11 @@ export const projectNotes={
     "notes": [
       [
         "Playing as a bird",
-        "Watch a Cooper’s hawk perched above a wooded lake, then take flight over the same clearing. The perspective changes from watching the bird to steering it."
+        "The same wooded clearing serves as a lookout and a flight path. You can find a Cooper’s hawk perched above the lake and then explore the place from its point of view."
       ],
       [
         "Prototype",
-        "Birdwatcher is a work in progress. I used 6.2 Astra for the 3D models and the Three.js code."
+        "I’m still working on the game. The two workbench views show the switch from observing the hawk on its perch to steering it in flight."
       ]
     ],
     "gallery": [
@@ -381,6 +381,8 @@ export const projectNotes={
         "images": [
           {
             "src": "./assets/details/birdwatcher/perch.webp",
+            "width": 1200,
+            "height": 675,
             "title": "Perched by the lake",
             "alt": "A Cooper’s hawk sits on a branch above the lake, with a nearby dove marked in the clearing."
           }
@@ -391,6 +393,8 @@ export const projectNotes={
         "images": [
           {
             "src": "./assets/details/birdwatcher/flight.webp",
+            "width": 1200,
+            "height": 675,
             "title": "In flight",
             "alt": "A Cooper’s hawk spreads its wings over a wooded clearing as the player follows from behind."
           }

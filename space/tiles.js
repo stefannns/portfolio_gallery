@@ -1,91 +1,61 @@
-// Apply the space layout only here. The pond and kitchen retain their
-// existing markup, project order, media links and detail drawers.
+// The pond and kitchen keep their own project order and layout.
 import {sections} from '../pond/koi/work.mjs?v=birdwatcher-play-1';
 import {renderProjects,setupArchive} from '../pond/koi/project-list.js';
+import {film} from './film.js';
 
-const videos=new Set();
-const hoverPointer=matchMedia('(hover:hover) and (pointer:fine)');
+const projects=new Map(Object.values(sections).flat().map(p=>[p.id,p]));
 function tile(article){
   const copy=article.querySelector('.work-copy');
   const figure=article.querySelector(':scope > figure');
+  const project=projects.get(article.id);
   const heading=copy.querySelector('h3');
-  const caption=document.createElement('div');
-  caption.className='tile-blurb';
-  caption.append(...copy.querySelectorAll(':scope > p'));
+  const caption=copy.querySelector('p:last-of-type');
   const visit=copy.querySelector('.work-actions a');
-  if(visit)caption.append(visit);
-  heading.after(caption);
+  const details=copy.querySelector('.project-details-toggle');
   article.classList.add('tile');
-
+  // Keep the two posters in place when the notes unfold below their row.
+  const front=document.createElement('div');
+  front.className='tile-front';
+  article.prepend(front);
+  front.append(figure,copy);
+  const label=document.createElement('div');
+  label.className='tile-title';
+  copy.prepend(label);
+  label.append(heading,copy.querySelector('.work-type'));
+  heading.translate=false;
+  caption.className='tile-blurb';
+  caption.id=article.id+'-intro';
+  const body=article.querySelector('.project-details-body');
+  const lead=document.createElement('div');
+  lead.className='detail-lead';
+  const name=document.createElement('h4');
+  name.textContent=project.title;
+  const description=document.createElement('p');
+  description.textContent=project.intro;
+  lead.append(name,description);
+  body.append(lead);
+  details.textContent='Details';
+  details.setAttribute('aria-label','Details for '+project.title);
+  if(visit){
+    visit.textContent=project.id==='smarttester'?'Visit':'Play game';
+    visit.setAttribute('aria-label',visit.textContent+' · '+project.title+' (new tab)');
+    visit.target='_blank';
+    visit.rel='noopener noreferrer';
+    visit.insertAdjacentHTML('beforeend','<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>');
+  }
   const video=figure.querySelector('video');
-  if(!video){
-    if(visit){
-      const open=visit.cloneNode(false);
-      open.setAttribute('aria-label',visit.textContent);
-      open.append(figure.firstElementChild);
-      figure.append(open);
-    }
-    return;
+  if(video){
+    film(article,figure,video,project,visit);
+  }else if(visit){
+    const link=visit.cloneNode(false);
+    link.setAttribute('aria-label',project.label+' (new tab)');
+    link.setAttribute('aria-describedby',caption.id);
+    link.append(figure.firstElementChild);
+    figure.append(link);
   }
-  videos.add(video);
-  // A poster gets one play affordance. During playback the browser owns
-  // the full picture, timeline, subtitles, fullscreen and audio controls.
-  const play=document.createElement('button');
-  play.className='play-film';
-  play.type='button';
-  const filmName=video.getAttribute('aria-label');
-  play.setAttribute('aria-label','Watch '+filmName);
-  play.innerHTML='<svg aria-hidden="true" viewBox="0 0 32 32"><path fill="currentColor" d="M11 8.6Q11 6.3 13 7.5L25 14.8Q27 16 25 17.2L13 24.5Q11 25.7 11 23.4Z"/></svg>';
-  figure.append(play);
-  video.controls=false;
-  const playback=()=>{
-    article.classList.add('film-open');
-    video.controls=true;
-    if(document.activeElement===play)video.focus({preventScroll:true});
-    play.hidden=true;
-  };
-  function cover(){
-    article.classList.remove('film-open');
-    play.setAttribute('aria-label',(video.currentTime>0&&!video.ended?'Resume ':'Watch ')+filmName);
-    play.hidden=false;
-    video.controls=false;
-  }
-  // Keep the native timeline usable while paused. Once the viewer leaves
-  // the tile, let the next hover show its summary over the paused frame.
-  function leavePaused(){
-    if(hoverPointer.matches&&video.paused&&!video.ended&&!document.fullscreenElement&&
-       article.classList.contains('film-open')&&!video.matches(':focus-visible'))cover();
-  }
-  article.addEventListener('pointerleave',event=>{
-    if(event.pointerType==='mouse')leavePaused();
-  });
-  article.addEventListener('focusout',event=>{
-    if(!article.contains(event.relatedTarget)&&!article.matches(':hover'))leavePaused();
-  });
-  video.addEventListener('pause',()=>{
-    if(!article.matches(':hover,:focus-within'))leavePaused();
-  });
-  video.addEventListener('play',()=>{
-    for(const v of videos)if(v!==video&&!v.paused)v.pause();
-    playback();
-  });
-  video.addEventListener('ended',()=>{
-    if(document.fullscreenElement)return;
-    cover();
-    video.load();
-  });
-  play.addEventListener('click',()=>{
-    playback();
-    video.play().catch(()=>{
-      // A blocked play request leaves the native controls available.
-      if(video.paused&&!video.error&&video.readyState===0)cover();
-    });
-  });
 }
 
-// Keep a single curated grid. Everything else stays in See all projects.
 const recent=document.getElementById('work-list');
-const projects=new Map(Object.values(sections).flat().map(p=>[p.id,p]));
 const featured=new Set(recent.dataset.featured.trim().split(/\s+/));
 renderProjects(recent,Array.from(featured,id=>projects.get(id)).filter(Boolean),tile);
 setupArchive(Array.from(projects.values()).filter(p=>!featured.has(p.id)),tile);

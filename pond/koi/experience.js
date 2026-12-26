@@ -4,8 +4,8 @@ import {installRoleDetails} from './role-details.js?v=tide-1';
 const trigger=document.querySelector('.experience-trigger');
 const panel=document.getElementById('experience-panel');
 const body=panel.querySelector('.experience-body');
-// Keep a single rim across opens, separate from the numbered project cards.
-attachWaterline(panel,-1);
+// Only the pond draws an animated waterline around the panel.
+if(document.getElementById('pond-surface'))attachWaterline(panel,-1);
 
 const main=document.querySelector('main');
 const closer=panel.querySelector('.experience-close');
@@ -14,7 +14,7 @@ const dismissRoleDetails=installRoleDetails(panel);
 let edgeEnabled=false,readingPosition=0,edgeTimer;
 const mouseHover=matchMedia('(any-hover: hover)');
 let triggerTimer,openedFromTrigger=false;
-function cancelTrigger(){clearTimeout(triggerTimer);}
+function cancelTrigger(){clearTimeout(triggerTimer);openedFromTrigger=false;}
 function cancelEdge(){clearTimeout(edgeTimer);edgeTimer=undefined;}
 
 // A narrower column may wrap the cards differently. Keep a visible piece of
@@ -24,14 +24,23 @@ let roundTrip=null,unlockFrame=0;
 function readingPoint(){
   if(window.scrollY<innerHeight*.5)return null;
   const line=innerHeight*.32;let best=null,distance=Infinity;
-  for(const el of main.querySelectorAll(landmarks)){
+  // A grid can become a stack when the dock opens. If two tiles share a
+  // baseline, keep the active one in view even when it sits on the right.
+  const active=main.querySelectorAll('.tile:is(:focus-within,:has(.project-details-toggle[aria-expanded=true]))');
+  const linked=document.getElementById(location.hash.slice(1))?.closest('.tile');
+  const scope=[...active,linked].find(tile=>{
+    if(!tile)return false;
+    const r=tile.getBoundingClientRect();
+    return r.top<=line&&r.bottom>=line;
+  })||main;
+  for(const el of scope.querySelectorAll(landmarks)){
     const r=el.getBoundingClientRect();
     if(!r.height||r.bottom<0||r.top>=innerHeight)continue;
     const d=Math.abs(r.top-line);if(d<distance){distance=d;best={el,top:r.top};}
   }
   if(!best){
     // Deep inside a tall screenshot or a workflow diagram there may be no text.
-    for(const el of main.querySelectorAll('.workbench-images img,.project-workflow iframe,.work-piece>figure')){
+    for(const el of scope.querySelectorAll('.workbench-images img,.project-workflow iframe,.work-piece>figure,.tile-front>figure')){
       const r=el.getBoundingClientRect();if(r.height&&r.top<=line&&r.bottom>line)return {el,top:line,fraction:(line-r.top)/r.height};
     }
   }
@@ -104,29 +113,35 @@ phoneLayout.addEventListener('change',syncReadingView);
 
 function toggle(open,fromHover=false){
   cancelEdge();cancelTrigger();
-  if(!open)openedFromTrigger=false;
+  if(document.querySelector('dialog:modal'))return;
+  const resume=fromHover&&edgeEnabled;
   if(!fromHover)edgeEnabled=open;
   if(open===panel.open)return;
-  // Keep the notes in place while the panel fades out.
-  if(open)dismissRoleDetails();
+  // An edge peek preserves pinned notes and the reader's place.
+  if(open&&!resume)dismissRoleDetails();
   const focusInPanel=panel.contains(document.activeElement);
   document.dispatchEvent(new Event('pondlayoutchange'));
   if(!open)readingPosition=body.scrollTop;
   // A non-modal dialog can open on hover without taking keyboard focus.
-  panel.open=open;syncReadingView();
+  panel.inert=!open;panel.open=open;syncReadingView();
   touchWater(trigger,.44);
-  if(open)body.scrollTop=fromHover?readingPosition:0;
+  if(open)body.scrollTop=resume?readingPosition:0;
   trigger.setAttribute('aria-expanded',String(open));
   if(!fromHover||(!open&&focusInPanel))(open?closer:trigger).focus({preventScroll:true});
 }
 trigger.addEventListener('pointerenter',e=>{
   if(panel.open||e.pointerType!=='mouse'||e.buttons||phoneLayout.matches)return;
-  cancelTrigger();triggerTimer=setTimeout(()=>{edgeEnabled=true;openedFromTrigger=true;toggle(true,true);},100);
+  cancelTrigger();
+  triggerTimer=setTimeout(()=>{
+    if(phoneLayout.matches||document.querySelector('dialog:modal'))return;
+    toggle(true,true);edgeEnabled=true;openedFromTrigger=true;
+  },160);
 });
 trigger.addEventListener('pointerleave',cancelTrigger);
+trigger.addEventListener('pointerdown',()=>clearTimeout(triggerTimer));
 window.addEventListener('blur',cancelTrigger);
-trigger.addEventListener('click',()=>{
-  if(openedFromTrigger&&panel.open){openedFromTrigger=false;return;}
+trigger.addEventListener('click',e=>{
+  if(e.detail&&openedFromTrigger&&panel.open){openedFromTrigger=false;return;}
   toggle(!panel.open);
 });
 closer.addEventListener('click',()=>toggle(false));
@@ -137,18 +152,21 @@ document.addEventListener('pointermove',e=>{
     cancelEdge();return;
   }
   if(panel.open){
-    if(e.clientX>panel.getBoundingClientRect().right+12&&!e.target.closest?.('.pond-contact'))toggle(false,true);
+    // A small mouse movement must not interrupt someone tabbing through jobs.
+    if(e.target.closest?.('.pond-contact,dialog')||panel.matches(':has(:focus-visible)'))return;
+    if(e.clientX>panel.getBoundingClientRect().right+12)toggle(false,true);
   }else if(e.clientX>=0&&e.clientX<=16){
-    if(edgeTimer===undefined)edgeTimer=setTimeout(()=>toggle(true,true),100);
+    if(edgeTimer===undefined&&!document.querySelector('dialog:modal'))edgeTimer=setTimeout(()=>toggle(true,true),125);
   }else cancelEdge();
 },{passive:true});
 document.addEventListener('pointerout',e=>{if(!e.relatedTarget)cancelEdge();});
 document.addEventListener('pointerdown',cancelEdge,{passive:true});
 window.addEventListener('blur',cancelEdge);
 phoneLayout.addEventListener('change',cancelEdge);
+phoneLayout.addEventListener('change',cancelTrigger);
 mouseHover.addEventListener('change',cancelEdge);
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&edgeEnabled&&!e.defaultPrevented&&document.getElementById('feed-drawer').hidden){
+  if(e.key==='Escape'&&edgeEnabled&&!e.defaultPrevented&&!document.querySelector('dialog:modal,#feed-drawer:not([hidden]),.copy-feedback[data-manual]')){
     if(panel.open)e.preventDefault();
     toggle(false);
   }

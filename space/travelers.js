@@ -1,6 +1,6 @@
 import {pilot} from './pilots.js';
 import {assemble,oval,metal,light} from './toy.js';
-import {TAU,group,ball,ring,glass,solid,clay,sculpt,smooth} from './clay.js';
+import {TAU,group,ball,ring,glass,solid,clay,sculpt,smooth,clamp,V,random} from './clay.js';
 import {turned} from './miniatures.js';
 
 const up=Math.PI/2,{sin,cos}=Math;
@@ -86,29 +86,99 @@ export function nameplate(parent,text='Stefan Sun'){
   for(const char of text){
     if(char===' '){cursor+=.275;continue}
     const obj=sculpt(title,char,0xfff4dc);
-    obj.position.x=cursor+obj.advance*.5;
-    letters.push(obj);
+    const i=letters.length;
+    obj.position.set(cursor+obj.advance*.5,obj.centerY-.5+.016*sin(i*5),.035*sin(i*2.7+.23));
+    obj.rotation.set(.05*sin(.93+i),-.133*cos(i*2.5+.67),.062*sin(i*1.73+.3));
+    letters.push({obj,home:obj.position.clone(),rest:obj.quaternion.clone(),axis:V()});
     cursor+=obj.advance+.055;
   }
   const width=cursor-.055;
-  for(const l of letters)l.home=l.position.x-width*.5;
+  for(const {obj,home} of letters){
+    home.x-=width*.5;
+    obj.position.copy(home);
+  }
   title.rotation.x=-.05;
-  // Keep a fixed baseline until the shock front reaches a letter. Distance
-  // governs both the time of arrival and the strength of the recoil.
-  return {title,width,update(blast,x,y,radius){
+  const tilt=Math.tan(title.rotation.x);
+
+  // Plan in letter units. Deflect the impulse along the viewport edge on
+  // narrow screens, where the outermost letters have little sideways room.
+  function scatter(x,y,radius,w,h,index){
     const size=title.scale.x;
+    const rng=random(3871+index*4937);
+    const side=w*.5/size-.84;
+    const top=(h*.445-Math.min(87,h*.19))/size-.62;
+    const bottom=(h*.555-Math.min(77,h*.17))/size-.62;
+    const limit=(n,lo,hi)=>Math.min(hi,Math.max(lo,n));
+    const bank=(n,lo,hi)=>{
+      const edge=limit(n,lo,hi);
+      return edge+(edge-n)*.4;
+    };
     for(let i=0;i<letters.length;i++){
-      const l=letters[i],baseline=l.centerY-.5+.016*sin(i*5);
-      const dx=title.position.x+l.home*size-x;
-      const dy=title.position.y+baseline*size-y;
-      const d=Math.hypot(dx,dy);
-      const age=blast-.038-Math.max(0,d/radius-.77)*.061;
-      const power=age>0&&age<1.07?Math.exp(-4.29*age)*sin(age*12.32)*smooth(1.07,.8,age):0;
-      const hit=power*(1-smooth(0,3.78,d/radius));
-      const kick=hit*(.59+.17*cos(i*3.94)),falloff=Math.max(size*.38,d);
-      const roll=hit*(.335*sin(i*1.74)+.221*dx/falloff);
-      l.rotation.set(.05*sin(.93+i)+.57*hit,-.133*cos(i*2.5+.67),.062*sin(i*1.73+.3)+roll);
-      l.position.set(l.home+dx/falloff*kick,baseline+(dy/falloff+.168*sin(2.21*i))*kick,.035*sin(i*2.7+.23)-.346*hit);
+      const l=letters[i],{home}=l;
+      const dx=title.position.x+home.x*size-x,dy=title.position.y+home.y*size-y;
+      const distance=Math.hypot(dx,dy)/radius;
+      const strength=1/(1+.39*distance);
+      const turn=(i+index)%2?1:-1;
+      const angle=Math.atan2(dy,dx)+turn*(.34+.64*rng());
+      const range=(1.71+2.32*strength)*(.88+.28*rng());
+      l.x=bank(home.x+cos(angle)*range,-side,side);
+      const rise=Math.sqrt(Math.max(0,range*range-(l.x-home.x)**2));
+      l.y=bank(home.y+(sin(angle)>0?rise:-rise),-bottom,top);
+      // The front of the shock ring reaches the near letters first.
+      l.delay=Math.min(.215,.018+.076*Math.max(0,distance-.73));
+      l.recall=.72+.135*rng();
+      l.bend=turn*(.36+.33*rng());
+      l.depth=rng();
+      l.axis.set(rng()-.5,rng()-.5,turn*(.34+.67*rng())).normalize();
+      l.turns=.26+.55*rng();
+    }
+    // Keep adjacent glyphs from piling up at the limit of their travel.
+    for(let pass=0;pass<5;pass++)for(let i=0;i<letters.length;i++){
+      const a=letters[i];
+      for(let j=0;j<i;j++){
+        const b=letters[j],dx=a.x-b.x,dy=a.y-b.y;
+        const gap=Math.hypot(dx,dy);
+        if(gap>=1.33)continue;
+        const push=(1.33-gap)*.53;
+        const sx=gap?dx/gap*push:push,sy=gap?dy/gap*push:0;
+        a.x=limit(a.x+sx,-side,side);b.x=limit(b.x-sx,-side,side);
+        a.y=limit(a.y+sy,-bottom,top);b.y=limit(b.y-sy,-bottom,top);
+      }
+    }
+  }
+
+  let flying=false,screenWidth,screenHeight;
+  return {title,width,update(blast,x,y,radius,w,h,index){
+    const active=blast>0&&blast<1.75;
+    if(!active&&!flying)return;
+    if(active&&(!flying||w!==screenWidth||h!==screenHeight)){
+      scatter(x,y,radius,w,h,index);
+      screenWidth=w;screenHeight=h;
+    }
+    flying=active;
+    // Sample the story clock directly so fast taps and dropped frames
+    // never strand a letter. The last 120 ms give the clay a soft rebound.
+    for(const l of letters){
+      const {obj,home,rest}=l;
+      obj.position.copy(home);obj.quaternion.copy(rest);obj.scale.setScalar(1);
+      const t=blast-l.delay;
+      if(!active||t<=0||t>=l.recall+.67)continue;
+      const out=1-(1-clamp(t/.98))**2.53;
+      const pull=smooth(l.recall,l.recall+.55,t);
+      const bounce=.042*sin(Math.PI*smooth(l.recall+.46,l.recall+.67,t));
+      const push=out*(1-pull)-bounce;
+      const bend=l.bend*(out*(1-out)-pull*(1-pull));
+      const dx=l.x-home.x,dy=l.y-home.y;
+      const depth=push*(90+715*l.depth)/title.scale.x;
+      const along=home.x+dx*push;
+      const room=w*.5/title.scale.x-Math.abs(along);
+      obj.position.x=along-dy*bend*smooth(.76,1.56,room);
+      obj.position.y+=dy*push+dx*bend+tilt*depth;
+      obj.position.z+=depth;
+      obj.scale.setScalar(1+(.44*l.depth-.21)*push);
+      const spin=l.turns*(.57*out+.43*clamp(t/1.4));
+      const angle=TAU*(spin*(1-pull)+Math.round(l.turns)*pull-.24*bounce);
+      obj.quaternion.setFromAxisAngle(l.axis,angle).multiply(rest);
     }
   }};
 }
