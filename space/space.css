@@ -39,6 +39,7 @@ html:root{--pond-serif:Fredoka,'Trebuchet MS',sans-serif;--cream:#fff4df;--honey
 .space-hero #pond-hint{top:var(--cue-y,calc(44.5% + min(4.1vw,7.7dvh) + 3.2dvh));max-width:94%;font:500 clamp(17px,1.55vw,24px)/1.35 Nunito,sans-serif;letter-spacing:0;text-shadow:0 2px 6px #090d2bd1;color:var(--cream);transition:opacity .31s ease;z-index:2;text-wrap:balance}
 .space-hero #pond-hint::before{display:none}
 .space-hero #pond-hint span{animation:none}
+.space-hero .intro-line img{display:block;margin-inline:auto;width:min(86cqw,clamp(344px,34cqw,576px),max(284px,68dvh));height:auto;filter:drop-shadow(0 2px 3px #100d3b88)}
 .space-hero .plant-prompt{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:clamp(18px,4.9dvh,52px);font:500 clamp(16px,1.3vw,20px)/1.25 Fredoka,sans-serif;letter-spacing:.012em;color:var(--honey)}
 .plant-prompt svg{width:1.12em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .space-hero[data-story] #pond-hint,.space-hero[data-away] #pond-hint,.plant-pending .plant-prompt{opacity:0;transition-duration:.12s}
@@ -57,7 +58,6 @@ html:root{--pond-serif:Fredoka,'Trebuchet MS',sans-serif;--cream:#fff4df;--honey
  .space-hero #pond-hint{font-size:16px}
  .space-hero .plant-prompt{margin-top:11px;font-size:15px}
 }
-@media(max-height:390px){.space-hero .intro-line{display:none}}
 
 /* Keep the same navigation and project layout across the two experiments. */
 #portfolio{--foam:#fff3df;--pale:#e1e2f5;--reed:var(--honey);background:linear-gradient(transparent,#090e2426 15rem,#090e2459)}
@@ -103,7 +103,6 @@ html:root{--pond-serif:Fredoka,'Trebuchet MS',sans-serif;--cream:#fff4df;--honey
  .pond-contact :is(button:not(.experience-trigger),a){width:42px;padding:0}
  .pond-contact .scene-tools svg{width:19px;height:19px}
  .space-hero .scroll-cue{font-size:16px}
- .space-hero #pond-hint .intro-line{font-size:clamp(14px,4.3vw,18px);font-weight:600}
  #portfolio .work-actions{column-gap:16px}
  #portfolio :is(.work-actions a,.project-details-toggle){font-size:16px}
  #portfolio .work-piece .work-type{font-size:13px}
