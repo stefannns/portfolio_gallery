@@ -4,8 +4,8 @@
     {
       "id": "GAME_TITLE",
       "label": "タイトル",
-      "value": "神から微妙まで",
-      "default": "神から微妙まで",
+      "value": "神からザコまで",
+      "default": "神からザコまで",
       "max_length": 30
     },
     {
@@ -39,8 +39,8 @@
     {
       "id": "TIER_4",
       "label": "ランク5",
-      "value": "微妙",
-      "default": "微妙",
+      "value": "ザコ",
+      "default": "ザコ",
       "max_length": 20
     }
   ],

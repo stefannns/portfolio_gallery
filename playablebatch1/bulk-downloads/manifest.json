@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24-playable-sync",
+  "version": "2026-12-30-cd-feedback",
   "groups": [
     {
       "id": "all",
@@ -11,9 +11,9 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-All-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-All-EN-JA.zip",
-          "bytes": 449115668,
-          "sha256": "a8f9d88c7877340b7947fd7f323b264fe43b282d644be9d58726870e2b12e169"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-ja-cd-feedback-20261230/Playable-All-EN-JA.zip",
+          "bytes": 448982988,
+          "sha256": "ae7fc885afb022ffe3c2ed0d9d12f947d4ba3ecd562e4170fd99f20c524d7f18"
         },
         {
           "language": "en",
@@ -27,9 +27,9 @@
           "language": "ja",
           "label": "日文",
           "filename": "Playable-All-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-All-JA.zip",
-          "bytes": 234633137,
-          "sha256": "510ed9a61d7693263fe5413fdf9e158c06fa7abf03d84a869755f11bc535a16b"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-ja-cd-feedback-20261230/Playable-All-JA.zip",
+          "bytes": 234500457,
+          "sha256": "e72dd36b715c1d3e88aaf546fb92853c29837b1be2d50d59ddb6c8b843f224be"
         }
       ]
     },
@@ -107,9 +107,9 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-Templates-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Templates-EN-JA.zip",
-          "bytes": 19695572,
-          "sha256": "8e022599c1e25b19c0f2bc32f14ad69754d36a54c28b58924aa9dd764df2101d"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-ja-cd-feedback-20261230/Playable-Templates-EN-JA.zip",
+          "bytes": 19695526,
+          "sha256": "a958647c386da60248cf5a2b3a684042f372fdba6331d8fb4e478ca7529ddf65"
         },
         {
           "language": "en",
@@ -123,9 +123,9 @@
           "language": "ja",
           "label": "日文",
           "filename": "Playable-Templates-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Templates-JA.zip",
-          "bytes": 12206683,
-          "sha256": "dfca2818040614cb38f6d11e55a5439c08add922810dba8ce20ad35d55a082fe"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-ja-cd-feedback-20261230/Playable-Templates-JA.zip",
+          "bytes": 12206637,
+          "sha256": "eff93107612773b3d5a68c9a1b7bd08d1c22153c3265e7b7a36cc9fddf5a9142"
         }
       ]
     },
@@ -139,9 +139,9 @@
           "language": "en-ja",
           "label": "英日双语",
           "filename": "Playable-Capsules-EN-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Capsules-EN-JA.zip",
-          "bytes": 52314481,
-          "sha256": "fc42a393ccaba593596135a291a9bcc0197f1d8519eb3856c9d62206632c7ea0"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-ja-cd-feedback-20261230/Playable-Capsules-EN-JA.zip",
+          "bytes": 52181847,
+          "sha256": "444be97e0c194bbb208695a0fbfe4bec30d6ebd7347459162674396f701629f2"
         },
         {
           "language": "en",
@@ -155,9 +155,9 @@
           "language": "ja",
           "label": "日文",
           "filename": "Playable-Capsules-JA.zip",
-          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-en-ja-20261224-sync/Playable-Capsules-JA.zip",
-          "bytes": 28187658,
-          "sha256": "12a112e22336fba73e57c84dc80d9553e461f0d9fff20401bd97a058092b4aee"
+          "url": "https://github.com/stefannns/portfolio_gallery/releases/download/playable-ja-cd-feedback-20261230/Playable-Capsules-JA.zip",
+          "bytes": 28055024,
+          "sha256": "b44607866c1fabd4b983bc0abf38ed32efd8a03124243df23e29974da1c3f6e5"
         }
       ]
     },

@@ -114,7 +114,7 @@ function filter(preferred){
 }
 // Only templates with an approved cover.gif have a direct assignment.
 const coverNumbers={T01:10,T02:15,T03:12,T04:13,T05:17,T06:14,T07:5,T08:9};
-const coverNames=["日常の選択", "ピクセルコレクション", "トーストメーカー", "ビーズアート", "友だちモグラたたき", "フラッピーフライト", "ジャンプゲーム", "スキー", "ピンボール", "神から微妙まで", "タイムマシン", "パズル", "Z世代絵文字クイズ", "ひみつのコーヒー", "3Dスクイーズ", "せっけんカット", "隠れた天職診断"];
+const coverNames=["日常の選択", "ピクセルコレクション", "トーストメーカー", "ビーズアート", "友だちモグラたたき", "フラッピーフライト", "ジャンプゲーム", "スキー", "ピンボール", "神からザコまで", "タイムマシン", "パズル", "Z世代絵文字クイズ", "ひみつのコーヒー", "3Dスクイーズ", "せっけんカット", "隠れた天職診断"];
 const coverRoot='/playablebatch1/translation/covers-ja/';
 function coverFile(n){return String(n).padStart(2,'0')+'.gif';}
 function showCovers(number){
@@ -303,7 +303,7 @@ function download(){
 }
 async function start(){
   const catalogs=await Promise.all([
-    '/playablebatch1/translation/catalog.json?v=merged-capsules-20261224',
+    '/playablebatch1/translation/catalog.json?v=cd-feedback-20261230',
     '/playablebatch1/flora/catalog.json?v=sync-20261224'
   ].map(async url=>{
     const res=await fetch(url);if(!res.ok)throw Error('Catalog '+res.status);return res.json();

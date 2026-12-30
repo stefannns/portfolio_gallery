@@ -23,11 +23,11 @@
   },
   "texts": [
     {
-      "default": "こすって絵を出そう",
+      "default": "こすって絵に変えよう",
       "id": "GUIDE_TEXT",
       "label": "操作ガイド",
       "max_length": 50,
-      "value": "こすって絵を出そう"
+      "value": "こすって絵に変えよう"
     }
   ],
   "tweaks": [
